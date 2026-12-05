@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alawaiq-v77-edisi-sempurna-tetralogi';
+const CACHE_NAME = 'alawaiq-v78-mutiara-228-tts-fasal73';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

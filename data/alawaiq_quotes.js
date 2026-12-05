@@ -1,4 +1,4 @@
-const ALAWAIQ_QUOTES = [
+window.ALAWAIQ_QUOTES = [
   {
     "id": 1,
     "number": 1,
@@ -4765,5 +4765,26 @@ const ALAWAIQ_QUOTES = [
     "lesson": "Mutiara penutup kemuncak: rukun ketaatan dan thiqah timbal balik antara pimpinan dan perajurit sebagai kunci utama mengatasi segala al-awa'iq (batu penghalang) perjuangan.",
     "category": "sahabat",
     "quote": "« القَائِدُ جُزْءٌ مِنَ الدَّعْوَةِ، وَلَا دَعْوَةَ بِغَيْرِ قِيَادَةٍ، وَعَلَى قَدْرِ الثِّقَةِ المُتَبَادَلَةِ بَيْنَ القَائِدِ وَالجُنُودِ تَكُونُ قُوَّةُ نِظَامِ الجَمَاعَةِ وَإِحْكَامُ خُطَطِهَا وَنَجَاحُهَا فِي الوُصُولِ إِلَى غَايَتِهَا، وَتَغَلُّبُهَا عَلَى مَا يَعْتَرِضُهَا مِنْ عَقَبَاتٍ وَصِعَابٍ. »\n\n“Pemimpin itu adalah sebahagian daripada dakwah, dan tiada dakwah tanpa kepimpinan. Sekadar mana wujudnya kepercayaan timbal balik antara pemimpin dan para perajurit, sekadar itulah terbinanya kekuatan sistem jemaah, kemantapan perancangan-perancangannya, kejayaannya dalam mencapai matlamatnya, serta keupayaannya menundukkan apa jua rintangan dan kesulitan yang merintanginya.”\n\n⚔️ <em>Fiqh Haraki:</em> Mutiara penutup kemuncak: rukun ketaatan dan thiqah timbal balik antara pimpinan dan perajurit sebagai kunci utama mengatasi segala al-awa'iq (batu penghalang) perjuangan."
+  },
+  {
+    "id": 228,
+    "number": 228,
+    "chapter_id": 24,
+    "chapterIndex": 23,
+    "subtopicIndex": 0,
+    "subtopicId": "c24_s0",
+    "chapterNumber": "Bab 23",
+    "chapterTitle": "BAB 23: SEPATAH KATA TERAKHIR / KALIMAH AKHIRAH",
+    "subtopicTitle": "Pengenalan & Permulaan: BAB 23: SEPATAH KATA TERAKHIR / KALIMAH AKHIRAH",
+    "speaker": "Syeikh al-Rasyid (Penutup al-‘Awā’iq • Surah Muhammad: 20-21)",
+    "tokoh": "Syeikh al-Rasyid (Penutup al-‘Awā’iq • Surah Muhammad: 20-21)",
+    "arabic": "﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾",
+    "quote_ar": "﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾",
+    "translation": "Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)",
+    "quote_my": "Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)",
+    "dimensi": "Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rasyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
+    "lesson": "Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rasyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
+    "category": "rasyid",
+    "quote": "« ﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾ »\n\n“Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)”\n\n⚔️ <em>Fiqh Haraki:</em> Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rasyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah."
   }
 ];

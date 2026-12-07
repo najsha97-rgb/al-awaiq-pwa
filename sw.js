@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alawaiq-v79-backdrop-light-dark';
+const CACHE_NAME = 'alawaiq-v80-credit';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

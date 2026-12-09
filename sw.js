@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alawaiq-v88-quiz5jenis';
+const CACHE_NAME = 'alawaiq-v88-quiz5jenis-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

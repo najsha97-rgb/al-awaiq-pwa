@@ -1,10 +1,11 @@
-const CACHE_NAME = 'alawaiq-v87-richcontrast';
+const CACHE_NAME = 'alawaiq-v88-quiz5jenis';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css',
-  './js/app.js',
-  './data/alawaiq_data.js',
+  './css/style.css?v=20261209_v88_quiz5jenis',
+  './js/app.js?v=20261209_v88_quiz5jenis',
+  './data/alawaiq_data.js?v=20261209_v88_quiz5jenis',
+  './data/alawaiq_quiz.js?v=20261209_v88_quiz5jenis',
   './data/alawaiq_data.json',
   './data/alawaiq_quotes.js',
   './data/alawaiq_quotes.json',

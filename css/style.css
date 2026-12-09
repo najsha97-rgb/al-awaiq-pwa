@@ -7,37 +7,37 @@
 @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-  /* Dark Theme (Default) - Deep Cosmic Midnight Sapphire */
-  --bg-app: #090d16;
-  --bg-sidebar: #0f172a;
-  --bg-card: rgba(26, 17, 32, 0.82);
-  --bg-card-hover: rgba(43, 24, 48, 0.90);
-  --bg-header: rgba(15, 23, 42, 0.92);
-  --bg-input: #1e1b2e;
-  --border-subtle: rgba(56, 189, 248, 0.28);
-  --border-card: rgba(56, 189, 248, 0.12);
+  /* Dark Theme (Default) - Deep Ruby Obsidian Midnight */
+  --bg-app: #050811;
+  --bg-sidebar: #090e1c;
+  --bg-card: rgba(18, 12, 26, 0.94);
+  --bg-card-hover: rgba(32, 18, 40, 0.97);
+  --bg-header: rgba(9, 14, 28, 0.96);
+  --bg-input: #141222;
+  --border-subtle: rgba(251, 113, 133, 0.30);
+  --border-card: rgba(251, 113, 133, 0.16);
 
-  /* Brand Accents - Royal Sapphire & Radiant Amber Gold */
-  --gold-primary: #eab308;
-  --gold-light: #fde047;
-  --gold-dark: #ca8a04;
+  /* Brand Accents */
+  --gold-primary: #facc15;
+  --gold-light: #fef08a;
+  --gold-dark: #eab308;
   --gold-glow: rgba(234, 179, 8, 0.38);
 
   --sapphire-primary: #be123c;
-  --sapphire-light: #fb7185;
+  --sapphire-light: #fda4af;
   --sapphire-dark: #881337;
   --sapphire-glow: rgba(251, 113, 133, 0.45);
 
   --emerald-primary: #10b981;
   --emerald-glow: rgba(16, 185, 129, 0.3);
 
-  --blue-primary: #38bdf8;
+  --blue-primary: #7dd3fc;
 
-  /* Typography */
-  --text-main: #f0f6fc;
-  --text-muted: #94a7c4;
-  --text-light: #cde0f7;
-  --text-gold: #fde047;
+  /* Typography - High-Contrast Crisp Dark Mode */
+  --text-main: #ffffff;
+  --text-muted: #e2e8f0;
+  --text-light: #f8fafc;
+  --text-gold: #fef08a;
 
   /* Sizing & Transitions */
   --font-base: 1.05rem;
@@ -60,10 +60,10 @@
   --border-subtle: rgba(2, 132, 199, 0.35);
   --border-card: #cbd5e1;
 
-  --text-main: #0b172a;
-  --text-muted: #475569;
-  --text-light: #1e3a8a;
-  --text-gold: #b45309;
+  --text-main: #040814;
+  --text-muted: #3b0718;
+  --text-light: #0a1f44;
+  --text-gold: #4a1c04;
   --shadow-glow: 0 10px 25px -5px rgba(2, 132, 199, 0.08);
 }
 
@@ -4520,34 +4520,101 @@ body::before {
 [data-theme="light"] .summary-arabic-quote-box,
 [data-theme="light"] .summary-arabic-quote-box *,
 [data-theme="light"] .summary-ar-quote-card .ar-verse-line {
-  color: #6b3b00 !important;
+  color: #3f1803 !important;
 }
 [data-theme="light"] .stat-item strong,
 [data-theme="light"] #heroSubtopicsStat,
 [data-theme="light"] .fn-arabic-subtitle,
 [data-theme="light"] .hikmah-speaker-pill,
 [data-theme="light"] .summary-subheading-banner {
-  color: #065f46 !important;
+  color: #022c22 !important;
 }
 [data-theme="light"] .subtopic-nav-btn.active-sub,
 [data-theme="light"] .subtopic-nav-btn.active-sub .subtopic-title-text,
 [data-theme="light"] .subtopic-nav-btn.active-sub .subtopic-num {
-  color: #075985 !important;
+  color: #062854 !important;
 }
 [data-theme="light"] .pdf-download-btn,
 [data-theme="light"] .pdf-download-btn .pdf-btn-icon,
 [data-theme="light"] .pdf-download-btn .pdf-btn-text {
-  color: #0f172a !important;
+  color: #040814 !important;
 }
 [data-theme="light"] .pdf-download-btn {
   background: #e2e8f0 !important;
-  border-color: #94a3b8 !important;
+  border-color: #475569 !important;
 }
 [data-theme="light"] .art-toggle-btn.active-art-btn {
-  background: #047857 !important;
+  background: #023828 !important;
   color: #ffffff !important;
 }
 
+/* ===== LIGHT & DARK MODE HIGH-CONTRAST RICH INK POLISH ===== */
 [data-theme="light"] {
-  --text-gold: #78350f;
+  --text-gold: #4a1c04;
+}
+[data-theme="light"] .hero-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 250, 252, 0.95) 100%) !important;
+}
+[data-theme="light"] .content-body p,
+[data-theme="light"] .content-body li,
+[data-theme="light"] .hikmah-card-body p,
+[data-theme="light"] p,
+[data-theme="light"] li {
+  color: #040814;
+}
+[data-theme="light"] .hero-badge {
+  background: #fef3c7 !important;
+  border-color: #78350f !important;
+  color: #4a1c04 !important;
+}
+[data-theme="light"] .hero-card > div:not(.hero-badge):not(.hero-stats),
+[data-theme="light"] .hero-ar-title,
+[data-theme="light"] .chapter-parent-title,
+[data-theme="light"] #chapterMainTitle,
+[data-theme="light"] .ch-nav-label-box small,
+[data-theme="light"] .chapter-hikmah-title,
+[data-theme="light"] .mode-indicator,
+[data-theme="light"] #activeModeBadge,
+[data-theme="light"] .fn-title-text h4,
+[data-theme="light"] .fn-total-pill,
+[data-theme="light"] .fn-islamic-star,
+[data-theme="light"] .brand-text .ar-badge,
+[data-theme="light"] .hikmah-promo-sub,
+[data-theme="light"] .peradaban-promo-sub,
+[data-theme="light"] .tarbiah-promo-sub {
+  color: #4a1c04 !important;
+  -webkit-text-fill-color: #4a1c04 !important;
+}
+[data-theme="light"] .hikmah-fiqh-badge {
+  background: #d1fae5 !important;
+  color: #022c22 !important;
+  border-color: #047857 !important;
+}
+[data-theme="light"] .chapter-num-badge {
+  background: #4a041d !important;
+  color: #ffffff !important;
+}
+[data-theme="light"] .ch-pill {
+  color: #062854 !important;
+  border-color: #062854 !important;
+}
+[data-theme="light"] .mode-pill-btn.active,
+[data-theme="light"] .ch-mode-tab.active {
+  background: #7f1d1d !important;
+  color: #ffffff !important;
+  border-color: #450a0a !important;
+}
+[data-theme="light"] .hero-subtitle,
+[data-theme="light"] .chapter-subtitle,
+[data-theme="light"] .content-body p,
+[data-theme="light"] .hero-card p {
+  color: #040814 !important;
+}
+:root:not([data-theme="light"]) .content-body p,
+:root:not([data-theme="light"]) .content-body li,
+:root:not([data-theme="light"]) .hikmah-card-body p {
+  color: #ffffff !important;
+}
+:root:not([data-theme="light"]) .hero-card {
+  background: linear-gradient(135deg, rgba(18, 12, 26, 0.94) 0%, rgba(10, 8, 18, 0.95) 100%) !important;
 }

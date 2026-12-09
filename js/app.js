@@ -46,6 +46,8 @@ document.addEventListener('DOMContentLoaded', () => {
     currentChapter: 0,
     currentSubtopic: 0,
     layer: localStorage.getItem('alawaiq_layer') || 'layer1', // 'layer1' = Lengkap, 'layer2' = Ringkasan, 'layer3' = Mutiara Hikmah
+    langMode: localStorage.getItem('alawaiq_lang_mode') || 'bilingual', // 'bilingual' | 'melayu' | 'arab'
+    showTasykil: localStorage.getItem('alawaiq_tasykil') !== 'off',
     theme: localStorage.getItem('alawaiq_theme') || 'dark',
     fontSize: parseFloat(localStorage.getItem('alawaiq_fontsize') || '1.05'),
     bookmarks: JSON.parse(localStorage.getItem('alawaiq_bookmarks') || '[]'),
@@ -63,6 +65,49 @@ document.addEventListener('DOMContentLoaded', () => {
   const hikmahPlaylist = { active: false, list: [], index: 0, timer: null };
 
   // DOM Elements
+  const AWAIQ_TASHKIL_RE = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
+  function fmtAwaiqAr(raw) {
+    const s = (raw || '').trim();
+    if (!s) return '';
+    return state.showTasykil ? s : s.replace(AWAIQ_TASHKIL_RE, '');
+  }
+
+  function applyAwaiqLangUi() {
+    const isFull = state.layer === 'layer1';
+    const langGroup = document.getElementById('awaiqLangGroup');
+    if (langGroup) {
+      langGroup.style.display = isFull ? '' : 'none';
+      langGroup.querySelectorAll('.lang-mode-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-lang') === state.langMode;
+        btn.classList.toggle('active', isAct);
+        btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+      });
+    }
+    const tBtn = document.getElementById('tasykilToggleBtn');
+    if (tBtn) {
+      tBtn.classList.toggle('active', state.showTasykil);
+      tBtn.setAttribute('aria-pressed', state.showTasykil ? 'true' : 'false');
+      tBtn.textContent = state.showTasykil ? 'Tasykil: HIDUP' : 'Tasykil: PADAM';
+      tBtn.style.display = (isFull && state.langMode !== 'melayu') ? '' : 'none';
+    }
+  }
+
+  window.setAwaiqLangMode = function(mode) {
+    if (!['bilingual', 'melayu', 'arab'].includes(mode)) return;
+    state.langMode = mode;
+    localStorage.setItem('alawaiq_lang_mode', mode);
+    applyAwaiqLangUi();
+    renderContent();
+  };
+
+  window.toggleAwaiqTasykil = function() {
+    state.showTasykil = !state.showTasykil;
+    localStorage.setItem('alawaiq_tasykil', state.showTasykil ? 'on' : 'off');
+    applyAwaiqLangUi();
+    renderContent();
+  };
+
+  applyAwaiqLangUi();
   const chapterNavList = document.getElementById('chapterNavList');
   const chapterSelectModal = document.getElementById('chapterSelectModal');
   const chModalBadge = document.getElementById('chModalBadge');
@@ -402,6 +447,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (activeSubBtn) activeSubBtn.classList.add('active-sub');
     }
 
+    applyAwaiqLangUi();
     renderContent();
     if (navOpts && navOpts.showHero && heroCard) {
       heroCard.style.display = 'block';
@@ -499,10 +545,17 @@ document.addEventListener('DOMContentLoaded', () => {
     // Render Body according to layer
     const contentBody = document.getElementById('contentBody');
     contentBody.innerHTML = '';
+    applyAwaiqLangUi();
 
     if (state.layer === 'layer1') {
-      // LAYER 1: Full text paragraphs
-      if (sub.paragraphs && sub.paragraphs.length > 0) {
+      // LAYER 1: Full text paragraphs (Selari M/A · BM · BA)
+      const hasArabic = Array.isArray(sub.arabic_paragraphs) && sub.arabic_paragraphs.length > 0;
+      const biGrid = document.createElement('div');
+      biGrid.className = 'awaiq-bi-grid' + (state.langMode === 'bilingual' && hasArabic ? ' two-cols' : '');
+      const msCol = document.createElement('div');
+      msCol.className = 'awaiq-col-ms';
+
+      if ((state.langMode === 'bilingual' || state.langMode === 'melayu') && sub.paragraphs && sub.paragraphs.length > 0) {
         sub.paragraphs.forEach(para => {
           const trimmed = para.trim();
 
@@ -511,7 +564,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const wrapper = document.createElement('div');
             wrapper.className = 'custom-html-block';
             wrapper.innerHTML = trimmed;
-            contentBody.appendChild(wrapper);
+            msCol.appendChild(wrapper);
             return;
           }
 
@@ -544,7 +597,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const formatted = cleanLines.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
                 pChild.innerHTML = formatSmartItalicHtml(formatted);
               }
-              contentBody.appendChild(pChild);
+              msCol.appendChild(pChild);
             });
             return;
           }
@@ -592,11 +645,41 @@ document.addEventListener('DOMContentLoaded', () => {
               p.innerHTML = formatSmartItalicHtml(bolded);
             }
           }
-          contentBody.appendChild(p);
+          msCol.appendChild(p);
         });
+        biGrid.appendChild(msCol);
+      }
+
+      if ((state.langMode === 'bilingual' && hasArabic) || state.langMode === 'arab') {
+        const arCol = document.createElement('div');
+        arCol.className = 'awaiq-col-ar';
+        arCol.setAttribute('dir', 'rtl');
+        arCol.setAttribute('lang', 'ar');
+        if (hasArabic) {
+          const hdr = document.createElement('div');
+          hdr.className = 'awaiq-ar-panel-hdr';
+          hdr.textContent = 'النَّصُّ العَرَبِيُّ الأَصْلِيُّ';
+          arCol.appendChild(hdr);
+          sub.arabic_paragraphs.forEach(arRaw => {
+            const txt = fmtAwaiqAr(arRaw);
+            if (!txt) return;
+            const pAr = document.createElement('p');
+            pAr.className = 'awaiq-ar-para';
+            pAr.setAttribute('dir', 'rtl');
+            pAr.textContent = txt;
+            arCol.appendChild(pAr);
+          });
+        } else {
+          arCol.innerHTML = '<div class="bi-ar-missing-note" dir="ltr">Teks Arab bagi bahagian ini tidak ditemui dalam sumber PDF asal.</div>';
+        }
+        biGrid.appendChild(arCol);
+      }
+
+      contentBody.appendChild(biGrid);
+      if (hasArabic || (sub.paragraphs && sub.paragraphs.length > 0)) {
 
         // ==================== SUBTOPIC FOOTNOTES SECTION (AL-MUNTALAQ DESIGN) ====================
-        if (sub.footnotes && sub.footnotes.length > 0) {
+        if (state.langMode !== 'arab' && sub.footnotes && sub.footnotes.length > 0) {
           const fnSection = document.createElement('div');
           fnSection.className = 'chapter-footnotes-section';
           fnSection.id = 'chapterFootnotes';
@@ -1299,6 +1382,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pill.classList.toggle('active', pCh === state.currentChapter && pMode === layerName);
     });
 
+    applyAwaiqLangUi();
     renderContent();
     let toastText = 'Mod Paparan: Versi Penuh';
     if (layerName === 'layer2') toastText = 'Mod Paparan: Ringkasan Eksklusif';
@@ -1461,9 +1545,20 @@ document.addEventListener('DOMContentLoaded', () => {
     return new RegExp(`(${flexible})`, 'gi');
   }
 
+  function normalizeArForAwaiqSearch(s) {
+    return (s || '')
+      .replace(AWAIQ_TASHKIL_RE, '')
+      .replace(/[أإآ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .trim();
+  }
+
   function performSearch(query) {
     const results = [];
     const normQuery = normalizeSearchText(query);
+    const normArQuery = normalizeArForAwaiqSearch(query);
+    const hasArQuery = /[\u0600-\u06FF]/.test(normArQuery);
     if (!normQuery) return;
 
     data.chapters.forEach((ch, chIdx) => {
@@ -1474,7 +1569,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (sub.paragraphs) {
           for (let p of sub.paragraphs) {
             const normP = normalizeSearchText(p);
-            if (normP.includes(normQuery)) {
+            if (normP.includes(normQuery) || (hasArQuery && normalizeArForAwaiqSearch(p).includes(normArQuery))) {
               const startIdx = Math.max(0, normP.indexOf(normQuery) - 40);
               const snippet = p.substring(startIdx, startIdx + 140);
               results.push({
@@ -1482,6 +1577,28 @@ document.addEventListener('DOMContentLoaded', () => {
                 sIdx,
                 targetLayer: 'layer1',
                 layerLabel: 'Versi Penuh',
+                title: `${ch.number}: ${sub.title}`,
+                snippet: highlightText(snippet, query),
+                chTitle: ch.title
+              });
+              foundInParas = true;
+              break;
+            }
+          }
+        }
+
+        // Semak teks Arab asal jika query mengandungi huruf Arab
+        if (!foundInParas && hasArQuery && Array.isArray(sub.arabic_paragraphs)) {
+          for (let ap of sub.arabic_paragraphs) {
+            const normAp = normalizeArForAwaiqSearch(ap);
+            if (normAp.includes(normArQuery)) {
+              const pos = normAp.indexOf(normArQuery);
+              const snippet = ap.substring(Math.max(0, pos - 35), Math.min(ap.length, pos + 130));
+              results.push({
+                chIdx,
+                sIdx,
+                targetLayer: 'layer1',
+                layerLabel: 'Teks Arab',
                 title: `${ch.number}: ${sub.title}`,
                 snippet: highlightText(snippet, query),
                 chTitle: ch.title

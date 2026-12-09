@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alawaiq-v84-bilingual';
+const CACHE_NAME = 'alawaiq-v85-clean';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

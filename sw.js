@@ -1,13 +1,13 @@
-const CACHE_NAME = 'alawaiq-v88-quiz5jenis-v2';
+const CACHE_NAME = 'alawaiq-v89-translit';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261209_v88_quiz5jenis',
-  './js/app.js?v=20261209_v88_quiz5jenis',
-  './data/alawaiq_data.js?v=20261209_v88_quiz5jenis',
-  './data/alawaiq_quiz.js?v=20261209_v88_quiz5jenis',
+  './css/style.css?v=20261210_v89_translit',
+  './js/app.js?v=20261210_v89_translit',
+  './data/alawaiq_data.js?v=20261210_v89_translit',
+  './data/alawaiq_quiz.js?v=20261210_v89_translit',
   './data/alawaiq_data.json',
-  './data/alawaiq_quotes.js',
+  './data/alawaiq_quotes.js?v=20261210_v89_translit',
   './data/alawaiq_quotes.json',
   './alawaiq_islamic_icon.jpg',
   './manifest.json',

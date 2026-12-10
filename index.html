@@ -4,29 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#060e20">
-  <meta name="description" content="Aplikasi PWA Al-Awaiq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta name="description" content="Aplikasi PWA Al-‘Awā’iq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islāmiyyah karya Al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Al-Awaiq | Halangan-Halangan Dakwah</title>
+  <title>Al-‘Awā’iq | Halangan-Halangan Dakwah</title>
 
   <!-- Open Graph / Facebook / WhatsApp / Telegram Preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://najsha97-rgb.github.io/al-awaiq-pwa/">
-  <meta property="og:title" content="Al-Awaiq | Halangan-Halangan Dakwah">
-  <meta property="og:description" content="Aplikasi PWA Al-Awaiq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta property="og:title" content="Al-‘Awā’iq | Halangan-Halangan Dakwah">
+  <meta property="og:description" content="Aplikasi PWA Al-‘Awā’iq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islāmiyyah karya Al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.">
   <meta property="og:image" content="https://najsha97-rgb.github.io/al-awaiq-pwa/alawaiq_islamic_icon.jpg">
 
   <!-- Twitter / X Card Preview -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://najsha97-rgb.github.io/al-awaiq-pwa/">
-  <meta name="twitter:title" content="Al-Awaiq | Halangan-Halangan Dakwah">
-  <meta name="twitter:description" content="Aplikasi PWA Al-Awaiq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islamiyah karya As-Syeikh Muhammad Ahmad ar-Rasyid rahimahullah.">
+  <meta name="twitter:title" content="Al-‘Awā’iq | Halangan-Halangan Dakwah">
+  <meta name="twitter:description" content="Aplikasi PWA Al-‘Awā’iq (العَـوَائِق) - Batu-Batu Penghalang & Fiqh Mengatasi Rintangan di Sepanjang Jalan Dakwah Harakah Islāmiyyah karya Al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.">
   <meta name="twitter:image" content="https://najsha97-rgb.github.io/al-awaiq-pwa/alawaiq_islamic_icon.jpg">
   
   <link rel="icon" type="image/jpeg" href="./alawaiq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./alawaiq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261209_v88_quiz5jenis">
+  <link rel="stylesheet" href="./css/style.css?v=20261210_v89_translit">
 
   <!-- Google Fonts: Premium Manuscript Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -261,8 +261,8 @@ window.togglePeradabanModal = function(show) {
       </button>
       <img src="./alawaiq_islamic_icon.jpg" alt="Logo Al-Awaiq" class="brand-logo">
       <div class="brand-text">
-        <h1>AL-AWAIQ <span class="ar-badge">العَـوَائِق</span></h1>
-        <div class="brand-subtitle">Halangan-Halangan Dakwah Harakah Islamiyah</div>
+        <h1>AL-‘AWĀ’IQ <span class="ar-badge">العَـوَائِق</span></h1>
+        <div class="brand-subtitle">Halangan-Halangan Dakwah Harakah Islāmiyyah</div>
       </div>
     </div>
 
@@ -283,6 +283,9 @@ window.togglePeradabanModal = function(show) {
         </button>
         <button class="layer-btn" id="btnHeaderPeradaban" role="tab" aria-selected="false" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
           🌍 <span>Ummah Fadhilah &amp; PBI</span>
+        </button>
+        <button class="layer-btn" id="openTranslitBtn" role="button" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
+          <svg style="width:15px;height:15px;vertical-align:-2px;margin-right:4px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Transliterasi</span>
         </button>
       </div>
 
@@ -341,9 +344,9 @@ window.togglePeradabanModal = function(show) {
       <!-- Hero / Introduction Card -->
       <div class="hero-card" id="heroCard">
         <span class="hero-badge">— SIRI MENGHIDUPKAN FIQH DAKWAH —</span>
-        <h2 class="hero-title">AL-AWAIQ <span class="hero-ar-title">(العَـوَائِق)</span></h2>
+        <h2 class="hero-title">AL-‘AWĀ’IQ <span class="hero-ar-title">(العَـوَائِق)</span></h2>
         <p class="hero-desc">
-          Karya agung As-Syeikh Muhammad Ahmad Ar-Rasyid (رحمه الله) yang mengupas batu-batu penghalang, jerangkap nafsu, dan ranjau di sepanjang lebuh raya dakwah harakah Islamiyah serta menyuluhnya dengan 30 suluhan cahaya kebijaksanaan.
+          Karya agung Al-Syeikh Muhammad Ahmad Ar-Rasyid (رحمه الله) yang mengupas batu-batu penghalang, jerangkap nafsu, dan ranjau di sepanjang lebuh raya dakwah harakah Islāmiyyah serta menyuluhnya dengan 30 suluhan cahaya kebijaksanaan.
         </p>
         <div class="hero-stats">
           <div class="stat-item">
@@ -493,7 +496,7 @@ window.togglePeradabanModal = function(show) {
         <button class="icon-btn tarbiah-modal-close" id="btnClosePeradabanModal" onclick="closePeradabanModal()" aria-label="Tutup">✕</button>
       </div>
       <h3 class="peradaban-modal-title">Ummah Fadhilah &amp; Peradaban Baru Islam</h3>
-      <p class="peradaban-modal-subtitle">Sumbangan Kitab Al-‘Awā’iq (As-Syeikh Muhammad Ahmad al-Rasyid) Sebagai Sistem Radar Haraki &amp; Pengurusan Risiko</p>
+      <p class="peradaban-modal-subtitle">Sumbangan Kitab Al-‘Awā’iq (Al-Syeikh Muḥammad Aḥmad al-Rāsyid) Sebagai Sistem Radar Haraki &amp; Pengurusan Risiko</p>
 
       <!-- Pautan Fail Dokumen Sedia Digunakan (Word & PDF) -->
       <!-- Pautan Fail Dokumen PDF Sedia Digunakan (Satu Baris Sahaja) -->
@@ -528,7 +531,7 @@ window.togglePeradabanModal = function(show) {
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Kitab <strong>Al-‘Awā’iq</strong> (Batu-Batu Penghalang di Sepanjang Jalan Dakwah) berfungsi sebagai sistem radar keselamatan dan pengurusan risiko haraki (<em>haraki risk management</em>). Syeikh al-Rasyid mengibaratkan kitab ini seperti papan tanda isyarat merah di lebuh raya dakwah bagi memberi amaran terhadap selekoh maut dan jerangkap kebinasaan.
+            Kitab <strong>Al-‘Awā’iq</strong> (Batu-Batu Penghalang di Sepanjang Jalan Dakwah) berfungsi sebagai sistem radar keselamatan dan pengurusan risiko haraki (<em>haraki risk management</em>). Syeikh al-Rāsyid mengibaratkan kitab ini seperti papan tanda isyarat merah di lebuh raya dakwah bagi memberi amaran terhadap selekoh maut dan jerangkap kebinasaan.
           </p>
           <p class="peradaban-desc-text" style="color:#cbd5e1; margin-top:0.5rem;">
             Dalam proses membina Kuasa Nasional, ancaman paling bahaya sering kali bukan daripada musuh luar, tetapi daripada keretakan dalaman, perebutan jawatan, ego keilmuan, dan takwil politik yang menyeleweng.
@@ -638,6 +641,21 @@ window.togglePeradabanModal = function(show) {
     </div>
   </div>
 
+  <!-- Modal Kaedah Transliterasi -->
+  <div class="search-results-overlay" id="translitModal" style="display:none;align-items:center;justify-content:center;" role="dialog" aria-modal="true" aria-labelledby="translitModalTitle">
+    <div class="translit-modal-card">
+      <div class="translit-modal-head">
+        <div class="translit-modal-title" id="translitModalTitle">Kaedah Transliterasi Arab–Rumi Aplikasi</div>
+        <button type="button" class="fq-btn" id="closeTranslitModal" onclick="closeTranslitModal()" aria-label="Tutup Kaedah Transliterasi">✕</button>
+      </div>
+      <div class="translit-modal-body" id="translitModalBody"></div>
+      <div class="translit-modal-foot">
+        <span class="translit-foot-note">Piawaian Akademik · JAKIM / DBP — <em>Al-‘Awā’iq</em></span>
+        <button type="button" class="fq-btn primary" id="footerCloseTranslitModal" onclick="closeTranslitModal()">✕ Tutup</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast-notice" id="toastNotice">
     <span id="toastIcon">ℹ️</span>
@@ -645,11 +663,11 @@ window.togglePeradabanModal = function(show) {
   </div>
 
   <!-- Data Scripts (Offline Direct Access) -->
-  <script src="./data/alawaiq_quotes.js?v=20261205_v78_mutiara_228_tts_fasal73"></script>
-  <script src="./data/alawaiq_data.js?v=20261209_v88_quiz5jenis"></script>
-  <script src="./data/alawaiq_quiz.js?v=20261209_v88_quiz5jenis"></script>
+  <script src="./data/alawaiq_quotes.js?v=20261210_v89_translit"></script>
+  <script src="./data/alawaiq_data.js?v=20261210_v89_translit"></script>
+  <script src="./data/alawaiq_quiz.js?v=20261210_v89_translit"></script>
   <!-- Application Core Script -->
-  <script src="./js/app.js?v=20261209_v88_quiz5jenis"></script>
+  <script src="./js/app.js?v=20261210_v89_translit"></script>
 
   <script defer src="./js/baqarah-player.js?v=1"></script>
 </body>

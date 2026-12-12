@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDFBF9"/>
+      <stop offset="100%" stop-color="#F6ECEE"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5B0A23"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#D3B179" stroke-width="1.5" stroke-opacity="0.75"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">FASA 3B · BAB 17 – BAB 20</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="24.5" font-weight="700" fill="#FFFFFF">Menolak Ta‘arrub, Ḍirār &amp; Ibrah Sejarah</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#FCE7F3">Cahaya ke-17 hingga ke-30 membentengi saf daripada pengunduran, projek perpecahan dan isu liar.</text>
+  <text x="918" y="48" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="21" font-weight="700" fill="#FDE68A">حِصْنُ الصَّفِّ وَالِاتِّعَاظُ بِالتَّارِيخِ</text>
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#E2CFCF" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="60.0" y="190.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 17 · CAHAYA 17–19</text>
+    <text x="60.0" y="214.0" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#881337">Muhajir yang Enggan Kembali Badwi</text>
+    <text x="60.0" y="239.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#3B3238"><tspan x="60" dy="0">Pelita taubat, jauhi pengkhianatan (ghadr),</tspan><tspan x="60" dy="18.5">tidak berhujah dengan ketergelinciran salaf,</tspan><tspan x="60" dy="18.5">dan ketegasan syarak mencela dosa ta‘arrub.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#E2CFCF" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="508.0" y="190.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 18 · CAHAYA 20–23</text>
+    <text x="508.0" y="214.0" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#881337">Penapis Tokoh &amp; Al-Ṣādiq al-Kadhūb</text>
+    <text x="508.0" y="239.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#3B3238"><tspan x="508" dy="0">Ikat pengorbanan dengan arahan pimpinan,</tspan><tspan x="508" dy="18.5">kemuliaan jundiyyah kebenaran, serta amaran</tspan><tspan x="508" dy="18.5">bahawa ucapan benar tidak cukup untuk tazkiyah.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="366.5" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#E2CFCF" stroke-width="1.5"/>
+    <rect x="42.0" y="366.5" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="60.0" y="391.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 19 · CAHAYA 24–26</text>
+    <text x="60.0" y="415.5" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#881337">Runtuhnya Projek Kemudaratan (Ḍirār)</text>
+    <text x="60.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#3B3238"><tspan x="60" dy="0">Utamakan keselamatan agama, kenali agenda</tspan><tspan x="60" dy="18.5">perpecahan di sebalik masjid ḍirār, dan</tspan><tspan x="60" dy="18.5">gandakan kewaspadaan menghadapi fitnah akhir.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="366.5" width="428.0" height="185.5" rx="12" fill="#FFFFFF" stroke="#E2CFCF" stroke-width="1.5"/>
+    <rect x="490.0" y="366.5" width="6" height="185.5" rx="3" fill="#B88326"/>
+    <text x="508.0" y="391.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B88326" letter-spacing="0.8">BAB 20 · CAHAYA 27–30</text>
+    <text x="508.0" y="415.5" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#881337">Darah di Atas Mushaf &amp; Golongan Khawālif</text>
+    <text x="508.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2" fill="#3B3238"><tspan x="508" dy="0">Ambil ibrah tragedi fitnah sejarah, berpaling</tspan><tspan x="508" dy="18.5">daripada orang jahil, bendung khabar angin,</tspan><tspan x="508" dy="18.5">dan awasi nasib golongan khawālif yang mundur.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#E2CFCF" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#645058">Kitab Al-‘Awā’iq · Karya Muḥammad Aḥmad al-Rāsyid raḥimahullāh</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#881337">Web-PWA · @Nagieb.SY</text>
+</svg>

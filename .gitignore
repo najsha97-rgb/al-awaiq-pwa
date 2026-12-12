@@ -4,11 +4,13 @@ __pycache__/
 Thumbs.db
 
 # Sekat fail dokumen bercetak daripada dimuat naik ke web awam
-pdf/
+pdf/*
 *.pdf
 *.docx
 
-# Benarkan fail dokumen rasmi Gagasan Ummah Fadhilah & Sumbangan Al-Awaiq dimuat naik
+# Benarkan fail dokumen rasmi Gagasan Ummah Fadhilah, Sumbangan Al-Awaiq & PDF Ringkasan
+!pdf/
+!pdf/Ringkasan_Al-Awaiq.pdf
 !Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_Tetralogi_Al-Rasyid.docx
 !Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_Tetralogi_Al-Rasyid.pdf
 !Sumbangan_Al_Awaiq_Dalam_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.docx

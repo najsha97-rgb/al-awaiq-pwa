@@ -45,11 +45,67 @@ const ALAWAIQ_DATA = {
             "Bahkan ia adalah keluh kesah dan titisan air mata, yang dengannya daku menyahut senandung Kamal Abdul Rahim raḥimahullāh tatkala melantunkan nasyid bersama kaum *ghuroba'* (para pejuang yang terasing), pada hari:",
             "> **آذَاهُ جُرْحٌ أَوْجَعَهْ ... فَبَكَى وَأَبْكَى مَنْ مَعَهْ**  \n> **جُرْحٌ قَدِيمٌ رَاعِفٌ ... أَحْيَا القَصِيدَ وَرَجَّعَهْ**",
             "> *Telah menyakitinya satu luka yang pedih,*  \n> *lalu dia menangis dan membuatkan sesiapa yang bersamanya turut menangis,*  \n> *Luka lama yang terus berdarah,*  \n> *menghidupkan kembali bait-bait kasidah dan mengalunkan nadanya.*",
-            "Maka inilah penghidupan semula bagi kasidah para fuqahā’' dakwah, dan inilah alunan ulangan yang membuatkan pemilik hati yang jujur tiada pilihan selain turut serta menangis.",
+            "Maka inilah penghidupan semula bagi kasidah para fuqahā’ dakwah, dan inilah alunan ulangan yang membuatkan pemilik hati yang jujur tiada pilihan selain turut serta menangis.",
             "Namun ia bukanlah tangisan yang ada pertalian dengan tangisan penyesalan yang meratap atau keputusasaan. Kerana sesungguhnya adalah suatu keaiban jika kita menangis dengan tangisan yang dilarang oleh syarak ini. Sebagaimana merupakan suatu kezaliman terhadap generasi baharu anak muda dakwah jika kita menangisi mereka dengan cara demikian, sedangkan kita melihat mereka sedang membuka pintu-pintu harapan satu demi satu dengan himmah (cita-cita) yang tinggi dan tekad kental untuk memperbaiki keadaan. Sebaliknya, ia hanyalah tangisan yang menjadi tuntutan fitrah bagi setiap jiwa tatkala menerima tusukan yang menyakitkan, bercampur dengan tangisan rasa malu di hadapan Allah SWT, Rabb Yang Maha Mengawasi—Maha Suci Dia—yang suka melihat kelopak mata hamba-Nya bergenang dengan air mata ketakutan *(khasyah)* setelah berlakunya kesilapan.",
             "Maka singgahlah wahai saudaraku, dan siramilah bungaku ini. Kerana sesungguhnya di hadapanmu terdapat tempat-tempat gelinciran dan pelbagai rintangan *(al-'awa'iq)*, dan ia tegak berdiri untukmu, dibelai kelopak-kelopak merahnya oleh bayu keimanan, demi memperingatkanmu tentang adab melangkah di... jalan ini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "هَذِهِ الزَّهْرَةُ الحَمْرَاءُ .. مُقَدِّمَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "إِنَّ طَرِيقًا جَمِيلًا فَسِيحًا يُغْرِيكَ بِالتَّوُغُّلِ، تَتَفَرَّعُ عَنْهُ دُرُوبٌ ضَيِّقَةٌ، وَانْعِطَافَاتٌ حَادَّةٌ، لَنْ تَدَعَكَ شُرْطَةُ السَّيْرِ وَالْمُرُورِ تَسِيرُ فِيهِ بِسَيَّارَتِكَ دُونَ عَلَامَاتِ تَحْذِيرٍ حَمْرَاءَ وَإِشَارَاتٍ لِلْأَخْطَارِ، فَتَرْسُمُ لَكَ خَطًّا عَمُودِيًّا وَسَطَ مُثَلَّثٍ يَطْلُبُ مِنْكَ الِانْتِبَاهَ، وَخَطًّا أُفُقِيًّا أَبْيَضَ وَسَطَ دَائِرَةٍ حَمْرَاءَ يَمْنَعُكَ الدُّخُولَ، وَسَهْمًا مُنْكَسِرًا جَنْبَ سَهْمٍ مُسْتَقِيمٍ مَشْطُوبًا بِخَطٍّ أَحْمَرَ يَمْنَعُكَ تَجَاوُزَ مَنْ يَسِيرُ أَمَامَكَ وَسَبْقَهُ بِسَيَّارَتِكَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَا مِنْ سَائِرٍ يَلْتَزِمُ حُدُودَ هَذِهِ اللَّافِتَاتِ، إِلَّا وَيَصِلُ مُرَادَهُ وَغَايَتَهُ آمِنًا، سَاكِنَ الْقَلْبِ، فِي لَذَّةٍ غَامِرَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَطَرِيقُ الْعَمَلِ الْإِسْلَامِيِّ الْحَرَكِيِّ وَاسِعٌ لَاحِبٌ، وَلَكِنَّ شَأْنَهُ مُشَابِهٌ، إِذْ أَوْجَدَتِ الِاجْتِهَادَاتُ الشَّاذَّةُ وَالْأَهْوَاءُ فِي جَوَانِبِهِ وَخِلَالِهِ دُرُوبًا ضَيِّقَةً، وَانْعِطَافَاتٍ مُهْلِكَةً، وَعَوَائِقَ مُعَرْقِلَةً، أَبَتِ الْغَيْرَةُ عَلَيْكَ غَيْرَ إِنَارَتِهِ لَكَ بِأَنْوَارٍ سَاطِعَةٍ لَامِعَةٍ، فِي صَفٍّ مُسْتَقِيمٍ، تَكْشِفُ لَكَ دَرْبَكَ إِذَا حَلَّ ظَلَامُ الْفِتَنِ وَغَيْرِ التَّصَدِّي لِتَحْذِيرِكَ مِنَ الْعَوَائِقِ وَالْمَضَايِقِ بِإِشَارَةٍ حَمْرَاءَ، لِيَسْلَمَ «مُنْطَلَقُكَ»."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ الرَّوَابِطَ بَيْنَنَا رَوَابِطُ قَلْبِيَّةٌ، وَمَشَاعِرَنَا رَقِيقَةٌ، وَمَعَانِي الْوِصَالِ مَعَكَ مُتَبَخْتِرَةٌ مَيَّاسَةٌ، بَالِغَةُ اللُّطْفِ، فَأَبَتْ إِشَارَتُنَا أَنْ تَتَمَثَّلَ خَطًّا وَسَهْمًا، بَلْ نَبَتَتْ زَهْرَةً حَمْرَاءَ فِي أَرْضِ قَلْبِي، تَعْكِسُ أَوْرَاقُهَا وَمَضَاتِ صَفَاءِ نُفُوسِ سَالِفِ الْمُؤْمِنِينَ، وَخِفَّةِ رُوحِ الشُّعَرَاءِ، تُنَبِّهُكَ إِلَى أَخْطَارِ الطَّرِيقِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَهَذِي زَهْرَةٌ نَبَتَتْ بِتُرْبِي\nبَدَتْ فِي حُمْرَةٍ مِنْ ذَوْبِ قَلْبِي\nتَقَبَّلْهَا، بِهَذَا الْقَلْبِ رِفْقًا\nفَلِي قَلْبٌ، وَهَذَا الْقَلْبُ حَسْبِي"
+            },
+            {
+              "type": "text",
+              "text": "نَبَتَتْ فِي قَلْبِ إِقْبَالٍ مِنْ قَبْلُ، وَأَوْدَعَهَا هَدِيَّتَهُ الْحِجَازِيَّةَ. فَمَا أَدْرِي بَعْدُ: أَهَذِهِ الْحُمْرَةُ الْقَانِيَةُ فِي زَهْرَتِي هِيَ حُمْرَةُ خَجَلٍ، مِنْ وَاقِعِ كَثِيرٍ مِنَ الدُّعَاةِ انْتَسَبَ إِلَى رَهْطِهِمْ، أَلْهَاهُمُ انْتِصَارُهُمْ لِنُفُوسِهِمْ عَنِ الْمَوَازِينِ الشَّرْعِيَّةِ فِي الْخِلَافِ، فَهُمْ فِي حَيْصَةِ اضْطِرَابٍ، تَفُوتُهُمْ مَعَهَا الْفُرَصُ، وَالنَّصْرُ مِنْهُمْ قَرِيبٌ، لَوْ سَكَنُوا، لَتَنَاوَشُوهُ؟"
+            },
+            {
+              "type": "text",
+              "text": "أَمْ هِيَ حُمْرَةُ الدِّمَاءِ النَّازِفَةِ سَقَتْ زَهْرَتِي، مِنْ قَلْبٍ جَرَحَتْهُ مَصَائِبُ الْمُسْلِمِينَ، وَفِتَنُ هَؤُلَاءِ الدُّعَاةِ، فِي وَقْتٍ يَلْزَمُنَا فِيهِ الْكَثِيرُ مِنَ الْجِدِّ، لِيُنَاسِبَ ضَخَامَةَ الْحَاجَةِ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِلَّا أَنَّهُ نَزْفٌ مُؤْلِمٌ مِنْ جُرْحٍ آذَانِي، لَمْ أَسْتَطِعْ مَعَهُ كَبْتَ الْأَنِينِ، فَخَالَطَتْ لُغَتِي الرَّقِيقَةَ أَلْفَاظُ عِتَابٍ شَدِيدٍ وَتَأْنِيبٍ وَتَقْرِيعٍ، عَسَى أَنْ تَنْكَسِرَ لِأَنِينِي قُلُوبُ الْمُخْتَلِفِينَ، فَتَعَافَ لَغَطَهَا اللَّاهِبَ، وَتَسْكُنَ إِلَى أَفْيَاءِ التَّآخِي الْبَارِدَةِ."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ هِيَ تَنَهُّدَاتٌ وَعَبَرَاتٌ، تَابَعْتُ بِهَا كَمَالَ عَبْدِ الرَّحِيمِ «رَشِيدَ»، فِي شَدْوِهِ مَعَ الْغُرَبَاءِ، يَوْمَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "آذَاهُ جُرْحٌ أَوْجَعَهُ\nفَبَكَى وَأَبْكَى مَنْ مَعَهْ\nجُرْحٌ قَدِيمٌ رَاعِفٌ\nأَحْيَا الْقَصِيدَ وَرَجَّعَهْ"
+            },
+            {
+              "type": "text",
+              "text": "فَكَانَ هَذَا الْإِحْيَاءُ لِقَصِيدِ فُقَهَاءِ الدَّعْوَةِ، وَكَانَ هَذَا التَّرْجِيعُ، الَّذِي لَا يَمْلِكُ مَعَهُ صَاحِبُ الْقَلْبِ الصَّادِقِ إِلَّا الْمُشَارَكَةَ فِي الْبُكَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "غَيْرَ أَنَّهُ بُكَاءٌ لَيْسَ لَهُ نَسَبٌ مَعَ بُكَاءِ الْحَسْرَةِ وَالْيَأْسِ، فَإِنَّ مِنَ الْعَارِ أَنْ نَبْكِيَ هَذَا الْبُكَاءَ الْمَمْنُوعَ شَرْعًا، كَمَا أَنَّ مِنَ الظُّلْمِ لِلْجِيلِ الْجَدِيدِ مِنْ نَاشِئَةِ الدَّعْوَةِ أَنْ نَبْكِيَهُ وَنَحْنُ نَرَاهُمْ يَفْتَحُونَ تِبَاعًا أَبْوَابَ الْآمَالِ فِي هِمَّةٍ عَالِيَةٍ وَتَصْمِيمٍ عَلَى الِاسْتِدْرَاكِ، إِنَّمَا هُوَ بُكَاءٌ مَفْرُوضٌ فِي الْفِطْرَةِ عَلَى كُلِّ نَفْسٍ، عِنْدَ كُلِّ وَخْزَةٍ مُؤْلِمَةٍ، يُخَالِطُهُ بُكَاءُ حَيَاءٍ بَيْنَ يَدَيْ رَبٍّ رَقِيبٍ سُبْحَانَهُ، يُحِبُّ أَنْ يَرَى مَآقِيَ عَبْدِهِ تَتَرَقْرَقُ فِيهَا دُمُوعُ الْخَشْيَةِ بَعْدَ الْأَخْطَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "فَانْزِلْ أَخِي، وَاسْقِ زَهْرَتِي، فَإِنَّ أَمَامَكَ مَزَالِقَ وَعَوَائِقَ، وَهِيَ مُنْتَصِبَةٌ لَكَ، تُدَاعِبُ أَوْرَاقَهَا الْحَمْرَاءَ نَسَمَاتُ الْإِيمَانِ، تُنَبِّهُكَ إِلَى أَدَبِ السَّيْرِ فِي ... هَذَا الطَّرِيقِ."
+            }
+          ],
+          "arabic_footnotes": []
         }
       ],
       "footnotes": [],
@@ -86,6 +142,55 @@ const ALAWAIQ_DATA = {
               "number": 1,
               "text": "Al-Bukhari, *Sahih al-Bukhārī*, jld. 4, hlm. 143."
             }
+          ],
+          "title_ar": "زُمْرَةُ الْقَلْبِ الْوَاحِدِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "عُهُودٌ مُتَكَامِلَةٌ تِلْكَ الَّتِي يَلْتَزِمُ الدُّعَاةُ بِهَا، لَا يَنْفَكُّ بَعْضُهَا عَنْ بَعْضٍ، وَلَا يَتَجَزَّأُ."
+            },
+            {
+              "type": "text",
+              "text": "فَهُمْ يُعْلِنُونَ مِيثَاقَهُمْ مَعَ أَوَّلِ قَدَمٍ:"
+            },
+            {
+              "type": "poetry",
+              "text": "الْكُفُوفُ فِي الْكُفُوفِ\nفَاشْهَدُوا عُهُودَنَا:\nالثَّبَاتُ فِي الصُّفُوفِ\nوَالْمَضَاءُ وَالْفَنَا"
+            },
+            {
+              "type": "text",
+              "text": "فَكَمَا أَنَّهُمَا الْمَضَاءُ وَالْفَنَاءُ تَسْرَعُ إِلَيْهِمَا عُصْبَةُ الدُّعَاةِ الْفُقَهَاءِ، عَبْرَ جِهَادٍ مُسْتَبْصِرٍ، فَإِنَّهَا الطَّاعَةُ الْوَاعِيَةُ، وَالثَّبَاتُ فِي صُفُوفٍ لَا تَسْمَعُ خِلَالَهَا لَاغِيَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَكَمَا أَنَّ الْإِيمَانَ بِالْجَنَّةِ يَدْفَعُ إِلَى سِبَاقٍ فِي الْجِهَادِ، فَإِنَّهُ أَيْضًا يَدْفَعُ إِلَى سِبَاقٍ آخَرَ فِي الطَّاعَةِ وَالْحُبِّ الْأَخَوِيِّ وَالصَّفَاءِ الْقَلْبِيِّ، بَيْنَ أَفْرَادِ الْجَمَاعَةِ الْمُسْلِمَةِ، كُلٌّ يَحْرِصُ عَلَى أَنْ يَكُونَ ضِمْنَ الْمُقَدِّمَةِ السَّابِقَةِ، وَالزُّمْرَةِ الْأُولَى الَّتِي تَدْخُلُ الْجَنَّةَ، بِمَا كَانَ لَهُمْ مِنَ الْوَحْدَةِ، وَأَنَّهُمْ – كَمَا يَقُولُ النَّبِيُّ ﷺ –:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا اخْتِلَافَ بَيْنَهُمْ وَلَا تَبَاغُضَ، قُلُوبُهُمْ قَلْبٌ وَاحِدٌ)."
+            },
+            {
+              "type": "text",
+              "text": "فَهِيَ طَاعَةٌ تَبْغِي أَنْ تُصِيبَ هَذَا الصَّفَاءَ، وَتَنْسُبَ صَاحِبَهَا إِلَى هَذِهِ الزُّمْرَةِ الْفَائِزَةِ، مِنَ الْإِيمَانِ تَنْطَلِقُ، وَبِقَوَاعِدِهِ تَسْتَرْشِدُ، وَإِلَيْهِ تَعُودُ، وَلَيْسَتْ هِيَ اسْتِكَانَةَ خَاضِعٍ رَاهِبٍ، وَلَا تَمَلُّقَ طَامِعٍ مَصْلَحِيٍّ رَاغِبٍ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا طَاعَةٌ إِسْلَامِيَّةٌ مُمَيَّزَةٌ، لَيْسَتْ كَكُلِّ طَاعَةٍ، يَعْتَبِرُهَا الدُّعَاةُ رُكْنًا فِي إِيمَانِهِمْ، لَا كَمَالَ لَهُ بِدُونِهَا، وَيَعْتَوِرُهُ النَّقْصُ بِفِقْدَانِهَا."
+            },
+            {
+              "type": "poetry",
+              "text": "قَوْمٌ يَرَوْنَ الْحَقَّ نَصْرَ أَمِيرِهِمْ\nوَيَرَوْنَ طَاعَةَ أَمْرِهِ إِيمَانَا"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ يَسُوغُ مِنْ أَجْلِهَا اتِّهَامُ الْعَقْلِ عِنْدَ اخْتِلَافِ الِاجْتِهَادِ، وَالضَّغْطُ عَلَى الْقَلْبِ عِنْدَ نِدَاءِ الرَّغَبَاتِ، حِفْظًا لِهَذَا الْإِيمَانِ مِنْ أَنْ يَنْثَلِمَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح البخاري ١٤٣/٤."
+            }
           ]
         },
         {
@@ -93,7 +198,7 @@ const ALAWAIQ_DATA = {
           "title": "Kelesuan dan Campur Baur",
           "summary": "* **Konsep 'Kelompok Sehati Sejiwa' (*Al-Ghuraba'*):**\n\n  Berasaskan hadis Rasulullah SAW mengenai golongan asing (*al-ghuraba'*) yang membaiki kerosakan manusia pada akhir zaman, mereka digambarkan sebagai satu kelompok yang memiliki hati yang satu (*'a‘lā qalbi rajulin wahid*), tiada perselisihan, saling mencintai, dan berseri-seri wajah mereka pada hari kiamat.\n\n* **Punca Kehilangan Cahaya Perjuangan:**\n\n  Cahaya keimanan dan keikhlasan yang berseri boleh pudar apabila seorang da‘i mula tergelincir ke dalam perangkap nafsu peribadi, mencari pengaruh, atau mengutamakan kepentingan diri melebihi tuntutan dakwah.\n\n* **Prinsip Tarbiah Jantung Perjuangan:**\n\n  Kekuatan jemaah bukan terletak pada ramainya bilangan semata-mata, tetapi pada ikatan hati yang bersih daripada hasad dengki, riyak, dan persaingan keduniaan.",
           "paragraphs": [
-            "Selagi mana ketaatan ini disandarkan kepada keimanan, maka sudah tentu ia terdedah kepada apa yang dialami oleh iman daripada bertambah dan berkurang; kerana sesungguhnya iman itu bertambah dan berkurang sebagaimana yang ditegaskan oleh jumhur ahli hadis dan fuqahā’'. Maka jadilah ketaatan ini seperti amalan keimanan yang lain; meningkat lalu mencapai puncak dan mercunya pada suatu ketika, sama ada dari sudut pegangan iktikad mahupun amalan praktikal, dan kadangkala menurun merosot pada waktu yang lain. Orang yang beruntung adalah orang yang tidak melampaui batas tatkala berada di puncak semangat, dan tidak pula berlebih-lebihan hanyut tatkala semangatnya merosot; iaitu dengan cara sentiasa melazimi petunjuk al-Sunnah al-Nabawiyah yang mulia, sebagaimana sabda Nabi Baginda Muhammad SAW dalam hadis yang sahih bahawa:",
+            "Selagi mana ketaatan ini disandarkan kepada keimanan, maka sudah tentu ia terdedah kepada apa yang dialami oleh iman daripada bertambah dan berkurang; kerana sesungguhnya iman itu bertambah dan berkurang sebagaimana yang ditegaskan oleh jumhur ahli hadis dan fuqahā’. Maka jadilah ketaatan ini seperti amalan keimanan yang lain; meningkat lalu mencapai puncak dan mercunya pada suatu ketika, sama ada dari sudut pegangan iktikad mahupun amalan praktikal, dan kadangkala menurun merosot pada waktu yang lain. Orang yang beruntung adalah orang yang tidak melampaui batas tatkala berada di puncak semangat, dan tidak pula berlebih-lebihan hanyut tatkala semangatnya merosot; iaitu dengan cara sentiasa melazimi petunjuk al-Sunnah al-Nabawiyah yang mulia, sebagaimana sabda Nabi Baginda Muhammad SAW dalam hadis yang sahih bahawa:",
             "> **«لِكُلِّ عَمَلٍ شِرَّةٌ، وَلِكُلِّ شِرَّةٍ فَتْرَةٌ، فَمَنْ كَانَتْ فَتْرَتُهُ إِلَى سُنَّتِي فَقَدِ اهْتَدَى».**  \n> **«فَمَنْ كَانَتْ شِرَّتُهُ إِلَى سُنَّتِي فَقَدِ اهْتَدَى».**",
             "> *«Bagi setiap amalan itu ada masa semangat yang membara (syirrah), dan bagi setiap masa semangat itu ada masa kelesuannya (fatrah). Maka sesiapa yang masa kelesuannya tetap cenderung kepada sunnahku, sesungguhnya dia telah mendapat petunjuk.»*  <span class=\"fn-ref\" data-fn-id=\"2\" title=\"Ahmad bin Hanbal, Musnad al-Imam Ahmad; disahihkan oleh Syeikh Ahmad Muhammad Syakir.\">[2]</span>",
             "Dan dalam lafaz lain yang sahih juga:",
@@ -110,6 +215,71 @@ const ALAWAIQ_DATA = {
               "id": 2,
               "number": 2,
               "text": "Ahmad bin Hanbal, *Musnad al-Imam Ahmad*; disahihkan oleh Syeikh Ahmad Muhammad Syakir."
+            }
+          ],
+          "title_ar": "فُتُورٌ وَأَخْلَاطٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "فُتُورٌ وَأَخْلَاطٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَمَا دَامَتْ هَذِهِ الطَّاعَةُ قَدِ انْتَسَبَتْ إِلَى الْإِيمَانِ، فَإِنَّهَا مُعَرَّضَةٌ لِمَا يَتَعَرَّضُ لَهُ الْإِيمَانُ مِنَ الزِّيَادَةِ وَالنَّقْصِ، فَإِنَّ الْإِيمَانَ يَزِيدُ وَيَنْقُصُ كَمَا يَقُولُ جُمْهُورُ الْمُحَدِّثِينَ وَالْفُقَهَاءِ، وَأَصْبَحَتْ كَكُلِّ عَمَلٍ إِيمَانِيٍّ، يَعْلُو فَيَصِلُ الْأَوْجَ وَالذِّرْوَةَ أَحْيَانًا، اعْتِقَادًا وَمُمَارَسَةً، وَيَنْحَدِرُ مُتَضَائِلًا تَارَةً أُخْرَى، وَالْفَائِزُ مَنْ لَا يُغَالِي عِنْدَ التَّعَالِي، وَلَا يُسْرِفُ عِنْدَ الْهُبُوطِ، بِأَنْ يَلْزَمَ هَدْيَ السُّنَّةِ النَّبَوِيَّةِ الشَّرِيفَةِ، كَمَا قَالَ النَّبِيُّ ﷺ فِي الْحَدِيثِ الصَّحِيحِ مِنْ أَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لِكُلِّ عَمَلٍ شِرَّةٌ، وَلِكُلِّ شِرَّةٍ فَتْرَةٌ، فَمَنْ كَانَتْ فَتْرَتُهُ إِلَى سُنَّتِي فَقَدِ اهْتَدَى)."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي لَفْظٍ آخَرَ صَحِيحٍ أَيْضًا:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَمَنْ كَانَتْ شِرَّتُهُ إِلَى سُنَّتِي فَقَدِ اهْتَدَى)."
+            },
+            {
+              "type": "text",
+              "text": "وَالشِّرَّةُ: هِيَ بُلُوغُ أَقْصَى الْجِدِّ وَالِاجْتِهَادِ وَالْحِرْصِ عَلَى الْإِتْقَانِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْفَتْرَةُ: هِيَ الْفُتُورُ، أَيِ التَّرَاخِي مِنْ بَعْدِ الْجِدِّ، وَالْجُنُوحُ إِلَى الْكَسَلِ وَالسُّكُونِ وَإِيثَارِ الدَّعَةِ وَالرَّاحَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالطَّاعَةُ مِنْ هَذَا الْكُلِّ، لَهَا شِرَّةٌ وَفَتْرَةٌ، وَتَتَّضِحُ صُوَرُهَا لِلْمُؤْمِنِ أَوْ تَغْبُشُ، وَتَقْيِيدُ الطَّاعَةِ الْمُتَصَاعِدَةِ بِالْعِزَّةِ السَّنِيَّةِ وَالْحَيْلُولَةِ دُونَ تَحَوُّلِهَا خُنُوعًا وَذُلًّا جَمَالٌ إِنَّمَا يُكْمِلُهُ جَمَالٌ آخَرُ يُمْسِكُ بِزِمَامِ رَغْبَةِ التَّفَلُّتِ الْجَامِحَةِ وَيَمْنَعُ تَأْدِيَتَهَا إِلَى تَسَيُّبٍ وَتَفَرُّدٍ وَافْتِتَانٍ يُحْرِمُ مُقْتَرِفَهُ أَجْرَ الْعَمَلِ الْجَمَاعِيِّ، وَيَمْنَعُهُ وُلُوجَ الْجَنَّةِ مَعَ تِلْكَ الزُّمْرَةِ. وَيَظَلُّ هَذَانِ الْجَمَالَانِ يَتَأَلَّقَانِ حَتَّى يَغْدُوَ وَجْهُ الْوَاحِدِ مِنَ الْمُؤْمِنِينَ الَّذِينَ مَعَ تِلْكَ الزُّمْرَةِ عَلَى هَيْئَةِ الْقَمَرِ الْبَدْرِ لَيْلَةَ تَمَامِهِ، كَمَا أَخْبَرَ الرَّسُولُ ﷺ فِي نَفْسِ الْحَدِيثِ الْآنِفِ."
+            },
+            {
+              "type": "text",
+              "text": "مِنْ هُنَا كَانَ فَحْصُ الْقَلْبِ وَاجِبًا، لِيَعْرِفَ الْمُؤْمِنُ دَرَجَتَهُ مِنَ الزِّيَادَةِ وَالنُّقْصَانِ، فَيَحْمَدَ رَبَّهُ أَوْ يَسْتَدْرِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ هُنَا كَانَ نِدَاءُ الْجُنَيْدِ رَحِمَهُ اللَّهُ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(انْظُرْ مَاذَا خَالَطَ قَلْبَكَ؟)"
+            },
+            {
+              "type": "text",
+              "text": "فَسَمَّاهَا أَخْلَاطًا، أَيْ أَنَّهَا شَوَائِبُ، تُعَكِّرُ الصَّفَاءَ، وَتُوهِمُ بِالِاطْمِئْنَانِ فِي غَيْرِ مَوْضِعِ الرَّجَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "أَخْلَاطٌ مُرْدِيَةٌ، تَغُرُّ وَتَخْدَعُ، تُعْطِيكَ الصُّورَةَ، وَتَمْنَعُكَ الْحَقِيقَةَ، وَتَطْرَحُكَ أَرْضًا مِنْ بَعْدِ شِرَّةٍ، وَتَسْرِقُ مِنْكَ هُوِيَّةَ الِانْتِسَابِ إِلَى زُمْرَةِ الْقَلْبِ الْوَاحِدِ."
+            },
+            {
+              "type": "text",
+              "text": "فَتَعَرَّفْ عَلَيْهَا مَعَنَا، فِي جَوْلَةٍ فِقْهِيَّةٍ، نَكُفُّكَ بِالْعِلْمِ شَرَّ الْجَهْلِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مسند الإمام أحمد، وصححه أحمد محمد شاكر."
             }
           ]
         },
@@ -129,7 +299,7 @@ const ALAWAIQ_DATA = {
             "> *Sesungguhnya para da‘i yang menyuapimu santapan pemikiran ... melalui merekalah tersebar petunjuk di timur dan barat.*  \n> *Dan dalam acuan adab merekalah engkau membesar ... dan demi sesungguhnya, alangkah indahnya didikan adab yang mereka tanamkan.*",
             "Dan sesungguhnya al-Quran telah mendorongmu agar mengiaskan penghormatan terhadap pendidik yang menjadi murabbi kepada penghormatan seorang Muslim terhadap Rasulullah SAW tatkala Allah SWT berfirman:",
             "> *«Janganlah kamu jadikan seruan atau panggilan Rasul di antara kamu seperti panggilan sebahagian kamu kepada sebahagian yang lain.»*",
-            "Maka sudah semestinya hati dipenuhi dengan rasa penghormatan yang mendalam terhadap Rasulullah SAW, sehinggalah hati dapat merasai keagungan setiap patah perkataan dan bimbingan daripada Baginda SAW. Ini adalah suatu peringatan yang amat penting; maka sudah pasti bagi seorang murabbi itu mesti ada wibawa ketenangannya (waqar), dan bagi seorang pemimpin itu mesti ada kehebatannya (haibah). Amat berbeza antara keadaan di mana murabbi itu sendiri seorang yang tawaduk, ramah dan berlemah-lembut, dengan keadaan di mana mereka pula melupakan hakikat bahawa beliau adalah murabbi mereka lalu memanggil atau melayannya sama seperti sesama mereka melayani antara satu sama lain. Wajib kekal bagi murabbi itu satu kedudukan mulia dalam jiwa orang-orang yang dididiknya, yang meletakkannya pada darjat yang tinggi dalam lubuk sanubari mereka, dan menjadikan mereka berasa segan dan malu untuk melangkaui batas-batas kemuliaan dan penghormatan tersebut.  <span class=\"fn-ref\" data-fn-id=\"3\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 18, hlm. 127.\">[3]</span>",
+            "Maka sudah semestinya hati dipenuhi dengan rasa penghormatan yang mendalam terhadap Rasulullah SAW, sehinggalah hati dapat merasai keagungan setiap patah perkataan dan bimbingan daripada Baginda SAW. Ini adalah suatu peringatan yang amat penting; maka sudah pasti bagi seorang murabbi itu mesti ada wibawa ketenangannya (waqar), dan bagi seorang pemimpin itu mesti ada kehebatannya (haibah). Amat berbeza antara keadaan di mana murabbi itu sendiri seorang yang tawaduk, ramah dan berlemah-lembut, dengan keadaan di mana mereka pula melupakan hakikat bahawa beliau adalah murabbi mereka lalu memanggil atau melayannya sama seperti sesama mereka melayani antara satu sama lain. Wajib kekal bagi murabbi itu satu kedudukan mulia dalam jiwa orang-orang yang dididiknya, yang meletakkannya pada darjat yang tinggi dalam lubuk sanubari mereka, dan menjadikan mereka berasa segan dan malu untuk melangkaui batas-batas kemuliaan dan penghormatan tersebut.  <span class=\"fn-ref\" data-fn-id=\"3\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 18, hlm. 127.\">[3]</span>",
             "Dan jangan sekali-kali engkau berkata: *\"Si polan itu sebaya denganku,\"* atau: *\"Dia terkemudian daripadaku dan tidak pernah mentarbiyah diriku,\"* kerana berkemungkinan dia pernah menyampaikan kepadamu satu nasihat pada suatu hari yang telah menyelamatkan dirimu daripada kebinasaan, dan barangkali seorang anak muda yang baru mengenal dakwah pada hari ini, namun engkau melihat daripada semangatnya sesuatu yang menjangkitimu dan merangsangmu ke arah kebaikan. Semua itu adalah hasil tarbiah, yang menuntut daripadamu kasih sayang terhadap yang seumpamanya."
           ],
           "footnotes": [
@@ -137,6 +307,75 @@ const ALAWAIQ_DATA = {
               "id": 3,
               "number": 3,
               "text": "Sayyid Quṭb, *Fi Zilal al-Quran*, jld. 18, hlm. 127."
+            }
+          ],
+          "title_ar": "وِدَادٌ وَانْتِمَاءٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "وِدَادٌ وَانْتِمَاءٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا يُسَاعِدُكَ عَلَى التَّعَرُّفِ الْإِنْصَافُ، فَإِنَّكَ مُجَاهِدٌ، وَالْمُجَاهِدُ حُرٌّ رَفَضَ الذُّلَّ فَتَحَرَّكَ، وَلِلْحُرِّ سِمَاتٌ وَطِبَاعٌ، ذَاكَ السَّيْرُ إِلَى الْعِزِّ أَوَّلُهَا، وَلَيْسَ بِكُلِّهَا، وَكَمَا أَنَّ الْحُرَّ بِهِ يُعْرَفُ، فَإِنَّهُ بِرَدِّ الْجَمِيلِ مِنْ بَعْدِهِ يَنْخَلِعُ عَنْ نَوْعٍ مِنْ خُلُقِ الْعُبُودِيَّةِ وَيُصْرَفُ، وَذَلِكَ الَّذِي أَشَارَ إِلَيْهِ الْإِمَامُ الشَّافِعِيُّ حِينَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْحُرُّ مَنْ رَاعَى وِدَادَ لَحْظَةٍ، أَوِ انْتَمَى لِمَنْ أَفَادَهُ لَفْظَةً)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الدَّعْوَةُ عَلَّمَتْكَ دَهْرًا مَعْنَى الْوِدَادِ، وَأَفَادَتْكَ كُلَّ الْأَلْفَاظِ لَا مُجَرَّدَ لَفْظَةٍ، فَإِنْ كُنْتَ حُرًّا رَاعَيْتَ وِدَادَهَا، وَأَخْلَصْتَ لَهَا، وَابْتَعَدْتَ عَنْ فِتَنٍ تَتَرَبَّصُ بِهَا. وَإِنْ سَلَبَكَ الِانْتِصَارُ لِلنَّفْسِ حُرِّيَّتَكَ فَشَأْنُكَ وَمَا اخْتَرْتَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا يَنْتَصِبُ أَحَدٌ لِفِتْنَةٍ مِنْ بَعْدِ سَتْرٍ، وَلَا يَكْسَلُ كَسْلَانُ فَيَنْقَطِعَ وَيَتْرُكَ وَيَسْتَبْدِلَ أَصْحَابًا بِأَصْحَابٍ، إِلَّا لِنَقْصِ مَعْنَى الْحُرِّيَّةِ فِيهِ، وَإِلَّا لَتَقَمَّصَهُ بَعْضُ أَثْوَابِ عُبُودِيَّةِ الدُّنْيَا."
+            },
+            {
+              "type": "text",
+              "text": "وَمَا ثَبَتَ دَاعِيَةٌ عَلَى الطَّرِيقِ وَازْدَادَ بَذْلًا وَإِيثَارًا إِلَّا لِاكْتِمَالِ مَعْنَى الْحُرِّيَّةِ وَالْوَفَاءِ فِيهِ، وَمُرَاعَاتِهِ الْوِدَادَ وَمَا أَرْشَدَ إِلَيْهِ الشَّافِعِيُّ مِنَ الِانْتِمَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهُ مَعْدِنُ الْأَخْلَاقِ وَالْعِفَّةِ نَحْرِصُ عَلَيْهِ قَبْلَ أَنْ يَكُونَ شَرْطَ عِلْمٍ وَكِفَايَةِ إِدَارَةٍ، وَكَانَتِ الطَّاعَةُ مِنْ قَبْلُ فِي جَمْهَرَةِ الدُّعَاةِ تَتَحَرَّى عِفَّةَ الْقَائِدِ قَبْلَ أَنْ تَسْأَلَ عَنْ خِبْرَتِهِ فِي السِّيَاسَةِ، فَقَالَ الشَّاعِرُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "سَكَنَ الدُّعَاةُ إِلَى أَمِيرِ سَلَامَةٍ\nعَفِّ الضَّمِيرِ مُهَذَّبِ الْأَخْلَاقِ\nأَعْطَتْهُ صَفْقَتَهَا الضَّمَائِرُ طَاعَةً\nقَبْلَ الْأَكُفِّ بِأَوْكَدِ الْمِيثَاقِ"
+            },
+            {
+              "type": "text",
+              "text": "وَكِلَا نُرِيدُ، خُلُقٌ وَخِبْرَةٌ، وَلَكِنْ مِيزَانُ الدُّعَاةِ فِي أَحْكَامِ التَّفَاضُلِ يُقَدِّمُ وَيُؤَخِّرُ بَعِيدًا عَنْ أَعْرَافِ السِّيَاسَةِ، يَعْلَمُونَ أَنَّ الْخُلُقَ تَقْوَى، وَأَنَّ التَّقْوَى بَابُ الْوَعْيِ، بِوُجُودِهَا يَتَعَلَّمُ السَّاذَجُ، وَيُلْهَمُ الصَّوَابَ إِلْهَامًا."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ إِنَّهُ تَأْدِيبٌ شَامِلٌ يُجْبِرُ الْحُرَّ عَلَى دَوَامِ الِانْتِمَاءِ إِلَى الدُّعَاةِ الَّذِينَ رَبَّوْهُ، وَمَا هِيَ لَفْظَةٌ عَابِرَةٌ:"
+            },
+            {
+              "type": "poetry",
+              "text": "فَإِنَّ دُعَاةً غَذَوْكَ الْفِكْرَ\nبِهِمْ هُدِيَ الشَّرْقُ وَالْمَغْرِبُ\nوَفِي أَدَبٍ مِنْهُمُ مَا نَشَأْتَ\nوَنِعْمَ لَعَمْرُكَ مَا أَدَّبُوا"
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ حَفَّزَكَ الْقُرْآنُ إِلَى أَنْ تَقِيسَ تَوْقِيرَ الْمُؤَدِّبِ الْمُرَبِّي عَلَى تَوْقِيرِ الْمُسْلِمِ لِلرَّسُولِ ﷺ لَمَّا قَالَ اللَّهُ تَعَالَى:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿لَا تَجْعَلُوا دُعَاءَ الرَّسُولِ بَيْنَكُمْ كَدُعَاءِ بَعْضِكُمْ بَعْضًا﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(فَلَا بُدَّ مِنِ امْتِلَاءِ الْقُلُوبِ بِالتَّوْقِيرِ لِرَسُولِ اللَّهِ ﷺ، حَتَّى تَسْتَشْعِرَ تَوْقِيرَ كُلِّ كَلِمَةٍ مِنْهُ وَكُلِّ تَوْجِيهٍ. وَهِيَ لَفْتَةٌ ضَرُورِيَّةٌ، فَلَا بُدَّ لِلْمُرَبِّي مِنْ وَقَارٍ، وَلَا بُدَّ لِلْقَائِدِ مِنْ هَيْبَةٍ. وَفَرْقٌ بَيْنَ أَنْ يَكُونَ هُوَ مُتَوَاضِعًا هَيِّنًا لَيِّنًا، وَأَنْ يَنْسَوْا هُمْ أَنَّهُ مُرَبِّيهِمْ فَيَدْعُوهُ دُعَاءَ بَعْضِهِمْ لِبَعْضٍ. يَجِبُ أَنْ تَبْقَى لِلْمُرَبِّي مَنْزِلَةٌ فِي نُفُوسِ مَنْ يُرَبِّيهِمْ يَرْتَفِعُ بِهَا عَلَيْهِمْ فِي قَرَارَةِ شُعُورِهِمْ، وَيَسْتَحْيُونَ هُمْ أَنْ يَتَجَاوَزُوا مَعَهَا حُدُودَ التَّبْجِيلِ وَالتَّوْقِيرِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا تَقُولَنَّ: فُلَانٌ مِنْ أَتْرَابِي، أَوْ: هُوَ مُتَأَخِّرٌ عَنِّي، لَمْ يُرَبِّنِي، فَرُبَّمَا أَسْدَى لَكَ نَصِيحَةً يَوْمًا مَا عَصَمَتْكَ، وَرُبَّ نَاشِئٍ لَمْ يَعْرِفِ الدَّعْوَةَ إِلَّا هَذَا الْيَوْمَ، تَرَى مِنْ حَمَاسَتِهِ مَا يُعْدِيكَ، وَيَسْتَفِزُّكَ لِلْخَيْرِ، وَكُلُّ ذَلِكَ تَرْبِيَةٌ، يَطْلُبُ مِنْكَ لِمِثْلِهَا الْوِدَادَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "في ظلال القرآن ١٨ / ١٢٧."
             }
           ]
         },
@@ -159,6 +398,51 @@ const ALAWAIQ_DATA = {
               "id": 4,
               "number": 4,
               "text": "Muslim, *Sahih Muslim*, jld. 1, hlm. 88."
+            }
+          ],
+          "title_ar": "الْإِمَارَةُ النَّاصِحَةُ سَبَّاقَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْإِمَارَةُ النَّاصِحَةُ سَبَّاقَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّهُ وَاجِبٌ مُزْدَوَجٌ وَحِرْصٌ يَنْبَغِي أَنْ يَصْدُرَ عَنْ كِلَا الطَّرَفَيْنِ: قِيَادَةٌ تَسْبِقُ، وَدَاعِيَةٌ يُطِيعُ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْقِيَادَةُ يَجِبُ أَنْ تَكُونَ سَابِقَةً لِمَجْمُوعِ الدُّعَاةِ فِي طَرْحِهَا لِلِاجْتِهَادِ الَّذِي يَقْتَضِيهِ تَطَوُّرُ الْأَوْضَاعِ، وَفِي تَنْسِيقِهَا لِدُرُوسِ التَّجْرِبَةِ، فَإِنَّ مَنْ لَمْ تُسْعِفْهُ بِفِقْهٍ وَاضِحٍ سَيَدُورُ دَوْمًا مَعَ الْخَطَأِ، وَيُرَاوِحُ فِي مَكَانٍ مَحْصُورٍ، وَلَيْسَ لَكَ مِنْ سَبِيلِ لَوْمٍ، وَإِلَّا أَرْهَقْتَهُ مِنْ أَمْرِهِ عُسْرًا."
+            },
+            {
+              "type": "text",
+              "text": "وَالْقِيَادَةُ مِنْ بَعْدُ يَجِبُ أَنْ تَكُونَ سَابِقَةً فِي تَوْفِيرِ مُنَاخِ الْعَمَلِ لِلْجَمِيعِ وَفْقًا لِتَطَوُّرِ كِفَايَاتِهِمْ وَنُمُوِّ آمَالِهِمْ وَتَوَسُّعِ آفَاقِهِمْ، وَإِلَّا فَإِنَّ مَنْ لَمْ تَصْرِفْ طَاقَتَهُ فِي دُرُوبِ الْخَيْرِ الْمُسْتَقِيمَةِ سَيُبَدِّدُهَا فِي مَتَاهَاتِ الشَّرِّ، أَوْ يَجْمَعُهَا لِيَعْصِفَ بِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَكُلُّ ذَلِكَ مِنْ كَمَالِ مَعَانِي النُّصْحِ وَالْجَهْدِ الْوَاجِبَةِ عَلَى كُلِّ أَمِيرٍ فِي قَوْلِ النَّبِيِّ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا مِنْ أَمِيرٍ يَلِي أَمْرَ الْمُسْلِمِينَ ثُمَّ لَا يَجْهَدُ لَهُمْ وَيَنْصَحُ إِلَّا لَمْ يَدْخُلْ مَعَهُمُ الْجَنَّةَ)."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا طَاقَةٌ هَائِلَةٌ تَتَمَثَّلُ فِي كُلِّ جِيلٍ مِنَ الدُّعَاةِ، إِمَّا أَنْ يُجَادَ اسْتِخْدَامُهَا وَإِلَّا ضُغِطَتْ وَهَدَمَتْ، بِطُغْيَانٍ وَفِتَنٍ وَتَهَوُّرَاتٍ."
+            },
+            {
+              "type": "poetry",
+              "text": "هُوَ السَّيْلُ إِنْ وَاجَهْتَهُ انْقَدْتَ طَوْعَهُ\nوَتَقْتَادُهُ مِنْ جَانِبَيْهِ فَيَتْبَعُ"
+            },
+            {
+              "type": "text",
+              "text": "فَأَمْرُ الطَّاقَةِ الْمُعَطَّلَةِ الْمَحْبُوسَةِ كَالْفَيَضَانِ وَالسَّيْلِ تَمَامًا، يَكُونُ خَيْرًا لِمَنْ عَرَفَ شَقَّ الْجَدَاوِلِ لِلِاسْتِفَادَةِ مِنْهُ، وَضَرَرًا لِمَنْ أَهْمَلَ، فَكُلُّ جِيلٍ سَيْلٌ، بِيَدِنَا أَنْ نَجْعَلَهُ مُفِيدًا أَوْ نَتْرُكَهُ يَضُرُّ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح مسلم ١ / ٨٨."
             }
           ]
         },
@@ -198,6 +482,71 @@ const ALAWAIQ_DATA = {
               "number": 7,
               "text": "Al-Ghazali, *Ihya' 'Ulum al-Din*, jld. 3, hlm. 29."
             }
+          ],
+          "title_ar": "التَّحْرِيشُ الْغَامِضُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "التَّحْرِيشُ الْغَامِضُ"
+            },
+            {
+              "type": "text",
+              "text": "وَكَأَنَّ هَذَا هُوَ السِّرُّ الْكَامِنُ فِيمَا قَرَّرَهُ الْقُرْآنُ الْكَرِيمُ مِنْ تَمَزُّقِ الْمُسْلِمِينَ وَجَعْلِ بَأْسِهِمْ بَيْنَهُمْ إِذَا تَرَكُوا الْجِهَادَ، فَإِنَّ فِي الْجِهَادِ تَصْرِيفًا لِلطَّاقَةِ فِي دُرُوبِ الْخَيْرِ، تَتَحَوَّلُ لِتَسْتَهْلِكَ نَفْسَهَا إِذَا حُصِرَتْ، وَفِي قَوْلِهِ تَعَالَى:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿إِلَّا تَنْفِرُوا يُعَذِّبْكُمْ عَذَابًا أَلِيمًا وَيَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ﴾"
+            },
+            {
+              "type": "text",
+              "text": "إِيمَاءٌ جَلِيٌّ إِلَى هَذَا الْمَعْنَى. قَالَ ابْنُ تَيْمِيَةَ فِي تَفْسِيرِهَا:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدْ يَكُونُ الْعَذَابُ مِنْ عِنْدِهِ، وَقَدْ يَكُونُ بِأَيْدِي الْعِبَادِ، فَإِذَا تَرَكَ النَّاسُ الْجِهَادَ فِي سَبِيلِ اللَّهِ فَقَدْ يَبْتَلِيهِمْ بِأَنْ يُوقِعَ بَيْنَهُمُ الْعَدَاوَةَ حَتَّى تَقَعَ بَيْنَهُمُ الْفِتْنَةُ كَمَا هُوَ الْوَاقِعُ، فَإِنَّ النَّاسَ إِذَا اشْتَغَلُوا بِالْجِهَادِ فِي سَبِيلِ اللَّهِ جَمَعَ اللَّهُ قُلُوبَهُمْ وَأَلَّفَ بَيْنَهُمْ، وَجَعَلَ بَأْسَهُمْ عَلَى عَدُوِّ اللَّهِ وَعَدُوِّهِمْ، وَإِذَا لَمْ يَنْفِرُوا فِي سَبِيلِ اللَّهِ عَذَّبَهُمُ اللَّهُ بِأَنْ يُلْبِسَهُمْ شِيَعًا وَيُذِيقَ بَعْضَهُمْ بَأْسَ بَعْضٍ)."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدِيمًا قَالَ أَهْلُ الْمَثَلِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْعَسْكَرُ الَّذِي تَسُودُهُ الْبَطَالَةُ يُجِيدُ الْمُشَاغَبَاتِ)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّمَا يَكُونُ تَحْرِيشُ الشَّيْطَانِ فِي مَجَالَاتِ الرُّكُودِ، وَلَئِنْ أَنْجَى اللَّهُ الْمُصَلِّينَ مِنْ عِبَادَةِ الشَّيْطَانِ، فَإِنَّهُ سُبْحَانَهُ قَدْ تَرَكَ لَهُ مَجَالًا لِلتَّحْرِيشِ، كَمَا قَالَ النَّبِيُّ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الشَّيْطَانَ قَدْ أَيِسَ أَنْ يَعْبُدَهُ الْمُصَلُّونَ فِي جَزِيرَةِ الْعَرَبِ، وَلَكِنْ فِي التَّحْرِيشِ بَيْنَهُمْ)."
+            },
+            {
+              "type": "text",
+              "text": "لَا يَقُولُ لَهُمْ: هَذَا تَحْرِيشٌ، وَأَنَا شَيْطَانٌ، وَإِنَّمَا يَلْبَسُ لِبَاسَ الزَّاهِدِ الْعَابِدِ، وَيَتَكَلَّمُ بِفَصَاحَةِ النَّاصِحِ الْأَمِينِ، حَتَّى إِذَا خَدَعَ وَأَوْهَمَ، وَفَرَّقَ وَأَبْهَمَ: وَلَّى مُقَهْقِهًا وَهُمْ يَبْكُونَ."
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا دَائِمًا أُسْلُوبُ الشَّيْطَانِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَعْرِضُ الشَّرَّ فِي مَعْرِضِ الْخَيْرِ، وَالتَّمْيِيزُ فِي ذَلِكَ غَامِضٌ، وَأَكْثَرُ الْعِبَادِ بِهِ يَهْلِكُونَ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مجموع فتاوى ابن تيمية ١٥ / ٤٤."
+            },
+            {
+              "number": 2,
+              "text": "صحيح مسلم ٨ / ١٣٨."
+            },
+            {
+              "number": 3,
+              "text": "إحياء علوم الدين ٣ / ٢٩."
+            }
           ]
         },
         {
@@ -218,7 +567,7 @@ const ALAWAIQ_DATA = {
             "> *«Maka apabila perang itu diwajibkan ke atas mereka, mereka berpaling ingkar melainkan sebahagian kecil daripada mereka.»*",
             "*(Sebagaimana dihurafkan oleh Sayyid Quṭb raḥimahullāh):*",
             "> *«Ini adalah ciri khusus daripada sifat-sifat Bani Israil dalam merungkaikan perjanjian, memungkiri janji, melepaskan diri daripada ketaatan, berundur daripada memikul taklif tanggungjawab, memecahbelahkan kesepakatan, dan berpaling daripada kebenaran yang nyata.*\n> \n> *Akan tetapi, ini juga merupakan ciri bagi mana-mana jemaah yang belum matang tarbiah keimanannya; ia adalah tabiat umum kemanusiaan yang tidak mampu diubah melainkan melalui tarbiah keimanan...*",
-            "> *...yang tinggi darjatnya, panjang tempohnya, lagi mendalam kesannya. Dari situ, ia merupakan satu sifat yang menuntut pihak kepimpinan sentiasa berwaspada terhadapnya dan mengambil kira perhitungannya di sepanjang laluan jalan dakwah yang berliku ini, agar mereka tidak terperanjat dengannya lalu urusan itu dirasakan terlalu besar. Kerana sesungguhnya ia adalah perkara yang lumrah dijangkakan berlaku dalam kalangan perkumpulan manusia yang belum membersihkan diri daripada sisa-sisa karat jahiliah, dan belum dilebur serta disucikan daripada penyakit-penyakit berbahaya ini.»*  <span class=\"fn-ref\" data-fn-id=\"10\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 2, hlm. 226.\">[10]</span>",
+            "> *...yang tinggi darjatnya, panjang tempohnya, lagi mendalam kesannya. Dari situ, ia merupakan satu sifat yang menuntut pihak kepimpinan sentiasa berwaspada terhadapnya dan mengambil kira perhitungannya di sepanjang laluan jalan dakwah yang berliku ini, agar mereka tidak terperanjat dengannya lalu urusan itu dirasakan terlalu besar. Kerana sesungguhnya ia adalah perkara yang lumrah dijangkakan berlaku dalam kalangan perkumpulan manusia yang belum membersihkan diri daripada sisa-sisa karat jahiliah, dan belum dilebur serta disucikan daripada penyakit-penyakit berbahaya ini.»*  <span class=\"fn-ref\" data-fn-id=\"10\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 2, hlm. 226.\">[10]</span>",
             "Oleh sebab itulah, tarbiah di atas dasar ketaatan merupakan asas utama dakwah kita. Maka al-Imam al-Mursyid (Ḥasan al-Bannā raḥimahullāh) menjelaskan bahawa jalan perjuangan kita bersandar kepada:",
             "> *«Pembentukan (al-Takwin): iaitu dengan menyaring dan memilih anasir-anasir yang benar-benar layak untuk memikul beban jihad, serta menghimpunkan sebahagian daripada mereka kepada sebahagian yang lain.»*\n> \n> *«Dan dakwah pada peringkat ini bersifat 'khusus', yang tidak dihubungkan dengannya melainkan sesiapa yang telah bersiap sedia dengan kesiapsiagaan yang hakiki untuk memikul beban jihad jangka panjang yang sarat dengan pelbagai komitmen dan tanggungjawab. Dan tanda awal bagi kesiapsiagaan ini adalah: 'Ketaatan yang Sempurna'.»*",
             "Dan syiar pada marhalah peringkat ini adalah:",
@@ -244,6 +593,99 @@ const ALAWAIQ_DATA = {
               "id": 11,
               "number": 11,
               "text": "Ḥasan al-Bannā, *Majmu'ah Rasail*, *Risalah al-Ta'alim*, hlm. 16."
+            }
+          ],
+          "title_ar": "لَا خَيْرَ فِي طَاعَةٍ هَاوِيَةٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَا خَيْرَ فِي طَاعَةٍ هَاوِيَةٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا يُعْصَى الشَّيْطَانُ بِمُبَادَرَةٍ مِنَ الدَّاعِيَةِ يُجَدِّدُ فِيهَا عَزْمَهُ عَلَى الطَّاعَةِ، فَإِنَّهُ هُوَ الْمَسْؤُولُ عَنْ هَذِهِ الْمُبَادَرَةِ، وَإِلَيْهِ يَتَوَجَّهُ الْخِطَابُ، وَإِنْ ظَنَّ أَنَّ فِي الطَّاعَةِ تَفْوِيتًا لِصَوَابٍ يَعْتَقِدُهُ، فَإِنَّمَا يُبْنَى كِيَانُ الْجَمَاعَاتِ وَالْجُيُوشِ وَالدُّوَلِ عَلَى هَذَا التَّنَازُلِ مِنَ الْأَكْثَرِيَّةِ لِقِلَّةٍ تَرْسُمُ الطَّرِيقَ وَتَقُودُ، كَافِرِهَا وَمُسْلِمِهَا، فِي الْقُرُونِ الْأُولَى وَفِي الْمُسْتَقْبَلِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ أَحْدَثِ مَا قَرَأْنَا عَنْ شُرُوطِ انْتِصَارِ الْجُيُوشِ كَلَامُ الْقَائِدِ الْإِنْكِلِيزِيِّ مُونْتِغُمْرِي، الْمُنْتَصِرِ فِي الْعَلَمَيْنِ عَلَى رُومِلَ، حِينَ يَقُولُ فِي مُذَكِّرَاتِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّنِي أَدْخَلْتُ عُنْصُرًا هَامًّا فِي نِظَامِ الْعَمَلِ، وَهُوَ أَنَّ أَوَامِرَ الْقِيَادَةِ يَجِبُ أَنْ لَا تُنَاقَشَ مِنْ قِبَلِ الضُّبَّاطِ الصِّغَارِ، كَمَا لَاحَظْتُ عَادَةً فِي كَثِيرٍ مِنَ الْحَالَاتِ، لِأَنَّهُ مَتَى كَثُرَتِ الْخُطَطُ لَا بُدَّ أَنْ يَفْشَلَ الْجُنُودُ، لِكَوْنِهِمْ غَيْرَ وَاثِقِينَ مِنْ صَوَابِيَّةِ خُطَّةٍ وَاحِدَةٍ)."
+            },
+            {
+              "type": "text",
+              "text": "فَكَثْرَةُ الْإِدْلَاءِ بِالْآرَاءِ تُسَبِّبُ الْخِلَافَ، فَالْجِدَالَ، فَتَضْيِيعَ الْوَقْتِ، فَاخْتِلَافَ الْقُلُوبِ، فَفِقْدَانَ الْحَمَاسِ، فَالْوَهَنَ وَالتَّرَاجُعَ."
+            },
+            {
+              "type": "text",
+              "text": "عِنْدَئِذٍ تَكُونُ الطَّاعَةُ مَحْكُومَةً بِالْهَوَى، يُطِيعُ الْمُطِيعُونَ فِيمَا وَافَقَ مَذَاهِبَهُمْ وَكَانَ الْأَمْرُ عَلَيْهِمْ خَفِيفًا، وَيَعْصُونَ إِنْ خُولِفُوا وَكَانَ الْأَمْرُ عَلَيْهِمْ ثَقِيلًا:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُسَارِعُونَ إِلَى الطَّاعَةِ فِيمَا يُحِبُّونَ، وَيُبْطِئُونَ فِيمَا يَكْرَهُونَ. فَإِنِ امْتُحِنُوا بِأَمْرٍ يَكْرَهُونَهُ وَفِيهِ صَلَاحُ الْجَمَاعَةِ عَذَرُوا وَوَلَّوْا، أَوْ أَطَاعُوا كَارِهِينَ، وَامْتَثَلُوا سَاخِطِينَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا أَدَاءُ الْوَاجِبِ أَنْ تُؤَدِّيَهُ فِي الْمَنْشَطِ وَالْمَكْرَهِ، وَتَصْدَعَ بِهِ فِيمَا تُحِبُّ وَتُبْغِضُ وَأَنْ تَتَلَقَّاهُ عَزِيمَةٌ لَا رُخْصَةَ فِيهَا، وَحَزْمًا لَا تَرَدُّدَ فِيهِ، وَجِدًّا لَا هَوَادَةَ لَدَيْهِ، حَتَّى لَا يَكُونَ لِلرَّأْيِ فِيهِ تَرَدُّدٌ، وَلَا لِلْهَوَى فِيهِ خِيَارٌ. وَهُوَ الْوَاجِبُ تَلْقَاهُ رَاضِيًا، وَتَمْضِي بِهِ مُقْدِمًا، وَتَحْتَمِلُهُ صَابِرًا. وَهُوَ حُلْوٌ عِنْدَكَ، وَإِنْ أَمَرَّ، وَنَافِعٌ، وَإِنْ بَكَ أَضَرَّ."
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا تَمْضِي الْجَمَاعَاتُ وَالْآحَادُ بِوَاجِبَاتِهَا، غَيْرَ مُعْذِرَةٍ فِيهَا، حَتَّى يَكُونَ أَدَاءُ الْوَاجِبِ دَيْدَنًا لَا مَفَرَّ مِنْهُ، وَعَزْمًا لَا مَحِيصَ عَنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "ذَلِكُمْ قِيَاسُ الصِّدْقِ فِي الْآحَادِ، وَمِيزَانُ الْإِخْلَاصِ فِي الْجَمَاعَاتِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا تِلْكَ الطَّاعَةُ الْهَاوِيَةُ بَقِيَّةٌ مِنْ خُلُقِ بَنِي إِسْرَائِيلَ يَرْبَأُ الْمُؤْمِنُ بِنَفْسِهِ عَنْهَا، فَإِنَّهُمْ طَلَبُوا الْقِتَالَ فِي سَبِيلِ اللَّهِ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿فَلَمَّا كُتِبَ عَلَيْهِمُ الْقِتَالُ تَوَلَّوْا إِلَّا قَلِيلًا مِنْهُمْ﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(سِمَةٌ خَاصَّةٌ مِنْ سِمَاتِ بَنِي إِسْرَائِيلَ فِي نَقْضِ الْعَهْدِ، وَالنَّكْثِ بِالْوَعْدِ، وَالتَّفَلُّتِ مِنَ الطَّاعَةِ، وَالنُّكُوصِ عَنِ التَّكْلِيفِ، وَتَفَرُّقِ الْكَلِمَةِ، وَالتَّوَلِّي عَنِ الْحَقِّ الْبَيِّنِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَلَكِنَّ هَذِهِ كَذَلِكَ سِمَةُ كُلِّ جَمَاعَةٍ لَا تَنْضَجُ تَرْبِيَتُهَا الْإِيمَانِيَّةُ، فَهِيَ سِمَةٌ بَشَرِيَّةٌ عَامَّةٌ لَا تُغَيِّرُ مِنْهَا إِلَّا التَّرْبِيَةُ الْإِيمَانِيَّةُ الْعَالِيَةُ الطَّوِيلَةُ الْأَمَدِ، الْعَمِيقَةُ التَّأْثِيرِ. وَهِيَ – مِنْ ثَمَّ – سِمَةٌ يَنْبَغِي لِلْقِيَادَةِ أَنْ تَكُونَ مِنْهَا عَلَى حَذَرٍ، وَأَنْ تَحْسِبَ حِسَابَهَا فِي الطَّرِيقِ الْوَعْرِ، كَيْ لَا تُفَاجَأَ بِهَا، فَيَتَعَاظَمَهَا الْأَمْرُ، فَهِيَ مُتَوَقَّعَةٌ مِنَ الْجَمَاعَاتِ الْبَشَرِيَّةِ الَّتِي لَمْ تَخْلُصْ مِنَ الْأَوْشَابِ، وَلَمْ تُصْهَرْ وَلَمْ تَطْهُرْ مِنْ هَذِهِ الْعَقَابِيلِ)."
+            },
+            {
+              "type": "text",
+              "text": "مِنْ أَجْلِ ذَلِكَ كَانَتِ التَّرْبِيَةُ عَلَى الطَّاعَةِ مِنْ أَسَاسِ دَعْوَتِنَا، فَأَوْضَحَ الْإِمَامُ الْمُرْشِدُ أَنَّ طَرِيقَنَا يَعْتَمِدُ عَلَى:"
+            },
+            {
+              "type": "quote",
+              "text": "(التَّكْوِينِ: بِاسْتِخْلَاصِ الْعَنَاصِرِ الصَّالِحَةِ لِحَمْلِ أَعْبَاءِ الْجِهَادِ وَضَمِّ بَعْضِهَا إِلَى بَعْضٍ)."
+            },
+            {
+              "type": "quote",
+              "text": "(وَالدَّعْوَةُ فِيهِ «خَاصَّةٌ» لَا يَتَّصِلُ بِهَا إِلَّا مَنِ اسْتَعَدَّ اسْتِعْدَادًا حَقِيقِيًّا لِتَحَمُّلِ أَعْبَاءِ جِهَادٍ طَوِيلِ الْمَدَى، كَثِيرِ التَّبِعَاتِ. وَأَوَّلُ بَوَادِرِ هَذَا الِاسْتِعْدَادِ: «كَمَالُ الطَّاعَةِ».)"
+            },
+            {
+              "type": "text",
+              "text": "وَالشِّعَارُ فِي هَذِهِ الْمَرْحَلَةِ: (دَائِمًا: «أَمْرٌ وَطَاعَةٌ»، مِنْ غَيْرِ تَرَدُّدٍ، وَلَا مُرَاجَعَةٍ، وَلَا شَكٍّ، وَلَا حَرَجٍ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مجلة (الحوادث) اللبنانية عدد ٨٦٥ الصادر في ٨ / ٦ / ١٩٧٣."
+            },
+            {
+              "number": 2,
+              "text": "الشوارد، لعبد الوهاب عزام / ٦ مع تصرف."
+            },
+            {
+              "number": 3,
+              "text": "الظلال ٢ / ٢٢٦."
+            },
+            {
+              "number": 4,
+              "text": "المجموعة / رسالة التعاليم / ١٦."
             }
           ]
         }
@@ -332,7 +774,39 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya ketaatan bukanlah suatu perkara bidaah rekaan yang baru kita serukan pada hari ini; sebaliknya ia adalah pegangan lama yang telah diisytiharkan oleh Nabi Musa AS, sehingga kemahiran baginda dalam berdisiplin mentaati telah membimbingnya menuju kepakaran yang jitu dalam memimpin.",
             "Ketahuilah bahawa krisis umat Islam dan kemelutnya yang melanda pada masa kini terletak pada keperluannya terhadap para pemimpin. Dan seseorang da‘i yang ikhlas sama sekali tidak akan sampai kepada kefahaman mendalam mengenai seni memimpin sehinggalah kakinya terbiasa melangkah di atas laluan ketaatan yang luas, jelas, lagi terbentang."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "نَحْوَ تَرْبِيَةٍ تَسْتَدْرِكُ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "مَا تَأَمَّلَ مُتَأَمِّلٌ مِنْ دُعَاةِ الْإِسْلَامِ ذَاكَ الْحِوَارَ الصَّرِيحَ بَيْنَ مُوسَى عَلَيْهِ السَّلَامُ وَالْعَبْدِ الرَّحِيمِ إِلَّا وَفَرِحَ بِكُلِّ كَلِمَةٍ تُقَالُ لَهُ تُبَيِّنُ لَهُ أَدَبَ الطَّاعَةِ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿قَالَ لَهُ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا ۝ قَالَ إِنَّكَ لَن تَسْتَطِيعَ مَعِيَ صَبْرًا ۝ وَكَيْفَ تَصْبِرُ عَلَىٰ مَا لَمْ تُحِطْ بِهِ خُبْرًا ۝ قَالَ سَتَجِدُنِي إِن شَاءَ اللَّهُ صَابِرًا وَلَا أَعْصِي لَكَ أَمْرًا﴾"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا لَيْسَتْ بِالْكَلِمَاتِ الْعَابِرَةِ يَقُولُهَا مُوسَى يُرَاعِي بِهَا أَدَبَ الْمُجَامَلَةِ، وَلَكِنَّهُ عَهْدٌ سَنَّ خِلَالَهُ سُنَّةَ طَاعَةِ التَّابِعِ لِمَنِ اخْتَارَ اتِّبَاعَهُ بِرِضَاهُ، وَاصْطِلَاحَاتٌ شَرْعِيَّةٌ يُعْرَفُ مَدْلُولُهَا رَسَمَ بِهَا قَانُونَ تَفْوِيضِ الْقَادَةِ حَقَّ الْأَمْرِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا قَالَهَا تَوْكِيدًا مِنْ بَعْدِ أَنْ خَافَ عَلَيْهِ الْعَبْدُ الرَّحِيمُ إِبْهَامًا يُخْرِجُهُ إِلَى حَيْرَةٍ فَفَتْرَةٍ، وَأَنْ يَكُونَ مَكَانًا تَلْجَأُ إِلَيْهِ الدَّهْشَةُ."
+            },
+            {
+              "type": "text",
+              "text": "وَبِهَذَا التَّخَوُّفِ مِنَ الْعَبْدِ الرَّحِيمِ، وَإِيرَادِهِ احْتِمَالَ ذُهُولِ التَّابِعِ، حَازَتْ بُحُوثُ فِقْهِ الدَّعْوَةِ مُبَرِّرًا وَسَبَبًا مَقْبُولًا لِأَنْ تُخَاطِبَ الْحِينَ بَعْدَ الْحِينِ كُلَّ دَاعِيَةٍ، تُحَذِّرُهُ الْغَفْلَةَ وَبُطْءَ الْوَفَاءِ، فَإِنَّ مَنْ هُوَ خَيْرٌ مِنْهُ قَدْ خُوطِبَ بِمِثْلِ ذَلِكَ وَجَرَى مَعَهُ الْحِوَارُ، وَلَمْ يَكُ عَاصِيًا إِذْ ذَاكَ، وَلَا أَظْهَرَ اسْتِغْرَابًا وَلَا كَانَ قَدْ حَارَ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الطَّاعَةَ لَيْسَتْ بِدْعَةً نَتَنَادَى لَهَا الْيَوْمَ، وَلَكِنَّهَا الْمَذْهَبُ الْقَدِيمُ الَّذِي أَعْلَنَهُ مُوسَى عَلَيْهِ السَّلَامُ، فَأَدَّاهُ فَنُّهُ فِي الطَّاعَةِ إِلَى فَنٍّ فِي الْقِيَادَةِ سَدِيدٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَلَا وَإِنَّ أَزْمَةَ الْإِسْلَامِ وَمُشْكِلَتَهُ الْحَاضِرَةَ تَكْمُنُ فِي حَاجَتِهِ إِلَى الْقَادَةِ، وَلَنْ يَصِلَ مُخْلِصٌ إِلَى وَعْيِ فَنِّ الْقِيَادَةِ حَتَّى تَتَعَوَّدَ قَدَمُهُ الْمَشْيَ فِي دَرْبِ الطَّاعَةِ اللَّاحِبِ السَّلِيكِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c3_s1",
@@ -346,7 +820,39 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya, penyejuk mata bagi para da‘i adalah apabila melihat kelompok yang sehati sejiwa serta larut bersama di dalamnya. Namun, situasi ini mengheret kita secara langsung untuk meneliti kesan kelemahan tarbiah pada masa lalu; iaitu fitnah yang menzahirkan kealpaan terhadap kaedah muamalah keimanan, sehingga menyebabkan para pendukung dakwah lari bertempiaran di celah-celahnya.",
             "Maka sudah semestinya kita bermuhasabah menilai diri kita sendiri dan memperbaiki kekurangan kita melalui satu kembara keimanan yang panjang; yang mana padanya kita menyucikan akidah kita, memperbanyakkan ibadah kita, meningkatkan keluhuran akhlak dan cita rasa kita, meneguhkan hati kita, serta memurnikan dakwah kita kepada orang lain di atas asas akidah keimanan yang menyebabkan golongan yang mengejar habuan duniawi, golongan yang gopoh terburu-buru, dan mereka yang berbolak-balik hatinya berasa tawar hati daripada mendekati kita."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "لَذَّةٌ تُغْرِي الْقَلْبَ فَيَتَوَرَّطُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَذَّةٌ تُغْرِي الْقَلْبَ فَيَتَوَرَّطُ"
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَسَاءَلُ الْبَعْضُ عَنْ شَبَابٍ نَاشِئَةٍ، امْتَلَأَتْ قُلُوبُهُمْ أَوَّلَ مَقْدَمِهِمُ الدَّعْوَةَ إِيمَانًا وَمَحَبَّةً وَأُخُوَّةً وَحَمَاسَةً، فَلَمَّا لَبِثُوا سَنَوَاتٍ، بَرَدَتْ حَمَاسَتُهُمْ وَاخْتَلَفَتْ آرَاؤُهُمْ وَخَرَجُوا إِلَى تَعَصُّبِ فِرَقٍ بَيْنَهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ وَصْفٌ يُتَرْجِمُ ظَاهِرَةً تَتَكَرَّرُ فِي بِلَادٍ شَتَّى، فِي أَوْقَاتٍ مُتَعَاقِبَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَسَبَبُ ذَلِكَ – وَاللَّهُ أَعْلَمُ – أَنَّ الْقَلْبَ الْإِنْسَانِيَّ يَشْعُرُ بِلَذَّةٍ عَارِمَةٍ إِذَا تَمَكَّنَ صَاحِبُهُ مِنْ تَنْفِيذِ مَا يَعْتَقِدُهُ صَوَابًا، لَكِنَّهُ لَا يَقْنَعُ، بَلْ يَتَّسِعُ مُمْتَدًّا إِلَى آفَاقٍ مُتَرَامِيَةٍ فَيَتَطَلَّعُ إِلَى إِشْبَاعٍ كَامِلٍ يَسْتَغْرِقُ هَذَا الِامْتِدَادَ الْوَاسِعَ وَيُرِيدُ تَصَاعُدَ اللَّذَّةِ سَرِيعًا، فَلَا يَصْبِرُ بِمَا أَوْدَعَ اللَّهُ فِيهِ مِنْ سِرِّ الْعَجَلَةِ، فَيَخْرُجُ مَدْفُوعًا بِطَمَعِهِ وَعَجَلَتِهِ إِلَى إِفْرَاطٍ فِي تَشْغِيلِ الْجَوَارِحِ بِمَا يَعُودُ بِاللَّذَّةِ عَلَى الْقَلْبِ، فَتَتْعَبُ وَيَنْعَكِسُ تَعَبُهَا عَلَى الْقَلْبِ فِي صُورَةِ مَلَلٍ، فَتَخْتَلِطُ اللَّذَّةُ بِالْمَغَارِمِ وَتَعُودُ ثِقْلًا مَحْمُولًا مِنْ بَعْدِ مَا كَانَتْ مَرْكَبًا حَامِلًا وَتَظَلُّ الْمَغَارِمُ تَضْغَطُ عَلَيْهِ حَتَّى يَنْكَمِشَ وَيَضِيقَ مِنْ بَعْدِ الِاتِّسَاعِ الَّذِي جُبِلَ عَلَيْهِ وَشَبَّ فِي كَنَفِهِ فَلَا يَعُودَ فِيهِ مَحَلٌّ لِحِلْمٍ، وَلَا لِاحْتِمَالٍ يَتْرُكُهُ لِغَيْرِهِ فِي أَنْ يُصِيبَ وَلَا لِمَصْلَحَةِ غَيْرِهِ فِي أَنْ تَأْخُذَ حَقَّهَا."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ هَذِهِ الظَّاهِرَةَ فِي عَمَلِ الْقُلُوبِ وَطَبَائِعِهَا تُفَسِّرُ لَنَا بَعْضَ جَوَانِبِ مَا نَرَى فِي عَمَلِ الدَّعَوَاتِ الْإِسْلَامِيَّةِ مِنْ جِنَايَةِ الْأَخْطَاءِ التَّخْطِيطِيَّةِ وَالتَّرْبَوِيَّةِ عَلَى أَمْثَالِ هَؤُلَاءِ الشَّبَابِ الدُّعَاةِ. وَلَعَلَّ الْبَعْضَ يَظُنُّ أَنَّ أَمْرَ تَصْوِيبِهَا يَحْتَاجُ إِلَى مُعَادَلَاتٍ وَإِحْصَاءَاتٍ وَخُطُوطِ بَيَانٍ، بَيْنَمَا هُوَ أَقْرَبُ مِنْ ذَلِكَ لِمَنْ جَرَّبَ عَنْ كَثَبٍ إِذْ يُمْكِنُهُ أَنْ يَتَنَاوَشَ التَّصْوِيبَ مِنْ خِلَالِ مَعْرِفَةٍ بَسِيطَةٍ بِسِيَاسَةِ الْقُلُوبِ، لَيْسَتْ بِنَائِيَةٍ عَنْهُ، وَلَا هِيَ فِي مَكَانٍ بَعِيدٍ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ قُرَّةَ عَيْنِ الدُّعَاةِ بِرُؤْيَةِ زُمْرَةِ الْقَلْبِ الْوَاحِدِ، وَالِانْغِمَاسِ فِيهَا، تَجُرُّ جَرًّا إِلَى تَلَمُّسِ مَا فَعَلَهُ ضَعْفُ التَّرْبِيَةِ بِالْأَمْسِ مِنْ فِتَنٍ أَبْدَتْ ذُهُولًا عَنْ قَوَاعِدِ التَّعَامُلِ الْإِيمَانِيِّ، وَجَفَلَ خِلَالَهَا الْأَنْصَارُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا بُدَّ أَنْ نُرَاجِعَ أَنْفُسَنَا وَنَسْتَدْرِكَ نَقْصَنَا، بِجَوْلَةٍ إِيمَانِيَّةٍ طَوِيلَةٍ نُصَفِّي فِيهَا عَقَائِدَنَا وَنَزِيدُ عِبَادَتَنَا، وَنَسْمُو بِأَخْلَاقِنَا وَأَذْوَاقِنَا، وَنُثَبِّتُ قُلُوبَنَا، وَنُجَرِّدُ دَعْوَتَنَا لِلْآخَرِينَ عَلَى أَسَاسٍ عَقَائِدِيٍّ إِيمَانِيٍّ يَزْهَدُ بِنَا مَعَهَا الطَّامِعُ، وَالْمُسْتَعْجِلُ، وَمُتَقَلِّبُ الْقَلْبِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c3_s2",
@@ -374,6 +880,59 @@ const ALAWAIQ_DATA = {
               "number": 13,
               "text": "Muslim, *Sahih Muslim*, jld. 1, hlm. 65."
             }
+          ],
+          "title_ar": "رَيْثٌ يُوحِي",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "رَيْثٌ يُوحِي"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا لَيْسَتْ بِدَائِيَّةَ الْأُسْلُوبِ، وَلَا بَدَاوَةَ الْمُحِيطِ، جَعَلَتَا دَعْوَةَ كُلِّ الْأَنْبِيَاءِ عَلَيْهِمُ السَّلَامُ تُرَكِّزُ عَلَى مَعْنَى التَّوْحِيدِ، وَتُدَنْدِنُ حَوْلَهُ وَتُتَمِّمُهُ بِمَكَارِمِ الْأَخْلَاقِ."
+            },
+            {
+              "type": "text",
+              "text": "كَلَّا إِنَّهُمْ .. لَيْسُوا كَمَا يَظُنُّ الْمُسْتَعْجِلُونَ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا حِكْمَةُ اللَّهِ جَعَلَتْهُمْ يُعَلِّمُونَ أَتْبَاعَهُمُ الرَّيْثَ وَالِاحْتِجَابَ التَّرْبَوِيَّ، وَفَصَاحَةَ اللُّغَةِ الْقَلْبِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ حُبُّ اللَّهِ، يَرْوُونَهُ وَيُبَشِّرُونَ بِهِ مَنْ يَكُونُ حَلِيمًا مُتَأَنِّيًا، كَمَا قَالَ النَّبِيُّ ﷺ لِلْأَشَجِّ رَضِيَ اللَّهُ عَنْهُ رَئِيسِ قَبِيلَةِ عَبْدِ الْقَيْسِ:"
+            },
+            {
+              "type": "quote",
+              "text": "«إِنَّ فِيكَ لَخَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ: الْحِلْمُ وَالْأَنَاةُ»."
+            },
+            {
+              "type": "text",
+              "text": "فَحِلْمُ الْحَلِيمِ حَصَانَةٌ لَهُ ضِدَّ الِافْتِتَانِ يَعْصِمُهُ عَنِ الْغَضَبِ وَالِانْتِصَارِ لِلنَّفْسِ فَيَلْزَمُ الْعَدْلَ فِي أَحْكَامِهِ. وَأَمَّا تَأَنِّي الْمُتَأَنِّي فَأَظْهَرُ فِي تَأْدِيَتِهِ إِلَى الْعِصْمَةِ، يَمْنَحُ فُرْصَةً لِلتَّأَمُّلِ وَالْقِيَاسِ، فَيَزُولُ الِالْتِبَاسُ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهَا فِطْنَةُ الرَّسُولِ ﷺ حِينَ رَأَى تَكَرُّرَ الْآيَاتِ الَّتِي تَذُمُّ الْمُتَكَبِّرِينَ، فَرَاحَ يُعَلِّمُ الْأَجْيَالَ مَقَاصِدَ الْقُرْآنِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "«الْكِبْرُ: بَطَرُ الْحَقِّ، وَغَمْطُ النَّاسِ»."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ جَحْدُ الِاحْتِكَامِ إِلَى قَوَاعِدِ الشَّرْعِ، وَغَمْطُ النَّاسِ حُقُوقَهُمْ بِعَدَمِ تَنْزِيلِهِمْ مَنَازِلَهُمْ وَبِتَجَاهُلِ حَسَنَاتِ الْمُخَالِفِينَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح مسلم ١ / ٣٧."
+            },
+            {
+              "number": 2,
+              "text": "صحيح مسلم ١ / ٦٥."
+            }
           ]
         },
         {
@@ -391,7 +950,51 @@ const ALAWAIQ_DATA = {
             "Islam menghendaki agar kita membersihkan hati-hati ini; menerusi tarbiah yang panjang, jauh lebih panjang daripada tempoh masa yang pernah kita peruntukkan sebelum ini. Materinya adalah al-Quran, al-Sunnah, dan khalwat munajat pada sepertiga malam yang terakhir; yang mengajarkan kita ketepatan dalam perkataan dan perbuatan serta penafian kepentingan diri (inkar al-zat), dan mencampakkan ke dalam hati satu neraca furqan pembeza antara makruf dengan mungkar.",
             "Hati para da‘i mestilah dibiasakan untuk mengambil apa yang diketahuinya sebagai kebenaran atas dasar ibadah, kegembiraan jiwa, dan mengharapkan ganjaran pahala; serta meninggalkan apa yang diingkarinya sebagai satu ibadah, rasa benci terhadap dosa, dan ketakutan terhadap azab balasan."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "وَرَثَةُ الْأَنْبِيَاءِ عَلَى دَرْبِ الْأَنَاةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "وَرَثَةُ الْأَنْبِيَاءِ عَلَى دَرْبِ الْأَنَاةِ"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ هِيَ كَذَلِكَ الْحِكْمَةُ كَانَتْ تَحُوطُ وَرَثَةَ الْأَنْبِيَاءِ حِينَ كَانَ إِغْرَاءُ الْمَالِ يَقْوَى، أَوْ حِينَ كَانَتِ الْفِتَنُ تَسُودُ، وَيَكْثُرُ قِيلٌ وَقَالٌ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَا هُوَ بِأَوَّلِ طَرْقٍ لِأَبْوَابِ الْوُعَاةِ حِينَ طَرَقَ أُولَئِكَ بَابَ الْفُضَيْلِ بْنِ عِيَاضٍ رَحِمَهُ اللَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَاطَّلَعَ عَلَيْهِمْ مِنْ كُوَّةٍ وَهُوَ يَبْكِي، وَالدُّمُوعُ تَتَقَاطَرُ مِنْ وَجْهِهِ وَلِحْيَتِهِ، وَهُوَ يَضْطَرِبُ.\nفَقَالَ لَهُمْ: مَا بَالُكُمْ؟\nفَقَالُوا لَهُ: عِظْنَا يَا أَبَا عَلِيٍّ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا هُوَ بِأَوَّلِ جَوَابٍ مِنْ مِثْلِهِ حِينَ وَعَظَهُمْ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(عَلَيْكُمْ بِالْقُرْآنِ.\nعَلَيْكُمْ بِالسُّنَّةِ.\nعَلَيْكُمْ بِالصَّلَاةِ.\nوَيْحَكُمْ!!\nهَذَا الزَّمَانُ لَيْسَ بِزَمَانِ حَدِيثٍ، وَإِنَّمَا هُوَ زَمَانٌ: احْفَظْ لِسَانَكَ، وَأَخْفِ مَكَانَكَ وَعَالِجْ بِاللَّيْلِ، وَخُذْ مَا تَعْرِفُ، وَدَعْ مَا تُنْكِرُ)."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا السِّيَاسَةُ التَّرْبَوِيَّةُ الدَّائِمَةُ لِكُلِّ جَمَاعَةٍ إِسْلَامِيَّةٍ عَامِلَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "يُرِيدُ الْإِسْلَامُ أَنْ نُصَفِّيَهَا قُلُوبًا."
+            },
+            {
+              "type": "text",
+              "text": "تَرْبِيَةً طَوِيلَةً، لِأَطْوَلَ مِمَّا مَنَحْنَاهَا مِنَ الْوَقْتِ آنِفًا، مَادَّتُهَا الْقُرْآنُ وَالسُّنَّةُ وَخَلَوَاتُ الثُّلُثِ الْآخِرِ، تُعَلِّمُنَا صَوَابَ الْقَوْلِ وَالْعَمَلِ وَإِنْكَارِ الذَّاتِ، وَتَقْذِفُ فِي الْقَلْبِ مِيزَانًا فُرْقَانًا بَيْنَ مَعْرُوفٍ وَمُنْكَرٍ."
+            },
+            {
+              "type": "text",
+              "text": "يَجِبُ أَنْ تَتَعَوَّدَ قُلُوبُ الدُّعَاةِ عَلَى أَنْ تَأْخُذَ مَا تَعْرِفُ أَخْذَ عِبَادَةٍ وَسُرُورٍ وَرَجَاءِ ثَوَابٍ، وَأَنْ تَدَعَ مَا تُنْكِرُ، تَرْكَ عِبَادَةٍ وَنُفُورٍ وَخَوْفِ عِقَابٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c3_s4",
@@ -419,6 +1022,59 @@ const ALAWAIQ_DATA = {
               "id": 15,
               "number": 15,
               "text": "Ibnu Sa‘d, *al-Tabaqat al-Kubra*, jld. 7, hlm. 92."
+            }
+          ],
+          "title_ar": "طَرِيقَةٌ سَلَفِيَّةٌ فِي تَعْلِيمِ الْوَفَاءِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "طَرِيقَةٌ سَلَفِيَّةٌ فِي تَعْلِيمِ الْوَفَاءِ"
+            },
+            {
+              "type": "text",
+              "text": "وَبِهَذِهِ السَّجِيَّةِ أَشْرَقَ جَمَالُ وَفَاءِ مَنْ وَفَى مِمَّنْ سَلَفَ وَظَلَّ يُنِيرُ مَجَالِسَ أَجْيَالِ الذَّاكِرِينَ حَتَّى وَصَلَ إِلَى دُعَاةِ الْيَوْمِ يَحُثُّهُمْ إِلَى ائْتِسَاءٍ وَاقْتِدَاءٍ، وَيَلُومُ مَنْ تَخَلَّفَ وَيُوسِعُهُ تَقْرِيعًا."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا وَمَضَاتُ إِشْرَاقِ الْوَفَاءِ تَدْفَعُ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ إِلَى التَّغَنِّي بِهَا وَإِلَى جَعْلِهَا عُنْوَانَ الْمُسْلِمِ، فَسَيَّرَهَا كَلِمَاتٍ هَادِيَاتٍ لَمَّا جَاءَهُ عَدِيُّ بْنُ حَاتِمٍ الطَّائِيُّ رَضِيَ اللَّهُ عَنْهُ فِي وَفْدٍ. يَقُولُ عَدِيٌّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَجَعَلَ يَدْعُو رَجُلًا رَجُلًا، وَيُسَمِّيهِمْ. فَقُلْتُ: أَمَا تَعْرِفُنِي يَا أَمِيرَ الْمُؤْمِنِينَ؟\nقَالَ: بَلَى.\nأَسْلَمْتَ إِذْ كَفَرُوا.\nوَأَقْبَلْتَ إِذْ أَدْبَرُوا.\nوَوَفَيْتَ إِذْ غَدَرُوا.\nوَعَرَفْتَ إِذْ أَنْكَرُوا.\nفَقَالَ عَدِيٌّ: فَلَا أُبَالِي إِذًا)."
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ جَوَانِبُ شَخْصِيَّةِ الْمُسْلِمِ الْحَقِّ وَهُوِيَّتِهِ: إِقْبَالٌ حِينَ الْإِدْبَارِ، وَوَفَاءٌ حِينَ الْغَدْرِ، وَمَعْرِفَةٌ حِينَ الْإِنْكَارِ."
+            },
+            {
+              "type": "text",
+              "text": "لَا يُبَالِي بَعْدَهَا أَنْ جَهِلَ اسْمَهُ الْجَاهِلُونَ أَوْ ذَهَلَ عَنْ نَسَبِهِ النَّاظِرُونَ، طَالَمَا أَنَّهُ شَمَخَ بِمَنْقَبَاتِهِ عَلَى حَضِيضِ مَنْ حَامَ حَوْلَ دُنْيَا وَحُظُوظٍ، وَتَسَامَى بِهِنَّ مُحَلِّقًا إِلَى الْأُفُقِ الْأَعْلَى."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يَظَلُّ خَيْرُ طَالِبِ السَّلَامَةِ يَزْدَادُ، وَيَعْظُمُ حَتَّى يَكُونَ مُرَبِّيًا لِغَيْرِهِ مُعَلِّمًا، يُعَلِّمُهُمْ سَبِيلَ السَّتْرِ وَالْبَرَاءَةِ، كَمَا كَانَ التَّابِعِيُّ الْجَلِيلُ كَعْبُ بْنُ سُورٍ رَحِمَهُ اللَّهُ فَإِنَّهُ لَمَّا حَدَثَ الْخِلَافُ بَيْنَ الصَّحَابَةِ، وَجُرَّ إِلَى الْقِتَالِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(دَخَلَ فِي بَيْتٍ، وَطَيَّنَ عَلَيْهِ، وَجَعَلَ فِيهِ كُوَّةً يُنَاوَلُ مِنْهَا طَعَامُهُ وَشَرَابُهُ، اعْتِزَالًا لِلْفِتْنَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَمَنْ لَمْ يَخْبُرِ التَّرْبِيَةَ يَظُنُّ ذَلِكَ تَكَلُّفًا يُهَيِّجُهُ الرِّيَاءُ، وَرُبَّمَا سَارَعَ إِلَى رَمْيِ كَعْبٍ بِقِلَّةِ الْعَقْلِ، وَلَكِنَّهَا التَّرْبِيَةُ بِالْمَنْظَرِ الْعَمَلِيِّ يَفْعَلُ ذَلِكَ لِيَرَاهُ الْمُتَوَرِّطُ الْمُسْتَدْرَجُ وَالْمَدْعُوُّ الْمُغْرَى فَيَكُونَ ثَمَّ سُؤَالٌ مِنْ أَنْفُسِهِمَا لِأَنْفُسِهِمَا وَمُرَاجَعَةٌ وَتَحْقِيقٌ وَتَدْقِيقٌ، لَعَلَّ الْقُلُوبَ تَسْكُنُ وَتَهْدَأُ فَتَرْجِعُ إِلَى الْعُقُولِ فِكْرَتُهَا وَتَنْظُرُ الْأُمُورَ مَعَ عَاقِبَتِهَا، وَتَتَجَاوَزُ رُؤْيَةَ يَوْمِهَا إِلَى مَصِيرِهَا فِي غَدِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا يَكُونُ هَذَا الِاعْتِزَالُ إِذَا كَانَ ثَمَّةَ إِشْكَالٌ، أَوْ إِرْهَاقٌ وَدِمَاءٌ. أَمَّا حِينَ تَتَوَافَرُ الْأَدِلَّةُ عَلَى شَرْعِيَّةِ أَمِيرٍ، فَلَيْسَ غَيْرُ الطَّاعَةِ، مَهْمَا نَازَعَهُ النَّاكِثُونَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح البخاري ٥ / ٢٢١."
+            },
+            {
+              "number": 2,
+              "text": "طبقات ابن سعد ٧ / ٩٢."
             }
           ]
         }
@@ -463,7 +1119,15 @@ const ALAWAIQ_DATA = {
           "paragraphs": [
             "Tahap kefahaman terhadap erti ukhuwah persaudaraan sentiasa menjadi pembeza dan ukuran keutamaan dalam kalangan para da‘i. Seseorang da‘i sama sekali tidak akan meningkat naik ke puncak kesedaran melainkan apabila dia menganggap bahawa menzahirkan akhlak ukhuwah keimanan dan mengajarkan neraca-neraca persaudaraan merupakan matlamat asasi antara matlamat-matlamat dakwah Islamiah. Di samping dia menyedari bahawa penyerapan akhlak ini ke dalam muamalah yang realistik sesama kaum Muslimin serta penzahirannya dalam bentuk kesatuan amal yang saling bersaudara, itulah hakikat yang melayakkan dakwah ini mendakwa kejayaan; malah ia secara bersendirian menjadi kewajaran kewujudan dakwah ini, sekalipun pengaruhnya tidak lekas merebak dengan pantas atau majoriti orang awam yang polos berpaling menjauhkan diri daripadanya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "التَّأْوِيلُ الْمُسْتَدْرَجُ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "مَا بَرِحَ مِقْدَارُ إِدْرَاكِ مَعْنَى الْأُخُوَّةِ يُمَيِّزُ وَيُفَاضِلُ بَيْنَ الدُّعَاةِ. وَلَنْ يَرْتَقِيَ دَاعِيَةٌ إِلَى أَوْجِ الْوَعْيِ إِلَّا إِذَا اعْتَبَرَ إِبْرَازَ خُلُقِ الْأُخُوَّةِ الْإِيمَانِيَّةِ وَتَعْلِيمَ مَوَازِينِ الْإِخَاءِ هَدَفًا أَسَاسِيًّا مِنْ بَيْنِ أَهْدَافِ الدَّعْوَةِ الْإِسْلَامِيَّةِ وَإِلَّا إِذَا أَدْرَكَ أَنَّ إِحْلَالَ هَذَا الْخُلُقِ فِي التَّعَامُلِ الْوَاقِعِيِّ بَيْنَ الْمُسْلِمِينَ، وَتَجْسِيدَهُ فِي صُورَةِ جَمَاعَةِ عَمَلٍ مُتَآخِيَةٍ، يُخَوِّلُ الدَّعْوَةَ ادِّعَاءَ النَّجَاحِ، وَيَمْنَحُهَا لِوَحْدِهِ مُبَرِّرَ الْوُجُودِ حَتَّى وَلَوْ لَمْ تُصِبْ سُرْعَةَ التَّأْثِيرِ، أَوْ صَدَّ عَنْهَا جُمْهُورُ سُذَّجِ النَّاسِ صُدُودًا."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c4_s1",
@@ -478,14 +1142,63 @@ const ALAWAIQ_DATA = {
             "Dan setinggi mana tahap kefahaman seseorang terhadap erti persaudaraan serta apa yang membuahkan kefahaman ketaatan yang luhur, setinggi itulah pula bahaya kekeliruan fitnah dan apa yang diakibatkannya daripada perpecahan. Setiap orang yang berdiri berhadapan dengan kedua-duanya akan pergi membawa bahagian dan nasibnya masing-masing; golongan yang pertama pergi dengan keluhuran jiwanya dan apa yang diraihnya, manakala golongan yang kedua pergi dengan kesesatan kebingungannya dan apa yang telah dirugikannya.",
             "Sesungguhnya Syeikh Hamid 'Askariyah raḥimahullāh pernah menegaskan perkara ini terhadap beberapa orang yang menimbulkan kekacauan dan mencela al-Imam Ḥasan al-Bannā raḥimahullāh, seraya beliau mengisyaratkan kepada mereka:",
             "> *«Mereka ini tiada sebarang kebaikan padanya; sesungguhnya mereka telah kehilangan kefahaman terhadap keluhuran dakwah ini, dan mereka telah kehilangan keimanan mereka terhadap ketaatan kepada kepimpinan. Dan sesiapa yang kehilangan dua perkara ini,...*",
-            "> *...maka tiada kebaikan lagi pada dirinya dalam saf perjuangan kita.»*  <span class=\"fn-ref\" data-fn-id=\"16\" title=\"Hasan al-Banna, Muzakkirat al-Da'wah wa al-Da'iyah, hlm. 113.\">[16]</span>",
+            "> *...maka tiada kebaikan lagi pada dirinya dalam saf perjuangan kita.»*  <span class=\"fn-ref\" data-fn-id=\"16\" title=\"Hasan al-Banna, Mudhakkirāt al-Da'wah wa al-Da'iyah, hlm. 113.\">[16]</span>",
             "Bahkan ia jauh lebih dahsyat daripada sekadar saf kehilangan kebaikan mereka; kerana sesungguhnya fitnah itu apabila bermula terlalu awal dalam kelompok jemaah yang beramal, atau memperbaharui dan menghidupkan semula apa yang dahulunya telah dipotong daripada akar-akar perpecahan lama, nescaya ia akan menyediakan iklim psikologi yang berterusan dalam kalangan generasi terkemudian yang membolehkan fitnah perpecahan itu berulang kembali. Dan barangkali pengikut yang bertaklid buta dimaafkan, manakala pelopor yang memulakannya terpaksa memikul beban dosanya; akibat bidaah perpecahan yang dimulakannya yang memperdaya generasi terkemudian dan menghasut mereka."
           ],
           "footnotes": [
             {
               "id": 16,
               "number": 16,
-              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 113."
+              "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 113."
+            }
+          ],
+          "title_ar": "أُخُوَّةُ الْعَمَلِ لِلَّهِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "أُخُوَّةُ الْعَمَلِ لِلَّهِ"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا أُخُوَّةُ الْعَقِيدَةِ الَّتِي يَكْفِي تَمَثُّلُهَا فِي فِئَةٍ قَلِيلَةٍ، تُوَرِّثُهَا بِالتَّعْلِيمِ إِلَى خَلَفٍ يُوَاصِلُ إِحْيَاءَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهَا أُخُوَّةُ الْعَمَلِ الَّتِي تَتَخَطَّى الْأَلْوَانَ وَالْأَقْوَامَ، وَتَمْزِجُ الْعَامِلِينَ مَعًا، لِتَفْنَى خَصَائِصُهُمْ، وَتَكُونَ ثَمَّ سَبِيكَةٌ تُجِيبُ طَارِقَهَا بِرَنِينٍ وَاحِدٍ مُتَجَانِسٍ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِنْ يَبْلَ مُصْطَنَعُ الْإِخَاءِ فَإِنَّنَا\nنَغْدُو وَنَسْرِي فِي إِخَاءٍ تَالِدِ\nأَوْ يَخْتَلِفْ مَاءُ الْوِصَالِ فَمَاؤُنَا\nعَذْبٌ تَحَدَّرَ مِنْ غَمَامٍ وَاحِدِ\nأَوْ يَفْتَرِقْ نَسَبٌ يُؤَلِّفْ بَيْنَنَا\nعَمَلٌ أَقَمْنَاهُ مَقَامَ الْوَالِدِ"
+            },
+            {
+              "type": "text",
+              "text": "إِخَاءٌ، وَوِصَالٌ وَعَمَلٌ. نَبَضَاتٌ تَعْنِي أَمَلَ الْحَيَاةِ. وَنَغَمَاتٌ تُسَلِّي الْقَافِلَةَ السَّارِيَةَ نَحْوَ فَجْرٍ جَدِيدٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ عَرَفَ فَضْلَ الْحَادِي، وَاسْتَحْلَى الْإِنْصَاتَ لِنَبَضَاتِ قَلْبِهِ، تُشْعِرُهُ اسْتِمْرَارِيَّةُ الْحَيَاةِ حِينَ سُكُونِ الْجَسَدِ، لَا شَكَّ يَسُوؤُهُ التَّشْوِيشُ، وَتَقْطَعُ لَذَّتَهُ الْهَزَّةُ."
+            },
+            {
+              "type": "text",
+              "text": "وَبِمِقْدَارِ مَا يَكُونُ إِدْرَاكُ مَغْزَى الْإِخَاءِ، وَمَا يُؤَدِّي إِلَيْهِ مِنْ فِقْهِ الطَّاعَةِ سَامِيًا، يَكُونُ تَلْبِيسُ التَّشْوِيشِ، وَمَا يُؤَدِّي إِلَيْهِ مِنَ الِافْتِرَاقِ، وَيَذْهَبُ الْوَاقِفُ بِإِزَاءِ كُلٍّ مِنْهُمَا بِنَصِيبِهِ وَحَظِّهِ، هَذَا بِسُمُوِّهِ وَمَا نَالَ، وَهَذَا بِتِيهِهِ وَمَا فَقَدَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ قَالَهَا الشَّيْخُ حَامِدٌ عَسْكَرِيَّةٌ رَحِمَهُ اللَّهُ فِي أَنْفَارٍ شَوَّشُوا عَلَى الْإِمَامِ رَحِمَهُ اللَّهُ، وَأَشَارَ إِلَيْهِمْ أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(هَؤُلَاءِ لَا خَيْرَ فِيهِمْ، فَقَدْ فَقَدُوا إِدْرَاكَهُمْ لِسُمُوِّ الدَّعْوَةِ، وَفَقَدُوا إِيمَانَهُمْ لِطَاعَةِ الْقِيَادَةِ، وَمَنْ فَقَدَ هَذَيْنِ فَلَا خَيْرَ فِيهِ فِي صَفِّنَا)."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ وَأَكْثَرُ مِنْ مُجَرَّدِ حِرْمَانِ الصَّفِّ مِنْ خَيْرِهِمْ، فَإِنَّ الْفِتْنَةَ إِذَا بَدَأَتْ مُبَكِّرَةً فِي الْمَجْمُوعَةِ الْعَامِلَةِ، أَوْ جَدَّدَتْ وَأَحْيَتْ مَا كَانَ قَدْ قُطِعَ مِنْ جُذُورِ فُرْقَةٍ قَدِيمَةٍ، فَإِنَّهَا تُوَفِّرُ مُنَاخًا نَفْسِيًّا دَائِمًا فِي الْأَجْيَالِ اللَّاحِقَةِ يَسْمَحُ بِتَكَرُّرِ الِافْتِتَانِ، وَرُبَّمَا عُذِرَ الْمُقَلِّدُ، وَنَاءَ الرَّائِدُ بِإِثْمِهِ، بِمَا سَنَّ مِنْ بِدْعَةٍ تُغْرِي الْمُتَأَخِّرَ وَتَسْتَجِيشُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مذكرات الدعوة والداعية / ١١٣."
             }
           ]
         },
@@ -496,12 +1209,36 @@ const ALAWAIQ_DATA = {
           "paragraphs": [
             "Sebab berlakunya perkara tersebut pada sesetengah keadaan adalah kerana hati itu laksana mata dalam pandangannya; engkau mendapati ada mata yang tidak mampu melihat perkara yang jauh, dan ada pula mata yang tidak dapat melihat sebaik sahaja ada kabus nipis atau debu halus, apatah lagi jika ia berada dalam kegelapan pekat.",
             "Maka pandangan mata hati itu bergantung kepada kekuatan kefahaman fiqh dan cahaya keimanan serta kadar kedua-duanya. Dan setiap kali sesuatu urusan yang diperselisihkan dalam dasar siyasah dakwah itu tidak dikawal oleh nas yang jelas—sehingga menuntut kembalinya pertimbangan kepada kaedah-kaedah umum, kaedah meraih kemaslahatan, menutup pintu kemudaratan *(sadd al-zara'i')*, serta pintu-pintu syubhat—maka setiap kali itulah istinbat fiqh padanya menjadi semakin sukar, dan fatwa mengenainya—sama ada untuk menghalalkan, mengharamkan, menggalakkan, atau memakruhkannya—menjadi jauh lebih rumit; kerana takwil membuka ruang yang luas dalam penentuan hukum ketika itu.",
-            "Sekiranya kita meneliti para fuqahā’' pada kurun-kurun awal terdahulu, nescaya kita mendapati mereka telah menetapkan pelbagai langkah berhati-hati *(ihtiyat)* yang amat ketat dalam bab-bab siyasah syar'iah ini. Namun demikian, sebahagian daripada mereka tetap tersilap lalu membawa pandangan ganjil yang ditolak oleh jumhur para fuqahā’'; maka bagaimana pula dengan keadaan kita pada zaman mutakhir ini?",
+            "Sekiranya kita meneliti para fuqahā’ pada kurun-kurun awal terdahulu, nescaya kita mendapati mereka telah menetapkan pelbagai langkah berhati-hati *(ihtiyat)* yang amat ketat dalam bab-bab siyasah syar'iah ini. Namun demikian, sebahagian daripada mereka tetap tersilap lalu membawa pandangan ganjil yang ditolak oleh jumhur para fuqahā’; maka bagaimana pula dengan keadaan kita pada zaman mutakhir ini?",
             "Kemudian, al-Imam Ḥasan al-Bannā raḥimahullāh telah menyempurnakan kefahaman fiqh generasi terdahulu; lalu beliau meletakkan usul-usul yang tepat bagi perjalanan dakwah dan marhalah-marhalahnya, serta konsep-konsep umum yang membatasi kerangka pemikiran dan gaya penyampaian. Generasi awal pelopor yang bersama beliau telah menghayati kesemua prinsip tersebut. Di bawah bimbingan beliau: mereka memanjangkan tempoh fasa tarbiah, memurnikan dakwah di atas asas akidah yang jernih, menjauhkan diri daripada bersekongkol dengan parti-parti politik, dan berwaspada daripada jatuh ke bawah dominasi para pembesar dan tokoh berpengaruh.",
             "Akan tetapi, sebahagian individu mula menyelinap masuk ke pintu takwil secara beransur-ansur; mereka condong meninggalkan tarbiah yang tulen lagi diwarisi ini menuju sikap gopoh-gapah yang memaksa mereka bermudah-mudah dalam menilai kelayakan keperibadian para anggota. Akibatnya, takwil-takwil mereka telah menjauhkan diri mereka daripada hakikat intipati dakwah yang telah dikenali dengannya, sebagaimana takwil telah menjauhkan golongan terdahulu pada zaman awal Islam daripada intipati Islam yang sebenar, sekalipun sifat warak menguasai masyarakat pada ketika itu.",
-            "Dan persis seperti mana kita menyaksikan ketaksuban setiap pemilik takwil terhadap takwilannya tatkala jumhur tābi‘īn dan para fuqahā’' mengingkari mereka—lalu muncullah fahaman Qadariah, Jahmiah, Muktazilah, Murji'ah, dan Khawarij—begitulah juga kita melihat pada hari ini saling berpesannya golongan yang membuat takwil menyeleweng ini, serta lahirnya kefahaman fiqh yang ganjil yang membolehkan—atas nama kemaslahatan dakwah—wajah bermasam muka yang kelat, lidah yang menyerang mengherdik, pemulauan daripada amal jemaah, dan pembelotan keluar daripada bay‘ah janji setia; sedangkan mereka tidak menyedari bahawa semua perbuatan itu bukanlah perkara baharu!"
+            "Dan persis seperti mana kita menyaksikan ketaksuban setiap pemilik takwil terhadap takwilannya tatkala jumhur tābi‘īn dan para fuqahā’ mengingkari mereka—lalu muncullah fahaman Qadariah, Jahmiah, Muktazilah, Murji'ah, dan Khawarij—begitulah juga kita melihat pada hari ini saling berpesannya golongan yang membuat takwil menyeleweng ini, serta lahirnya kefahaman fiqh yang ganjil yang membolehkan—atas nama kemaslahatan dakwah—wajah bermasam muka yang kelat, lidah yang menyerang mengherdik, pemulauan daripada amal jemaah, dan pembelotan keluar daripada bay‘ah janji setia; sedangkan mereka tidak menyedari bahawa semua perbuatan itu bukanlah perkara baharu!"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "بِدَايَةُ الْفِتْنَةِ تَأْوِيلٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "بِدَايَةُ الْفِتْنَةِ تَأْوِيلٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَسَبَبُ ذَلِكَ أَحْيَانًا: أَنَّ الْقَلْبَ كَالْعَيْنِ فِي أَبْصَارِهَا، فَتَجِدُ عَيْنًا لَا تُبْصِرُ الْبَعِيدَ، وَأُخْرَى لَا تُبْصِرُ بِمُجَرَّدِ وُجُودِ ضَبَابٍ طَفِيفٍ أَوْ غُبَارٍ خَفِيفٍ فَضْلًا عَنْ أَنْ تَكُونَ فِي ظَلَامٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِبْصَارُ الْقَلْبِ تَابِعٌ لِقُوَّةِ الْفِقْهِ وَنُورِ الْإِيمَانِ وَمِقْدَارِهِمَا، وَكُلَّمَا كَانَ الْأَمْرُ الْمُخْتَلَفُ فِيهِ مِنْ سِيَاسَةِ الدَّعْوَةِ لَا يَضْبِطُهُ نَصٌّ وَاضِحٌ، وَيَلْزَمُ فِيهِ الرُّجُوعُ إِلَى الْقَوَاعِدِ الْعَامَّةِ وَقَوَاعِدِ جَلْبِ الْمَصَالِحِ وَسَدِّ الْمَفَاسِدِ وَأَبْوَابِ الشُّبُهَاتِ، كُلَّمَا كَانَ اسْتِنْبَاطُ الْفِقْهِ فِيهِ أَصْعَبَ، وَالْفَتْوَى بِهِ تَحْلِيلًا وَتَحْرِيمًا، أَوِ اسْتِحْبَابًا وَكَرَاهَةً، أَشَدَّ صُعُوبَةً، لِأَنَّ التَّأْوِيلَ لَهُ مَجَالٌ فِي الْحُكْمِ آنَذَاكَ، وَلَوْ نَظَرْنَا إِلَى فُقَهَاءِ الْقُرُونِ الْأُولَى لَوَجَدْنَا أَنَّهُمُ أَلْزَمُوا أَنْفُسَهُمْ بِاحْتِيَاطَاتٍ كَثِيرَةٍ فِي هَذِهِ الْأَبْوَابِ مِنَ السِّيَاسَةِ الشَّرْعِيَّةِ، وَمَعَ ذَلِكَ أَخْطَأَ بَعْضُهُمْ وَأَتَى بِالْغَرِيبِ الَّذِي يَأْبَاهُ جُمْهُورُ الْفُقَهَاءِ، فَكَيْفَ بِنَا نَحْنُ فِي هَذَا الزَّمَنِ الْمُتَأَخِّرِ؟"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ أَتَمَّ الْإِمَامُ الْبَنَّا رَحِمَهُ اللَّهُ فِقْهَ الْأَوَائِلِ، فَوَضَعَ أُصُولًا صَحِيحَةً لِسَيْرِ الدَّعْوَةِ وَمَرَاحِلِهَا، وَمَفَاهِيمَ عَامَّةً تُحَدِّدُ إِطَارَ الْفِكْرَةِ وَأَسَالِيبَ التَّعْبِيرِ، وَتَلَبَّسَ الرَّعِيلُ الْأَوَّلُ لِلَّذِينَ مَعَهُ بِكُلِّ ذَلِكَ، وَبِإِرْشَادِهِ: أَطَالُوا مَرْحَلَةَ التَّرْبِيَةِ، وَجَرَّدُوا الدَّعْوَةَ عَلَى أَسَاسٍ عَقَائِدِيٍّ، وَابْتَعَدُوا عَنِ التَّحَالُفِ مَعَ الْأَحْزَابِ، وَحَذِرُوا أَنْ يَقَعُوا فِي هَيْمَنَةِ الْكُبَرَاءِ. غَيْرَ أَنَّ الْبَعْضَ دَخَلُوا بَابَ التَّأْوِيلِ تَدْرِيجِيًّا، وَمَالُوا عَنِ التَّرْبِيَةِ الْأَصِيلَةِ الْمَعْهُودَةِ إِلَى اسْتِعْجَالٍ يَضْطَرُّونَ مَعَهُ إِلَى تَسَاهُلٍ فِي تَوْثِيقِ الرِّجَالِ، فَأَبْعَدَتْهُمْ تَأْوِيلَاتُهُمْ عَنْ جَوْهَرِ الدَّعْوَةِ الَّذِي عُرِفَتْ بِهِ، كَمَا أَبْعَدَتْ سَلَفَهُمْ فِي صَدْرِ الْإِسْلَامِ عَنْ جَوْهَرِ الْإِسْلَامِ، مَعَ غَلَبَةِ الْوَرَعِ آنَذَاكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلَمَا رَأَيْنَا انْتِصَارَ صَاحِبِ كُلِّ تَأْوِيلٍ إِلَى تَأْوِيلِهِ حِينَ أَنْكَرَ عَلَيْهِمْ جُمْهُورُ التَّابِعِينَ وَالْفُقَهَاءِ، فَنَشَأَ الْقَوْلُ بِالْقَدَرِ وَالتَّجَهُّمُ وَالِاعْتِزَالُ وَالْإِرْجَاءُ وَالْخُرُوجُ، نَرَى الْيَوْمَ تَوَاصِيَ الْمُتَأَوِّلَةِ، وَنُشُوءَ فِقْهٍ غَرِيبٍ يُجِيزُ بِاسْمِ مَصْلَحَةِ الدَّعْوَةِ تَجَهُّمًا فِي الْوَجْهِ، وَتَهَجُّمًا فِي اللِّسَانِ، وَاعْتِزَالًا لِلْعَمَلِ، وَخُرُوجًا عَنِ الْبَيْعَةِ، لَا يَدْرُونَ أَنَّ ذَلِكَ مَا هُوَ بِالْجَدِيدِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c4_s3",
@@ -511,11 +1248,11 @@ const ALAWAIQ_DATA = {
             "Demi memberi amaran terhadap watak kedua ini—iaitu watak lama yang sentiasa menjelma baharu—Allah SWT telah membuat suatu perumpamaan, lalu Dia memerintahkan kita terlebih dahulu agar menunaikan kesetiaan janji, seraya berfirman:...",
             "«وَأَوْفُوا بِعَهْدِ اللَّهِ إِذَا عَاهَدْتُمْ وَلَا تَنْقُضُوا الْأَيْمَانَ بَعْدَ تَوْكِيدِهَا وَقَدْ جَعَلْتُمُ اللَّهَ عَلَيْكُمْ كَفِيلًا ۚ إِنَّ اللَّهَ يَعْلَمُ مَا تَفْعَلُونَ»",
             "> *“Dan tepatilah perjanjian dengan Allah apabila kamu berjanji, dan janganlah kamu merombak sumpah-sumpah itu sesudah meneguhkannya, sedangkan kamu telah menjadikan Allah sebagai saksi bagimu. Sesungguhnya Allah mengetahui apa yang kamu kerjakan.”* (Surah al-Nahl: 91)",
-            "*(Dan menunaikan perjanjian dengan Allah itu merangkumi bay‘ah umat Islam kepada Rasulullah SAW, serta merangkumi setiap perjanjian ke atas sesuatu kebajikan yang diperintahkan oleh Allah).*  <span class=\"fn-ref\" data-fn-id=\"17\" title=\"Sayid Qutb, Fi Zilal al-Qur'an, jld. 14, hlm. 93–94.\">[17]</span>",
+            "*(Dan menunaikan perjanjian dengan Allah itu merangkumi bay‘ah umat Islam kepada Rasulullah SAW, serta merangkumi setiap perjanjian ke atas sesuatu kebajikan yang diperintahkan oleh Allah).*  <span class=\"fn-ref\" data-fn-id=\"17\" title=\"Sayyid Quṭb, Fi Zilal al-Qur'an, jld. 14, hlm. 93–94.\">[17]</span>",
             "Kemudian Dia berfirman memberi peringatan kepada sesiapa yang memiliki hati yang berwaspada:",
             "«وَلَا تَكُونُوا كَالَّتِي نَقَضَتْ غَزْلَهَا مِنْ بَعْدِ قُوَّةٍ أَنْكَاثًا تَتَّخِذُونَ أَيْمَانَكُمْ دَخَلًا بَيْنَكُمْ»",
             "> *“Dan janganlah kamu menjadi seperti seorang perempuan yang merungkai kembali tenunannya yang telah dipintal kukuh menjadi berkecai kembali; kamu menjadikan sumpah-sumpah kamu sebagai tipu daya di antara sesama kamu.”* (Surah al-Nahl: 92)",
-            "*(Maka perumpamaan orang yang merombak perjanjian itu adalah persis seperti seorang wanita yang dungu, kacau fikirannya, serta lemah tekad dan pandangannya; dia memintal benang tenunannya, kemudian dia merungkaikannya semula berkecai dan terlerai).*  <span class=\"fn-ref\" data-fn-id=\"17\" title=\"Sayid Qutb, Fi Zilal al-Qur'an, jld. 14, hlm. 93–94.\">[17]</span>",
+            "*(Maka perumpamaan orang yang merombak perjanjian itu adalah persis seperti seorang wanita yang dungu, kacau fikirannya, serta lemah tekad dan pandangannya; dia memintal benang tenunannya, kemudian dia merungkaikannya semula berkecai dan terlerai).*  <span class=\"fn-ref\" data-fn-id=\"17\" title=\"Sayyid Quṭb, Fi Zilal al-Qur'an, jld. 14, hlm. 93–94.\">[17]</span>",
             "Dan sabda Nabi SAW hadir menjelaskan perumpamaan-perumpamaan yang dibuat oleh Allah Taala bagi manusia, serta menerangkan bahawa perkara tersebut bersangkut paut dengan kesediaan pada sebahagian hati untuk menerima fitnah. Dalam kalangan manusia ada yang dijadikan oleh Allah memiliki fitrah soleh yang menolak segala fitnah, dan dalam kalangan mereka ada pula yang enggan menerima sebahagian petunjuk hidayah lalu disesatkan oleh Allah. Maka sesiapa yang menolaknya pada peringkat awal: nescaya dia akan menolaknya pada peringkat akhir; dan sesiapa yang menyambutnya pada peringkat awal: nescaya terteraplah pada hatinya satu titik hitam yang sentiasa melebar sehinggalah sempurna kehitamannya bersama berakhirnya fitnah tersebut, sebagaimana yang diriwayatkan dalam hadis sahih di sisi Muslim, daripada Huzaifah bin al-Yaman RA, katanya: Aku telah mendengar Rasulullah SAW bersabda:",
             "«تُعْرَضُ الْفِتَنُ عَلَى الْقُلُوبِ كَالْحَصِيرِ عُودًا عُودًا...»",
             "«... فَأَيُّ قَلْبٍ أُشْرِبَهَا نُكِتَ فِيهِ نُكْتَةٌ سَوْدَاءُ، وَأَيُّ قَلْبٍ أَنْكَرَهَا نُكِتَ فِيهِ نُكْتَةٌ بَيْضَاءُ، حَتَّى تَصِيرَ عَلَى قَلْبَيْنِ، عَلَى أَبْيَضَ مِثْلِ الصَّفَا فَلَا تَضُرُّهُ فِتْنَةٌ مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ، وَالْآخَرُ أَسْوَدُ مُرْبَادًّا كَالْكُوزِ مُجَخِّيًا، لَا يَعْرِفُ مَعْرُوفًا وَلَا يُنْكِرُ مُنْكَرًا، إِلَّا مَا أُشْرِبَ مِنْ هَوَاهُ»  <span class=\"fn-ref\" data-fn-id=\"18\" title=\"Muslim, Sahih Muslim, jld. 1, hlm. 89. Sabda Baginda: aswad murbaddan bermaksud kehitaman yang bercampur keputihan kelabu yang kusam; dan sabda Baginda: mujakhkhiyan bermaksud tertelungkup terbalik. Di dalam Zuhd Ibnu al-Mubarak, hlm. 504, terdapat perkataan daripada Ali RA yang mendekati maksud hadis ini.\">[18]</span>",
@@ -536,6 +1273,71 @@ const ALAWAIQ_DATA = {
               "number": 18,
               "text": "Muslim, *Sahih Muslim*, jld. 1, hlm. 89. Sabda Baginda: *aswad murbaddan* bermaksud kehitaman yang bercampur keputihan kelabu yang kusam; dan sabda Baginda: *mujakhkhiyan* bermaksud tertelungkup terbalik. Di dalam *Zuhd Ibnu al-Mubārak*, hlm. 504, terdapat perkataan daripada Ali RA yang mendekati maksud hadis ini."
             }
+          ],
+          "title_ar": "سَوَادٌ يَنْتَشِرُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "سَوَادٌ يَنْتَشِرُ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِتَحْذِيرِ هَذَا الْمَعْدِنِ الْأَوَّلِ الْآخَرِ، الْقَدِيمِ الْجَدِيدِ، ضَرَبَ اللَّهُ مَثَلًا، فَأَمَرَنَا أَوَّلًا بِالْوَفَاءِ فَقَالَ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿وَأَوْفُوا بِعَهْدِ اللَّهِ إِذَا عَاهَدتُّمْ وَلَا تَنقُضُوا الْأَيْمَانَ بَعْدَ تَوْكِيدِهَا وَقَدْ جَعَلْتُمُ اللَّهَ عَلَيْكُمْ كَفِيلًا ۚ إِنَّ اللَّهَ يَعْلَمُ مَا تَفْعَلُونَ﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(وَالْوَفَاءُ بِعَهْدِ اللَّهِ يَشْمَلُ بَيْعَةَ الْمُسْلِمِينَ لِلرَّسُولِ ﷺ، وَيَشْمَلُ كُلَّ عَهْدٍ عَلَى مَعْرُوفٍ يَأْمُرُ بِهِ اللَّهُ)."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ قَالَ لِمَنْ لَهُ قَلْبٌ يَحْذَرُ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿وَلَا تَكُونُوا كَالَّتِي نَقَضَتْ غَزْلَهَا مِن بَعْدِ قُوَّةٍ أَنكَاثًا تَتَّخِذُونَ أَيْمَانَكُمْ دَخَلًا بَيْنَكُمْ﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(فَمَثَلُ مَنْ يَنْقُضُ الْعَهْدَ مَثَلُ امْرَأَةٍ حَمْقَاءَ مُلْتَاثَةٍ ضَعِيفَةِ الْعَزْمِ وَالرَّأْيِ، تَفْتِلُ غَزْلَهَا، ثُمَّ تَنْقُضُهُ مَرَّةً أُخْرَى قِطَعًا مَنْكُوثَةً وَمَحْلُولَةً)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَجِيءُ كَلَامُ النَّبِيِّ ﷺ يُبَيِّنُ أَمْثَالَ اللَّهِ تَعَالَى الَّتِي يَضْرِبُهَا لِلنَّاسِ، وَيُوَضِّحُ أَنَّهَا مَسْأَلَةُ اسْتِعْدَادٍ فِي بَعْضِ الْقُلُوبِ لِقَبُولِ الِافْتِتَانِ. فَمِنَ النَّاسِ مَنْ جَعَلَ اللَّهُ فِيهِ فِطْرَةً صَالِحَةً تُنْكِرُ الْفِتَنَ، وَمِنْهُمْ مَنْ يَأْبَى بَعْضَ الْهِدَايَةِ فَيُضِلُّهُ اللَّهُ. فَمَنْ أَبَاهَا ابْتِدَاءً: أَبَاهَا انْتِهَاءً، وَمَنْ رَحَّبَ بِهَا ابْتِدَاءً: طُبِعَتْ فِي قَلْبِهِ سَوَادًا يَظَلُّ يَتَّسِعُ حَتَّى يَتِمَّ اسْوِدَادُهُ مَعَ نِهَايَتِهَا، كَمَا وَرَدَ فِي الْحَدِيثِ الصَّحِيحِ عِنْدَ مُسْلِمٍ عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(تُعْرَضُ الْفِتَنُ عَلَى الْقُلُوبِ كَالْحَصِيرِ، عُودًا عُودًا، فَأَيُّ قَلْبٍ أُشْرِبَهَا نُكِتَ فِيهِ نُكْتَةٌ سَوْدَاءُ، وَأَيُّ قَلْبٍ أَنْكَرَهَا نُكِتَ فِيهِ نُكْتَةٌ بَيْضَاءُ، حَتَّى تَصِيرَ عَلَى قَلْبَيْنِ، عَلَى أَبْيَضَ مِثْلِ الصَّفَا، فَلَا تَضُرُّهُ فِتْنَةٌ مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ، وَالْآخَرُ أَسْوَدُ مُرْبَادًّا، كَالْكُوزِ مُجَخِّيًا، لَا يَعْرِفُ مَعْرُوفًا وَلَا يُنْكِرُ مُنْكَرًا، إِلَّا مَا أُشْرِبَ مِنْ هَوَاهُ)."
+            },
+            {
+              "type": "text",
+              "text": "وَرُبَّمَا يَمْلِكُ الْقَلْبُ الِاسْتِعْدَادَ لِلْفِتْنَةِ، لَكِنْ وَقْتَ الرَّخَاءِ وَالْعَافِيَةِ لَا يَفْضَحُهُ وَيَتَسَتَّرُ عَلَيْهِ، فَإِذَا اكْتَنَفَتْهُ الشُّبُهَاتُ، وَهَيَّجَتْهُ الْمُهَيِّجَاتُ، انْفَضَحَ وَانْكَشَفَ."
+            },
+            {
+              "type": "text",
+              "text": "وَشَبَّهُوهُ فِي ذَلِكَ بِصَاحِبِ الصَّدْرِ الْمَرِيضِ، مَا أَحْسَنَ تَنَفُّسَهُ أَيَّامَ الصَّفَاءِ، فَإِذَا أَثَارَتِ الرِّيحُ الْغُبَارَ: لَهَثَ، وَضَاقَ نَفَسُهُ، وَاخْتَنَقَ."
+            },
+            {
+              "type": "text",
+              "text": "أَوْ كَحَوْضِ مَاءٍ رَاكِدٍ، تَرَسَّبَ الطِّينُ فِي قَعْرِهِ، تُلْقِي فِيهِ حَجَرًا صَغِيرًا فَيَخْتَلِطُ كُلُّهُ وَقَدْ كُنْتَ تَظُنُّهُ زُلَالًا، أَمَّا الْحَوْضُ النَّظِيفُ، فَإِنَّ إِلْقَاءَ الْحَجَرِ فِيهِ يَزِيدُهُ جَمَالًا، بِمَا أَحْدَثَ مِنْ دَوَائِرِ الْأَمْوَاجِ الَّتِي تَعْكِسُ ظِلَالَ الْأَغْصَانِ الْخَضْرَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ آثَارَ حَجَرِ الْفِتْنَةِ فِي الْقُلُوبِ تَحْكُمْ عَلَيْهَا، وَلَا تَغْتَرَّنَّ بِظَاهِرٍ مِنَ الرُّكُودِ مُوهِمٍ، وَلَا تَسْتَكْبِرَنَّ وَصْفَنَا لِلْمُفْتَتِنِ أَنَّهُ كَالْكُوزِ الْمَنْكُوسِ، فَكَمْ رَأَيْنَا مَنِ انْتَهَتْ بِهِ أَيَّامُهُ إِلَى تَرْكِ الصَّلَاةِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الظلال ١٤ / ٩٣ - ٩٤."
+            },
+            {
+              "number": 2,
+              "text": "صحيح مسلم ١ / ٨٩، وقوله: أسود مربادًا، أي شدة البياض في سواد. وقوله: مجخيًا، أي منكوسًا. وفي زهد ابن المبارك ٥٠٤ قول لعلي رضي الله عنه يقرب من هذا الحديث."
+            }
           ]
         },
         {
@@ -547,7 +1349,7 @@ const ALAWAIQ_DATA = {
             "Dan sebagaimana kata Abdul Qadir Audah raḥimahullāh:",
             "> *«Sesungguhnya ia adalah dakwah milik Allah dan bukannya dakwah milik individu perseorangan. Dan sesungguhnya Allah telah mengajar umat Islam bahawa dakwah ini bertaut kepada-Nya dan tidak bertaut kepada para pendakwah yang menyeru kepadanya. Bahagian seseorang insan daripada dakwah ini adalah sesiapa yang beramal untuknya, Allah memuliakannya dengan amalnya; dan sesiapa yang meninggalkan amal untuknya, maka sesungguhnya dia telah menjauhkan kebaikan daripada dirinya sendiri, sedangkan dia tidak memudaratkan dakwah ini sedikit pun.»*  <span class=\"fn-ref\" data-fn-id=\"19\" title=\"Majalah Al-Da'wah, bil. 52.\">[19]</span>",
             "Bahkan al-Imam Ḥasan al-Bannā raḥimahullāh telah memerhatikan berlakunya faedah dan kemaslahatan buat dakwah; beliau menceritakan bahawa tatkala salah seorang penentang menerbitkan sebuah risalah yang menyerang para pimpinan dakwah, lalu saf pimpinan membalas risalah tersebut:",
-            "> *«Hampir sahaja balasan jawapan ini diterbitkan, masyarakat mula menyambutnya dengan pantas; gerakan sengketa ini telah menarik pandangan mereka kepada dakwah, dan mereka mula mengambil berat terhadap setiap perkara yang berkait dengan jemaah ini. Maka gerakan tersebut menjadi antara faktor terbesar yang meluaskan penyebaran dakwah dan menyerap masuk ramai unsur anggota masyarakat ke dalamnya.»*  <span class=\"fn-ref\" data-fn-id=\"20\" title=\"Hasan al-Banna, Muzakkirat al-Da'wah wa al-Da'iyah, hlm. 117.\">[20]</span>"
+            "> *«Hampir sahaja balasan jawapan ini diterbitkan, masyarakat mula menyambutnya dengan pantas; gerakan sengketa ini telah menarik pandangan mereka kepada dakwah, dan mereka mula mengambil berat terhadap setiap perkara yang berkait dengan jemaah ini. Maka gerakan tersebut menjadi antara faktor terbesar yang meluaskan penyebaran dakwah dan menyerap masuk ramai unsur anggota masyarakat ke dalamnya.»*  <span class=\"fn-ref\" data-fn-id=\"20\" title=\"Hasan al-Banna, Mudhakkirāt al-Da'wah wa al-Da'iyah, hlm. 117.\">[20]</span>"
           ],
           "footnotes": [
             {
@@ -558,7 +1360,40 @@ const ALAWAIQ_DATA = {
             {
               "id": 20,
               "number": 20,
-              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 117."
+              "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 117."
+            }
+          ],
+          "title_ar": "الدَّعْوَةُ مَحْفُوظَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الدَّعْوَةُ مَحْفُوظَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَاعْلَمْ أَنَّ مَنْ أَبَى: لَنْ يَضُرَّ الدَّعْوَةَ شَيْئًا، فَإِنَّهَا مَحْفُوظَةٌ، وَلَيْسَ لِمَا تَبْنِي يَدُ اللَّهِ هَادِمٌ، وَإِنَّ قَوْلَ الْمُخْلِصِ يُخَلِّصُ صِدْقُهُ، وَتَأْبَى فَمَا تَزْكُو لِبَاغٍ بَوَاطِلُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَمَا قَالَ عَبْدُ الْقَادِرِ عَوْدَةَ رَحِمَهُ اللَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّهَا دَعْوَةُ اللَّهِ وَلَيْسَتْ دَعْوَةَ أَشْخَاصٍ، وَأَنَّ اللَّهَ عَلَّمَ الْمُسْلِمِينَ أَنَّ الدَّعْوَةَ تَرْتَبِطُ بِهِ وَلَا تَرْتَبِطُ بِالدُّعَاةِ إِلَيْهَا، وَإِنَّ حَظَّ الْأَشْخَاصِ مِنْهَا أَنَّ مَنْ عَمِلَ لَهَا أَكْرَمَهُ اللَّهُ بِعَمَلِهِ، وَمَنْ تَرَكَ الْعَمَلَ لَهَا فَقَدْ أَبْعَدَ الْخَيْرَ عَنْ نَفْسِهِ، وَمَا يَضُرُّ الدَّعْوَةَ شَيْئًا)."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ لَاحَظَ الْإِمَامُ الْبَنَّا رَحِمَهُ اللَّهُ حُدُوثَ النَّفْعِ لِلدَّعْوَةِ، فَرَوَى أَنَّهُ لَمَّا أَصْدَرَ أَحَدُ الْمُخَالِفِينَ كُرَّاسًا يُهَاجِمُ فِيهِ الْقَائِمِينَ بِأَمْرِ الدَّعْوَةِ، وَرَدَّ عَلَيْهِ الْقَائِمُونَ، (مَا كَادَ هَذَا الرَّدُّ يُنْشَرُ حَتَّى تَلَقَّفَهُ النَّاسُ، وَلَفَتَتْ هَذِهِ الْحَرَكَةُ أَنْظَارَهُمْ إِلَى الدَّعْوَةِ، وَأَخَذُوا يَهْتَمُّونَ بِكُلِّ مَا يَتَّصِلُ بِالْجَمَاعَةِ، فَكَانَتْ تِلْكَ الْحَرَكَةُ مِنْ أَكْبَرِ الْعَوَامِلِ عَلَى الِانْتِشَارِ وَانْضِمَامِ عَنَاصِرَ كَثِيرَةٍ مِنَ النَّاسِ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مجلة (الدعوة) العدد ٥٢."
+            },
+            {
+              "number": 2,
+              "text": "مذكرات الدعوة والداعية / ١١٧."
             }
           ]
         },
@@ -587,6 +1422,55 @@ const ALAWAIQ_DATA = {
               "number": 21,
               "text": "Al-Bukhari, *Al-Tarikh al-Kabir*, jld. 2, bhg. 2, hlm. 322."
             }
+          ],
+          "title_ar": "النَّسَّافَاتُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النَّسَّافَاتُ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِهَذَا أَشْفَقَ الْأَوَّلُونَ عَلَى أَهْلِ الْفِتَنِ، وَحَذَّرُوهُمْ سُوءَ الْعَاقِبَةِ، فَكَانَ حُذَيْفَةُ بْنُ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِيَّاكُمْ وَالْفِتَنَ، لَا يَشْخَصْ إِلَيْهَا أَحَدٌ، فَوَاللَّهِ مَا شَخَصَ فِيهَا أَحَدٌ إِلَّا نَسَفَتْهُ، كَمَا يَنْسِفُ السَّيْلُ الدِّمَنَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَيُصَوِّرُ لَنَا قَتَادَةُ بْنُ دِعَامَةَ رَحِمَهُ اللَّهُ، وَهُوَ أَحَدُ أَجِلَّاءِ التَّابِعِينَ، تَجْرِبَةَ فِتْنَةٍ رَآهَا، وَيَضَعُ أَمَامَنَا نَتَائِجَهَا الَّتِي رَآهَا، فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدْ رَأَيْنَا وَاللَّهِ أَقْوَامًا يُسْرِعُونَ إِلَى الْفِتَنِ وَيَنْزِعُونَ فِيهَا، وَأَمْسَكَ أَقْوَامٌ عَنْ ذَلِكَ هَيْبَةً لِلَّهِ وَمَخَافَةً مِنْهُ، فَلَمَّا انْكَشَفَتْ، إِذَا الَّذِينَ أَمْسَكُوا أَطْيَبُ نَفْسًا، وَأَثْلَجُ صُدُورًا، وَأَخَفُّ ظُهُورًا مِنَ الَّذِينَ أَسْرَعُوا إِلَيْهَا وَيَنْزِعُونَ فِيهَا، وَصَارَتْ أَعْمَالُ أُولَئِكَ حَزَازَاتٍ عَلَى قُلُوبِهِمْ كُلَّمَا ذَكَرُوهَا. وَايْمُ اللَّهِ! لَوْ أَنَّ النَّاسَ كَانُوا يَعْرِفُونَ مِنْهَا إِذْ أَقْبَلَتْ مَا عَرَفُوا مِنْهَا إِذْ أَدْبَرَتْ لَعَقَلَ فِيهَا جِيلٌ مِنَ النَّاسِ كَثِيرٌ)."
+            },
+            {
+              "type": "text",
+              "text": "وَوَاللَّهِ قَدْ رَأَيْنَا مَا رَأَى قَتَادَةُ، وَعَرَفْنَا بَعْضَ مَنْ شَارَكَ فِي الْفِتَنِ تَكَادُ أَجْسَادُهُمْ تَتَهَدَّمُ وَقُلُوبُهُمْ تَتَقَطَّعُ كُلَّمَا ذَكَرُوا مَا كَانُوا فِيهِ مِنَ الْعِزِّ، وَمَا آلَ إِلَيْهِ أَمْرُهُمْ بَعْدُ مِنَ الِانْغِمَارِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا يَنْجُو مِنْ هَذِهِ الْفِتَنِ إِلَّا السَّيِّدُ، صَاحِبُ أَخْلَاقِ السِّيَادَةِ، الْحَلِيمُ، الْمُحِبُّ لِلتَّوْبَةِ، فَإِنَّهُ قَدْ يَنْخَدِعُ بِزَخَارِفَ يَصُوغُهَا الْمُفْتَتِنُ، لَكِنَّهُ سُرْعَانَ مَا يَرْجِعُ إِلَى رُشْدِهِ وَصَوَابِهِ، وَهُوَ ثَالِثُ الثَّلَاثَةِ الَّذِينَ عَدَّدَهُمْ حُذَيْفَةُ حِينَ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْفِتْنَةَ وُكِّلَتْ بِثَلَاثٍ:\nبِالْحَادِّ النِّحْرِيرِ الَّذِي لَا يَرْتَفِعُ لَهُ شَيْءٌ إِلَّا قَمَعَهُ بِالسَّيْفِ.\nوَبِالْخَطِيبِ الَّذِي يَدْعُو إِلَيْهَا.\nوَبِالسَّيِّدِ.\nفَأَمَّا هَذَانِ فَتَبْطَحُهُمَا لِوُجُوهِهِمَا.\nوَأَمَّا السَّيِّدُ فَتَبْحَثُهُ، حَتَّى تَبْلُوَ مَا عِنْدَهُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَالْحَادُّ النِّحْرِيرُ لَيْسَ لَهُ رَجَاءُ النَّجَاةِ. وَالْخَطِيبُ فِيهَا صَاحِبُ سَيْفٍ أَيْضًا، كَمَا قَالَ ابْنُ عَبَّاسٍ فِي بَعْضِ مَا يُؤْثَرُ عَنْهُ أَنَّ سَيْفَهُ لِسَانُهُ، فَهُوَ مَعَ صَاحِبِهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِلَّا السَّيِّدَ، فَإِنَّ الْفِتْنَةَ هِيَ امْتِحَانٌ لَهُ، فَإِنْ كَانَتْ أَخْلَاقُ السِّيَادَةِ فِيهِ أَكْثَرَ مَيَّزَهَا، وَإِنْ كَانَتْ أَقَلَّ جَرَفَتْهُ، فَقَدْ يُفِيقُ فِي أَوَّلِهَا، وَقَدْ يُفِيقُ فِي وَسَطِهَا، وَقَدْ يُفِيقُ وَهِيَ عَلَى مَشَارِفِ نِهَايَتِهَا، بِمِقْدَارِ مَا فِيهِ مِنَ النُّبْلِ، وَبِمِقْدَارِ مَا عِنْدَهُ مِنَ الْعِلْمِ، فَإِنَّ (الْفِتْنَةَ إِذَا أَقْبَلَتْ عَرَفَهَا كُلُّ عَالِمٍ، وَإِذَا أَدْبَرَتْ عَرَفَهَا كُلُّ جَاهِلٍ) كَمَا يَقُولُ الْحَسَنُ الْبَصْرِيُّ سَيِّدُ التَّابِعِينَ، فَإِنْ كَانَ عِلْمُهُ كَامِلًا أَبْصَرَهَا قَبْلَ مَجِيئِهَا وَرَأَى نَتَائِجَهَا وَكَأَنَّهُ يَهْتِكُ حُجُبَ الْغَيْبِ، وَيَتَأَخَّرُ وَقْتُ إِدْرَاكِهِ لِضَرَرِهَا كُلَّمَا كَانَ عِلْمُهُ أَقَلَّ. فَإِذَا انْتَهَتْ فَلَا فَضْلَ لَهُ فِي رُؤْيَةِ تَشَتُّتِ دُعَاتِهَا وَإِفْلَاسِهِمْ، فَإِنَّهَا تَكُونُ مُشَاهَدَةَ بَصَرٍ لَا إِدْرَاكَ قَلْبٍ، يَتَمَكَّنُ مِنْهَا مَنْ لَا عَقْلَ لَهُ أَيْضًا، وَعِنْدَئِذٍ لَنْ تُنْقِذَهُ إِلَّا تَوْبَةٌ نَصُوحَةٌ جَازِمَةٌ تُبْعِدُهُ عَنْ فِتْنَةٍ مُقْبِلَةٍ أُخْرَى، يَتَزَوَّدُ لَهَا التَّقْوَى، وَيَأْتَمُّ بِالدَّلِيلِ، وَيَسْلُكُ الصِّرَاطَ، وَيَدُورُ بَعْدَهَا ضِمْنَ نِظَامِ الْجَمَاعَةِ وَخُطَّتِهَا وَأَعْرَافِهَا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تاريخ البخاري الكبير ج ٢ / ق ٢ / ٣٢٢."
+            }
           ]
         }
       ],
@@ -594,7 +1478,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 16,
           "number": 16,
-          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 113."
+          "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 113."
         },
         {
           "id": 17,
@@ -614,7 +1498,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 20,
           "number": 20,
-          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 117."
+          "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 117."
         },
         {
           "id": 21,
@@ -643,7 +1527,27 @@ const ALAWAIQ_DATA = {
             "Oleh itu, dia sentiasa berhasrat menyempurnakan segenap unsur keimanan setiap kali dia mengetahui adanya kelompangan, lalu dia memasang tekad yang bulat untuknya. Maka apabila dia mula melangkah dalam usaha penyempurnaan itu, dia menyedari peri pentingnya kebersihan dan kejernihan di dalamnya, dan bahawa dia perlu menampal serta menyulam dengan jenis kebaikan yang telah dianugerahkan oleh Allah kepadanya sebelum ini agar tidak dimalukan oleh sebarang kecacatan nada yang sumbang *(al-nasyaz)*; lalu dia memperbaharui tekad yang lain pula untuk tujuan tersebut, sehinggalah tekad yang ketiga menuntut tekad yang keempat, dalam siri kebangkitan yang berterusan tanpa henti, sehinggalah dia mencapai apa yang dicita-citakannya.",
             "Adapun sesiapa yang mencampuradukkan antara kebaikan dengan keburukan: sesungguhnya dia telah tersilap langkah; dia sama sekali tidak akan mampu mencapai puncak kesempurnaan daripada kedudukan percampuran yang amat jauh ke belakang itu, dan tidak pula dapat meneguk kepuasan daripada cawan air yang keruh bercampur baur yang tiada kejernihan tulen padanya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "سَلَاسِلُ الْعُيُوبِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "كُلُّ صَادِقٍ فِي إِسْلَامِ وَجْهِهِ لِلَّهِ تَعَالَى، يُدْرِكُ – مَعَ أَوَّلِ خُطْوَةٍ – أَنَّهُ مُهَاجِرٌ إِلَى اللَّهِ وَحْدَهُ، فَارٌّ إِلَيْهِ، فَلَا يَزَالُ مُتَعَجِّلًا مُشْتَاقًا."
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ مَعَ أَوَّلِ فِرَارِهِ هَذَا، يُدْرِكُ عُلُوَّ مَدْرَجِهِ، وَيَعْلَمُ أَنَّهُ طَبَقَاتٌ، فَلَا يَزَالُ مُرْتَقِيًا صَاعِدًا، مُوقِنًا أَنَّ مَرْتَبَةَ الْجَنَّةِ الْعُلْيَا تَقْتَضِي عُلُوًّا فِي نِيَّتِهِ، وَتَرَفُّعًا فِي مَسْلَكِهِ، عَنِ الْخَلْطِ وَالنُّقْصَانِ."
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ يُرِيدُ اسْتِكْمَالَ عَنَاصِرِ الْإِيمَانِ كُلَّمَا عَلِمَ أَنَّ هُنَاكَ ثَمَّةَ ثُلْمَةً، وَيَعْزِمُ لِذَلِكَ عَزْمَةً. فَإِذَا شَرَعَ فِي الِاسْتِكْمَالِ: أَدْرَكَ ضَرُورَةَ الصَّفَاءِ فِيهِ، وَأَنْ يَرْفَأَ وَيَرْتَقِيَ بِجِنْسِ مَا وَهَبَهُ اللَّهُ مِنْ خَيْرٍ آنِفًا، أَلَّا يَفْضَحَهُ النَّشَازُ، فَيَعْزِمُ لِذَلِكَ عَزْمَةً أُخْرَى، فَثَالِثَةً تَسْتَدْعِي رَابِعَةً، فِي نَهَضَاتٍ مُتَوَالِيَاتٍ، حَتَّى يُصِيبَ مُرَادَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا مَنْ خَلَطَ: فَقَدْ غَلِطَ، لَا يَسْتَطِيعُ تَنَاوُشَ الِاسْتِكْمَالِ مِنْ مَقْعَدِ تَخْلِيطٍ بَعِيدٍ، وَلَا الِارْتِوَاءَ مِنْ كَأْسٍ مُمَزَّجَةٍ مَشُوبَةٍ لَيْسَ فِيهَا الصَّرِيحُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c5_s1",
@@ -654,7 +1558,27 @@ const ALAWAIQ_DATA = {
             "Oleh yang demikian, bulan purnama dipuji khusus oleh para penyair sehinggalah penuh lembaran buku-buku antologi syair mereka dengan gambaran keindahan cahayanya; sedangkan ia tetap tenang menyepi, diselubungi ketenangan hening dan kewibawaan yang penuh kepastian bahawa tiada sesiapa pun yang akan terlepas pandang daripada kehebatannya. Maka dalam kalangan manusia ada yang menikmati pemandangan melihatnya dalam suasana hening menyepi, dan ada pula yang mengungkapkannya dengan kata-kata lisan.",
             "Mereka berkata: Adapun orang yang serba kekurangan, yang terbuka aibnya akibat rekahan-rekahan yang memerlukan tampalan; maka dia laksana bulan tatkala berlakunya gerhana; ia terkeluar daripada ketenangan hening dan kebiasaannya, lalu ia memerlukan kepada pukulan gendang yang bising, nyanyian puji-pujian kanak-kanak, serta sorakan semangat wanita-wanita tua yang menyeru agar memprotes ikan besar kononnya telah menelan bulan dan menceroboh hak serta keindahannya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "ذُو الْعَيْبِ يَحْتَاجُ الدِّعَايَةَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "ذُو الْعَيْبِ يَحْتَاجُ الدِّعَايَةَ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ شَبَّهُوا الْمُسْتَكْمِلَ النَّقِيَّ بِبَدْرِ تَمَامٍ فِي لَيْلَتِهِ الرَّابِعَةِ بَعْدَ الْعَاشِرَةِ، كَيْفَ أَنَّهُ اسْتَدَارَ، لَمْ يَتَرَبَّعْ وَلَمْ يَتَطَاوَلْ!"
+            },
+            {
+              "type": "text",
+              "text": "فَالْبَدْرُ تَمْدَحُهُ خَاصَّةُ الشُّعَرَاءِ حَتَّى امْتَلَأَتْ دَوَاوِينُهُمْ بِوَصْفِ بَهَائِهِ، وَهُوَ صَامِتٌ سَاكِتٌ، يَعْلُوهُ وَقَارُ الِاطْمِئْنَانِ أَنَّهُ لَنْ يَغْفُلَ عَنْ رَوْعَتِهِ أَحَدٌ، فَمِنْ مُلْتَذٍّ بِرُؤْيَتِهِ فِي صَمْتٍ أَيْضًا، وَمُنَبِّهٍ بِاللِّسَانِ."
+            },
+            {
+              "type": "text",
+              "text": "قَالُوا: أَمَّا النَّاقِصُ، الْمَفْضُوحُ بِفُتُوقٍ لَا رَتْقَ لَهَا، فَهُوَ كَالْقَمَرِ حِينَ يُخْسَفُ، يَخْرُجُ عَنْ سَكِينَتِهِ وَصَمْتِهِ وَيَحْتَاجُ لِضَجِيجِ الطُّبُولِ، وَمَدَائِحِ الْأَطْفَالِ، وَيَسْتَجِيشُ حَمَاسَ الْعَجَائِزِ، يَهِيبُ بِهِنَّ أَنْ يُنْكِرْنَ عَلَى حُوتٍ ابْتَلَعَهُ وَاعْتَدَى عَلَى حَقِّهِ وَجَمَالِهِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c5_s2",
@@ -681,6 +1605,47 @@ const ALAWAIQ_DATA = {
               "number": 23,
               "text": "Ibnu al-Jawzī, *Manaqib al-Imam Ahmad*, hlm. 140."
             }
+          ],
+          "title_ar": "الْإِتْمَامُ الصَّامِتُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْإِتْمَامُ الصَّامِتُ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ كَانَتْ وَصِيَّةُ السَّلَفِ أَنَّ: التَّمَامَ التَّمَامُ. أَرْسَلَهَا أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ مِنْ وَرَاءِ الصَّحْرَاءِ إِلَى خَالِدٍ بَعْدَ انْتِصَارَاتِهِ فِي الْعِرَاقِ، أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لِيَهْنِكَ أَبَا سُلَيْمَانَ النِّيَّةُ وَالْحُظْوَةُ، فَأَتْمِمْ: يُتَمِّمِ اللَّهُ لَكَ، وَلَا يَدْخُلَنَّكَ عُجْبٌ فَتَخْسَرَ وَتُخْذَلَ، وَإِيَّاكَ أَنْ تُدِلَّ بِعَمَلٍ، فَإِنَّ اللَّهَ لَهُ الْمَنُّ، وَهُوَ وَلِيُّ الْجَزَاءِ...)."
+            },
+            {
+              "type": "text",
+              "text": "يَطْلُبُ مِنْهُ الْإِتْمَامَ الصَّامِتَ فِي غَيْرِ وُقُوفٍ عَنِ السَّيْرِ حَتَّى يَكُونَ كَذَلِكَ الْبَدْرِ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ وَرِثَهَا عَنْ خَالِدٍ أَحْمَدُ بْنُ حَنْبَلٍ، فَمَا وَقَفَ، حَتَّى قَالَ صَاحِبُهُ الْمُحَدِّثُ إِبْرَاهِيمُ الْحَرْبِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَقَدْ صَحِبْتُهُ عِشْرِينَ سَنَةً، صَيْفًا وَشِتَاءً، وَحَرًّا وَبَرْدًا، وَلَيْلًا وَنَهَارًا، فَمَا لَقِيتُهُ فِي يَوْمٍ إِلَّا وَهُوَ زَائِدٌ عَلَيْهِ بِالْأَمْسِ)."
+            },
+            {
+              "type": "text",
+              "text": "لَمْ يَعْرِفِ الْوُقُوفَ فَضْلًا عَنِ التَّخَلُّفِ وَرُجُوعِ الْقَهْقَرَى، إِنَّمَا هُوَ الْمُرْتَقِي الْمُتَعَجِّلُ الْمُتَمِّمُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تاريخ الطبري ٣ / ٣٨٥."
+            },
+            {
+              "number": 2,
+              "text": "مناقب أحمد لابن الجوزي / ١٤٠."
+            }
           ]
         },
         {
@@ -706,10 +1671,10 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya ia adalah kegoncangan jiwa peneroka yang lemah; ia sekadar memberhentikan langkah dan bukannya mengundurkan ke belakang. Dan benteng penyelamat daripadanya hanyalah kebenaran dan keikhlasan *(al-sidq)*.",
             "Ibnu al-Qayyim raḥimahullāh menyambung:",
             "> *«Maka manusia yang paling teguh hatinya adalah mereka yang paling teguh perkataannya; dan perkataan yang teguh itu adalah perkataan yang benar dan jujur, iaitu lawan kepada perkataan yang batil dan dusta.*  \n> \n> *Perkataan itu terbahagi kepada dua jenis: perkataan yang teguh mempunyai hakikat, dan perkataan yang batil yang tiada hakikat padanya. Dan perkataan yang paling teguh adalah kalimah tauhid serta tuntutan-tuntutannya; ia merupakan perkara paling agung yang dengannya Allah meneguhkan hamba-Nya di dunia dan di akhirat. Oleh sebab itulah engkau melihat orang yang jujur benar merupakan manusia yang paling teguh dan paling berani hatinya; manakala pendusta pula adalah orang yang paling hina, paling keji, paling berbolak-balik sikapnya, dan paling sedikit keteguhannya. Orang yang memiliki firasat tajam dapat mengenali kejujuran orang yang benar daripada keteguhan hatinya tatkala berhadapan dengan khabar berita serta kewibawaannya; dan mereka mengenali pendustaan sang pendusta melalui kebalikan daripada hal tersebut. Tiada yang tersembunyi hal itu melainkan bagi orang yang lemah mata hatinya.»*  <span class=\"fn-ref\" data-fn-id=\"25\" title=\"Muslim, Sahih Muslim, jld. 1, hlm. 62.\">[25]</span>",
-            "Oleh sebab itulah ubat bagi orang yang lemah—sekiranya dia mahukan perlindungan daripada kegoncangan ini—ialah dengan bersikap benar dan jujur. Itulah penawar yang digunakan oleh Abu Dzar RA untuk memelihara dirinya daripada kelemahan tersebut tatkala beliau menyedari hakikat kelemahan yang ada pada dirinya, seraya beliau bertanya:",
+            "Oleh sebab itulah ubat bagi orang yang lemah—sekiranya dia mahukan perlindungan daripada kegoncangan ini—ialah dengan bersikap benar dan jujur. Itulah penawar yang digunakan oleh Abu Zar RA untuk memelihara dirinya daripada kelemahan tersebut tatkala beliau menyedari hakikat kelemahan yang ada pada dirinya, seraya beliau bertanya:",
             "> *«Wahai Rasulullah, bagaimana pandanganmu sekiranya aku lemah daripada melakukan sebahagian amal kebajikan? Baginda SAW bersabda: Hendaklah engkau menahan keburukanmu daripada manusia, kerana sesungguhnya hal itu merupakan sedekah daripadamu ke atas dirimu sendiri.»* [2]",
-            "Maka beliau menahan keburukannya dan tidak terfitnah pada zaman fitnah; kejujurannya yang tulus membantunya, kerana bumi tidak pernah memikul dan langit tidak pernah menaungi sesiapa pun yang lidahnya lebih jujur daripada Abu Dzar, sebagaimana sabda Nabi SAW...",
-            "...Akan tetapi, sesiapa yang kekurangan darjat kejujuran seperti Abu Dzar RA nescaya akan terjerumus ke dalam keburukan mengikut kadar kekurangannya itu. Maka engkau tidak melihat orang yang lemah selepasnya melainkan dia adalah orang yang bakhil dalam bersedekah ke atas dirinya sendiri; diselubungi oleh sifat kikir melampau yang mengaibkan, ataupun dia sekadar menahan dirinya daripada perkara-perkara yang baik sahaja; mengikut kadar dekatnya dirinya dengan kedustaan atau jauhnya dia daripadanya."
+            "Maka beliau menahan keburukannya dan tidak terfitnah pada zaman fitnah; kejujurannya yang tulus membantunya, kerana bumi tidak pernah memikul dan langit tidak pernah menaungi sesiapa pun yang lidahnya lebih jujur daripada Abu Zar, sebagaimana sabda Nabi SAW...",
+            "...Akan tetapi, sesiapa yang kekurangan darjat kejujuran seperti Abu Zar RA nescaya akan terjerumus ke dalam keburukan mengikut kadar kekurangannya itu. Maka engkau tidak melihat orang yang lemah selepasnya melainkan dia adalah orang yang bakhil dalam bersedekah ke atas dirinya sendiri; diselubungi oleh sifat kikir melampau yang mengaibkan, ataupun dia sekadar menahan dirinya daripada perkara-perkara yang baik sahaja; mengikut kadar dekatnya dirinya dengan kedustaan atau jauhnya dia daripadanya."
           ],
           "footnotes": [
             {
@@ -721,6 +1686,87 @@ const ALAWAIQ_DATA = {
               "id": 25,
               "number": 25,
               "text": "Muslim, *Sahih Muslim*, jld. 1, hlm. 62."
+            }
+          ],
+          "title_ar": "تَثْبِيتٌ وَتَثْبِيطٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "تَثْبِيتٌ وَتَثْبِيطٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَبِثُوا فِي التَّقَدُّمِ الْجَرِيءِ حَتَّى دَخَلُوا السِّبَاقَ، كُلٌّ يُحِبُّ أَنْ يَقْرُبَ مِنَ الْكَمَالِ أَدْنَى، حَتَّى لَيَأْتِيَ أَحَدُهُمُ الدِّيَارَ الْبِكْرَ، وَيَرْتَادَ كُلَّ يَوْمٍ مَنْزِلَ فَضْلٍ لَمْ يُعْرَفْ لِأَحَدٍ قَبْلَهُ، وَيَأْتِيَ فِي التَّنَافُسِ بِجَدِيدٍ، لَمْ يَكُنْ لَهُ وَلَا لِغَيْرِهِ بِالْأَمْسِ، وَحَتَّى رَاحَ الشَّاعِرُ يَتَسَاءَلُ وَيُبْدِي دَهْشَتَهُ مُخَاطِبًا أَحَدَهُمْ:"
+            },
+            {
+              "type": "poetry",
+              "text": "عَجَبًا بِأَنَّكَ سَالِمٌ مِنْ وَحْشَةٍ\nفِي غَايَةٍ مَا زِلْتَ فِيهَا مُفْرَدَا"
+            },
+            {
+              "type": "text",
+              "text": "يَتَعَجَّبُ كَيْفَ لَمْ يَرْجُفْ فُؤَادُهُ وَهُوَ الْمُتَوَحِّدُ بِلَا أَنِيسٍ مَعَهُ يُشَارِكُهُ خُلُقَهُ الَّذِي هُوَ فِيهِ، كَأَنَّهُ طَلِيعَةُ جَيْشٍ.."
+            },
+            {
+              "type": "text",
+              "text": "فَأَمَّا الْمُوَفَّقُ فَيَمْضِي قُدُمًا، مُلْتَذًّا بِتَفَرُّدِهِ هَذَا، ثَابِتًا بِتَثْبِيتِ اللَّهِ تَعَالَى.."
+            },
+            {
+              "type": "quran",
+              "text": "﴿إِذْ يُوحِي رَبُّكَ إِلَى الْمَلَائِكَةِ أَنِّي مَعَكُمْ فَثَبِّتُوا الَّذِينَ آمَنُوا﴾"
+            },
+            {
+              "type": "quran",
+              "text": "﴿يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ﴾"
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ قَالَ تَعَالَى لِأَكْرَمِ خَلْقِهِ عَلَيْهِ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿وَلَوْلَا أَن ثَبَّتْنَاكَ لَقَدْ كِدتَّ تَرْكَنُ إِلَيْهِمْ شَيْئًا قَلِيلًا﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(فَالْخَلْقُ كُلُّهُمْ قِسْمَانِ: مُوَفَّقٌ بِالتَّثْبِيتِ، وَمَخْذُولٌ بِتَرْكِ التَّثْبِيتِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا الرَّاجِفُ فَيُعْلِنُ بِرَجْفَتِهِ لِلشَّيْطَانِ عَنْ ضَعْفِهِ فَيَأْتِيهِ فِي صُورَةِ الْأَنِيسِ، يُحَاوِرُهُ وَيُسَارِرُهُ، حَتَّى يَجِدَ فُرْصَةَ إِلْقَاءِ كَلِمَةِ التَّثْبِيطِ.."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا رَجْفَةُ الْمُتَوَغِّلِ الضَّعِيفِ، تُوقِفُ وَلَا تُؤَخِّرُ. وَالْعَاصِمُ مِنْهَا إِنَّمَا هُوَ الصِّدْقُ."
+            },
+            {
+              "type": "quote",
+              "text": "(فَأَثْبَتُ النَّاسِ قَلْبًا أَثْبَتُهُمْ قَوْلًا، وَالْقَوْلُ الثَّابِتُ هُوَ الْقَوْلُ الْحَقُّ وَالصِّدْقُ، وَهُوَ ضِدُّ الْقَوْلِ الْبَاطِلِ الْكَذِبِ.\nفَالْقَوْلُ نَوْعَانِ: ثَابِتٌ لَهُ حَقِيقَةٌ، وَبَاطِلٌ لَا حَقِيقَةَ لَهُ، وَأَثْبَتُ الْقَوْلِ: كَلِمَةُ التَّوْحِيدِ وَلَوَازِمُهَا، فَهِيَ أَعْظَمُ مَا يُثَبِّتُ اللَّهُ بِهَا عَبْدَهُ فِي الدُّنْيَا وَالْآخِرَةِ، وَلِهَذَا تَرَى الصَّادِقَ مِنْ أَثْبَتِ النَّاسِ وَأَشْجَعِهِمْ قَلْبًا، وَالْكَاذِبَ مِنْ أَمْهَنِ النَّاسِ وَأَخْبَثِهِمْ وَأَكْثَرِهِمْ تَلَوُّنًا وَأَقَلِّهِمْ ثَبَاتًا، وَأَهْلُ الْفِرَاسَةِ يَعْرِفُونَ صِدْقَ الصَّادِقِ مِنْ ثَبَاتِ قَلْبِهِ وَقْتَ الْإِخْبَارِ وَشَجَاعَتِهِ وَمَهَابَتِهِ، وَيَعْرِفُونَ كَذِبَ الْكَاذِبِ بِضِدِّ ذَلِكَ، وَلَا يَخْفَى ذَلِكَ إِلَّا عَلَى ضَعِيفِ الْبَصِيرَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلِهَذَا كَانَ دَوَاءُ الضَّعِيفِ إِنْ أَرَادَ الْوِقَايَةَ مِنْ هَذِهِ الرَّجْفَةِ أَنْ يَكُونَ صَادِقًا، وَهُوَ الدَّوَاءُ الَّذِي عَصَمَ بِهِ أَبُو ذَرٍّ رَضِيَ اللَّهُ عَنْهُ نَفْسَهُ مِنْهَا لَمَّا عَرَفَ مَا هُوَ عَلَيْهِ مِنَ الضَّعْفِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا رَسُولَ اللَّهِ: أَرَأَيْتَ إِنْ ضَعُفْتُ عَنْ بَعْضِ الْعَمَلِ؟ قَالَ: تَكُفُّ شَرَّكَ عَنِ النَّاسِ، فَإِنَّهَا صَدَقَةٌ مِنْكَ عَلَى نَفْسِكَ)."
+            },
+            {
+              "type": "text",
+              "text": "فَكَفَّ شَرَّهُ وَلَمْ يُفْتَتَنْ زَمَنَ الْفِتْنَةِ، يُعِينُهُ صِدْقُهُ، إِذْ لَمْ تُقِلَّ الْغَبْرَاءُ وَلَمْ تُظِلَّ الْخَضْرَاءُ مِنْ ذِي لَهْجَةٍ أَصْدَقَ مِنْ أَبِي ذَرٍّ كَمَا قَالَ النَّبِيُّ ﷺ.."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ الْمُفْتَقِرَ إِلَى دَرَجَةِ أَبِي ذَرٍّ فِي الصِّدْقِ يَدْخُلُ فِي الشَّرِّ بِمِقْدَارِ فَقْرِهِ، فَلَا تَرَى ضَعِيفًا بَعْدَهُ إِلَّا وَهُوَ بَخِيلٌ فِي التَّصَدُّقِ عَلَى نَفْسِهِ يَلُفُّهُ الشُّحُّ الشَّدِيدُ الْمَفْضُوحُ، أَوْ يَحْرِمُهَا مِنَ الطَّيِّبَاتِ فَحَسْبُ، بِمِقْدَارِ قُرْبِهِ مِنَ الْكَذِبِ أَوْ بُعْدِهِ عَنْهُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "إعلام الموقعين ١ / ١٧٧ طبعة محمد محيي الدين."
+            },
+            {
+              "number": 2,
+              "text": "صحيح مسلم ١ / ٦٢."
             }
           ]
         },
@@ -744,7 +1790,7 @@ const ALAWAIQ_DATA = {
             "> *«Apabila hawa nafsu menguasai diri: gelaplah hati; dan apabila hati telah gelap: sempitlah dada; dan apabila dada telah sempit: buruklah akhlak; dan apabila akhlak telah memburuk: nescaya seluruh makhluk membencinya.»*",
             "Kelahiran siri aib yang berterusan tanpa henti!",
             "Sebagaimana mengumpat dan hawa nafsu menjadi titik tolak bagi pelbagai keaiban, begitu juga keinginan memenangkan diri sendiri menjadi titik permulaan terbitnya pelbagai helah dan kaedah yang berbelit-belit:",
-            "> *«Dan jelas kelihatan bahawa jiwa manusia itu apabila telah didesak kuat oleh keinginan untuk menang—sekalipun tanpa kebenaran—dia tidak lagi memikirkan perkara selainnya, sekalipun kaedah-kaedahnya yang berbelit-belit itu mengheretnya kepada kekalahan demi kekalahan yang berulang sehinggalah dia tiba kepada kekalahan mutlak.»*  <span class=\"fn-ref\" data-fn-id=\"27\" title=\"Hasan al-Banna, Muzakkirat al-Da'wah wa al-Da'iyah, hlm. 112.\">[27]</span>",
+            "> *«Dan jelas kelihatan bahawa jiwa manusia itu apabila telah didesak kuat oleh keinginan untuk menang—sekalipun tanpa kebenaran—dia tidak lagi memikirkan perkara selainnya, sekalipun kaedah-kaedahnya yang berbelit-belit itu mengheretnya kepada kekalahan demi kekalahan yang berulang sehinggalah dia tiba kepada kekalahan mutlak.»*  <span class=\"fn-ref\" data-fn-id=\"27\" title=\"Hasan al-Banna, Mudhakkirāt al-Da'wah wa al-Da'iyah, hlm. 112.\">[27]</span>",
             "Semua perkara tersebut boleh menimpa masyarakat para pendakwah yang kecil sebagaimana ia menimpa masyarakat kaum Muslimin yang besar apabila kelalaian menyelubungi mereka. Sesiapa yang pernah menyaksikan sesuatu fitnah di hadapan matanya lalu diselamatkan oleh Allah Taala daripadanya, nescaya dia mengetahui betapa benarnya pandangan al-Fuḍayl, al-Warraq, dan al-Hudaibi. Manakala orang yang gemar bertikam lidah pula menafikan kemungkinan para pendakwah terdedah kepada perbuatan mengumpat; sebaliknya dia menamakannya sebagai 'kritikan kendiri' *(al-naqd al-zati)*. Dia juga mengingkari bergelumangnya seseorang da‘i dengan hawa nafsu, lalu dia menamakannya sebagai 'ijtihad', 'kesedaran baharu', dan apa sahaja gelaran yang disukainya; sedangkan dia tidak menyedari bahawa akibat kejahilannya dia berada dalam penyesatan, dan akibat hawa nafsunya dia berada dalam godaan yang memperdaya.",
             "Ia adalah belenggu rantai yang mengikat kejap lagi kukuh, di samping ia merupakan rantai yang berterusan membiak; itulah dia aib-aib yang mencela dan meruntuhkan maruah, yang melumpuhkan pelakunya daripada kecergasan beramal kebaikan serta menghalangnya daripada terus bergerak, seraya merentapnya jatuh ke bumi kejumudan.  \nIa memiliki perhiasan palsu dan tipu daya yang memikat.  \nIa mempunyai lidah yang panjang serta ancaman yang menakutkan.  \nAkan tetapi ia hakikatnya adalah pengecut tatkala berhadapan dengan orang mukmin; ia amat takut kepada kesedaran dan kepekaannya!"
           ],
@@ -757,7 +1803,84 @@ const ALAWAIQ_DATA = {
             {
               "id": 27,
               "number": 27,
-              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 112."
+              "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 112."
+            }
+          ],
+          "title_ar": "لِلْعُيُوبِ نِقَاطُ انْطِلَاقٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لِلْعُيُوبِ نِقَاطُ انْطِلَاقٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ سَلِمَ بَعْدَ هَذَا الْبُخْلِ لَهَانَ خَطْبُهُ، وَلَكِنَّ الْعَيْبَ مِنْ شَأْنِهِ أَنْ يَتَتَابَعَ بِشَكْلَيْنِ مُزْدَوَجَيْنِ: عَدْوَى وَتَنَوُّعًا، فَيَكُونُ عُيُوبًا كَثِيرَةً تُقْعِدُ بِصَاحِبِهَا وَتَسْرِي إِلَى غَيْرِهِ كَعَدْوَى الْمَرَضِ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا الْعَدْوَى فَإِنَّ وَحْشَتَهُ الْأُولَى قَدْ أَوْقَفَتْهُ عَنِ التَّقَدُّمِ بِمَا رَجَفَ فُؤَادُهُ لِتَفَرُّدِهِ فِي خَصْلَةِ خَيْرٍ قَدْ زَهِدَ فِيهَا غَيْرُهُ، ثُمَّ يُخْطِئُ وَيَأْتِي عَيْبًا، وَمِنْ شَأْنِ الْبَشَرِ الْخَطَأُ، فَيَرْبَأُ بِنَفْسِهِ ثَانِيَةً عَنِ التَّفَرُّدِ فِي الْخَطَأِ وَيَعْتَادُ طَلَبَ الْأَنِيسِ، وَيَنْسَى طَرِيقَ التَّوْبَةِ الْقَرِيبَ، فَيَكُونُ دَاعِيَةً لِلْخَطَأِ، كَمَا قَالَ زُهَيْرُ ابْنُ نُعَيْمٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُخْطِئُ، فَيُحِبُّ أَنَّ النَّاسَ قَدْ أَخْطَأُوا) فَيَصِيحُ بِالْفِتْنَةِ فِي كُلِّ وَادٍ يَنْشُرُهَا أُفُقِيًّا، وَيَصِيرُ رَاجِفًا مُرْجِفًا."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا التَّتَابُعُ النَّوْعِيُّ فَلِأَنَّ الْعُيُوبَ مُتَرَابِطَةٌ، بَعْضُهَا يَسْتَلْزِمُ الْبَعْضَ، مِثْلَ تَرَابُطِ أَخْلَاقِ الْإِيمَانِ، وَهُوَ مَا قَرَّرَهُ الْفُضَيْلُ بْنُ عِيَاضٍ حِينَ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ أَرَادَ أَنْ يَسْلَمَ مِنَ الْغِيبَةِ فَلْيَسُدَّ عَلَى نَفْسِهِ بَابَ الظُّنُونِ، فَمَنْ سَلِمَ مِنَ الظَّنِّ: سَلِمَ مِنَ التَّجَسُّسِ وَمَنْ سَلِمَ مِنَ التَّجَسُّسِ: سَلِمَ مِنَ الْغِيبَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّ الْفُضَيْلَ قَطَعَ ذِكْرَ التَّوَالِي اسْتِفْزَازًا لِنَبَاهَتِكَ، فَإِنَّ الْعُيُوبَ تَتْرَى، بَعْضُهَا يَرْدُفُ بَعْضًا فَآخِرُ مَا ذَكَرَهُ الْفُضَيْلُ، وَهِيَ الْغِيبَةُ: هِيَ أَوَّلُ سِلْسِلَةٍ أُخْرَى، فَإِنَّ الْغِيبَةَ تَقُودُ إِلَى الْحَسَدِ، وَالْحَسَدُ يَقُودُ إِلَى النَّمِيمَةِ، وَالنَّمِيمَةُ تَقُودُ إِلَى الْكَذِبِ، وَمَنِ اسْتَجَازَ الْكَذِبَ لَمْ يَتَوَرَّعْ عَنِ النِّزَاعِ، إِلَى مِائَةِ عَيْبٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يُقِرُّهُ الْأُسْتَاذُ الْمُرْشِدُ الْهُضَيْبِيُّ أَيْضًا، فَإِنَّهُ يَرَى أَنَّ أَكْثَرَ الشُّرُورِ تَبْدَأُ بِالْغِيبَةِ وَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَلْيَعْلَمِ الْمُسْلِمُ أَنَّهُ لَا يَكُونُ مُسْلِمًا حَقًّا إِلَّا إِذَا أَصْبَحَتْ عَقِيدَتُهُ جُزْءًا لَا يَتَجَزَّأُ مِنْ أَخْلَاقِهِ وَسُلُوكِهِ فَيَكُونَ عَادِلًا مَعَ النَّاسِ جَمِيعًا وَيَحْذَرَ نَوَازِعَ الْهَوَى أَنْ تَمِيلَ بِهِ عَنْ هَذَا الْعَدْلِ مَعَ أَقْرَبِ النَّاسِ إِلَيْهِ، فَلَا يَذْكُرَ إِخْوَانَهُ بِسُوءٍ وَلَا يَغْتَابَهُمْ، وَلَا يَلْمِزَهُمْ، فَإِنَّ أَكْثَرَ الشُّرُورِ إِنَّمَا تَنْشَأُ عَنْ مِثْلِ ذَلِكَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَرَأْسُ هَذِهِ الشُّرُورِ فِي مُشَاهَدَاتِ الْفُضَيْلِ: ارْتِفَاعُ الْأُخُوَّةِ. يَقُولُ رَحِمَهُ اللَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا ظَهَرَتِ الْغِيبَةُ: ارْتَفَعَتِ الْأُخُوَّةُ فِي اللَّهِ.\nإِنَّمَا مَثَلُكُمْ فِي ذَلِكَ الزَّمَانِ مَثَلُ شَيْءٍ مَطْلِيٍّ بِالذَّهَبِ وَالْفِضَّةِ، دَاخِلُهُ خَشَبٌ، وَخَارِجُهُ حَسَنٌ)."
+            },
+            {
+              "type": "text",
+              "text": "هِيَ سِلْسِلَةٌ طَوِيلَةٌ مِنَ الْعُيُوبِ، كُلٌّ يَكْشِفُ بَعْضَ الْحَلَقَاتِ الْمُتَقَارِبَةِ مِنْهَا، وَكَمَا وَصَفَ الْفُضَيْلُ بَعْضَهَا، كَشَفَ الرَّجُلُ الصَّالِحُ أَبُو بَكْرٍ الْحَكِيمُ الْوَرَّاقُ بَعْضًا آخَرَ مِنْهَا، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا غَلَبَ الْهَوَى: أَظْلَمَ الْقَلْبُ، وَإِذَا أَظْلَمَ الْقَلْبُ ضَاقَ الصَّدْرُ، وَإِذَا ضَاقَ الصَّدْرُ: سَاءَ الْخُلُقُ، وَإِذَا سَاءَ الْخُلُقُ: أَبْغَضَهُ الْخَلْقُ)."
+            },
+            {
+              "type": "text",
+              "text": "تَوَالُدٌ مُسْتَمِرٌّ. وَكَمَا كَانَتِ الْغِيبَةُ وَكَانَ الْهَوَى نِقَاطَ انْطِلَاقٍ لِعُيُوبٍ كَثِيرَةٍ يَكُونُ الِانْتِصَارُ لِلنَّفْسِ نُقْطَةً تَنْطَلِقُ مِنْهَا أَيْضًا جُمْلَةُ وَسَائِلَ مُلْتَوِيَةٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَيَظْهَرُ أَنَّ النَّفْسَ الْإِنْسَانِيَّةَ إِذَا أَلَحَّ عَلَيْهَا مَعْنَى الِانْتِصَارِ وَلَوْ بِغَيْرِ الْحَقِّ لَمْ تَعُدْ تُفَكِّرُ فِيمَا عَدَاهُ وَإِنْ سَاقَتْهَا وَسَائِلُهَا الْمُلْتَوِيَةُ إِلَى الْهَزِيمَةِ الْمُتَكَرِّرَةِ حَتَّى تَصِلَ إِلَى الْهَزِيمَةِ التَّامَّةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَكُلُّ ذَلِكَ يُصِيبُ مُجْتَمَعَ الدُّعَاةِ الصَّغِيرَ كَمَا يُصِيبُ مُجْتَمَعَ الْمُسْلِمِينَ الْكَبِيرَ إِذَا اعْتَرَتْهُمُ الْغَفْلَةُ. وَمَنْ مَرَّتْ أَمَامَ نَظَرِهِ فِتْنَةٌ سَلَّمَهُ اللَّهُ مِنْهَا عَرَفَ مِقْدَارَ صَوَابِ الْفُضَيْلِ وَالْوَرَّاقِ وَالْهُضَيْبِيِّ، وَالْمُجَادِلُ يُنْكِرُ احْتِمَالَ تَعَرُّضِ الدُّعَاةِ لِغِيبَةٍ، يُسَمِّيهَا النَّقْدَ الذَّاتِيَّ، وَيُنْكِرُ تَلَبُّسَ الدَّاعِيَةِ بِالْهَوَى، يُسَمِّيهِ الِاجْتِهَادَ وَالْوَعْيَ الْجَدِيدَ وَمَا شَاءَ مِنَ الْأَسْمَاءِ وَمَا دَرَى أَنَّهُ مِنْ جَهْلِهِ فِي إِغْوَاءٍ وَمِنْ هَوَاهُ فِي إِغْرَاءٍ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مجلة (المسلمون) ١ / ٤٢٠."
+            },
+            {
+              "number": 2,
+              "text": "مذكرات الدعوة والداعية / ١١٢."
             }
           ]
         }
@@ -791,7 +1914,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 27,
           "number": 27,
-          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 112."
+          "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 112."
         }
       ],
       "summary": "* **Sifat Keaiban yang Saling Berkait:**\n\n  Satu kecacatan moral atau akhlak yang dibiarkan tanpa rawatan tidak akan kekal bersendirian; ia laksana mata rantai yang menarik keaiban-keaiban lain berikutnya. Contohnya: malas hadir usrah membawa kepada berbohong memberi alasan, berbohong membawa kepada buruk sangka terhadap murabbi, dan buruk sangka membawa kepada pemberontakan batin.\n\n* **Tuntutan Muhasabah Segera:**\n\n  Da‘i dituntut memotong mata rantai keaiban seawal lingkaran pertama melalui taubat nasuha dan istighfar sebelum ia menjadi belenggu tebal yang mengunci hati."
@@ -808,7 +1931,7 @@ const ALAWAIQ_DATA = {
         {
           "id": "c6_s1",
           "title": "Tiada Dosa yang Boleh Dipandang Kecil",
-          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
+          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
           "paragraphs": [
             "Oleh sebab itulah usaha melepaskan diri daripada penjara keaiban akhlak dan belenggunya merupakan peringkat asasi yang paling penting dalam pembentukan tarbiah seseorang da‘i muslim. Kita meletakkan keutamaan kepada pembebasan jiwa terlebih dahulu sebelum menyuntik kesedaran fikiran, mengajarkan kefahaman fiqh, mahupun melatih kemahiran menarik sokongan para penyokong; kita tidak akan mempedulikan sebarang urusan sebelum memotong dan memecahkan besi rantai-rantai keaiban ini sedikit pun...",
             "...memotong dan memecahkan besi rantai-rantai keaiban ini sedikit pun.",
@@ -830,12 +1953,81 @@ const ALAWAIQ_DATA = {
               "number": 28,
               "text": "Al-Tabari, *Tarikh al-Ṭabarī*, jld. 6, hlm. 569."
             }
+          ],
+          "title_ar": "لَا قَلِيلَ مِنَ الْإِثْمِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "هِيَ سَلَاسِلُ مُقَيَّدَةٌ مُوثَقَةٌ، كَمَا أَنَّهَا سَلَاسِلُ مُتَتَابِعَةٌ مُتَوَالِدَةٌ، تِلْكَ الْعُيُوبُ الثَّالِمَةُ الثَّالِبَةُ، تَشُلُّ صَاحِبَهَا عَنْ حَيَوِيَّةٍ فِي الْخَيْرِ وَحَرَاكٍ، وَتَشُدُّهُ إِلَى أَرْضِ الْجُمُودِ."
+            },
+            {
+              "type": "text",
+              "text": "لَهَا تَزَيُّنٌ وَتَزْيِينٌ. وَلِسَانٌ طَوِيلٌ وَتَرْهِيبٌ. لَكِنَّهَا جَبَانَةٌ عِنْدَ لِقَاءِ الْمُؤْمِنِ، تَخَافُ انْتِبَاهَهُ."
+            },
+            {
+              "type": "heading2",
+              "text": "لَا قَلِيلَ مِنَ الْإِثْمِ"
+            },
+            {
+              "type": "text",
+              "text": "لِذَلِكَ كَانَ التَّخَلُّصُ مِنْ سِجْنِ الْعُيُوبِ الْخُلُقِيَّةِ وَأَسْرِهَا يُمَثِّلُ الْمَرْحَلَةَ الضَّرُورِيَّةَ الْأُولَى فِي الصِّيَاغَةِ التَّرْبَوِيَّةِ لِلدَّاعِيَةِ الْمُسْلِمِ، نَحْرِصُ عَلَى التَّحْرِيرِ قَبْلَ إِعْطَاءِ الْوَعْيِ وَتَعْلِيمِ الْفِقْهِ وَالتَّدْرِيبِ عَلَى كَسْبِ الْأَنْصَارِ، لَا نَهْتَمُّ قَبْلَ تَقْطِيعِ وَتَكْسِيرِ حَدِيدِ سَلَاسِلِ الْعُيُوبِ بِشَيْءٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ تَجَاوَزَ هَذِهِ الْخُطْوَةَ فِي الْبِدَايَةِ الصَّحِيحَةِ فَكَأَنَّمَا هُوَ مُرَاوِحٌ فِي مَكَانِهِ، لَمْ يَبْرَحْ مَوْضِعَهُ، وَإِنْ قَطَعَ الْمَسَافَاتِ بِدُونِهَا، وَأَقَامَ الشُّهُودَ عَلَى قِدَمِ الِانْتِسَابِ، لَيْسَ هُوَ إِلَّا فِي تَكْرِيرٍ وَتَقْلِيدٍ لِذَاكَ الرَّجُلِ الَّذِي جَاءَ إِلَى الزَّاهِدِ أَبِي عَلِيٍّ الدَّقَّاقِ، يَشْتَاقُ إِلَى مَوَاعِظِهِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدْ قَطَعْتُ إِلَيْكَ مَسَافَةً)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ سَافَرَ إِلَيْهِ مِنْ بِلَادٍ بَعِيدَةٍ يَبْتَغِي أَنْ يَكُونَ لَهُ تِلْمِيذًا وَصَاحِبًا، يَظُنُّ أَنَّ طُولَ رِحْلَتِهِ يَمْنَحُهُ أَوْلَوِيَّةً عَلَى غَيْرِهِ فِي الْقُرْبِ مِنْ أَبِي عَلِيٍّ. فَقَالَ لَهُ أَبُو عَلِيٍّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَيْسَ هَذَا الْأَمْرُ بِقَطْعِ الْمَسَافَاتِ. فَارِقْ نَفْسَكَ بِخُطْوَةٍ: يَحْصُلْ لَكَ مَقْصُودُكَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ هِيَ النَّفْسُ الْأَمَّارَةُ بِالسُّوءِ، ذَاتُ الْعُيُوبِ، عَنَاهَا أَبُو عَلِيٍّ، لَنْ يَحْصُلَ مَقْصُودُ الدَّعْوَةِ فِي الدَّاعِيَةِ حَتَّى يُفَارِقَهَا بِخُطْوَةٍ تَكُونُ دَلِيلًا عَلَى أَنَّهُ قَدْ حَلَّ وَثَاقَهَا لَهُ."
+            },
+            {
+              "type": "text",
+              "text": "أَيَّ وَثَاقٍ كَانَ، بِسَلَاسِلَ غِلَاظٍ أَمْ دِقَاقٍ رِفَاعٍ، مَا دَامَ مِنْهُنَّ تَكْتِيفٌ وَإِقْعَادٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا هُوَ الَّذِي أَدْرَكَهُ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ بِثَاقِبِ بَصِيرَتِهِ الْإِيمَانِيَّةِ، فَطَفِقَ يُلِحُّ عَلَى الْوَاحِدِ مِنْ وُلَاتِهِ عَلَى الْأَقَالِيمِ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَكُونَنَّ شَيْءٌ أَهَمَّ إِلَيْكَ مِنْ نَفْسِكَ، فَإِنَّهُ لَا قَلِيلَ مِنَ الْإِثْمِ)."
+            },
+            {
+              "type": "text",
+              "text": "يَرَاهُ كُلَّهُ قَيْدًا، قَلِيلَهُ وَكَثِيرَهُ، هَذَا الْإِثْمَ. فَلَمَّا تَخَلَّصَ عُمَرُ وَالَّذِينَ مَعَهُ مِنْ قَلِيلِهِ، وَاهْتَزَّتِ الْأَرْضُ لِذَلِكَ وَرَبَتْ وَأَنْبَتَتْ مِنْ كُلِّ زَوْجٍ بَهِيجٍ، أَيْقَنَهَا النَّاسُ نَظَرِيَّةً لِعُمَرَ فِي طَلَبِ كُلِّ خَيْرٍ، وَصَاغَهَا شَاعِرُهُمْ وَصِيَّةً:"
+            },
+            {
+              "type": "poetry",
+              "text": "خَلِّ الذُّنُوبَ صَغِيرَهَا\nوَكَبِيرَهَا فَهُوَ التُّقَى\nوَاصْنَعْ كَمَاشٍ فَوْقَ أَرْضِ\nالشَّوْكِ يَحْذَرُ مَا يَرَى\nلَا تَحْقِرَنَّ صَغِيرَةً\nإِنَّ الْجِبَالَ مِنَ الْحَصَى"
+            },
+            {
+              "type": "text",
+              "text": "وَتَمْثِيلُ التَّقْوَى بِحَذَرِ الْمَاشِي فَوْقَ أَرْضٍ كَثِيرَةِ الشَّوْكِ يُؤْثَرُ عَنِ الْفَارُوقِ رَضِيَ اللَّهُ عَنْهُ، وَبِذَلِكَ جَمَعَ الشَّاعِرُ بَيْنَ خُلَاصَةِ فِقْهِ الْعُمَرَيْنِ، وَمَنْ عَرَّجَ سَاعَةً لِشَوْكَةٍ شِيكَهَا، حَتَّى وَجَدَ مِنْقَاشًا، ثُمَّ اسْتَخْرَجَهَا ضَاحِكًا مِنْ شِدَّةِ صِغَرِهَا كَأَنَّهَا ذَرَّةٌ، عَرَفَ أَنْ لَا قَلِيلَ مِنَ الْإِثْمِ حَقًّا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تاريخ الطبري ٦ / ٥٦٩."
+            }
           ]
         },
         {
           "id": "c6_s2",
           "title": "Menuju Pemurnian Jiwa Cara Umar",
-          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
+          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
           "paragraphs": [
             "Kalaulah bukan kerana kedua-dua tokoh tersebut merupakan orang terawal yang bergegas mempraktikkan hikmah mereka, nescaya kata-kata hikmah itu tidak akan kekal abadi. Tatkala al-Faruq wafat, beliau diratapi dengan penuh pilu oleh anak perempuan Abu Hatsmah RA, seraya melaungkan:\n> *«Aduhai Umarlah orangnya! ...*",
             "> *...Dia yang telah mematikan segala fitnah, dan menghidupkan al-Sunnah. Dia telah pergi menghadap Ilahi dengan pakaian yang suci bersih, serta bebas murni daripada sebarang keaiban.»*  <span class=\"fn-ref\" data-fn-id=\"28\" title=\"Al-Tabari, Tarikh al-Tabari, jld. 6, hlm. 569.\">[28]</span>",
@@ -852,12 +2044,61 @@ const ALAWAIQ_DATA = {
               "number": 28,
               "text": "Al-Tabari, *Tarikh al-Ṭabarī*, jld. 6, hlm. 569."
             }
+          ],
+          "title_ar": "نَحْوَ بَرَاءَةٍ عُمَرِيَّةٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نَحْوَ بَرَاءَةٍ عُمَرِيَّةٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْلَا أَنَّهُمَا أَوَّلُ الْمُبَادِرِينَ إِلَى تَطْبِيقِ حِكْمَتِهِمَا لَمَا خَلَدَتْ، لَكِنَّهُ هُوَ الْفَارُوقُ لَمَّا مَاتَ رَثَتْهُ ابْنَةُ أَبِي حَثْمَةَ، فَصَاحَتْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَاعُمَرَاهُ.. أَمَاتَ الْفِتَنَ، وَأَحْيَا السُّنَنَ. خَرَجَ نَقِيَّ الثَّوْبِ، بَرِيئًا مِنَ الْعَيْبِ)."
+            },
+            {
+              "type": "text",
+              "text": "بِكُلِّ مَعْنَى الْبَرَاءَةِ وَالنَّقَاءِ. أَفَرَأَيْتَ كَيْفَ انْتَبَهْتَ إِلَى سِرِّ مَنَاقِبِهِ!"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ سِرُّ بَرَاءَةِ الدَّاعِيَةِ مِنَ الْعَيْبِ يَفْعَلُ لِدَعْوَةِ الْإِسْلَامِ أَفَاعِيلَهَا وَفُتُوحَهَا، وَكَفَى بِهِ مِنْ سِرٍّ وَسِلَاحٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَحَدُنَا الْيَوْمَ تُخَالِطُ قَلْبَهُ أَدْرَانُ الْغُرُورِ، وَيُوهِمُهُ خَيْرُهُ الْقَلِيلُ، فَيَغْتَرُّ إِدْلَالًا، وَيَتَوَقَّفُ عَنِ الِاسْتِزَادَةِ امْتِنَانًا، آمِنًا غَيْرَ وَجِلٍ، وَقَانِعًا غَيْرَ طَامِعٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ أَنَّا ذَكَرْنَا مَا كَانَ عَلَيْهِ أَمْرُ الْعُمَرَيْنِ وَالسَّلَفِ، ثُمَّ أَجْرَيْنَا الْمُقَارَنَةَ وَالْمُقَايَسَةَ، لَتَجَدَّدَ لَنَا الْخَوْفُ، وَانْبَعَثَتِ الرَّغْبَةُ، وَحَصَلَ الْحَثُّ، وَعَرَفْنَا قَدْرَ نُفُوسِنَا. وَلَكِنَّا خَلْفٌ نَخْشَى الْفَضِيحَةَ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَهَا صَادِقَةً صَرِيحَةً الرَّجُلُ الزَّاهِدُ عَبْدُ الْعَزِيزِ ابْنُ أَبِي رَوَّادٍ رَحِمَهُ اللَّهُ، وَاعْتَرَفَ بِأَنَّنَا:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا ذُكِرَتْ أَحْوَالُ السَّلَفِ بَيْنَنَا: افْتُضِحْنَا كُلُّنَا)."
+            },
+            {
+              "type": "text",
+              "text": "كَلَّمَهُمْ فِي الْقَرْنِ الثَّالِثِ، فَأَيُّ فَضِيحَةٍ لِمَنْ فِي الْقَرْنِ الرَّابِعَ عَشَرَ؟"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تاريخ الطبري ٤ / ٢١٨."
+            }
           ]
         },
         {
           "id": "c6_s3",
           "title": "Jangan Melambungkan Hargamu..",
-          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
+          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
           "paragraphs": [
             "Sifat ujub terhadap diri sendiri akan membongkar keaiban kita.",
             "Orang yang ujub sudah pasti akan terbongkar pekungnya melalui dua keaiban:",
@@ -872,12 +2113,76 @@ const ALAWAIQ_DATA = {
             "Hal ini menghidupkan kembali apa yang dinukilkan kepada beliau daripada Nabi Isa 'alaihissalam ketika baginda bersabda:\n> *«Betapa banyak pelita yang telah dipadamkan oleh tiupan angin, dan betapa banyak ibadah yang telah dirosakkan oleh sifat ujub.»*",
             "Amalan soleh itu merupakan cahaya dan sinaran; ia akan bertukar menjadi kegelapan yang pekat apabila angin ujub bertiup menerpanya—hanya dengan sekali hembusan!"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "لَا تَرْفَعْ سِعْرَكَ..",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَا تَرْفَعْ سِعْرَكَ.."
+            },
+            {
+              "type": "text",
+              "text": "يَفْضَحُنَا الْعُجْبُ بِالنَّفْسِ. وَالْمُعْجَبُ مَفْضُوحٌ وَلَا شَكَّ بِفَضِيحَتَيْنِ:"
+            },
+            {
+              "type": "text",
+              "text": "بِفَضِيحَةِ الزَّلَلِ وَالسُّقُوطِ أَرْضًا، إِذْ مَا زَالَ الْقُدَمَاءُ يَقُولُونَ عَنْ فُلَانٍ: (إِنَّ الْعُجْبَ أَخَذَ بِرِجْلِهِ فَزَلَّ)، كَمَنْ يُهْمِلُ النَّظَرَ فِي السُّوقِ إِلَى مَوْضِعِ قَدَمِهِ، فَيَزْلَقُ بِقِشْرٍ أَوْ يَعْثُرُ بِحَجَرٍ، فَمِنْ رَاثٍ لِحَالِهِ وَشَامِتٍ، وَيَقُومُ مُتَهَمًّا، تَأْتِيهِ النَّصَائِحُ مِنْ كُلِّ جَانِبٍ، وَمَا هُوَ بِحَاجَةٍ إِلَيْهَا بَعْدَ ارْتِجَاجِ عِظَامِهِ."
+            },
+            {
+              "type": "text",
+              "text": "أَوْ يُغَالِي، يَطْلُبُ لِنَفْسِهِ السِّعْرَ الْعَالِيَ، فَيَفْضَحُهُ الشَّافِعِيُّ، وَيُنَادِي فِي السُّوقِ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ سَامَى بِنَفْسِهِ فَوْقَ مَا يُسَاوِي: رَدَّهُ اللَّهُ تَعَالَى إِلَى قِيمَتِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَسَبَبُ الْعُجْبِ أَنَّ الْمُعْتَقِدَ لَهُ يَسْتَصْغِرُ مَا عَلِمَ مِنْ ذُنُوبِهِ، وَيَنْسَى كَثِيرًا مِنْهَا."
+            },
+            {
+              "type": "text",
+              "text": "فَبِشْرُ بْنُ الْحَارِثِ الْحَافِي يُعَرِّفُ الْعُجْبَ بِأَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَنْ تَسْتَكْثِرَ عَمَلَكَ، وَتَسْتَقِلَّ عَمَلَ غَيْرِكَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الْجَانِبُ مِنَ الِاعْتِدَاءِ وَالِازْدِرَاءِ هُوَ الْجَانِبُ الْأَظْهَرُ فِي الْعُجْبِ حِينَ فَحَصَهُ سُفْيَانُ الثَّوْرِيُّ، حَتَّى كَأَنَّهُ قَصَرَ تَعْرِيفَ الْعُجْبِ فِيهِ، فَحَذَّرَكَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِعْجَابُكَ بِنَفْسِكَ حَتَّى يُخَيَّلَ إِلَيْكَ أَنَّكَ أَفْضَلُ مِنْ أَخٍ لَكَ، وَعَسَى أَنْ لَا تُصِيبَ مِنَ الْعَمَلِ مِثْلَ الَّذِي يُصِيبُ، وَلَعَلَّهُ أَنْ يَكُونَ هُوَ أَوْرَعَ مِنْكَ عَمَّا حَرَّمَ اللَّهُ، وَأَزْكَى مِنْكَ عَمَلًا)."
+            },
+            {
+              "type": "text",
+              "text": "وَكَأَنَّ الْفُضَيْلَ بْنَ عِيَاضٍ رَآهُ رُؤْيَةَ الثَّوْرِيِّ، فَجَعَلَهُ مُسْتَقِلًّا عَنْ جَانِبِ الِاسْتِكْثَارِ الَّذِي ذَكَرَهُ بِشْرٌ، وَمُسْتَقِلًّا عَنْ نِسْيَانِ الذَّنْبِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذْ ظَفِرَ إِبْلِيسُ مِنِ ابْنِ آدَمَ بِإِحْدَى ثَلَاثِ خِصَالٍ قَالَ: لَا أَطْلُبُ غَيْرَهَا: إِعْجَابِهِ بِنَفْسِهِ، وَاسْتِكْثَارِهِ عَمَلَهُ، وَنِسْيَانِهِ ذُنُوبَهُ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا يَعْنِي أَنَّ هَذِهِ الثَّلَاثَ، الْجَامِعَةَ لِأَوْصَافِ الْعُجْبِ حِينَ رَآهُ الصَّالِحُونَ مِنْ زَوَايَاهُ الْمُخْتَلِفَةِ، هِيَ رَأْسُ السُّوءِ عِنْدَ الْفُضَيْلِ، بِحَيْثُ إِنَّ إِبْلِيسَ يَضْمَنُ بَعْدَهَا كُلَّ عَيْبٍ يُحِبُّهُ. أَيْ إِنَّ الْعُجْبَ أَصْلُ كُلِّ بَلَاءٍ وَفِتْنَةٍ عِنْدَهُ. يُجَدِّدُ بِذَلِكَ مَا نُقِلَ لَهُ عَنْ عِيسَى عَلَيْهِ السَّلَامُ لَمَّا قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كَمْ مِنْ سِرَاجٍ قَدْ أَطْفَأَتْهُ الرِّيحُ، وَكَمْ مِنْ عِبَادَةٍ قَدْ أَفْسَدَهَا الْعُجْبُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَالْعَمَلُ الصَّالِحُ ضِيَاءٌ وَنُورٌ، يَتَحَوَّلُ إِلَى ظَلَامٍ إِذَا هَبَّتْ رِيحُ الْعُجْبِ عَلَيْهِ، هَكَذَا بِهَبَّةٍ وَاحِدَةٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c6_s4",
           "title": "Mangsa-mangsa Lima Pujian",
-          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
+          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
           "paragraphs": [
             "Sufyan al-Thawrī raḥimahullāh berkata:\n> *«Jika kamu tidak merasa ujub terhadap dirimu sendiri, maka awaslah jangan sekali-kali kamu menyukai pujian manusia. Dan maksud pujian mereka itu ialah kamu suka agar mereka memuliakanmu kerana amalanmu, serta mereka melihat dirimu memiliki kemuliaan dan kedudukan yang tinggi di dalam hati mereka...»*",
             "> *«...serta mereka melihat dirimu memiliki kemuliaan dan kedudukan yang tinggi di dalam hati mereka.»*",
@@ -897,12 +2202,92 @@ const ALAWAIQ_DATA = {
             "...secara dibuat-buat; sebaliknya ia hanya turun kepada sesiapa yang diketahui oleh Allah akan keikhlasan dan kejujuran hala tuju hatinya. Sesungguhnya al-Ḥasan al-Baṣrī raḥimahullāh telah membongkar tipu daya golongan ini, dan menegaskan kepada kita bahawa:\n> *«Sesiapa yang mencela dirinya sendiri di khalayak ramai, sesungguhnya dia sebenarnya sedang memuji dirinya; dan perkara itu merupakan antara tanda-tanda riak.»*",
             "Antaranya adalah jenis kelima yang jauh lebih ganjil; iaitu tatkala syaitan memperalatkan perantara bagi orang yang gilakan pujian ini dengan watak orang tengah. Orang tengah ini tidak berani menasihatinya kerana takut kemarahannya yang meluap-luap akan meletus kembali, dan dia juga tidak memujinya kerana bimbang kita akan mengingkari perbuatannya. Sebaliknya, dia beralih kepada menyebut-nyebut keaiban rakan-rakan sebayanya yang lain; dia menuduh Zaid sebagai seorang yang lurus bendul (naif), dan menuduh 'Amr sebagai orang yang cintakan keduniaan serta pemalas. Maka tenanglah kembali jiwa yang sedang memberontak itu, lalu dia kembali melonjak kegirangan. Di sini kita melihat suatu gambaran realiti yang membenarkan kata-kata al-Fuḍayl raḥimahullāh ketika beliau berkata:\n> *«Sesungguhnya antara tanda orang munafik adalah dia berasa gembira apabila mendengar tentang keaiban salah seorang daripada rakan sebayanya.»*"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "صَرْعَى الْمَدَائِحِ الْخَمْسِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "صَرْعَى الْمَدَائِحِ الْخَمْسِ"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الثَّوْرِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَإِنْ لَمْ تَكُنْ مُعْجَبًا بِنَفْسِكَ فَإِيَّاكَ أَنْ تُحِبَّ مَحْمَدَةَ النَّاسِ، وَمَحْمَدَتُهُمْ أَنْ تُحِبَّ أَنْ يُكْرِمُوكَ بِعَمَلِكَ، وَيَرَوْا لَكَ بِهِ شَرَفًا وَمَنْزِلَةً فِي صُدُورِهِمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا هُوَ السَّهْمُ الثَّانِي مِنْ سِهَامِ الشَّيْطَانِ بَعْدَ الْعُجْبِ، يَعْمَلُ أَحَدُهُمْ عَمَلَهُ وَهُوَ يُرِيدُ الْمَكَانَةَ بِهِ. وَصَرْعَى هَذَا السَّهْمِ كَثِيرُونَ أَيْضًا، يَأْتِيهِمْ مَا يَأْتِي مِنْ جِهَةِ حُبِّ الْمَحْمَدَةِ الْعَمَلِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَمِنْهُ هَذَا، وَمِنْهُ مَا يَأْتِي مِنْ جِهَةِ حُبِّ مَحْمَدَةِ النَّاسِ الْقَوْلِيَّةِ، يُجَرِّبُونَ فِي مَدْحِهِ بَلَاغَتَهُمْ لِأَغْرَاضٍ فِي نُفُوسِهِمْ، وَهُوَ أَدْرَى بِمَا بَيْنَ جَنْبَيْهِ لَوِ ادَّكَرَ، لَكِنَّهُ يَنْسَى فَيَغْتَرُّ، وَيُعْرِضُ عَنْ نَاصِحٍ أَمِينٍ يُعَلِّمُهُ أَدَبَ الدُّنْيَا وَالدِّينِ مِنْ قَرِيبٍ:"
+            },
+            {
+              "type": "poetry",
+              "text": "يَا جَاهِلًا غَرَّهُ إِفْرَاطُ مَادِحِهِ\nلَا يَغْلِبَنَّ جَهْلُ مَنْ أَطْرَاكَ عِلْمَكَ بِكْ\nأَثْنَى وَقَالَ بِلَا عِلْمٍ أَحَاطَ بِهِ\nوَأَنْتَ أَعْلَمُ بِالْمَحْصُولِ مِنْ رِيَبِكْ"
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّهُ إِنْ لَمْ يَعْرِفْ هُوَ مَنْزِلَتَهُ فَإِنَّ الْفُضَيْلَ بْنَ عِيَاضٍ قَدْ وَضَعَ فِي يَدِكَ مِيزَانًا تُشَخِّصُ بِهِ فَصِيلَتَهُ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مِنْ عَلَامَةِ الْمُنَافِقِ أَنْ يُحِبَّ الْمَدْحَ بِمَا لَيْسَ فِيهِ، وَيَكْرَهَ الذَّمَّ بِمَا فِيهِ، وَيُبْغِضَ مَنْ يُبَصِّرُهُ بِعُيُوبِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "فَتَرَاهُ لَوْ مَدَحَهُ أَحَدٌ يَنْتَفِخُ صَدْرُهُ فِي الْحَالِ، وَيَطْرَبُ، وَتَسْبَحُ بِهِ الْخَيَالَاتُ فِي بِحَارٍ مِنَ اللَّذَّةِ الْغَامِرَةِ، فَإِذَا جَاءَ آخَرُ نَاصِحًا لَهُ: انْقَلَبَ بِسُرْعَةٍ إِلَى حَالَةٍ غَرِيبَةٍ، يَضِيقُ فِيهَا صَدْرُهُ، وَتَتَسَارَعُ أَنْفَاسُهُ، وَيَنْفَلِتُ لِسَانُهُ بِكُلِّ لَفْظٍ خَشِنٍ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ سَتْرَ اللَّهِ تَعَالَى لِكَثِيرٍ مِنْ زَلَّاتِنَا وَعُيُوبِنَا إِنَّمَا هُوَ نِعْمَةٌ كُبْرَى، وَكُلٌّ مِنَّا أَدْرَى بِحَقِيقَةِ نَفْسِهِ مِنْ غَيْرِهِ، وَمَا تَزْكِيَةُ الْغَيْرِ لَنَا إِلَّا مِنْ شِبَاكِ الِاسْتِهْوَاءِ الَّتِي يَنْصِبُهَا الشَّيْطَانُ. وَلَقَدْ تَأَمَّلَ خَالِدُ بْنُ صَفْوَانَ فِي أَحْوَالِ النَّاسِ فَحَذَّرَكَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ أَقْوَامًا غَرَّهُمْ سَتْرُ اللَّهِ، وَفَتَنَهُمْ حُسْنُ الثَّنَاءِ، فَلَا يَغْلِبَنَّ جَهْلُ غَيْرِكَ بِكَ عِلْمَكَ بِنَفْسِكَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهُ نَوْعٌ ثَالِثٌ، وَهُوَ مُبَادَرَةُ النَّاقِصِ لِمَدْحِ نَفْسِهِ بِلِسَانِهِ. ذَكَرَهُ اللَّهُ تَعَالَى فَقَالَ: ﴿فَلَا تُزَكُّوا أَنفُسَكُمْ﴾، وَجَعَلَهُ رَبَاحٌ الْقَيْسِيُّ سَبَبَ فَسَادِ الْأَعْمَالِ لَمَّا سُئِلَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا الَّذِي أَفْسَدَ عَلَى الْعُمَّالِ أَعْمَالَهُمْ؟\nفَقَالَ: حَمْدُ النَّفْسِ، وَنِسْيَانُ النِّعَمِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَاسْتَدَلَّ بِهِ الشَّاعِرُ عَلَى وُجُودِ الْمَعَايِبِ فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "عَجَبًا لِمَادِحِ نَفْسِهِ لَا يَهْتَدِي\nلِتَنَقُّصٍ يُبْدِيهِ فِيهِ مَدْحُهَا\nمَدْحُ الْفَتَى عِنْدَ التَّحَدُّثِ نَفْسَهُ\nذِكْرَى مَعَايِبِهِ فَيَدْرِي قُبْحَهَا"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهُ نَوْعٌ رَابِعٌ غَرِيبٌ، فَإِنَّ بَعْضَ مَنْ يَتَمَكَّنُ مِنْهُمُ الْعُجْبُ، وَيَرَوْنَ افْتِضَاحَ أَمْرِهِمْ، يَلْجَؤُونَ إِلَى ذَمِّ أَنْفُسِهِمْ أَمَامَ الْغَيْرِ، ظَنًّا مِنْهُمْ أَنَّ الذَّمَّ سَيُؤَدِّي إِلَى اعْتِقَادِ الْمُقَابِلِ بُعْدَهُمْ عَنِ الْعُجْبِ، وَمَا دَرَوْا أَنَّ التَّوَاضُعَ مِنْحَةٌ رَبَّانِيَّةٌ لَا تُفْتَعَلُ افْتِعَالًا، وَإِنَّمَا تَتَنَزَّلُ عَلَى مَنْ يَعْلَمُ اللَّهُ صِدْقَ تَوَجُّهِهِ، وَقَدْ كَشَفَ الْحَسَنُ الْبَصْرِيُّ أَمْرَ هَؤُلَاءِ، وَأَكَّدَ لَنَا أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ ذَمَّ نَفْسَهُ فِي الْمَلَأِ فَقَدْ مَدَحَهَا، وَذَلِكَ مِنْ عَلَامَاتِ الرِّيَاءِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهُ نَوْعٌ خَامِسٌ أَكْثَرُ غَرَابَةً، إِذْ يُسَخِّرُ الشَّيْطَانُ لِعَاشِقِ الْمَدْحِ مَنْ يَقُومُ بِدَوْرٍ مُتَوَسِّطٍ، فَهُوَ لَا يَنْصَحُهُ، يَخَافُ أَنْ تَتَجَدَّدَ ثَوْرَتُهُ، وَلَا يَمْدَحُهُ، يَخَافُ أَنْ نُنْكِرَ عَلَيْهِ، بَلْ يَلْجَأُ إِلَى ذِكْرِ عُيُوبِ أَقْرَانِهِ الْآخَرِينَ، يَرْمِي زَيْدًا بِالسَّذَاجَةِ، وَعَمْرًا بِالدُّنْيَوِيَّةِ وَالْكَسَلِ، فَتَهْدَأُ النَّفْسُ الثَّائِرَةُ، وَتَطْرَبُ مِنْ جَدِيدٍ، وَنَرَى فِيهَا صُورَةً وَاقِعِيَّةً تُصَدِّقُ الْفُضَيْلَ حِينَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مِنْ عَلَامَةِ الْمُنَافِقِ أَنْ يَفْرَحَ إِذَا سَمِعَ بِعَيْبِ أَحَدٍ مِنْ أَقْرَانِهِ)."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c6_s5",
           "title": "Cukuplah Allah Sebagai Penilai Kesucian Diri",
-          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
+          "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat.",
           "paragraphs": [
             "Akan tetapi orang yang bijak (*al-kayis*) adalah orang yang sentiasa menghisab dirinya dan sentiasa menuduh dirinya serba cuai serta berkurangan, di samping dia memandang bahawa apa jua amalan yang dilakukannya—walau sebanyak mana sekalipun—hanyalah sedikit jika dibandingkan dengan hakikat kesyukuran terhadap nikmat Allah.",
             "Salah seorang daripada tujuh golongan yang dinaungi oleh Allah di bawah naungan arasy-Nya pada hari yang tiada naungan melainkan naungan-Nya ialah: seorang lelaki yang bersedekah dengan tangan kanannya secara sembunyi-sembunyi sehinggakan tangan kirinya tidak mengetahui apa yang disedekahkan oleh tangan kanannya. Dan seumpama dengannya ialah orang yang dikurniakan taufik oleh Allah untuk membidani pelbagai amalan soleh yang besar di tangannya, namun tiada siapa yang mengetahuinya melainkan segelintir manusia sahaja; kaum Muslimin melihat hasil kebaikan tersebut namun mereka tidak mengenali siapakah pelakunya.",
@@ -922,6 +2307,55 @@ const ALAWAIQ_DATA = {
               "id": 30,
               "number": 30,
               "text": "Majalah *al-Muslimūn*, jld. 1, hlm. 596."
+            }
+          ],
+          "title_ar": "كَفَى بِاللَّهِ مُزَكِّيًا",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "كَفَى بِاللَّهِ مُزَكِّيًا"
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ الْكَيِّسَ مَنْ دَانَ نَفْسَهُ دَائِمًا وَاتَّهَمَهَا بِالتَّقْصِيرِ، وَرَأَى أَنَّ مَا يَعْمَلُهُ مَهْمَا كَثُرَ قَلِيلٌ بِجَانِبِ حَقِيقَةِ شُكْرِ اللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَحَدُ السَّبْعَةِ الَّذِينَ يُظِلُّهُمُ اللَّهُ فِي ظِلِّهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ: رَجُلٌ تَصَدَّقَ بِيَمِينِهِ صَدَقَةً لَا تَعْلَمُهَا شِمَالُهُ. وَمِثْلُهُ الَّذِي يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ بِالْأَعْمَالِ الصَّالِحَةِ لَا يَعْلَمُهَا إِلَّا قَلِيلٌ، وَيَرَاهَا الْمُسْلِمُونَ فَلَا يَعْرِفُونَ صَاحِبَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَالدُّعَاةُ يَهْتِفُونَ مِنْ أَوَّلِ يَوْمِهِمْ أَنَّ: اللَّهَ غَايَتُنَا."
+            },
+            {
+              "type": "text",
+              "text": "فَمَا ضَرَّهُمْ أَنْ يُحْشَرُوا مَعَ قَتْلَى نَهَاوَنْدَ الَّذِينَ لَا يَعْرِفُهُمُ النَّاسُ، بَلِ اللَّهُ يَعْرِفُهُمْ؟ يَقُولُ مُدْرِكُ بْنُ عَوْفٍ الْأَحْمَسِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَيْنَا أَنَا عِنْدَ عُمَرَ رَضِيَ اللَّهُ تَعَالَى عَنْهُ إِذْ أَتَاهُ رَسُولُ النُّعْمَانِ بْنِ مُقَرِّنٍ، فَجَعَلَ عُمَرُ يَسْأَلُهُ عَنِ النَّاسِ، فَجَعَلَ الرَّجُلُ يَذْكُرُ مَنْ أُصِيبَ مِنَ النَّاسِ بِنَهَاوَنْدَ، فَيَقُولُ: فُلَانُ بْنُ فُلَانٍ، وَفُلَانُ بْنُ فُلَانٍ. ثُمَّ قَالَ الرَّسُولُ: وَآخَرُونَ لَا نَعْرِفُهُمْ.\nفَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ: لَكِنَّ اللَّهَ يَعْرِفُهُمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي لَفْظٍ آخَرَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَلَكِنَّ الَّذِي أَكْرَمَهُمْ بِالشَّهَادَةِ يَعْرِفُ وُجُوهَهُمْ وَأَنْسَابَهُمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا يُسَدُّ بَابُ الْفِتَنِ فِي الدَّعْوَةِ بِمِثْلِ هَؤُلَاءِ الْجُنُودِ الَّذِينَ يُجَرِّدُونَ عَمَلَهُمْ لِلَّهِ، وَلَا يَحْفِلُونَ بِمَعْرِفَةِ غَيْرِهِمْ أَوْ جَهْلِهِمْ لِمَا يَعْمَلُونَ، وَإِلَّا فَإِنَّهَا سِهَامُ الشَّيْطَانِ قَاتِلَةٌ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الخراج لأبي يوسف / ٣٥."
+            },
+            {
+              "number": 2,
+              "text": "مجلة (المسلمون) ١ / ٥٩٦."
             }
           ]
         }
@@ -943,7 +2377,7 @@ const ALAWAIQ_DATA = {
           "text": "Majalah *al-Muslimūn*, jld. 1, hlm. 596."
         }
       ],
-      "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-bashar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat."
+      "summary": "* **Pintu-Pintu Masuk Godaan Halus:**\n\n  Syaitan jarang menggoda para da‘i dengan dosa-dosa kasar yang jelas, tetapi menggunakan anak-anak panah beracun yang disaluti mad‘ū kebaikan:\n\n  1. Kagum dengan pandangan sendiri (*al-i'jab bi al-ra'y*);\n\n  2. Gila pujian dan kemasyhuran (*hubb al-thana' wa al-syuhrah*);\n\n  3. Memandang rendah saudara seperjuangan;\n\n  4. Kecenderungan kepada wanita/syahwat fitnah pandangan.\n\n* **Perisai Pemeliharaan Diri:**\n\n  Mengukuhkan muraqabatullah (merasakan pengawasan Allah), menundukkan pandangan (*ghadhdh al-baṣar*), dan sentiasa mengingati hakikat bahawa amalan hanya diterima jika ia ikhlas dan menepati syariat."
     },
     {
       "id": 7,
@@ -972,6 +2406,31 @@ const ALAWAIQ_DATA = {
               "number": 31,
               "text": "Ibnu al-Qayyim, *Madārij al-Sālikīn*, jld. 3, hlm. 16."
             }
+          ],
+          "title_ar": "الْهَوَى النَّاقِضُ لِلْبَدْءِ النَّابِضِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ. يُحِبُّهُ لِعَبْدِهِ، يُرِيدُهُ أَنْ يَكُونَ جَمِيلًا. وَأَجْمَلُ الْجَمَالِ: تَجْرِيدُ الْعُبُودِيَّةِ لِلَّهِ تَعَالَى، خَالِصَةً، نَقِيَّةً، مِنْ غَيْرِ خَلْطٍ."
+            },
+            {
+              "type": "text",
+              "text": "لَيْسَ لِلْجَمَالِ الَّذِي يُحِبُّهُ اللَّهُ تَرْجَمَةٌ أَرْفَعُ مِنْ هَذِهِ. عَيْشٌ مَعَ جَمَالِ مَوَازِينِ الْإِسْلَامِ. وَمَعَ جَمَالِ حَدِيثِ رَسُولِ اللَّهِ ﷺ. وَمَعَ جَمَالِ فِقْهٍ وَرِثْتَهُ مِنَ الْمُجْتَهِدِينَ. وَمَعَ جَمَالِ سِيرَةِ أَئِمَّةِ الْمُؤْمِنِينَ، مِنْ مُجَاهِدٍ وَزَاهِدٍ، وَجُنْدِيٍّ وَقَائِدٍ. بِاسْتِقْلَالٍ. فَمَنْ خَلَطَ الْمَعِيَّةَ فَقَدْ شَانَ الْوَلَاءَ وَغَلِطَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنْ يُجَرِّدُهُ، عَلَى الَّذِي رُوِيَ لَنَا مِنْ مَذْهَبِ أَبِي الْقَاسِمِ الْجُنَيْدِ الْبَغْدَادِيِّ. قَالَ أَبُو بَكْرٍ الْكَتَّانِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "جَرَتْ مَسْأَلَةٌ فِي مَحَبَّةِ اللَّهِ تَعَالَى بِمَكَّةَ، فَتَكَلَّمَ الشُّيُوخُ فِيهَا، وَكَانَ الْجُنَيْدُ أَصْغَرَهُمْ سِنًّا، فَقَالُوا: هَاتِ مَا عِنْدَكَ يَا عِرَاقِيُّ. فَأَطْرَقَ رَأْسَهُ، وَدَمَعَتْ عَيْنَاهُ، ثُمَّ قَالَ:\n(عَبْدٌ ذَاهِبٌ عَنْ نَفْسِهِ، مُتَّصِلٌ بِذِكْرِ رَبِّهِ، قَائِمٌ بِأَدَاءِ حُقُوقِهِ، نَاظِرٌ إِلَيْهِ بِقَلْبِهِ. فَإِنْ تَكَلَّمَ فَبِاللَّهِ، وَإِنْ نَطَقَ فَعَنِ اللَّهِ، وَإِنْ تَحَرَّكَ فَبِأَمْرِ اللَّهِ، وَإِنْ سَكَنَ فَمَعَ اللَّهِ. فَهُوَ بِاللَّهِ، وَلِلَّهِ، وَمَعَ اللَّهِ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مدارج السالكين ٣ / ١٦."
+            }
           ]
         },
         {
@@ -995,6 +2454,51 @@ const ALAWAIQ_DATA = {
               "number": 32,
               "text": "Al-Amiri, *Ma'allah*, hlm. 29."
             }
+          ],
+          "title_ar": "مَعَ اللَّهِ فِي كُلِّ حَالٍ..",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مَعَ اللَّهِ فِي كُلِّ حَالٍ.."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ فِي سَبَحَاتِ الْفِكْرِ: يَسِيحُ فِكْرُهُ فِي خَلَوَاتِ اللَّيَالِي مَعَ عَظِيمِ صُنْعِ اللَّهِ، يَتَدَبَّرُ خَلْقَ الْأَرَضِينَ وَالسَّمَاوَاتِ وَمَا فِيهِنَّ مِنْ جَمَالٍ وَكَمَالٍ، وَتَجُولُ خَوَاطِرُهُ مَعَ مَا يُوجِبُهُ اللَّهُ عَلَيْهِ مِنَ النِّذَارَةِ وَالدَّعْوَةِ إِلَيْهِ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ فِي لَمَحَاتِ الْبَصَرِ: يَرَى الْآيَاتِ الَّتِي تَدُلُّ عَلَى أَنَّهُ وَاحِدٌ، وَيُطَالِعُ دَلَائِلَ إِعْجَازِهِ، وَيُشَاهِدُ وَاقِعَ النَّاسِ، مَا بَيْنَ مَحْبُوبٍ مُطْمَئِنٍّ أَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَلْبَسَهُ رِدَاءَ الْمَهَابَةِ، وَقَلِقٍ مَذْمُومٍ مَلْعُونٍ، قَدْ حَلَّتْ نِقْمَةُ اللَّهِ فِيهِ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ حَالَ احْتِدَامِ الْخَطَرِ: يُوقِنُ أَنَّ اللَّهَ لَا يَخْذُلُهُ عِنْدَ وَقْعِ الْأَذَى وَتَصَاعُدِ الصِّرَاعِ، وَأَنَّ فَوْقَ عُسْرِ الْمِحَنِ يُسْرٌ رَبَّانِيٌّ، يَسْتَجْلِبُهُ بِوَحْدَةٍ يَحْرِصُ عَلَيْهَا مَعَ إِخْوَانِهِ الْمُؤْمِنِينَ، يُرَاغِمُ الشَّيْطَانَ بِهَا عِنْدَ اخْتِلَافِ الِاجْتِهَادِ وَتَزْيِينَاتِ الِانْفِرَادِ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ فِي الرَّهْطِ وَالْمُؤْتَمَرِ: يَسْتَمْتِعُ بِجَمَالِ زَحْفِ النَّبِيِّ بَعْدَ النَّبِيِّ، يُقَاتِلُ مَعَهُمْ مِنْ أَرْهَاطِ الرِّبِّيِّينَ كَثِيرٌ، وَيَعْرِفُ مَا يُحِبُّهُ اللَّهُ مِنْ ضَوَابِطِ الْعَمَلِ الْجَمَاعِيِّ وَالتَّآمُرِ بِالْمَعْرُوفِ، وَأَنَّهُ لَا مُؤْتَمَرَ إِلَّا وَاحْتِمَالُ تَبَايُنِ الرَّأْيِ قَائِمٌ خِلَالَ مُحَاوَرَاتِهِ، وَأَنَّهُ لَا خَطَرَ فِي التَّبَايُنِ إِذَا لَمْ يَكُنْ ثَمَّ انْتِصَارٌ لِلنُّفُوسِ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ فِي حُبِّ أَهْلِ التُّقَى: يَغْبِطُهُمْ عَلَى حِكْمَةٍ أُوتُوهَا، وَمَزِيدِ عَمَلٍ وُفِّقُوا لَهُ، فَيُشْغَفُهُمْ وُدًّا، وَيَتَمَلَّقُ لَهُمْ لَمَّا يَرَى كَلِمَتَهُمْ مُجْتَمِعَةً، وَخُطَّتَهُمْ وَاحِدَةً، عَسَاهُمْ يُدْخِلُونَهُ الزُّمْرَةَ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ اللَّهِ فِي كُرْهِ مَنْ قَدْ فَجَرَ: يُفَاصِلُهُمْ فِي اسْتِعْلَاءٍ، وَيَتَمَيَّزُ بِعِزَّةٍ، وَيَتَطَهَّرُ عَنْ تَشَبُّهٍ، وَيَسْتَصْغِرُ كَيْدًا مَا هُمْ بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ الْقَدِيرِ."
+            },
+            {
+              "type": "text",
+              "text": "فَكَذَلِكَ يَكُونُ فِي كُلِّ حَالٍ.... مَعَ اللَّهِ."
+            },
+            {
+              "type": "poetry",
+              "text": "مَعَ اللَّهِ فِي سَبَحَاتِ الْفِكَرْ\nمَعَ اللَّهِ فِي لَمَحَاتِ الْبَصَرْ\nمَعَ اللَّهِ حَالَ احْتِدَامِ الْخَطَرْ\nمَعَ اللَّهِ فِي الرَّهْطِ وَالْمُؤْتَمَرْ\nمَعَ اللَّهِ فِي حُبِّ أَهْلِ التُّقَى\nمَعَ اللَّهِ فِي كُرْهِ مَنْ قَدْ فَجَرْ"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "للأميري في ديوان مع الله / ٢٩ من قصيدة طويلة ألجأنا هذا المقدار الذي اقتبسناه منها إلى بعض التجوز في العروض في البيت الثاني."
+            }
           ]
         },
         {
@@ -1006,8 +2510,8 @@ const ALAWAIQ_DATA = {
             "> *«Kasihan sungguh anak Adam...*  \n> *Ajalnya telah dipastikan, angan-angannya terselindung rahsia.*  \n> *Tawanan kepada rasa laparnya, tumpas kepada rasa kenyangnya.*  \n> *Dia boleh disakiti oleh seekor pijat, dan boleh dibunuh oleh sekali tersedak!»*  <span class=\"fn-ref\" data-fn-id=\"33\" title=\"Al-Mawardi, Adab al-Dunya wa al-Din, hlm. 73.\">[33]</span>",
             "Dia memperpanjangkan renungan terutamanya mengenai ajal ini yang sentiasa mengepung kehidupan insan,...",
             "...dan dia menakut-nakutkan jiwanya dengan hakikat kematian yang pasti tiba dan tidak dapat dielakkan. Dia meminjamkan pendengarannya kepada al-Faqih al-Qadiri al-'Alawi raḥimahullāh sekiranya dia ketiadaan ungkapan balaghah, tatkala tokoh itu memberi nasihat kepadanya:",
-            "> **الدَّهْرُ عَنْ طَمَعٍ يَغُرُّ وَيَخْدَعُ ... وَزَخَارِفُ الدُّنْيَا الدَّنِيَّةِ تُطْمِعُ**  \n> **وَأَعِنَّةُ الآمَالِ يُطْلِقُهَا الرَّجَا ... طَمَعاً، وَأَسْيَافُ المَنِيَّةِ تَقْطَعُ**  \n> **وَالمَوْتُ آتٍ، وَالحَيَاةُ مَرِيرَةٌ ... وَالنَّاسُ بَعْضُهُمُ لِبَعْضٍ يَتْبَعُ**  \n> **وَاعْلَمْ بِأَنَّكَ عَنْ قَلِيلٍ صَائِرٌ ... خَبَراً، فَكُنْ خَبَراً بِخَيْرٍ يُسْمَعُ**  \n>  \n> *Masa itu memperdaya dan menipu kerana ketamakan ... dan perhiasan dunia yang hina ini membangkitkan rasa tamak.*  \n> *Kekang angan-angan dilepaskan oleh harapan kerana tamak ... padahal pedang-pedang kematian sedang memenggal.*  \n> *Kematian pasti datang, dan kehidupan ini penuh kepahitan ... sedangkan manusia silih berganti mengekori antara satu sama lain.*  \n> *Ketahuilah bahawasanya sebentar lagi engkau pasti menjadi suatu khabar berita ... maka jadilah khabar berita kebaikan yang didengari.*  <span class=\"fn-ref\" data-fn-id=\"34\" title=\"Ibnu Rajab al-Hanbali, Dhail Tabaqat al-Hanabilah, jld. 1, hlm. 429.\">[34]</span>",
-            "Dia terus mendaki darjat musyahadah sehingga dia benar-benar menghayati alam akhirat sesudah kematian, dan pandangan mata hatinya terhadap akhirat itu menjadi seumpama penglihatan mata kasar; sama seperti pandangan ahli hadis yang zuhud, Abdul Aziz bin Abi Rawwad raḥimahullāh yang keadaannya: *(«Seolah-olah beliau sedang menatap Hari Kiamat»)*  <span class=\"fn-ref\" data-fn-id=\"35\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 6, hlm. 339.\">[35]</span> . Maka hatinya berbolak-balik antara kegembiraan menatap keindahan Syurga dan kepedihan menatap kengerian Neraka, sehinggakan tubuhnya menggigil kerana mengharap (*tama'*) dan takut (*khaifah*). Lantas lidahnya terkelu daripada menyebut-nyebut perihal harta benda, istana-istana megah, pangkat kedudukan, dan wanita; dan majlis-majlis pertemuannya menjadi seumpama majlis-majlis al-Imam Ahmad raḥimahullāh:",
+            "> **الدَّهْرُ عَنْ طَمَعٍ يَغُرُّ وَيَخْدَعُ ... وَزَخَارِفُ الدُّنْيَا الدَّنِيَّةِ تُطْمِعُ**  \n> **وَأَعِنَّةُ الآمَالِ يُطْلِقُهَا الرَّجَا ... طَمَعاً، وَأَسْيَافُ المَنِيَّةِ تَقْطَعُ**  \n> **وَالمَوْتُ آتٍ، وَالحَيَاةُ مَرِيرَةٌ ... وَالنَّاسُ بَعْضُهُمُ لِبَعْضٍ يَتْبَعُ**  \n> **وَاعْلَمْ بِأَنَّكَ عَنْ قَلِيلٍ صَائِرٌ ... خَبَراً، فَكُنْ خَبَراً بِخَيْرٍ يُسْمَعُ**  \n>  \n> *Masa itu memperdaya dan menipu kerana ketamakan ... dan perhiasan dunia yang hina ini membangkitkan rasa tamak.*  \n> *Kekang angan-angan dilepaskan oleh harapan kerana tamak ... padahal pedang-pedang kematian sedang memenggal.*  \n> *Kematian pasti datang, dan kehidupan ini penuh kepahitan ... sedangkan manusia silih berganti mengekori antara satu sama lain.*  \n> *Ketahuilah bahawasanya sebentar lagi engkau pasti menjadi suatu khabar berita ... maka jadilah khabar berita kebaikan yang didengari.*  <span class=\"fn-ref\" data-fn-id=\"34\" title=\"Ibnu Rejab al-Hanbali, Dhayl Tabaqat al-Hanabilah, jld. 1, hlm. 429.\">[34]</span>",
+            "Dia terus mendaki darjat musyahadah sehingga dia benar-benar menghayati alam akhirat sesudah kematian, dan pandangan mata hatinya terhadap akhirat itu menjadi seumpama penglihatan mata kasar; sama seperti pandangan ahli hadis yang zuhud, Abdul Aziz bin Abi Rawwad raḥimahullāh yang keadaannya: *(«Seolah-olah beliau sedang menatap Hari Kiamat»)*  <span class=\"fn-ref\" data-fn-id=\"35\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 6, hlm. 339.\">[35]</span> . Maka hatinya berbolak-balik antara kegembiraan menatap keindahan Syurga dan kepedihan menatap kengerian Neraka, sehinggakan tubuhnya menggigil kerana mengharap (*tama'*) dan takut (*khaifah*). Lantas lidahnya terkelu daripada menyebut-nyebut perihal harta benda, istana-istana megah, pangkat kedudukan, dan wanita; dan majlis-majlis pertemuannya menjadi seumpama majlis-majlis al-Imam Ahmad raḥimahullāh:",
             "> *«Majlis-majlis akhirat yang tidak disebut di dalamnya sedikit pun daripada urusan keduniaan.»*  <span class=\"fn-ref\" data-fn-id=\"36\" title=\"Ibnu al-Jauzi, Manaqib al-Imam Ahmad, hlm. 214.\">[36]</span>"
           ],
           "footnotes": [
@@ -1019,17 +2523,66 @@ const ALAWAIQ_DATA = {
             {
               "id": 34,
               "number": 34,
-              "text": "Ibnu Rajab al-Hanbali, *Dhail Tabaqat al-Hanabilah*, jld. 1, hlm. 429."
+              "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 429."
             },
             {
               "id": 35,
               "number": 35,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 6, hlm. 339."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 6, hlm. 339."
             },
             {
               "id": 36,
               "number": 36,
               "text": "Ibnu al-Jawzī, *Manaqib al-Imam Ahmad*, hlm. 214."
+            }
+          ],
+          "title_ar": "وَمَعَ حَقِيقَةِ الْإِنْسَانِ وَمَصِيرِهِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "وَمَعَ حَقِيقَةِ الْإِنْسَانِ وَمَصِيرِهِ"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يُتِمُّ وَاقِعِيَّتَهُ، فَيَرَى حَقِيقَةَ ضَعْفِ الْإِنْسَانِ وَقُصُورِهِ، وَيَرْثِي حَالَهُ بِأَلْفَاظِ الْحَسَنِ الْبَصْرِيِّ، يُقَلِّبُ كَفَّيْهِ، وَيُرْسِلُ دَمْعَتَهُ عَلَيْهِ، وَيَقُولُ مَعَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مِسْكِينٌ ابْنُ آدَمَ...\nمَحْتُومُ الْأَجَلِ، مَكْتُومُ الْأَمَلِ.\nأَسِيرُ جُوعِهِ، صَرِيعُ شِبَعِهِ.\nتُؤْذِيهِ الْبَقَّةُ، وَتَقْتُلُهُ الشَّرْقَةُ)."
+            },
+            {
+              "type": "text",
+              "text": "وَيُطِيلُ التَّأَمُّلَ خَاصَّةً فِي هَذَا الْأَجَلِ الَّذِي يُطَوِّقُ الْإِنْسَانَ، وَيُخَوِّفُ نَفْسَهُ بِحَقِيقَةِ الْمَوْتِ الْآتِي الْمَحْتُومِ، وَيُعِيرُ سَمْعَهُ إِلَى الْفَقِيهِ الْقَادِرِيِّ الْعَلَوِيِّ، إِنْ أَعْوَزَتْهُ الْبَلَاغَةُ، وَهُوَ يَعِظُهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "الدَّهْرُ عَنْ طَمَعٍ يَغُرُّ وَيَخْدَعُ\nوَزَخَارِفُ الدُّنْيَا الدَّنِيَّةِ تُطْمِعُ\nوَأَعِنَّةُ الْآمَالِ يُطْلِقُهَا الرَّجَا\nطَمَعًا، وَأَسْيَافُ الْمَنِيَّةِ تَقْطَعُ\nوَالْمَوْتُ آتٍ، وَالْحَيَاةُ مَرِيرَةٌ\nوَالنَّاسُ بَعْضُهُمْ لِبَعْضٍ يَتْبَعُ\nوَاعْلَمْ بِأَنَّكَ عَنْ قَلِيلٍ صَائِرٌ\nخَبَرًا، فَكُنْ خَبَرًا بِخَيْرٍ يُسْمَعُ"
+            },
+            {
+              "type": "text",
+              "text": "وَيَظَلُّ يَرْتَقِي فِي الْمُشَاهَدَةِ حَتَّى يَسْتَشْعِرَ الْآخِرَةَ مِنْ بَعْدِ الْمَوْتِ، وَتَكُونَ رُؤْيَتُهُ الْقَلْبِيَّةُ لَهَا كَالرُّؤْيَةِ الْعِيَانِيَّةِ، مِثْلَ رُؤْيَةِ الْمُحَدِّثِ الزَّاهِدِ عَبْدِ الْعَزِيزِ بْنِ أَبِي رَوَّادٍ الَّذِي كَانَ: (كَأَنَّهُ يَطَّلِعُ إِلَى الْقِيَامَةِ)، فَيَتَرَدَّدُ قَلْبُهُ بَيْنَ بَشَاشَةِ الِاطِّلَاعِ عَلَى الْجَنَّةِ، وَلَذْعَةِ الِاطِّلَاعِ عَلَى النَّارِ، حَتَّى يَرْتَجِفَ بَدَنُهُ طَمَعًا وَخِيفَةً، فَيُعْتَقَلُ لِسَانُهُ عَنْ ذِكْرِ الْأَمْوَالِ وَالْقُصُورِ وَالْمَنَاصِبِ وَالنِّسَاءِ، وَتَصِيرُ مَجَالِسُهُ كَمَجَالِسِ الْإِمَامِ أَحْمَدَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَجَالِسُ آخِرَةٍ، لَا يُذْكَرُ فِيهَا شَيْءٌ مِنْ أَمْرِ الدُّنْيَا)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "أدب الدنيا والدين للماوردي / ٧٣."
+            },
+            {
+              "number": 2,
+              "text": "ذيل طبقات الحنابلة ١ / ٤٢٩."
+            },
+            {
+              "number": 3,
+              "text": "تهذيب التهذيب ٦ / ٣٣٩."
+            },
+            {
+              "number": 4,
+              "text": "مناقب أحمد / ٢١٤."
             }
           ]
         },
@@ -1050,6 +2603,39 @@ const ALAWAIQ_DATA = {
               "number": 37,
               "text": "Al-Mawardi, *Adab al-Dunya wa al-Din*, hlm. 14."
             }
+          ],
+          "title_ar": "الْمُرْتَقِي يَخَافُ السُّقُوطَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْمُرْتَقِي يَخَافُ السُّقُوطَ"
+            },
+            {
+              "type": "text",
+              "text": "فَمَا يَزَالُ بَعْدَ ذَلِكَ مُحَاصَرًا بِمَشَاهِدِ الْقِيَامَةِ، وَحَقِيقَةِ الْمَوْتِ الْقَرِيبِ، وَفَضِيحَةِ الضَّعْفِ الْبَشَرِيِّ، فَيَفِرُّ يَطْلُبُ عَيْشًا مَعَ اللَّهِ أَسْمَى، وَيُجَدِّدُ التَّجَرُّدَ، يَبْغِي زِيَادَةَ سَكِينَةٍ تَحْمِيهِ هَوْلَ الْمَشَاهِدِ وَالْحَقَائِقِ وَالْفَضَائِحِ، ثُمَّ يَطْلُبُهُ أُخْرَى، فَأُخْرَى، فِي تَجْدِيدِ نِيَّاتٍ وَتَوْبَاتٍ، حَتَّى يُحَلِّقَ عَالِيًا، وَيَبْلُغَ ذِرْوَةَ الْعَيْشِ مَعَ أَوَامِرِ اللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "هُنَا: يَمِيلُ بَصَرُهُ إِلَى أَدْنَى، فَيَهُولُهُ احْتِمَالُ السُّقُوطِ بِدَفْعَةٍ مِنْ شَيْطَانٍ عَدُوٍّ، فَيَحْذَرُ، وَيَخْشَى هَوًى يَهْوِي بِهِ نُزُولًا وَتَدَحْرُجًا، فَيَشْرَعُ يَدْرُسُ أَوْصَافَ هَذَا الْهَوَى، مِنْ قَبْلِ أَنْ يَنْقَضَّ عَلَيْهِ فِي أَعَالِي جَوِّهِ وَهُوَ لَا يَعْرِفُهُ، وَيَسْأَلُ فُقَهَاءَ الْقُلُوبِ، مِنْ زَاهِدٍ وَشَاعِرٍ، يَنْعَتُونَهُ لَهُ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّمَا سُمِّيَ الْهَوَى (لِأَنَّهُ يَهْوِي بِصَاحِبِهِ) كَمَا يَقُولُ الشَّعْبِيُّ، التَّابِعِيُّ الْكُوفِيُّ. أَيْ أَنَّهُ مُشْتَقٌّ مِنَ السُّقُوطِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَوْلُ اللَّهِ تَعَالَى: ﴿وَالنَّجْمِ إِذَا هَوَىٰ﴾ مَعْنَاهُ: سَقَطَ وَجَنَحَ لِلْغُرُوبِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالَّذِي يَتَمَكَّنُ مِنْهُ الْهَوَى، وَيُخَالِفُ دَلَالَةَ الْقُرْآنِ وَالْحَدِيثِ وَوَصَايَا الْفُقَهَاءِ، لَنْ تَرَاهُ إِلَّا فِي تَعَثُّرٍ وَوُقُوعٍ يَكُبُّهُ عَلَى وَجْهِهِ، لَا يَعْرِفُ اتِّزَانًا وَلَا صُعُودًا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "أدب الدنيا والدين / ١٤."
+            }
           ]
         },
         {
@@ -1062,7 +2648,31 @@ const ALAWAIQ_DATA = {
             "> **انْظُرْ، وَإِيَّاكَ الهَوَى، لَا تُمَكِّنَنْ ... سُلْطَانَهُ مِنْ مُقْلَةٍ شَوْسَاءِ**  \n>  \n> *Awasilah dirimu daripada mengikut hawa nafsu, jangan sekali-kali engkau biarkan ...*  \n> *kekuasaannya menguasai biji mata yang mengecil lagi kabur pandangannya.*",
             "Maka kuman-kuman kotoran tersebut akan menyerang biji mata yang mengecil itu lalu meradang; lantas menjadi buta sekiranya tidak diubati. Sebagaimana kuman-kuman itu juga membiak di dalam lubuk hati itu sendiri sehinggalah denyutannya terhenti; lantas jadilah hawa nafsu itu suatu peruntuh kepada kelangsungan denyutan awal yang bersemangat."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "سَبَبُ الْهَوَى",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "سَبَبُ الْهَوَى"
+            },
+            {
+              "type": "text",
+              "text": "وَسَبَبُهُ: وَسَخٌ يَكُونُ فِي الْقَلْبِ، مِنْ طَمَعٍ وَحَسَدٍ وَانْتِصَارٍ لِلنَّفْسِ، يَحْجُبُ الرُّؤْيَةَ أَوْ يُشَوِّشُهَا، كَالَّذِي يَنْظُرُ مِنْ وَرَاءِ زُجَاجَةٍ سَوْدَاءَ."
+            },
+            {
+              "type": "text",
+              "text": "أَوْ يُضَافُ إِلَى ذَلِكَ: ضَعْفُ عَيْنِ الْهَاوِي، تَكُونُ مُقْلَتُهُ شَوْسَاءَ، مُتَقَارِبَةَ الْأَجْفَانِ، ضَيِّقَةَ الْمَجَالِ، فَتَزْدَادُ صُورَةُ الْحَقِّ الشَّرْعِيِّ عِنْدَهُ غَبَشًا وَلَا تَتَكَامَلُ. وَلِذَلِكَ أَوْصَاهُ الشَّاعِرُ أَنْ:"
+            },
+            {
+              "type": "poetry",
+              "text": "انْظُرْ، وَإِيَّاكَ الْهَوَى، لَا تُمْكِنَنْ\nسُلْطَانَهُ مِنْ مُقْلَةٍ شَوْسَاءَ"
+            },
+            {
+              "type": "text",
+              "text": "فَجَرَاثِيمُ تِلْكَ الْأَوْسَاخِ تَغْزُو الْمُقْلَةَ الشَّوْسَاءَ، فَتَلْتَهِبُ، فَتَعْمَى إِنْ لَمْ تُعَالَجْ، كَمَا أَنَّ تِلْكَ الْجَرَاثِيمَ تَكْثُرُ فِي نَفْسِ الْقَلْبِ، حَتَّى يَقِفَ نَبْضُهُ، فَيَكُونَ الْهَوَى نَاقِضًا لِحَيَوِيَّةِ الْبِدَايَةِ النَّابِضَةِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c7_s5",
@@ -1071,7 +2681,7 @@ const ALAWAIQ_DATA = {
           "paragraphs": [
             "Walaupun anak Adam itu telah ditetapkan ajalnya, dan bahawasanya dia: *(«Tawanan kepada usia yang singkat»)*  <span class=\"fn-ref\" data-fn-id=\"38\" title=\"Al-Mawardi, Adab al-Dunya wa al-Din, hlm. 104.\">[38]</span> ...",
             "...namun dia tetap meletakkan dirinya ke dalam tawanan lain yang dipilihnya sendiri; yang sekiranya dia bersendirian memikirkannya, nescaya dia akan berasa hairan bagaimana dia boleh memilih tawanan tersebut.",
-            "Demikianlah Ibnu Taimiyah raḥimahullāh menyifatkannya. Tatkala beliau dipenjarakan, beliau tidak menzahirkan sebarang kesedihan, seraya berkata:\n> *«Orang yang terpenjara adalah orang yang terhalang hatinya daripada mengingati Tuhannya, dan orang yang tertawan adalah orang yang ditawan oleh hawa nafsunya.»*  <span class=\"fn-ref\" data-fn-id=\"39\" title=\"Ibnu Rajab al-Hanbali, Dhail Tabaqat al-Hanabilah, jld. 2, hlm. 402.\">[39]</span>",
+            "Demikianlah Ibnu Taimiyah raḥimahullāh menyifatkannya. Tatkala beliau dipenjarakan, beliau tidak menzahirkan sebarang kesedihan, seraya berkata:\n> *«Orang yang terpenjara adalah orang yang terhalang hatinya daripada mengingati Tuhannya, dan orang yang tertawan adalah orang yang ditawan oleh hawa nafsunya.»*  <span class=\"fn-ref\" data-fn-id=\"39\" title=\"Ibnu Rejab al-Hanbali, Dhayl Tabaqat al-Hanabilah, jld. 2, hlm. 402.\">[39]</span>",
             "Maka beliau menjadikan hawa nafsu itu sebagai suatu belenggu tawanan.",
             "Meskipun demikian, kamu melihat manusia kerap jatuh ke dalamnya berkali-kali kerana tarikan godaan yang ada padanya. Sedangkan orang yang berakal akan membelenggu dirinya daripada hawa nafsu sekiranya dia pernah mengalaminya sekali, agar dia tidak leka lalu menyahut tarikan godaan itu buat kali kedua. Sekiranya dia menyahutnya, jadilah dia seumpama orang merdeka yang tidak mengecapi hakikat kemerdekaan yang sebenar sebaliknya hanya mempedulikan bentuk luarannya sahaja, lalu dia menghulurkan kedua-dua tangannya kepada belenggu hawa nafsu; atau sama seperti hamba abdi yang tunduk rela diperhambakan tatkala mereka memperdayakannya dan menukar nama-nama belenggu tersebut; lalu apabila datang penasihat yang amanah lagi berterus terang membawakannya satu ikatan disiplin yang memeliharanya daripada melangkah menuju hawa nafsu, dia menolaknya.",
             "Kedua-dua golongan inilah yang dihairankan oleh Abdul Wahab Azzam raḥimahullāh kerana betapa ceteknya pengetahuan mereka, seraya beliau menggubah bait syair:",
@@ -1091,7 +2701,7 @@ const ALAWAIQ_DATA = {
             {
               "id": 39,
               "number": 39,
-              "text": "Ibnu Rajab al-Hanbali, *Dhail Tabaqat al-Hanabilah*, jld. 2, hlm. 402."
+              "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 2, hlm. 402."
             },
             {
               "id": 40,
@@ -1102,6 +2712,75 @@ const ALAWAIQ_DATA = {
               "id": 41,
               "number": 41,
               "text": "Majalah *al-Tarbiyah al-Islāmiyyah*, jld. 7, hlm. 494."
+            }
+          ],
+          "title_ar": "الْهَوَى أَسْرٌ وَقَيْدٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْهَوَى أَسْرٌ وَقَيْدٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ أَنَّ ابْنَ آدَمَ مَحْتُومُ الْأَجَلِ، وَأَنَّهُ: (أَسِيرُ عُمُرٍ يَسِيرٍ). فَإِنَّهُ يَضَعُ نَفْسَهُ فِي أَسْرٍ آخَرَ يَخْتَارُهُ، لَوْ خَلَا إِلَى نَفْسِهِ لَعَجِبَ كَيْفَ اخْتَارَهُ."
+            },
+            {
+              "type": "text",
+              "text": "كَذَلِكَ وَصَفَهُ ابْنُ تَيْمِيَةَ، فَإِنَّهُ لَمَّا سُجِنَ لَمْ يُظْهِرْ حُزْنًا، وَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْمَحْبُوسُ مَنْ حُبِسَ قَلْبُهُ عَنْ رَبِّهِ، وَالْمَأْسُورُ مَنْ أَسَرَهُ هَوَاهُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَجَعَلَ الْهَوَى أَسْرًا."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ ذَلِكَ تَرَى النَّاسَ يَقَعُونَ فِيهِ مَرَّةً بَعْدَ مَرَّةٍ، لِمَا فِيهِ مِنْ إِغْرَاءٍ، وَالْعَاقِلُ يُقَيِّدُ نَفْسَهُ عَنْهُ إِنْ جَرَّبَهُ مَرَّةً، أَلَّا يَسْهُوَ فَيَسْتَجِيبَ ثَانِيَةً لِلْإِغْرَاءِ، فَيَكُونُ كَحُرٍّ لَمْ يُصِبْ أَصْلَ الْحُرِّيَّةِ وَاعْتَنَى بِصُورَتِهَا، فَمَدَّ يَدَيْهِ لِقَيْدِ الْهَوَى، أَوْ كَعَبْدٍ اسْتَخْذَى لِتَعْبِيدِهِ لَمَّا خَدَعُوهُ وَبَدَّلُوا أَسْمَاءَ الْقُيُودِ، وَجَاءَهُ النَّاصِحُ الْأَمِينُ الصَّرِيحُ بِقَيْدٍ يَحُوطُهُ عَنْ مَشْيِهِ إِلَى الْهَوَى، فَرَفَضَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَهُمَا مِنْ تَعَجُّبِ عَبْدِ الْوَهَّابِ عَزَّامٍ لِقِلَّةِ مَعْرِفَتِهِمَا، فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "قَيَّدَ الْحُرُّ نَفْسَهُ بِرِضَاهُ\nوَأَبَى فِي الْحَيَاةِ قَيْدَ سِوَاهُ\nوَتَرَى الْعَبْدَ رَاضِيًا كُلَّ قَيْدٍ\nغَيْرَ تَقْيِيدِ نَفْسِهِ عَنْ هَوَاهُ"
+            },
+            {
+              "type": "text",
+              "text": "وَالْحَقِيقَةُ أَنَّ هَذَا الْقَيْدَ الثَّانِيَ الَّذِي يَمْنَعُ الِانْفِلَاتَ إِلَى الْهَوَى لَيْسَ بِقَيْدٍ وَإِنِ اسْتَعَارَ اسْمَهُ، وَإِنَّمَا هُوَ مَحْضُ ارْتِبَاطٍ بِاللَّهِ وَأَمْرِهِ وَنَهْيِهِ، يَظُنُّ الْقَلْبُ السَّاذَجُ أَنَّهُ مِنْ جِنْسِ الْقُيُودِ، فَيَطْلُبُ التَّحَرُّرَ مِنْهُ، فَيَسْتَدْرِجُهُ إِغْرَاءُ الْهَوَى، فَيَجُوبُ مَيَادِينَهُ وَعَرَصَاتِهِ، يَحْسَبُ أَنَّهُ الْمُتَحَرِّرُ، وَبِئْسَتْ حُرِّيَّةُ الْأَهْوَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "جَزَمَ وَلِيدٌ الْأَعْظَمِيُّ بِذَلِكَ، وَلَمْ يَجْعَلْ بَيْنَ الْحَالَتَيْنِ إِلَّا حَدًّا وَاحِدًا، فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "وَالْقَلْبُ مَا لَمْ يَكُنْ بِاللَّهِ مُرْتَبِطًا\nفَإِنَّمَا هُوَ بِالْأَهْوَاءِ جَوَّابُ"
+            },
+            {
+              "type": "text",
+              "text": "حُرِّيَّةٌ اسْمُهَا: الِارْتِبَاطُ. أَوْ تَقَلُّبٌ وَدَوَرَانٌ اسْمُهُمَا: الْحُرِّيَّةُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "أدب الدنيا والدين / ١٠٤."
+            },
+            {
+              "number": 2,
+              "text": "ذيل طبقات الحنابلة ٢ / ٤٠٢."
+            },
+            {
+              "number": 3,
+              "text": "ديوان المثاني / ١٤٧."
+            },
+            {
+              "number": 4,
+              "text": "مجلة التربية الإسلامية ٧ / ٤٩٤."
             }
           ]
         },
@@ -1116,7 +2795,7 @@ const ALAWAIQ_DATA = {
             "* **Kedua: Merosakkan akal fikiran (*ifsad al-'aql*):**  \n  Lantas ijtihad-ijtihadnya menjadi cacat dan tidak seimbang.",
             "> فَخُذْ بِمَنْهَجِ مَنْ يَعْصِي هَوَاهُ وَقَدْ ... أَطَاعَ أَهْلَ الحِجَا فِي كُلِّ مُؤْتَمَرِ  \n> إِنَّ الهَوَى يُفْسِدُ العَقْلَ السَّلِيمَ وَمَنْ ... يَعْصِ الهَوَى عَاشَ فِي أَمْنٍ مِنَ الضَّرَرِ  \n>  \n> *Maka peganglah manhaj orang yang mengingkari hawa nafsunya, sedangkan dia ...*  \n> *sentiasa mentaati para pemilik akal yang matang dalam setiap permesyuaratan.*  \n> *Sesungguhnya hawa nafsu itu merosakkan akal yang sihat, dan sesiapa yang ...*  \n> *mengingkari hawa nafsu, nescaya dia hidup dalam keadaan aman daripada sebarang bahaya.*",
             "* **Ketiga: Mencetuskan pertikaian sesama saudara (*al-tanazu' baina al-ikhwah*):**  \n  Iaitu mengembangkan perbezaan sudut pandangan sehingga menjadi perselisihan di antara hati-hati. Sesungguhnya Sayyid Quṭb raḥimahullāh telah menyelidiki berita-berita tentang orang-orang yang berselisih faham, lalu jelaslah kepada beliau bahawa:",
-            "> *«Bukanlah yang mencetuskan pertikaian itu perbezaan sudut pandangan semata-mata, akan tetapi ia berpunca daripada hawa nafsu yang menjadikan setiap pemilik pandangan berkeras mempertahankan pandangannya walau sejelas mana sekalipun kebenaran terserlah pada pandangan yang lain. Dan ia tidak lain hanyalah perbuatan meletakkan diri sendiri di satu neraca timbangan dan meletakkan kebenaran di neraca yang lain, lalu mendahulukan kepentingan diri sendiri mengatasi kebenaran semenjak dari mula lagi.»*  <span class=\"fn-ref\" data-fn-id=\"43\" title=\"Sayid Qutb, Fi Zilal al-Qur'an, jld. 10, hlm. 26.\">[43]</span>",
+            "> *«Bukanlah yang mencetuskan pertikaian itu perbezaan sudut pandangan semata-mata, akan tetapi ia berpunca daripada hawa nafsu yang menjadikan setiap pemilik pandangan berkeras mempertahankan pandangannya walau sejelas mana sekalipun kebenaran terserlah pada pandangan yang lain. Dan ia tidak lain hanyalah perbuatan meletakkan diri sendiri di satu neraca timbangan dan meletakkan kebenaran di neraca yang lain, lalu mendahulukan kepentingan diri sendiri mengatasi kebenaran semenjak dari mula lagi.»*  <span class=\"fn-ref\" data-fn-id=\"43\" title=\"Sayyid Quṭb, Fi Zilal al-Qur'an, jld. 10, hlm. 26.\">[43]</span>",
             "* **Keempat — dan ia bukanlah yang terakhir — : Kelesuan beramal (*al-bitalah*):**  \n  Iaitu meninggalkan jemaah, serta berpangku tangan daripada beramal dan menyertai pintu-pintu kebajikan yang diketuk oleh para da‘i, sehinggakan dia melupakan makna kesungguhan beraktiviti dan matlamat dakwah. Kerana sesungguhnya ia adalah:",
             "> ثَلَاثُ مُهْلِكَاتٍ لَا مَحَالَهْ ... هَوَى نَفْسٍ يَقُودُ إِلَى البَطَالَهْ  \n> وَشُحٌّ لَا يَزَالُ يُطَاعُ دَأْبًا ... وَعُجْبٌ ظَاهِرٌ فِي كُلِّ حَالَهْ  \n>  \n> *Tiga perkara yang membinasakan tanpa dapat dielakkan:*  \n> *Hawa nafsu yang mengheret kepada kelesuan beramal,*  \n> *Sifat kedekut haloba yang sentiasa ditaati tanpa henti,*  \n> *Dan sifat ujub yang ketara dalam setiap keadaan.*  <span class=\"fn-ref\" data-fn-id=\"44\" title=\"Al-Maqqari, Nafh al-Tib, jld. 8, hlm. 59.\">[44]</span>"
           ],
@@ -1136,6 +2815,63 @@ const ALAWAIQ_DATA = {
               "number": 44,
               "text": "Al-Maqqari, *Nafh al-Tib*, jld. 8, hlm. 59."
             }
+          ],
+          "title_ar": "تَنَازُعٌ يَقُودُ إِلَى الْبَطَالَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "تَنَازُعٌ يَقُودُ إِلَى الْبَطَالَةِ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِلْهَوَى أَرْبَعُ مَضَرَّاتٍ أُخَرَ سِوَى هَذَا الْأَسْرِ، رَآهَا ثِقَاتُ الْأَطِبَّاءِ عِنْدَ أَهْلِ الْهَوَى وَأَحْصَوْهَا:"
+            },
+            {
+              "type": "text",
+              "text": "مِنْهَا: أَنَّهُ يَصُدُّ عَنِ الْحَقِّ، بِحَيْثُ تَأْتِي بِالدَّلِيلِ وَالْحُجَّةِ، فَيَجْحَدُهُمَا الْهَاوِي. وَكَانَ أَعْظَمَ تَخَوُّفِ أَمِيرِ الْمُؤْمِنِينَ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ مِنْ ذَلِكَ، فَقَالَ مُشَدِّدًا:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ اثْنَتَيْنِ:\nطُولُ الْأَمَلِ، وَاتِّبَاعُ الْهَوَى.\nفَأَمَّا طُولُ الْأَمَلِ فَيُنْسِي الْآخِرَةَ.\nوَأَمَّا اتِّبَاعُ الْهَوَى فَيَصُدُّ عَنِ الْحَقِّ)."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهَا إِفْسَادُ الْعَقْلِ، فَتَكُونُ اجْتِهَادَاتُهُ مَعِيبَةً غَيْرَ مَوْزُونَةٍ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَخُذْ بِمَنْهَجِ مَنْ يَعْصِي هَوَاهُ وَقَدْ\nأَطَاعَ أَهْلَ الْحِجَا فِي كُلِّ مُؤْتَمَرِ\nإِنَّ الْهَوَى يُفْسِدُ الْعَقْلَ السَّلِيمَ وَمَنْ\nيَعْصِي الْهَوَى عَاشَ فِي أَمْنٍ مِنَ الضَّرَرِ"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهَا: التَّنَازُعُ بَيْنَ الْإِخْوَةِ، وَتَطْوِيرُ اخْتِلَافِ وُجْهَاتِ النَّظَرِ إِلَى تَخَالُفٍ بَيْنَ الْقُلُوبِ. وَقَدِ اسْتَقْصَى سَيِّدٌ قُطْبٌ أَخْبَارَ الْمُخْتَلِفِينَ، فَتَبَيَّنَ لَهُ أَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَيْسَ الَّذِي يُثِيرُ النِّزَاعَ هُوَ اخْتِلَافُ وُجْهَاتِ النَّظَرِ، إِنَّمَا هُوَ الْهَوَى الَّذِي يَجْعَلُ كُلَّ صَاحِبِ وِجْهَةٍ يُصِرُّ عَلَيْهَا مَهْمَا تَبَيَّنَ لَهُ وَجْهُ الْحَقِّ فِي غَيْرِهَا، وَإِنَّمَا هُوَ وَضْعُ الذَّاتِ فِي كِفَّةٍ، وَالْحَقِّ فِي كِفَّةٍ، وَتَرْجِيحُ الذَّاتِ عَلَى الْحَقِّ ابْتِدَاءً)."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْهَا – وَلَيْسَ بِآخِرِهَا –: الْبَطَالَةُ، وَتَرْكُ الْجَمَاعَةِ، وَالْقُعُودُ عَنِ الْعَمَلِ وَالْمُشَارَكَةِ فِي أَبْوَابِ الْخَيْرِ الَّتِي يَطْرُقُهَا الدُّعَاةُ، حَتَّى يَنْسَى مَعْنَى النَّشَاطِ وَمَغْزَى الدَّعْوَةِ، فَإِنَّهَا:"
+            },
+            {
+              "type": "poetry",
+              "text": "ثَلَاثُ مُهْلِكَاتٍ لَا مَحَالَهْ\nهَوَى نَفْسٍ يَقُودُ إِلَى الْبَطَالَهْ\nوَشُحٌّ لَا يَزَالُ يُطَاعُ دَأْبًا\nوَعُجْبٌ ظَاهِرٌ فِي كُلِّ حَالَهْ"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الزهد لأحمد / ١٣٠."
+            },
+            {
+              "number": 2,
+              "text": "الظلال ١٠ / ٢٦."
+            },
+            {
+              "number": 3,
+              "text": "نفح الطيب ٨ / ٥٩."
+            }
           ]
         },
         {
@@ -1152,20 +2888,20 @@ const ALAWAIQ_DATA = {
             "Maka orang yang pakar, yang memiliki ilmu tentang fitnah-fitnah dan sifat-sifat kejahatan, pasti dapat mengenali hawa nafsu yang terpendam dan bertakhta di dalam hati melalui kesan-kesan zahirnya tanpa dapat disangkal lagi.",
             "Oleh sebab itu, wajib mendengar nasihat doktor pakar daripada kalangan ulama salaf yang menuntut daripada kita agar melemahkan musuh ini. Beliau berkata:",
             "> *«Hawa nafsu itu tidak akan membiarkan perhambaan diri menjadi suci murni; dan selagi mana orang yang menempuh jalan kerohanian (al-salik) tidak menyibukkan dirinya dengan melemahkan musuh yang berada di antara kedua-dua rusuknya ini, maka tapak pijakan kakinya tidak akan kukuh, sekalipun dia datang dengan amalan-amalan yang memenuhi ufuk timur dan barat. Dan lelaki sejati yang sempurna kelelakiannya adalah orang yang merawat penyakit-penyakit dari luar, di samping mula mencabut akar umbinya dari dalam batin; sehinggalah waktunya menjadi suci murni, sebutannya menjadi harum, dan ketenangan jiwanya bersama Allah berkekalan.»*",
-            "Beliau menamakannya sebagai sifat kelakian sejati (*rujulah*); dan Musthafa Shadiq al-Rāfi‘ī raḥimahullāh bersetuju dengan beliau dalam perkara tersebut, seraya berkata:",
+            "Beliau menamakannya sebagai sifat kelakian sejati (*rujulah*); dan Musthafa Ṣādiq al-Rāfi‘ī raḥimahullāh bersetuju dengan beliau dalam perkara tersebut, seraya berkata:",
             "> *«Sesungguhnya sifat kelakian sejati itu terletak pada tiga ciri:*  \n> *Pertama: Seseorang berusaha untuk berada pada kedudukan yang dituntut oleh seluruh kewajipan sebelum dia menuruti hawa nafsunya.*  \n> *Kedua: Dia menerima kedudukan tersebut dengan penerimaan seorang pekerja yang yakin akan ganjarannya yang agung di sisi Allah.*  \n> *Dan yang ketiga: Keupayaannya untuk terus beramal dan istiqamah menerima tanggungjawab tersebut sehingga ke garis penamat.»*  <span class=\"fn-ref\" data-fn-id=\"45\" title=\"Mustafa Sadiq al-Rafi'i, Wahyu al-Qalam, jld. 1, hlm. 368.\">[45]</span>",
             "Kalaulah para aktivis dakwah beristiqamah di atas ketiga-tiga ciri ini, nescaya fitnah tidak akan menemui sebarang ruang untuk muncul selama-lamanya:  \nMelaksanakan kewajipan;  \ndengan menantikan ganjaran rabbani, bukannya mengharapkan pujian segera mahupun pangkat kepimpinan;  \ndan berteguh hati (*tsabat*) di atas prinsip tersebut.",
             "Ya, ia sememangnya suatu rawatan yang sukar... akan tetapi amat lazat. Sukar dan berat, sebagaimana yang dikatakan oleh Abu al-'Atahiyah raḥimahullāh:",
             "> أَشَدُّ الجِهَادِ جِهَادُ الهَوَى ... وَمَا كَرَّمَ المَرْءَ إِلَّا التُّقَى  \n> وَأَخْلَاقُ ذِي الفَضْلِ مَعْرُوفَةٌ ... بِبَذْلِ الجَمِيلِ، وَكَفِّ الأَذَى  \n>  \n> *Seberat-berat jihad adalah jihad melawan hawa nafsu ...*  \n> *dan tiada yang memuliakan seseorang insan melainkan ketakwaannya.*  \n> *Dan akhlak orang yang memiliki keutamaan itu sentiasa dikenali ...*  \n> *dengan menghulurkan kebaikan, dan menahan diri daripada menyakiti.*",
             "Iaitu menahan kejahatan sangkaan-sangkaannya, dan bisa lidahnya daripada menyakiti orang-orang yang beriman.",
             "Dan kepayahan rawatan ini semakin bertambah getir sekiranya kelalaian berpanjangan, sebagaimana yang ditegaskan oleh seorang ahli hadis yang thiqah, zuhud, dan berasal dari Kufah, Muhammad bin Kunasah raḥimahullāh dalam katanya:",
-            "> إِذَا اعْتَادَتِ النَّفْسُ الرِّضَاعَ مِنَ الهَوَى ... فَإِنَّ فِطَامَ النَّفْسِ عَنْهُ شَدِيدُ  \n>  \n> *Apabila jiwa telah terbiasa menyusu daripada hawa nafsu ...*  \n> *maka sesungguhnya menceraikan susu jiwa daripadanya adalah amat payah.*  <span class=\"fn-ref\" data-fn-id=\"46\" title=\"Al-Asfahani, al-Aghani, jld. 13, hlm. 342.\">[46]</span>",
+            "> إِذَا اعْتَادَتِ النَّفْسُ الرِّضَاعَ مِنَ الهَوَى ... فَإِنَّ فِطَامَ النَّفْسِ عَنْهُ شَدِيدُ  \n>  \n> *Apabila jiwa telah terbiasa menyusu daripada hawa nafsu ...*  \n> *maka sesungguhnya menceraikan susu jiwa daripadanya adalah amat payah.*  <span class=\"fn-ref\" data-fn-id=\"46\" title=\"Al-Iṣfahānī, al-Aghani, jld. 13, hlm. 342.\">[46]</span>",
             "Akan tetapi kepayahan rawatan ini akan beransur ringan sebaik sahaja seseorang memulakan langkah merawatnya, dan bantuan pertolongan (*madad*) pasti datang daripada Tuhan Yang Maha Pengasih. Pada saat itu, dalam setiap pusingan pertembungan yang dimenanginya ke atas hawa nafsunya, dia akan merasakan kenikmatan dan mengecapi kelazatan yang tiada tandingannya; sama seperti kelazatan seseorang yang berjaya mendaki puncak gunung yang mencabar lalu berdiri di puncaknya. Kerana sesungguhnya:",
             "> *«Pada kekuatan menundukkan hawa nafsu itu terdapat kelazatan yang melebihi segala bentuk kelazatan yang lain.»*  <span class=\"fn-ref\" data-fn-id=\"47\" title=\"Ibnu al-Jauzi, Said al-Khatir, hlm. 58.\">[47]</span>",
             "Sebagaimana yang ditegaskan oleh Ibnu al-Jawzī raḥimahullāh. Dan sesungguhnya yang kita maksudkan dengan merawat hawa nafsu adalah: membatalkannya, mengingkarinya, dan beramal dengan bertentangan daripada apa yang diserunya, sebagaimana yang termaktub dalam bait syair:",
             "> هِيَ النَّفْسُ إِنْ أَنْتَ سَامَحْتَهَا ... رَمَتْ بِكَ أَقْصَى مَهَاوِي الخَدِيعَهْ  \n> فَإِنْ شِئْتَ فَوْزًا فَنَاقِضْ هَوَاهَا ... وَإِنْ وَاصَلَتْكَ أَجِزْهَا القَطِيعَهْ  \n> وَلَا تَعْبَأَنْ بِمِيعَادِهَا ... فَمِيعَادُهَا كَسَرَابٍ بِقِيعَهْ  \n>  \n> *Itulah nafsu; sekiranya engkau bertolak ansur dan berlembut dengannya ...*  \n> *nescaya ia akan menghumbankanmu ke jurang tipu daya yang paling dalam.*  \n> *Maka sekiranya engkau menginginkan kejayaan, tentanglah hawa nafsunya ...*  \n> *dan sekiranya ia cuba mendekatimu, balaslah ia dengan pemutusan hubungan.*  \n> *Dan jangan sesekali engkau mempedulikan janji-janjinya ...*  \n> *kerana janjinya tidak ubah seperti fatamorgana di tanah datar yang gersang.*  <span class=\"fn-ref\" data-fn-id=\"48\" title=\"Al-Maqqari, Nafh al-Tib, jld. 7, hlm. 362.\">[48]</span>",
             "Bahkan barangkali itu sahaja belum memadai, kerana hawa nafsu itu boleh jadi akan merayu dan memujuk sekali lagi. Akan tetapi kita hendaklah menghinakannya mengikut kaedah penghulu para ahli zuhud, Ibrahim bin Adham raḥimahullāh tatkala anak saudaranya, Muhammad bin Kunasah raḥimahullāh menyifatkannya:",
-            "> *«Beliau telah menghinakan hawa nafsu sehinggakan hawa nafsu itu sendiri yang menjauhkan diri daripadanya.»*  <span class=\"fn-ref\" data-fn-id=\"49\" title=\"Al-Asfahani, al-Aghani, jld. 13, hlm. 337.\">[49]</span>",
+            "> *«Beliau telah menghinakan hawa nafsu sehinggakan hawa nafsu itu sendiri yang menjauhkan diri daripadanya.»*  <span class=\"fn-ref\" data-fn-id=\"49\" title=\"Al-Iṣfahānī, al-Aghani, jld. 13, hlm. 337.\">[49]</span>",
             "Maka kita pandang rendah kepadanya, kita perlekehkan dia, dan kita mentertawakannya; sehinggalah dia berpaling lari ke belakang, dan menjauhkan diri daripada melintasi lorong perjalanan kita selepas itu buat selama-lamanya!"
           ],
           "footnotes": [
@@ -1177,12 +2913,12 @@ const ALAWAIQ_DATA = {
             {
               "id": 46,
               "number": 46,
-              "text": "Al-Asfahani, *al-Aghani*, jld. 13, hlm. 342."
+              "text": "Al-Iṣfahānī, *al-Aghani*, jld. 13, hlm. 342."
             },
             {
               "id": 47,
               "number": 47,
-              "text": "Ibnu al-Jawzī, *Sa‘īd al-Khatir*, hlm. 58."
+              "text": "Ibnu al-Jawzī, *Ṣayd al-Khāṭir*, hlm. 58."
             },
             {
               "id": 48,
@@ -1192,7 +2928,136 @@ const ALAWAIQ_DATA = {
             {
               "id": 49,
               "number": 49,
-              "text": "Al-Asfahani, *al-Aghani*, jld. 13, hlm. 337."
+              "text": "Al-Iṣfahānī, *al-Aghani*, jld. 13, hlm. 337."
+            }
+          ],
+          "title_ar": "ضَرُورَةُ عِلَاجِ الْهَوَى",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "ضَرُورَةُ عِلَاجِ الْهَوَى"
+            },
+            {
+              "type": "text",
+              "text": "وَأَضَرُّ مِنْ هَذِهِ الْأَضْرَارِ كُلِّهَا: أَنْ يَكُونَ الْمَرْءُ مُتَمَادِيًا لَا يُعَالِجُ هَوَاهُ، غَيْرَ مُسْرِعٍ إِلَى مُخَالَفَتِهِ، حَتَّى إِنَّ مِثْلَ أَبِي الْعَتَاهِيَةِ يَضْجَرُ وَيَتَأَفَّفُ مِنْ بُرُودَةِ صَاحِبِهِ فِي ذَلِكَ، فَيُخَاطِبُهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "خَالِفْ هَوَاكَ إِذَا دَعَاكَ لِرِيبَةٍ\nفَلَرُبَّ خَيْرٍ فِي مُخَالَفَةِ الْهَوَى\nحَتَّى مَتَى لَا تَرْعَوِي، يَا صَاحِبِي\nحَتَّى مَتَى؟ حَتَّى مَتَى؟ وَإِلَى مَتَى؟"
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَعَجَّبُ ثَانِيَةً لِفُتُورِهِ وَعَدَمِ الْمُسَارَعَةِ إِلَى الْإِصْلَاحِ فَيَقُولُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "سُبْحَانَ رَبِّكَ كَيْفَ يَغْلِبُكَ الْهَوَى\nسُبْحَانَهُ، إِنَّ الْهَوَى لَغَلُوبُ\nسُبْحَانَ رَبِّكَ مَا تَزَالُ وَفِيكَ عَنْ\nإِصْلَاحِ نَفْسِكَ فَتْرَةٌ وَنُكُوبُ"
+            },
+            {
+              "type": "text",
+              "text": "وَكَأَنَّ صَاحِبَهُ كَانَ كَبَعْضِ مَنْ نَرَاهُمُ الْيَوْمَ، يُنْكِرُونَ تَلَبُّسَهُمْ بِالْهَوَى، لَا يَكْتَشِفُونَهُ، فَيَقْعُدُونَ عَنْ تَدَاوٍ وَعِلَاجٍ، وَلَكِنَّ الطَّبِيبَ الْمَاهِرَ يَكْتَشِفُهُ وَإِنْ لَمْ يَحُسُّوا بِهِ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَمَنْ يُطِعِ الْهَوَى يَعْرِفْ هَوَاهُ\nوَقَدْ يُنْبِيكَ بِالْأَمْرِ الْخَبِيرُ"
+            },
+            {
+              "type": "text",
+              "text": "فَالْخَبِيرُ، وَمَنْ عِنْدَهُ عِلْمُ الْفِتَنِ وَصِفَاتُ الشَّرِّ، يَعْرِفُ الْهَوَى الْكَامِنَ الْمُسْتَقِرَّ مِنْ آثَارِهِ الظَّاهِرَةِ لَا مَحَالَةَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ يَجِبُ الْإِصْغَاءُ لِطَبِيبٍ خَبِيرٍ مِنَ السَّلَفِ طَلَبَ مِنَّا إِضْعَافَ هَذَا الْعَدُوِّ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْهَوَى لَا يَتْرُكُ الْعُبُودِيَّةَ تَصْفُو، وَمَا لَمْ يَشْتَغِلِ السَّالِكُ بِإِضْعَافِ هَذَا الْعَدُوِّ الَّذِي بَيْنَ جَنْبَيْهِ لَا يَصِحُّ لَهُ قَدَمٌ، وَلَوْ أَتَى بِأَعْمَالٍ تَسُدُّ الْخَافِقَيْنِ. وَالرَّجُلُ كُلُّ الرَّجُلِ مَنْ دَاوَى الْأَمْرَاضَ مِنْ خَارِجٍ، وَشَرَعَ فِي قَلْعِ أُصُولِهَا مِنَ الْبَاطِنِ، حَتَّى يَصْفُوَ وَقْتُهُ، وَيَطِيبَ ذِكْرُهُ، وَيَدُومَ أُنْسُهُ)."
+            },
+            {
+              "type": "text",
+              "text": "سَمَّاهَا رُجُولَةً، وَوَافَقَهُ مُصْطَفَى صَادِقٌ الرَّافِعِيُّ فِي ذَلِكَ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّمَا الرُّجُولَةُ فِي خِلَالٍ ثَلَاثٍ:\nعَمَلِ الرَّجُلِ عَلَى أَنْ يَكُونَ فِي مَوْضِعِهِ مِنَ الْوَاجِبَاتِ كُلِّهَا قَبْلَ أَنْ يَكُونَ فِي هَوَاهُ.\nوَقَبُولِهِ ذَلِكَ الْمَوْضِعَ بِقَبُولِ الْعَامِلِ الْوَاثِقِ مِنْ أَجْرِهِ الْعَظِيمِ.\nوَالثَّالِثَةِ: قُدْرَتِهِ عَلَى الْعَمَلِ وَالْقَبُولِ إِلَى النِّهَايَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوِ اسْتَقَامَ الْعَامِلُونَ عَلَى هَذِهِ الثَّلَاثِ لَمَا وَجَدَتْ فِتْنَةٌ مَجَالًا لِلظُّهُورِ أَبَدًا. أَدَاءُ الْوَاجِبِ. بِانْتِظَارِ الْأَجْرِ الرَّبَّانِيِّ لَا الثَّنَاءِ الْعَاجِلِ وَلَا الرِّئَاسَةِ. وَالثَّبَاتُ عَلَى ذَلِكَ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، هُوَ عِلَاجٌ صَعْبٌ...... لَكِنَّهُ لَذِيذٌ. صَعْبٌ وَشَدِيدٌ، كَمَا قَالَ أَبُو الْعَتَاهِيَةِ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَشَدُّ الْجِهَادِ جِهَادُ الْهَوَى\nوَمَا كَرَّمَ الْمَرْءَ إِلَّا التُّقَى\nوَأَخْلَاقُ ذِي الْفَضْلِ مَعْرُوفَةٌ\nبِبَذْلِ الْجَمِيلِ، وَكَفِّ الْأَذَى"
+            },
+            {
+              "type": "text",
+              "text": "أَيْ كَفِّ أَذَى ظُنُونِهِ، وَأَذَى لِسَانِهِ، عَنِ الْمُؤْمِنِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَزْدَادُ شِدَّةً إِذَا طَالَ الْإِهْمَالُ، فِيمَا قَرَّرَ الْمُحَدِّثُ الثِّقَةُ الزَّاهِدُ الْكُوفِيُّ مُحَمَّدُ بْنُ كُنَاسَةَ فِي قَوْلِهِ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِذَا اعْتَادَتِ النَّفْسُ الرَّضَاعَ مِنَ الْهَوَى\nفَإِنَّ فِطَامَ النَّفْسِ عَنْهُ شَدِيدُ"
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ صُعُوبَةَ هَذَا الْعِلَاجِ تَخِفُّ بَعْدَ الْمُبَاشَرَةِ فِيهِ، وَيَأْتِيهِ الْمَدَدُ مِنْ رَبٍّ رَحِيمٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَحِينَ ذَاكَ، وَمَعَ كُلِّ جَوْلَةٍ يَنْتَصِرُ فِيهَا عَلَى هَوَاهُ، يَنْتَشِي وَيَلْتَذُّ لَذَّةً لَيْسَ كَمِثْلِهَا لَذَّةٌ، كَلَذَّةِ مَنْ يَرْتَقِي قِمَّةً صَعْبَةً وَيَعْلُوهَا، فَإِنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فِي قُوَّةِ قَهْرِ الْهَوَى لَذَّةً تَزِيدُ عَلَى كُلِّ لَذَّةٍ)."
+            },
+            {
+              "type": "text",
+              "text": "كَمَا يَقُولُ ابْنُ الْجَوْزِيِّ. وَإِنَّمَا نَعْنِي بِعِلَاجِ الْهَوَى: مُنَاقَضَتَهُ وَمُخَالَفَتَهُ، وَالْعَمَلَ بِضِدِّ مَا يُنَادِي، كَمَا وَرَدَ فِي قَوْلِ الشَّاعِرِ:"
+            },
+            {
+              "type": "poetry",
+              "text": "هِيَ النَّفْسُ إِنْ أَنْتَ سَامَحْتَهَا\nرَمَتْ بِكَ أَقْصَى مَهَاوِي الْخَدِيعَهْ\nفَإِنْ شِئْتَ فَوْزًا فَنَاقِضْ هَوَاهَا\nوَإِنْ وَاصَلَتْكَ أَجِزْهَا الْقَطِيعَهْ\nوَلَا تَعْبَأَنْ بِمِيعَادِهَا\nفَمِيعَادُهَا كَسَرَابٍ بِقِيعَهْ"
+            },
+            {
+              "type": "text",
+              "text": "بَلْ رُبَّمَا ذَلِكَ لَا يَكْفِي، فَإِنَّهُ يُرَاوِدُ مَرَّةً أُخْرَى، وَلَكِنْ نَحْتَقِرُهُ عَلَى طَرِيقَةِ سَيِّدِ الزُّهَّادِ إِبْرَاهِيمَ بْنِ أَدْهَمَ حِينَ وَصَفَهُ ابْنُ أُخْتِهِ مُحَمَّدُ بْنُ كُنَاسَةَ:"
+            },
+            {
+              "type": "quote",
+              "text": "«أَهَانَ الْهَوَى حَتَّى تَجَنَّبَهُ الْهَوَى»."
+            },
+            {
+              "type": "text",
+              "text": "فَنَزْدَرِيهِ، وَنَهْزَأُ بِهِ، وَنَضْحَكُ عَلَيْهِ، حَتَّى يُوَلِّيَ مُدْبِرًا، يَتَجَنَّبُ الْمُرُورَ عَبْرَ دَرْبِنَا بَعْدَهَا أَبَدًا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "وحي القلم ١ / ٣٦٨."
+            },
+            {
+              "number": 2,
+              "text": "الأغاني ١٣ / ٣٤٢."
+            },
+            {
+              "number": 3,
+              "text": "صيد الخاطر / ٥٨."
+            },
+            {
+              "number": 4,
+              "text": "نفح الطيب ٧ / ٣٦٢."
+            },
+            {
+              "number": 5,
+              "text": "شطر في الأغاني ١٣ / ٣٣٧."
             }
           ]
         }
@@ -1216,12 +3081,12 @@ const ALAWAIQ_DATA = {
         {
           "id": 34,
           "number": 34,
-          "text": "Ibnu Rajab al-Hanbali, *Dhail Tabaqat al-Hanabilah*, jld. 1, hlm. 429."
+          "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 429."
         },
         {
           "id": 35,
           "number": 35,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 6, hlm. 339."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 6, hlm. 339."
         },
         {
           "id": 36,
@@ -1241,7 +3106,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 39,
           "number": 39,
-          "text": "Ibnu Rajab al-Hanbali, *Dhail Tabaqat al-Hanabilah*, jld. 2, hlm. 402."
+          "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 2, hlm. 402."
         },
         {
           "id": 40,
@@ -1276,12 +3141,12 @@ const ALAWAIQ_DATA = {
         {
           "id": 46,
           "number": 46,
-          "text": "Al-Asfahani, *al-Aghani*, jld. 13, hlm. 342."
+          "text": "Al-Iṣfahānī, *al-Aghani*, jld. 13, hlm. 342."
         },
         {
           "id": 47,
           "number": 47,
-          "text": "Ibnu al-Jawzī, *Sa‘īd al-Khatir*, hlm. 58."
+          "text": "Ibnu al-Jawzī, *Ṣayd al-Khāṭir*, hlm. 58."
         },
         {
           "id": 48,
@@ -1291,7 +3156,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 49,
           "number": 49,
-          "text": "Al-Asfahani, *al-Aghani*, jld. 13, hlm. 337."
+          "text": "Al-Iṣfahānī, *al-Aghani*, jld. 13, hlm. 337."
         }
       ],
       "summary": "* **Tragedi Semangat Awal yang Dipadamkan Nafsu:**\n\n  Ramai pemuda memulakan langkah dalam dakwah dengan degupan jantung yang bersemangat, jiwa yang membara, dan pengorbanan yang tulus (*al-bad' al-nabhidh*). Namun di tengah jalan, bisikan hawa nafsu mula merayap: keinginan untuk cepat menuai hasil, berebut jawatan pimpinan, atau kecewa apabila idea peribadi ditolak.\n\n* **Hakikat Hawa Nafsu Haraki:**\n\n  Hawa nafsu dalam medan dakwah sering kali bertopengkan \"maslahah dakwah\". Da‘i menyangka dia sedang memperjuangkan kebenaran, padahal pada hakikatnya dia sedang memperjuangkan egonya yang terluka.\n\n* **Penawar:** Memperbaharui niat secara berterusan, reda menjadi prajurit di barisan belakang sebagaimana reda menjadi pemimpin di barisan hadapan."
@@ -1321,11 +3186,36 @@ const ALAWAIQ_DATA = {
               "number": 50,
               "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 1, hlm. 233."
             }
+          ],
+          "title_ar": "تَأْلِيفُ الْأَرْوَاحِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "أَصْبَحَتْ عَلَامَةُ السَّالِكِ، الصَّادِقِ فِي هِجْرَتِهِ إِلَى اللَّهِ تَعَالَى، عَلَامَةً وَاضِحَةً يَتَعَرَّفُ إِلَيْهَا الدَّاعِيَةُ الَّذِي أَرْهَبَتْهُ أَهْوَالُ وَصْفِ الْهَوَى النَّاقِضِ لِحَيَوِيَّةِ الِابْتِدَاءِ الْمُتَحَرِّكِ الدَّفَّاقِ النَّابِضِ، تَعَرُّفًا سَرِيعًا لَا يَحْتَاجُ إِلَى مَزِيدِ فِرَاسَةٍ وَتَجْرِبَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَيْسَ مِنْ عَجَبٍ إِذَنْ أَنْ يُسْرِعَ أَبُو عَلِيٍّ الرُّوذْبَارِيُّ الْإِشَارَةَ إِلَيْهَا لَمَّا سَأَلُوهُ عَنْهَا، وَلَا عَجَبَ ثَانِيَةً لِلْبَلَاغَةِ الَّتِي انْبَعَثَتْ لَهُ وَكَانَتْ بَيْنَ يَدَيْهِ، حِينَ طَفِقَ يَمْنَحُ هُوِيَّةَ الْعَمَلِ وَفْقَ شُرُوطٍ ثَلَاثَةٍ، وَيَحْكُرُ صِدْقَ السُّلُوكِ عَلَى:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ سَلَكَ طَرِيقَ الْمُصْطَفَى.\nوَأَطْعَمَ الْهَوَى ذَوْقَ الْجَفَا.\nوَكَانَتِ الدُّنْيَا مِنْهُ عَلَى الْقَفَا)."
+            },
+            {
+              "type": "text",
+              "text": "لَيْسَ لِمُقْبِلٍ عَلَى دُنْيَا، أَوْ صَرِيعِ هَوًى مَعَهُمْ نَصِيبٌ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تاريخ بغداد ١ / ٣٣٢."
+            }
           ]
         },
         {
           "id": "c8_s1",
-          "title": "Kelompok Cekal Tekad (Ushbah al-'Azm) Tetap Kekal Bertahan",
+          "title": "Kelompok Cekal Tekad (‘Uṣbah al-'Azm) Tetap Kekal Bertahan",
           "summary": "* **Asas Penyatuan Rohani Menurut Salafussoleh:**\n\n  Jiwa manusia adalah tentera yang dikerah (*al-arwah junud mujannadah*); yang sehaluan akan berpadu dan yang berbeza akan bertelingkah. Penyatuan saf luaran (*ta’līf al-abdan*) tidak akan bertahan lama tanpa penyatuan jiwa yang mendalam (*ta’līf al-arwah*).\n\n* **Tarbiah Jama'iyah Menutup Lompang Permusuhan:**\n\n  Jemaah wajib mengamalkan perkongsian kebaikan antara ahli. Kelemahan seorang anggota ditampung oleh kelebihan anggota yang lain, sekali gus menghalang musuh daripada mengeksploitasi jurang perselisihan.\n\n* **Ukhuwah Bukan Sekadar Slogan:**\n\n  Ukhuwah sejati menuntut pengorbanan (*ithar*), berlapang dada memaafkan kesilapan sahabat, dan mendoakan saudara seperjuangan di belakang tabir.",
           "paragraphs": [
             "Sesungguhnya menempuh jalan al-Mustafa SAW merupakan syarat pertama, bahkan ia adalah suatu hakikat aksiom (badihi) yang barangkali dianggap oleh sebahagian orang tidak memerlukan kepada penyebutan lagi. Akan tetapi, sesiapa yang menyedari bahawa sebahagian ayat-ayat Allah itu merupakan ibu al-Kitab (*umm al-kitab*) dan sebahagian yang lain pula menyamai sepertiga al-Quran; nescaya dia juga mengetahui bahawa sebahagian kata-kata al-Mustafa SAW yang membatasi jalannya—iaitu jalan yang digesa oleh al-Rauzbari raḥimahullāh agar kita tempuhi—merupakan ibu-ibu segala hadis (*ummahat al-hadis*); ia meletakkan neraca timbangan, menegakkan kaedah-kaedah asas, dan menghimpunkan perkara-perkara yang bercerai-berai. Dan hakikat-hakikat inilah yang dimaksudkan oleh al-Rauzbari sebelum beliau membicarakan hal-hal juz'iyat (ranting terperinci), dan di atas dasar itulah beliau memberikan penegasan.",
@@ -1333,14 +3223,38 @@ const ALAWAIQ_DATA = {
             "> **«لَنْ تَزَالَ هَذِهِ الأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللهِ، لَا يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللهِ»**  \n>  \n> *«Akan sentiasa ada daripada umat ini kelompok yang tegak berdiri di atas perintah Allah; tidak dapat dimudaratkan oleh orang yang menyelisihi mereka sehinggalah datangnya ketetapan urusan Allah.»*",
             "Maksudnya, seorang da‘i Muslim tatkala mengkaji masa hadapan dakwah Islamiah, janganlah dia sekadar mengandaikan kelangsungan dan keteguhan kumpulan yang cekal tekad ini dalam lingkungan umat Islam yang luas sebagai satu andaian jangkaan semata-mata sepanjang perjalanan zaman—kerana setiap jiwa yang sarat dengan angan-angan harapan sudah memadai dengan sekadar andaian tersebut. Sebaliknya, da‘i hendaklah meyakini hakikat kewujudan mereka ini dengan seyakin-yakin keyakinan akidah."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "عُصْبَةُ الْعَزْمِ بَاقِيَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "عُصْبَةُ الْعَزْمِ بَاقِيَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ سُلُوكُ طَرِيقِ الْمُصْطَفَى ﷺ أَوَّلُ الشُّرُوطِ، بَلِ الْبَدِيهِيَّةِ الَّتِي قَدْ لَا يَرَى الْبَعْضُ حَاجَةً لِذِكْرِهَا، وَلَكِنْ مَنْ يَعْلَمُ أَنَّ بَعْضَ آيَاتِ اللَّهِ هُنَّ أُمُّ الْكِتَابِ وَأُخَرَ يَعْدِلْنَ الثُّلُثَ، يَعْلَمُ أَيْضًا أَنَّ بَعْضَ كَلِمَاتِ الْمُصْطَفَى ﷺ الْمُحَدِّدَةِ لِطَرِيقِهِ الَّذِي نَدَبَ لَنَا الرُّوذْبَارِيُّ سُلُوكَهُ، هُنَّ أُمَّهَاتُ الْحَدِيثِ، يَضَعْنَ الْمَوَازِينَ، وَيُرْسِينَ الْقَوَاعِدَ، وَيَجْمَعْنَ الْمُتَفَرِّقَ، وَإِيَّاهُنَّ يَعْنِي الرُّوذْبَارِيُّ قَبْلَ أَنْ يَكُونَ عَنَى الْجُزْئِيَّاتِ، وَعَلَيْهِنَّ يُؤَكِّدُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ تَحَدَّثَ ﷺ عَنْ أُمَّةِ حَزْمٍ ضِمْنَ أُمَّتِهِ الْعُظْمَى الَّتِي تَنْتَسِبُ إِلَيْهِ، لَا تَتَرَخَّصُ مَعَ الْمُتَرَخِّصِينَ، وَلَا تَغْفُلُ مَعَ الْغَافِلِينَ، بَلْ تَأْخُذُ الْقُرْآنَ وَالسُّنَّةَ بِعَزْمٍ، ثُمَّ جَعَلَ لَهَا عَلَامَةً صَارَتْ مِيزَانًا إِسْلَامِيًّا، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَنْ تَزَالَ هَذِهِ الْأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللَّهِ، لَا يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ إِنَّ الدَّاعِيَةَ الْمُسْلِمَ حِينَ يَبْحَثُ مُسْتَقْبَلَ الدَّعْوَةِ الْإِسْلَامِيَّةِ عَلَيْهِ أَنْ لَا يَفْتَرِضَ مُجَرَّدَ افْتِرَاضٍ بَقَاءَ وَثَبَاتَ الْمَجْمُوعَةِ الْحَازِمَةِ ضِمْنَ الْأُمَّةِ الْإِسْلَامِيَّةِ الْوَاسِعَةِ ثَبَاتَ اسْتِمْرَارٍ عَلَى مَرِّ الْعُصُورِ، إِذْ تَقْنَعُ بِمِثْلِ هَذَا الِافْتِرَاضِ كُلُّ نَفْسٍ مَلِيئَةٍ بِالْأَمَلِ، وَلَكِنْ يَتَيَقَّنُ الدَّاعِيَةُ ذَلِكَ يَقِينَ عَقِيدَةٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c8_s2",
           "title": "Kesalinglengkapan yang Saling Menjana Kebaikan",
           "summary": "* **Asas Penyatuan Rohani Menurut Salafussoleh:**\n\n  Jiwa manusia adalah tentera yang dikerah (*al-arwah junud mujannadah*); yang sehaluan akan berpadu dan yang berbeza akan bertelingkah. Penyatuan saf luaran (*ta’līf al-abdan*) tidak akan bertahan lama tanpa penyatuan jiwa yang mendalam (*ta’līf al-arwah*).\n\n* **Tarbiah Jama'iyah Menutup Lompang Permusuhan:**\n\n  Jemaah wajib mengamalkan perkongsian kebaikan antara ahli. Kelemahan seorang anggota ditampung oleh kelebihan anggota yang lain, sekali gus menghalang musuh daripada mengeksploitasi jurang perselisihan.\n\n* **Ukhuwah Bukan Sekadar Slogan:**\n\n  Ukhuwah sejati menuntut pengorbanan (*ithar*), berlapang dada memaafkan kesilapan sahabat, dan mendoakan saudara seperjuangan di belakang tabir.",
           "paragraphs": [
-            "Orang yang berpemerhatian sempit (*juz'i*) sering mengalihkan maksud kelompok yang dijamin ini hanya kepada satu kategori pekerja dakwah sahaja yang kebetulan memukau pandangannya oleh kebaikan dan keutamaannya. Maka sebahagian mereka mengatakan bahawa mereka itu adalah *Ahlul Hadis* semata-mata; sebahagian lagi mendakwa mereka hanyalah para *fuqahā’'*; manakala pihak ketiga berpandangan bahawa mereka adalah golongan *zuhhad* (ahli zuhud), atau barisan pemimpin pencegah kemungkaran.",
+            "Orang yang berpemerhatian sempit (*juz'i*) sering mengalihkan maksud kelompok yang dijamin ini hanya kepada satu kategori pekerja dakwah sahaja yang kebetulan memukau pandangannya oleh kebaikan dan keutamaannya. Maka sebahagian mereka mengatakan bahawa mereka itu adalah *Ahlul Hadis* semata-mata; sebahagian lagi mendakwa mereka hanyalah para *fuqahā’*; manakala pihak ketiga berpandangan bahawa mereka adalah golongan *zuhhad* (ahli zuhud), atau barisan pemimpin pencegah kemungkaran.",
             "Hakikat yang sebenar adalah bahawasanya mereka merupakan kelompok umat yang saling melengkapi pelbagai bidang kepakaran (*al-ummah al-mutakamilah al-ikhtisasat*); yang mana kewujudan mereka melahirkan suatu gerakan harakiah bersepadu yang berupaya menampung pelbagai keperluan Islam yang rencam. Persis dengan apa yang disimpulkan oleh al-Imam al-Nawawi raḥimahullāh:",
             "> **«فِرْقَةٌ مِنْ أَنْوَاعِ المُؤْمِنِينَ مِمَّنْ يُقِيمُ أَمْرَ اللهِ تَعَالَى، مِنْ مُجَاهِدٍ وَفَقِيهٍ، وَمُحَدِّثٍ وَزَاهِدٍ، وَآمِرٍ بِالمَعْرُوفِ، وَغَيْرِ ذَلِكَ مِنْ أَنْوَاعِ الخَيْرِ، وَلَا يَلْزَمُ اجْتِمَاعُهُمْ فِي مَكَانٍ وَاحِدٍ، بَلْ يَجُوزُ أَنْ يَكُونُوا مُتَفَرِّقِينَ»**  <span class=\"fn-ref\" data-fn-id=\"51\" title=\"Ibnu Hajar al-'Asqalani, Fath al-Bari bi Syarh al-Bukhari, cet. al-Halabi, jld. 1, hlm. 471.\">[51]</span>   \n>  \n> *«Iaitu suatu kelompok yang terdiri daripada pelbagai golongan orang-orang beriman yang menegakkan perintah Allah Taala; merangkumi pejuang mujahid, fakih, ahli hadis, orang yang zuhud, orang yang menegakkan amar makruf dan nahi mungkar, serta selain daripada itu daripada pelbagai pintu kebaikan. Dan tidak disyaratkan perhimpunan mereka itu berada di satu tempat yang sama, bahkan harus untuk mereka berada secara bertaburan di tempat yang berbeza-beza.»*",
             "Iaitu yang dimaksudkan oleh al-Imam al-Nawawi adalah perbezaan tempat, penyebaran daerah, dan peluasan geografi; bukannya perpecahan kata sepakat, saling menjauhkan diri daripada permesyuaratan, atau mengabaikan kesatuan uslub kerja dakwah.",
@@ -1360,6 +3274,51 @@ const ALAWAIQ_DATA = {
               "number": 51,
               "text": "Ibnu Hajar al-‘Asqalānī, *Fatḥ al-Bārī bi Syarh al-Bukhārī*, cet. al-Halabi, jld. 1, hlm. 471."
             }
+          ],
+          "title_ar": "تَكَامُلٌ يَتَبَادَلُ الْخَيْرَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "تَكَامُلٌ يَتَبَادَلُ الْخَيْرَ"
+            },
+            {
+              "type": "text",
+              "text": "وَذُو النَّظَرِ الْجُزْئِيِّ يَصْرِفُ الْمَقْصُودَ بِهَذِهِ الْأُمَّةِ إِلَى صِنْفٍ مِنَ الْعَامِلِينَ يَبْهَرُهُ خَيْرُهُ وَفَضْلُهُ، فَمِنْ قَائِلٍ أَنَّهُمْ أَهْلُ الْحَدِيثِ، وَمِنْ قَائِلٍ أَنَّهُمُ الْفُقَهَاءُ، أَوْ ثَالِثٍ يَرَى أَنَّهُمُ الزُّهَّادُ، أَوِ الْآمِرَةُ النُّهَاةُ عَنِ الْمُنْكَرِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالصَّوَابُ أَنَّهَا الْأُمَّةُ الْمُتَكَامِلَةُ الِاخْتِصَاصَاتِ، الَّتِي يُعْطِي وُجُودُهَا صُورَةً حَرَكِيَّةً تَفِي بِحَاجَاتِ الْإِسْلَامِ الْمُتَعَدِّدَةِ، كَمَا رَآهَا الْإِمَامُ النَّوَوِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فِرْقَةٌ مِنْ أَنْوَاعِ الْمُؤْمِنِينَ مِمَّنْ يُقِيمُ أَمْرَ اللَّهِ تَعَالَى، مِنْ مُجَاهِدٍ وَفَقِيهٍ، وَمُحَدِّثٍ وَزَاهِدٍ، وَآمِرٍ بِالْمَعْرُوفِ، وَغَيْرِ ذَلِكَ مِنْ أَنْوَاعِ الْخَيْرِ وَلَا يَلْزَمُ اجْتِمَاعُهُمْ فِي مَكَانٍ وَاحِدٍ، بَلْ يَجُوزُ أَنْ يَكُونُوا مُتَفَرِّقِينَ)."
+            },
+            {
+              "type": "text",
+              "text": "يَعْنِي تَفَرُّقَ الْمَكَانِ، وَالِانْبِثَاثَ وَالِانْتِشَارَ، لَا تَفَرُّقَ الْكَلِمَةِ وَالْبُعْدَ عَنِ التَّشَاوُرِ وَإِهْمَالَ الْأُسْلُوبِ الْوَاحِدِ. وَهَذَا مِنْ فِقْهِ النَّوَوِيِّ فِي الْعَمَلِ وَمَعَانِي الدَّعْوَةِ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا مَنْ قَصَرَهَا عَلَى طَائِفَةٍ مُعَيَّنَةٍ فَإِنَّمَا يُصِيبُ بِمِقْدَارِ مَا فِي الْوَاحِدِ النَّمُوذَجِ مِنْ أَفْرَادِ تِلْكَ الطَّائِفَةِ مِنْ كَمَالٍ فِي الصِّيَاغَةِ التَّرْبَوِيَّةِ وَالْعَمَلِيَّةِ، كَالْإِمَامِ أَحْمَدَ بْنِ حَنْبَلٍ حِينَ ذَكَرَ أَنَّهُمْ أَهْلُ الْحَدِيثِ، فَإِنَّهُ رَأَى شَخْصِيَّةَ الْمُحَدِّثِ جَامِعَةً لِرِوَايَةِ الْحَدِيثِ الْمُسْنَدِ وَالْفِقْهِ فِي مُتُونِهِ، وَالزُّهْدِ وَمَكَارِمِ الْأَخْلَاقِ، وَالْأَمْرِ بِالْمَعْرُوفِ وَالنَّهْيِ عَنِ الْمُنْكَرِ، وَالْجِهَادِ، فَقَصَرَ الْوَصْفَ عَلَيْهِمْ وَأَصَابَ، ثُمَّ خَلَفَهُ عَلَى تَوَالِي الْقُرُونِ خَلْفٌ أَخَذُوا مِنْ تَفْسِيرِهِ حُرُوفَهُ، وَلَمْ يَلْتَفِتُوا إِلَى الْوَاقِعِ الْمَوْصُوفِ وَكَمَالِ صِيَاغَاتِ الدُّعَاةِ مِنَ الْمُحَدِّثِينَ الَّذِينَ عَضَّدُوهُ فِي جَوْلَتِهِ مَعَ الْجَهْمِيَّةِ وَالْمُعْتَزِلَةِ، فَعَكَفُوا مُنْفَرِدِينَ عَلَى أَلْفَاظٍ مِنَ الْحَدِيثِ مُجَرَّدَةً، وَتَرَكُوا الْمُجْتَمَعَ يُرَبِّيهِ مَنْ لَا دِينَ لَهُ، وَالسِّيَاسَةَ يُمَارِسُهَا كُلُّ عَمِيلٍ وَفَاسِقٍ، يَظُنُّونَ أَنَّهُمُ الْأُمَّةُ الْقَائِمَةُ عَلَى أَمْرِ اللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّ جَمَاعَةً مِنْ أَفْرَادٍ تَكَامَلَتْ صِيَاغَةُ كُلِّ وَاحِدٍ مِنْهُمْ فَقَرَنَ الْعِلْمَ بِالْجِهَادِ وَالْأَمْرِ وَالنَّهْيِ بِالزُّهْدِ، أَرْفَعُ مِنْ جَمَاعَةٍ أُخْرَى يُكْمِلُ اخْتِصَاصُ الْوَاحِدِ مِنْهُمُ اخْتِصَاصَ الْآخَرِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يَضَعُ الْجَمَاعَةَ الْمُتَصَدِّيَةَ لِلْقِيَامِ بِأَمْرِ اللَّهِ أَمَامَ وَاجِبِ التَّرْبِيَةِ الْجَمَاعِيَّةِ الَّتِي تَأْخُذُ مِنْ خَيْرِ هَذَا لِيُشَارِكَهُ هَذَا، وَمِنْ خَيْرِ هَذَا فَتُفِيضَهُ عَلَى هَذَا، فَيَبْطُلَ أَمْرُ مَنْ خَالَفَهُمْ، بِمَا سَدُّوا مِنْ ثَغَرَاتٍ، قَدْ يَنْفُذُ مِنْهَا هَذَا الْمُخَالِفُ إِلَى أَحَدِهِمْ فَيَضُرَّهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَاجِبٌ تَرْبَوِيٌّ لَا تَظُنَّنَّ أَنَّ السَّلَفَ غَفَلُوا عَنْ إِدْرَاكِهِ أَوْ تَلْبِيَةِ مُتَطَلَّبَاتِهِ، بَلْ لَا تَزَالُ قَصَصُ حَيَاةِ بَعْضِهِمْ تَنْتَظِرُ مَنْ يُفِيدُ مِنْهَا مِنْ دُعَاةِ الْإِسْلَامِ الْيَوْمَ اقْتِدَاءً وَاتِّبَاعًا، مِنْ بَعْدِ مَا بَنَتْ جِيلًا مِنَ الدُّعَاةِ فِي يَوْمِهَا الْمَاضِي، أَصْلَحُوا مَا أَفْسَدَ الضُّعَفَاءُ، وَقَوَّمُوا مَا حَرَّفَهُ الدُّنْيَوِيُّونَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فتح الباري بشرح البخاري ١ / ١٧٤ طبعة الحلبي."
+            }
           ]
         },
         {
@@ -1367,7 +3326,7 @@ const ALAWAIQ_DATA = {
           "title": "Teori Bentuk-Bentuk Jiwa yang Saling Bersatu Mesra",
           "summary": "* **Asas Penyatuan Rohani Menurut Salafussoleh:**\n\n  Jiwa manusia adalah tentera yang dikerah (*al-arwah junud mujannadah*); yang sehaluan akan berpadu dan yang berbeza akan bertelingkah. Penyatuan saf luaran (*ta’līf al-abdan*) tidak akan bertahan lama tanpa penyatuan jiwa yang mendalam (*ta’līf al-arwah*).\n\n* **Tarbiah Jama'iyah Menutup Lompang Permusuhan:**\n\n  Jemaah wajib mengamalkan perkongsian kebaikan antara ahli. Kelemahan seorang anggota ditampung oleh kelebihan anggota yang lain, sekali gus menghalang musuh daripada mengeksploitasi jurang perselisihan.\n\n* **Ukhuwah Bukan Sekadar Slogan:**\n\n  Ukhuwah sejati menuntut pengorbanan (*ithar*), berlapang dada memaafkan kesilapan sahabat, dan mendoakan saudara seperjuangan di belakang tabir.",
           "paragraphs": [
-            "Antara tokoh yang menyerlah dalam kalangan mereka pada kurun awal Islam ialah: seorang tābi‘īn, muhaddis, fakih, murabbi, merangkap penyair: 'Ubaidullah bin 'Abdillah bin 'Utbah bin Mas‘ūd al-Huzali raḥimahullāh; iaitu cucu saudara kepada sahabat Nabi, Abdullah bin Mas‘ūd RA, dan salah seorang daripada tujuh orang fakih Madinah (*Fuqahā’' al-Madinah al-Sab'ah*). Beliau juga merupakan antara tokoh ilmu dan kecerdasan terbilang yang berguru secara langsung dengan Abdullah bin Abbas, Abu Sa‘īd al-Khudri, Abu Hurairah, al-Nu'man bin Basyir, serta Ummul Mukminin Aisyah RA dan sahabat-sahabat yang lain RA sekaliannya  <span class=\"fn-ref\" data-fn-id=\"52\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 7, hlm. 23.\">[52]</span> .",
+            "Antara tokoh yang menyerlah dalam kalangan mereka pada kurun awal Islam ialah: seorang tābi‘īn, muhaddis, fakih, murabbi, merangkap penyair: 'Ubaidullah bin 'Abdillah bin 'Utbah bin Mas‘ūd al-Huzali raḥimahullāh; iaitu cucu saudara kepada sahabat Nabi, Abdullah bin Mas‘ūd RA, dan salah seorang daripada tujuh orang fakih Madinah (*Fuqahā’ al-Madinah al-Sab'ah*). Beliau juga merupakan antara tokoh ilmu dan kecerdasan terbilang yang berguru secara langsung dengan Abdullah bin Abbas, Abu Sa‘īd al-Khudri, Abu Hurairah, al-Nu'man bin Basyir, serta Ummul Mukminin Aisyah RA dan sahabat-sahabat yang lain RA sekaliannya  <span class=\"fn-ref\" data-fn-id=\"52\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 7, hlm. 23.\">[52]</span> .",
             "'Ubaidullah telah mengasaskan satu manhaj tarbiah yang dinamakan oleh beliau sebagai: *(Al-Ta’līf baina al-Arwah — Penyatuan Antara Jiwa)*.  \nDan beliau mengabadikan tajuk manhaj tersebut dalam untaian bait syair seraya berkata:",
             "> **وَمَا يَلْبَثُ الفِتْيَانُ أَنْ يَتَفَرَّقُوا** ... **إِذَا لَمْ يُؤَلَّفْ رُوحُ شَكْلٍ إِلَى شَكْلِ**  <span class=\"fn-ref\" data-fn-id=\"53\" title=\"Abu al-Faraj al-Isfahani, Al-Aghani, jld. 9, hlm. 144.\">[53]</span>   \n>  \n> *Dan tidaklah para pemuda itu melainkan akan bercerai-berai ...*  \n> *sekiranya jiwa yang sehaluan (sebentuk sifat) tidak disatukan mesra dengan bentuk jiwa yang lain.*",
             "Secara zahirnya, ia hanyalah sebaris bait syair yang dilantunkan oleh bibir seorang penyair untuk menggetarkan hati-hati yang menyukai keindahan bahasa sastera yang baligh. Namun demikian, bagi sesiapa yang memahami latar belakangnya, ia sebenarnya mewakili intisari pengalaman tarbiah yang mengalir melalui sirah seorang murabbi pembimbing (*muslih*); bertujuan menyuburkan hati-hati yang terluka pedih oleh perpecahan umat Islam.",
@@ -1376,7 +3335,7 @@ const ALAWAIQ_DATA = {
             "...akal fikiran apa yang diperlukannya daripada ilmu syarak, pembentukan pemikiran (*tarbiah fikriah*), pengalaman politik, serta kajian realiti (*dirasah waqi'iyah*). Sebaliknya, beliau memberikan perhatian utama kepada hati terlebih dahulu, lalu menjadikannya saling berpaut erat antara satu sama lain; dan beliau tetap meneruskan tumpuan penjagaannya terhadap hati tersebut sekiranya beliau beralih membina akal fikiran selepas itu.",
             "Maka intipati penting daripada teorinya adalah: ia memberikan keutamaan tertinggi (*al-aulawiyah*) kepada tarbiah ruhiyah (kejiwaan).",
             "Dan barangkali satu pandangan sepintas lalu terhadap hadis-hadis riwayat 'Ubaidullah bin 'Abdillah di dalam *Sahih al-Bukhārī* dan *Sahih Muslim* mampu memberikan gambaran yang hampir terperinci mengenai asas-asas yang menjadi teras tarbiah kepada para sahabatnya. Akan tetapi, perincian yang sebenar-benarnya hanya dapat difahami sepenuhnya sekiranya engkau mengetahui bahawa hasil tarbiah beliau telah melahirkan tokoh agung: Umar bin Abdul Aziz raḥimahullāh—seorang ikon ketelusan jiwa yang bulat (*al-mutajarrid*), serta contoh teladan bagi pemerintah yang adil—kerana beliau merupakan guru adab khas (*mu'addib*) dan murabbi peribadi yang telah menanamkan ke dalam jiwa Umar hakikat-hakikat makna keimanan.",
-            "Maka sesiapa yang terpukau oleh kehebatan keperibadian Umar: hendaklah dia melihat kepada sosok yang membentuk Umar dan berdiri di belakangnya. Hendaklah dia mengkaji teori penyatuan jiwa (*nazariyah al-ta’līf*) yang telah menautkan hati Umar dengan hati-hati kelompok pendukung kebaikan (*'ushbah al-khair*) yang membantunya dalam menyebarkan ilmu dan keadilan di seluruh pelosok wilayah Islam; iaitu mereka yang telah diasuh dan ditempa oleh persahabatan bersama 'Ubaidullah bin 'Abdillah, seperti tokoh-tokoh terkemuka:\n1. **Abu Bakar bin Muhammad bin 'Amru bin Hazm** raḥimahullāh — salah seorang daripada tujuh orang fakih Madinah dan gabenor lantikan Umar di Madinah.\n2. **Al-Zuhri** raḥimahullāh — pemimpin agung para muhaddisin (*za'im al-muhaddisin*).\n3. **Sa‘d bin Ibrahim bin 'Abdul Rahman bin 'Auf** raḥimahullāh.\n4. **'Irak bin Malik** raḥimahullāh — seorang kadi dan hakim yang adil.\n5. **Salih bin Kaisan** raḥimahullāh.",
+            "Maka sesiapa yang terpukau oleh kehebatan keperibadian Umar: hendaklah dia melihat kepada sosok yang membentuk Umar dan berdiri di belakangnya. Hendaklah dia mengkaji teori penyatuan jiwa (*nazariyah al-ta’līf*) yang telah menautkan hati Umar dengan hati-hati kelompok pendukung kebaikan (*‘uṣbah al-khair*) yang membantunya dalam menyebarkan ilmu dan keadilan di seluruh pelosok wilayah Islam; iaitu mereka yang telah diasuh dan ditempa oleh persahabatan bersama 'Ubaidullah bin 'Abdillah, seperti tokoh-tokoh terkemuka:\n1. **Abu Bakar bin Muhammad bin 'Amru bin Hazm** raḥimahullāh — salah seorang daripada tujuh orang fakih Madinah dan gabenor lantikan Umar di Madinah.\n2. **Al-Zuhri** raḥimahullāh — pemimpin agung para muhaddisin (*za'im al-muhaddisin*).\n3. **Sa‘d bin Ibrahim bin 'Abdul Rahman bin 'Auf** raḥimahullāh.\n4. **'Irak bin Malik** raḥimahullāh — seorang kadi dan hakim yang adil.\n5. **Salih bin Kaisan** raḥimahullāh.",
             "Sesungguhnya 'Ubaidullah telah mengajarkan kepada mereka asas-asas adab suluk dalam zaman fitnah yang mereka tempuhi, dan melalui teori tarbiahnya, beliau berupaya memandu mereka untuk mengasaskan sebuah masyarakat yang selamat sejahtera dan berilmu; setelah mana pertelingkahan hampir-hampir menghakis habis segala kebaikan yang ada pada diri manusia...",
             "*(Nota kesinambungan teks: Perbahasan mengenai kejayaan strategi tarbiah 'Ubaidullah dalam melahirkan generasi Umar bin Abdul Aziz dan bagaimana teori ini terus mengilhamkan para da‘i terkemudian seperti Allamah Muḥammad Iqbāl bersambung pada lembaran seterusnya, Muka Surat 75).*",
             "*(Sambungan daripada Muka Surat 74 berkaitan strategi tarbiah 'Ubaidullah raḥimahullāh):*",
@@ -1387,12 +3346,73 @@ const ALAWAIQ_DATA = {
             {
               "id": 52,
               "number": 52,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 23."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 23."
             },
             {
               "id": 53,
               "number": 53,
               "text": "Abu al-Faraj al-Isfahani, *Al-Aghani*, jld. 9, hlm. 144."
+            }
+          ],
+          "title_ar": "نَظَرِيَّةُ الْأَشْكَالِ الْمُؤْتَلِفَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نَظَرِيَّةُ الْأَشْكَالِ الْمُؤْتَلِفَةِ"
+            },
+            {
+              "type": "text",
+              "text": "يَبْرُزُ مِنْهُمْ فِي الصَّدْرِ الْأَوَّلِ: التَّابِعِيُّ الْمُحَدِّثُ الْفَقِيهُ الْمُرَبِّي الشَّاعِرُ: عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ الْهُذَلِيُّ، حَفِيدُ أَخِي عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ، وَأَحَدُ فُقَهَاءِ الْمَدِينَةِ السَّبْعَةِ، وَمِنْ رُؤُوسِ الْعِلْمِ وَالنَّبَاهَةِ الَّذِينَ تَلْمَذُوا لِعَبْدِ اللَّهِ بْنِ عَبَّاسٍ وَأَبِي سَعِيدٍ الْخُدْرِيِّ وَأَبِي هُرَيْرَةَ وَالنُّعْمَانِ بْنِ بَشِيرٍ وَعَائِشَةَ أُمِّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا وَعَنْهُمْ أَجْمَعِينَ."
+            },
+            {
+              "type": "text",
+              "text": "نَهَجَ عُبَيْدُ اللَّهِ مَنْهَجًا تَرْبَوِيًّا سَمَّاهُ: (التَّأْلِيفُ بَيْنَ الْأَرْوَاحِ) وَخَلَّدَ عُنْوَانَهُ شِعْرًا فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "وَمَا يَلْبَثُ الْفِتْيَانُ أَنْ يَتَفَرَّقُوا\nإِذَا لَمْ يُؤَلِّفْ رُوحَ شَكْلٍ إِلَى شَكْلِ"
+            },
+            {
+              "type": "text",
+              "text": "ظَاهِرُهُ بَيْتُ شِعْرٍ تَحَرَّكَتْ بِهِ شَفَةُ شَاعِرٍ لِيُطْرِبَ قُلُوبًا يُبْهِجُهَا الْحَرْفُ الْبَلِيغُ، لَكِنَّهُ لِمَنْ عَرَفَ خَلْفِيَّاتِهِ يُمَثِّلُ خُلَاصَةَ تَجْرِبَةٍ تَرْبَوِيَّةٍ انْسَابَتْ عَبْرَ سِيرَةِ مُرَبٍّ مُصْلِحٍ لِتُغَذِّيَ قُلُوبًا يَلْذَعُهَا تَفَرُّقُ الْمُسْلِمِينَ."
+            },
+            {
+              "type": "text",
+              "text": "يَجْزِمُ أَنَّهُ إِحْلَالُ الْأُلْفَةِ بَيْنَ الْأَرْوَاحِ، أَوْ هُوَ الِاخْتِلَافُ الْمُشَتِّتُ."
+            },
+            {
+              "type": "text",
+              "text": "يَعْنِي ذَلِكَ أَنَّ مَذْهَبَهُ التَّرْبَوِيَّ لَا يَبْدَأُ وَلَا يَكْتَفِي بِإِعْطَاءِ الْعُقُولِ مَا تَحْتَاجُهُ مِنْ عِلْمٍ شَرْعِيٍّ، وَتَرْبِيَةٍ فِكْرِيَّةٍ، وَخِبْرَةٍ سِيَاسِيَّةٍ، وَدِرَاسَةٍ وَاقِعِيَّةٍ، بَلْ يَعْتَنِي بِالْقُلُوبِ أَوَّلًا يَجْعَلُهَا مُتَشَابِكَةً، وَيَظَلُّ يُوَاصِلُ عِنَايَتَهُ بِهَا إِنِ الْتَفَتَ إِلَى الْعُقُولِ بَعْدُ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَغْزَى نَظَرِيَّتِهِ أَنَّهَا تُعْطِي لِلتَّرْبِيَةِ الرُّوحِيَّةِ الْأَوْلَوِيَّةَ."
+            },
+            {
+              "type": "text",
+              "text": "وَرُبَّمَا أَعْطَتْ نَظْرَةٌ سَرِيعَةٌ لِحَدِيثِ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ فِي صَحِيحَيِ الْبُخَارِيِّ وَمُسْلِمٍ صُورَةً قَرِيبَةً مِنَ التَّفْصِيلِ لِمَا كَانَ يُرَبِّي أَصْحَابَهُ عَلَيْهِ، وَلَكِنَّ التَّفْصِيلَ كُلَّ التَّفْصِيلِ تَفْهَمُهُ إِنْ عَلِمْتَ أَنَّ تَرْبِيَتَهُ أَنْتَجَتْ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ رَحِمَهُ اللَّهُ، مِثَالَ الْمُتَجَرِّدِ، وَنَمُوذَجَ الْحَاكِمِ الْعَادِلِ، إِذْ كَانَ هُوَ مُؤَدِّبَهُ الْخَاصَّ وَمُرَبِّيَهُ الَّذِي لَقَّنَهُ مَعَانِيَ الْإِيمَانِ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ بَهَرَتْهُ شَخْصِيَّةُ عُمَرَ: عَلَيْهِ أَنْ يَنْظُرَ إِلَى مَنْ صَاغَ عُمَرَ وَكَانَ وَرَاءَهُ، وَيَفْحَصَ نَظَرِيَّةَ التَّأْلِيفِ الَّتِي أَلَّفَتْ بَيْنَ قَلْبِهِ وَقُلُوبِ عُصْبَةِ الْخَيْرِ الَّتِي عَاوَنَتْهُ فِي إِشَاعَةِ الْعِلْمِ وَالْعَدْلِ فِي الْأَمْصَارِ. مِمَّنْ صَقَلَتْهُمْ صُحْبَةُ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، مِنْ أَمْثَالِ: أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، أَحَدِ فُقَهَاءِ الْمَدِينَةِ السَّبْعَةِ وَوَالِي عُمَرَ عَلَى الْمَدِينَةِ، وَالزُّهْرِيِّ زَعِيمِ الْمُحَدِّثِينَ، وَسَعْدِ بْنِ إِبْرَاهِيمَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، وَعِرَاكِ بْنِ مَالِكٍ الْقَاضِي، وَصَالِحِ بْنِ كَيْسَانَ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَقَدْ عَلَّمَهُمْ عُبَيْدُ اللَّهِ أُسُسَ السُّلُوكِ فِي عَصْرِ الْفِتَنِ الَّذِي عَاشُوهُ، وَاسْتَطَاعَ بِنَظَرِيَّتِهِ التَّرْبَوِيَّةِ أَنْ يُوَجِّهَهُمْ لِتَأْسِيسِ مُجْتَمَعِ السَّلَامَةِ وَالْعِلْمِ مِنْ بَعْدِ مَا كَادَتِ الْخِلَافَاتُ تَسْتَهْلِكُ مَا عِنْدَ النَّاسِ مِنْ خَيْرٍ، وَأَدَّاهُ صِدْقُ نِيَّتِهِ فِي مَسْعَاهُ، وَتَرْكِيزُهُ عَلَى تَرْبِيَةِ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ مِنْ بَعْدُ، وَوَعْيُهُ لِلِاحْتِمَالَاتِ الَّتِي تَكْتَنِفُ مُسْتَقْبَلَ عُمَرَ، إِلَى تَأْيِيدٍ رَبَّانِيٍّ رَفَعَ عُمَرَ إِلَى السُّلْطَةِ، لِيُعَلِّمَ النَّاسَ عِلْمَ الْآخِرَةِ مِنْ مَرْكَزِ الْقُوَّةِ الْمَهَابِ لَا مِنْ زَوَايَا الْمُسْتَضْعَفِينَ الْمَنْسِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، حَالَ السُّمُّ بَيْنَ عُمَرَ وَالْإِتْمَامِ، وَشَوَّشَ أَبُو مُسْلِمٍ الْخُرَاسَانِيُّ فِيمَا بَعْدُ عَلَى تَلَامِذَةِ جِيلِ الْإِصْلَاحِ الَّذِي وَعَى نَظَرِيَّةَ تَأْلِيفِ الْأَرْوَاحِ، لَكِنَّهَا كَانَتْ بَارِقَةً وَلَا زَالَتْ تُنِيرُ طَرِيقَ الدُّعَاةِ السَّائِرِينَ، وَكَلِمَةً بَاقِيَةً فِي عَقِبِ عُبَيْدِ اللَّهِ مِنْ حِزْبِ تَأْلِيفِ الْأَرْوَاحِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تهذيب التهذيب ٧ / ٢٣."
+            },
+            {
+              "number": 2,
+              "text": "الأغاني ٩ / ١٤٤."
             }
           ]
         },
@@ -1452,6 +3472,131 @@ const ALAWAIQ_DATA = {
               "number": 57,
               "text": "Abdul Qadir al-Kailānī, *Al-Fath al-Rabbani*, hlm. 30."
             }
+          ],
+          "title_ar": "مَعَ السِّرْبِ فِي النَّشِيدِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مَعَ السِّرْبِ فِي النَّشِيدِ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَقَدْ ظَلَّ وَمِيضُ الْبَارِقَةِ يَتَوَالَى، حَتَّى اسْتَنَارَ بِهِ إِقْبَالٌ مِنْ بَعْدِ الْقُرُونِ، فَجَدَّدَ حِكْمَةَ عُبَيْدِ اللَّهِ، وَرَاحَ يَتَرَنَّمُ فِي رِيَاضِ لَاهُورَ، تَتَهَادَى نَغْمَتُهُ، تُعَلِّمُ الْمُسْلِمَ الْجَدِيدَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "كُلُّ مَنْ أُوتِيَ حَظًّا مِنْ حَيَاهْ\nفِي سِوَى بِيئَتِهِ يَلْقَى رَدَاهْ\nبُلْبُلٌ أَنْتَ، فَفِي الرَّوْضِ امْرَحْ\nوَمَعَ السِّرْبِ بِلَحْنٍ فَاصْدَحِ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَيْسَتِ الدُّنْيَوِيَّاتُ بِيئَةَ الْمُسْلِمِ، وَلَا مُجَرَّدُ الْفِكْرَةِ تَعْصِمُهُ، وَلَا الْأَهْدَافُ الْجُزْئِيَّةُ تَهَبُهُ الْحَيَاةَ، بَلْ مُؤْتَمَرُ الْمُؤْمِنِينَ الشَّامِلُ الْغَايَاتِ، وَمَجْمَعُهُمُ الْمُتَكَامِلُ الَّذِي يَتَهَادَى الْخَيْرَ."
+            },
+            {
+              "type": "text",
+              "text": "يُرِيدُ إِقْبَالٌ أَنْ لَا نَنْفَرِدَ، وَلَا نَأْتِيَ بِنَغْمَةٍ نَشَازٍ تَسْلُبُ اللَّحْنَ جَمَالَهُ."
+            },
+            {
+              "type": "text",
+              "text": "يُرِيدُنَا سِرْبَ لِسَانٍ وَاحِدٍ بَعْدَ مَا كُنَّا زُمْرَةَ قَلْبٍ وَاحِدٍ، نَمْرَحُ مَرَحَ الْآمَالِ، لَا نَحْزَنُ حُزْنَ الْيَأْسِ."
+            },
+            {
+              "type": "text",
+              "text": "يُرِيدُ تَشْذِيبًا فِي نُفُوسِ الْجَمِيعِ، نَبْتُرُ بِهِ كُلَّ نُتُوءٍ زَائِدٍ فِيهِنَّ، لِيَتَّسِقَ خَطُّهُنَّ الْمُسْتَقِيمُ، أَيْ: مُحَاسَبَةَ النَّفْسِ وَعِتَابَهَا، فَإِنْ لَمْ تَسْتَحِ فَتَقْرِيعَهَا."
+            },
+            {
+              "type": "heading2",
+              "text": "عِلْمُكَ بِالْفَسَادِ صَلَاحٌ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَقَدْ كَادَ أُمَيَّةُ بْنُ أَبِي الصَّلْتِ – وَظَلَامُ الْجَاهِلِيَّةِ مِنْ حَوْلِهِ – أَنْ يُسَلِّمَ بِهَذِهِ الْمُحَاسَبَةِ وَمَثِيلَاتِهَا، يَوْمَ قَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "عَبْدٌ دَعَا نَفْسَهُ فَعَاتَبَهَا\nيَعْلَمُ أَنَّ الْبَصِيرَ رَامِقُهَا"
+            },
+            {
+              "type": "text",
+              "text": "فَسَنَّهَا أُمَيَّةُ سُنَّةً فِطْرِيَّةً قَبْلَ أَنْ تَكُونَ أَمْرَ شَرْعٍ، تُبَكِّتُ مَنْ لَمْ يَأْخُذِ الْكِتَابَ بِقُوَّةٍ، أَنَّ شَاعِرًا جَاهِلِيًّا سَبَقَهُ فِي الْفِقْهِ، فَأَيْقَنَ أَنَّ بَصِيرًا عَلِيمًا يُرَاقِبُ خَلَجَاتِ النُّفُوسِ مِنْ فَوْقِ سَبْعِ سَمَاوَاتٍ وَيُحْصِيهَا وَيَعُدُّهَا عَدًّا، وَرَاحَ يَلُومُ نَفْسَهُ وَيُدَقِّقُ فِي النِّقَاشِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمُسْلِمُ الصَّادِقُ يَزِيدُ عَلَى ذَلِكَ، فَيُنَظِّمُ نِدَاءَ الْفِطْرَةِ بِإِرْشَادِ الْقُرْآنِ، وَتُفْزِعُهُ احْتِيَالَاتُ النَّفْسِ وَزَخَارِفُ تَمَنِّيَاتِهَا، فَيَلْجَأُ إِلَى اللَّهِ رَأْسًا وَبِلَا إِبْطَاءٍ، يُرَدِّدُ خَلْفَ تِلْمِيذِ الثَّوْرِيِّ يُوسُفَ بْنِ أَسْبَاطٍ دُعَاءَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اللَّهُمَّ عَرِّفْنِي نَفْسِي)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ فِي النَّفْسِ مِنَ الْأَسْرَارِ وَالْخَفَايَا مَا لَا يَكْشِفُهُ إِلَّا عَوْنُ اللَّهِ لَنَا، حَتَّى إِنَّ أُسْتَاذًا فِي عِلْمِ النَّفْسِ مِثْلَ سَهْلِ بْنِ عَبْدِ اللَّهِ التُّسْتَرِيِّ الزَّاهِدِ يَجْزِمُ بِأَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَعْرِفَةُ النَّفْسِ أَخْفَى مِنْ مَعْرِفَةِ الْعَدُوِّ)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ أَنَّ عُيُوبَهَا تَتَسَتَّرُ وَتُمَوِّهُ أَمْرَهَا كَمَا يَتَسَتَّرُ الْعَدُوُّ وَيُخَادِعُ. لَكِنَّهُ خَفَاءٌ لَا بُدَّ مِنِ اقْتِحَامِهِ وَاسْتِجْلَائِهِ إِذَا أَرَدْنَا النَّفْسَ الزَّكِيَّةَ، وَتَعْيِينُ مَكَانِ الْعِلَّةِ يَسْبِقُ مِقَصَّ الْجَرَّاحِ."
+            },
+            {
+              "type": "poetry",
+              "text": "إِنَّ بَحْثَ الطَّبِيبِ عَنْ دَاءِ ذِي الدَّاءِ\nأَسَاسُ الشِّفَاءِ قَبْلَ الشِّفَاءِ"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ كَمَا قَالَ زَاهِدُ مَكَّةَ الثِّقَةُ وُهَيْبُ بْنُ الْوَرْدِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مِنْ صَلَاحِ نَفْسِي عِلْمِي بِفَسَادِهَا وَكَفَى لِلْمُؤْمِنِ مِنَ الشَّرِّ أَنْ يَعْرِفَ فَسَادًا لَا يُصْلِحُهُ)."
+            },
+            {
+              "type": "text",
+              "text": "وَكَقَوْلِ حَسَنٍ الْبَصْرِيِّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَزَالُ الْعَبْدُ بِخَيْرٍ مَا عَلِمَ الَّذِي يُفْسِدُ عَلَيْهِ عَمَلَهُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَلَا يُزَهِّدَنَّكَ فِيهَا أَنَّهَا مَعْرِفَةُ عُيُوبٍ وَتَأَمُّلٌ سَالِبٌ، بَلِ انْظُرْهَا عَلَى أَنَّهَا خُطْوَةٌ ضَرُورِيَّةٌ فِي طَرِيقِ الْإِصْلَاحِ كَمَا نَظَرَهَا وُهَيْبٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَانْظُرْهَا عَلَى أَنَّهَا صِفَةٌ لَا غِنًى عَنْهَا لِلدَّاعِيَةِ إِنْ أَرَادَ أَنْ يَتَحَقَّقَ فِي الدَّعْوَةِ، فَإِنَّ مَنْ لَمْ يَعْرِفْ نَفْسَهُ وَيُنْكِرْ عَلَيْهَا مُنْكَرَهَا لَا يَسْتَطِيعُ أَنْ يَعْرِفَ نَفْسَ غَيْرِهِ وَيُقَوِّمَ اعْوِجَاجَهَا."
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ مَادَّةٌ فِي قَانُونِ الْعَمَلِ عِنْدَ الْكِيلَانِيِّ تَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا كُنْتَ مُنْكِرًا عَلَى نَفْسِكَ قَدَرْتَ عَلَى الْإِنْكَارِ عَلَى غَيْرِكَ.\nعَلَى قَدْرِ قُوَّةِ إِيمَانِكَ تُزِيلُ الْمُنْكَرَاتِ، وَعَلَى قَدْرِ ضَعْفِهِ تَقْعُدُ فِي بَيْتِكَ وَتَتَخَارَسُ عَنْ إِزَالَتِهَا.\nأَقْدَامُ الْإِيمَانِ هِيَ الَّتِي تَثْبُتُ عِنْدَ لِقَاءِ شَيَاطِينِ الْإِنْسِ وَالْجِنِّ)."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا حُرُوفٌ لَيْسَتْ كَغَيْرِهَا أَنْ يَقُولَ الْكِيلَانِيُّ: (تَقْعُدُ فِي بَيْتِكَ وَتَتَخَارَسُ). جَرْسُهَا مُخِيفٌ. إِنَّهَا حُرُوفُ هِجَاءٍ مُرٍّ فِي لُغَةِ الدُّعَاةِ. وَيَا لَهُ مِنْ عَارٍ يَأْنَفُ مِنْهُ كُلُّ عَزِيزِ نَفْسٍ، وَالْغَيُورُ لَا يَنْسَى هَذِهِ الْجُمْلَةَ، كَأَنَّهُ يَرَى وَجْهَ الْكِيلَانِيِّ يُطِلُّ عَبْرَ الْقُرُونِ، يَهْتِكُ عَلَيْهِ سِتَارَ النَّافِذَةِ، يُعَيِّرُهُ تَوَارِيَهُ بِالْبُيُوتِ، وَتَلَبُّسَهُ بِعُيُوبٍ تَقُودُ إِلَى قُعُودٍ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "ديوان الأسرار والرموز / ١٢٠."
+            },
+            {
+              "number": 2,
+              "text": "عيون الأخبار ٢ / ٣٧٥."
+            },
+            {
+              "number": 3,
+              "text": "كتاب الزهد لابن المبارك / ٥٢٨."
+            },
+            {
+              "number": 4,
+              "text": "الفتح الرباني / ٣٠."
+            }
           ]
         },
         {
@@ -1491,6 +3636,83 @@ const ALAWAIQ_DATA = {
               "number": 59,
               "text": "Ibnu Sa‘d, *Al-Tabaqat al-Kubra*, jld. 2, hlm. 345."
             }
+          ],
+          "title_ar": "تَنْقِيَةٌ وَصَفَاءٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "تَنْقِيَةٌ وَصَفَاءٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَتُسَمِّيهَا اللُّغَةُ عُيُوبًا وَأَخْلَاطًا، وَلَكِنَّنَا عَرَفْنَا الْغِيبَةَ وَحُبَّ الْمَدْحَةِ وَالْهَوَى: سَلَاسِلَ مُقَيَّدَةً وَسِهَامَ شَيْطَانٍ، وَنَوَاقِضَ بِدَايَاتٍ نَابِضَاتٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَا جَرَمَ أَنْ يُسَمِّيَ الثَّوْرِيُّ الرِّيَاءَ بَعْدَ ذَلِكَ فَسَادًا حِينَ يُوصِي أَخَاهُ وَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِيَّاكَ وَمَا يُفْسِدُ عَلَيْكَ عَمَلَكَ، فَإِنَّمَا يُفْسِدُ عَلَيْكَ عَمَلَكَ الرِّيَاءُ)."
+            },
+            {
+              "type": "text",
+              "text": "يَمُرُّ عَلَيْهِ هَكَذَا وَلَا يَعْرِفُهُ، غَيْرُ نَاسٍ وَلَا عَاجِزٍ، بَلْ لِأَنَّهُ أَمَامَ مَعْنًى لَا يُمْكِنُ تَعْرِيفُهُ، إِنَّمَا يَعْرِفُهُ الْبَرِيءُ مِنْهُ فَقَطْ، كَمَا يُقَرِّرُ الْفُضَيْلُ بْنُ عِيَاضٍ حِينَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَعْرِفُ الرِّيَاءَ إِلَّا مُخْلِصٌ)."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ ذَاقَ حَلَاوَةَ الْإِخْلَاصِ عَرَفَ مَرَارَةَ الرِّيَاءِ، لَيْسَ مِنْ طَرِيقَةٍ أُخْرَى. يَكُونُ مُخْلِصًا ثُمَّ كَفَى، وَسَلَامٌ عَلَى عِبَادِ اللَّهِ الْمُخْلَصِينَ."
+            },
+            {
+              "type": "heading2",
+              "text": "آخِرُكَ نَتِنٌ يَا هَذَا.."
+            },
+            {
+              "type": "text",
+              "text": "وَإِلَّا فَإِنَّ الرِّيَاءَ يُوَلِّدُ عُجْبًا، يَنْسَى مَعَهُ أَنَّ النَّاسَ تُرَابٌ وَمَاءٌ وَيَنْسَى مِنَّةَ اللَّهِ عَلَيْهِ إِذْ جَعَلَهُ مُسْلِمًا، فَيَتَبَخْتَرُ، وَيَتَصَنَّعُ وَيَتَكَلَّفُ الْمَظَاهِرَ وَالْفَصَاحَةَ، وَيَسْتَأْجِرُ لَهُ حَاشِيَةً تُحِيطُهُ بِهَيْبَةٍ عَارِيَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ دَرَى أَوَّلَهُ وَحَاضِرَهُ وَمُنْتَهَاهُ لَوَقَفَ مَكَانَ الشَّاعِرِ الَّذِي يَصِفُهُ مُتَعَجِّبًا، وَلَزَادَ تَعَجُّبًا!! فَضَائِحُ مُزْرِيَةٌ نَسِيَهَا الْمُعْجَبُ فَضَحِكَ مِنْهَا الشَّاعِرُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "عَجَبٌ مِنْ مُعْجَبٍ بِصُورَتِهِ\nوَكَانَ بِالْأَمْسِ نُطْفَةً مَذِرَهْ\nوَفِي غَدٍ بَعْدَ حُسْنِ صُورَتِهِ\nيَصِيرُ فِي اللَّحْدِ جِيفَةً قَذِرَهْ\nوَهُوَ عَلَى تِيهِهِ وَنَخْوَتِهِ\nمَا بَيْنَ ثَوْبَيْهِ يَحْمِلُ الْعَذِرَهْ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ مَنَعَ الثِّقَاتُ إِسْمَاعَ الثِّقَةِ مِثْلِهِمْ كَلِمَةَ مَدْحٍ فِيهِ، بِسَبَبِ قُرْبِ قَمِيصِ الْعُجْبِ مِنَ النُّفُوسِ، أَلَّا تَتَنَاوَلَهُ يَدُ الْمَمْدُوحِ فَتَلْبَسَهُ، حَتَّى خَشِيَ عُمَرُ بْنُ الْخَطَّابِ عَلَى مِثْلِ أَبِي مُوسَى الْأَشْعَرِيِّ رَضِيَ اللَّهُ عَنْهُمَا مَا قَدْ يُوَلِّدُهُ الْمَدْحُ مِنْ غُرُورٍ فِي نَفْسِهِ فَقَالَ لِأَنَسٍ رَضِيَ اللَّهُ عَنْهُ يَصِفُ أَبَا مُوسَى:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَمَا إِنَّهُ كَيِّسٌ وَلَا تُسْمِعْهَا إِيَّاهُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ وَقَعَ أَحَدٌ فِي الْعُجْبِ، وَعَاوَنَ الثِّقَاتُ الشَّيْطَانَ عَلَى أَخِيهِمْ بِمَدْحِهِمْ لَهُ فِي الْوَجْهِ عَلَى حِينِ غَفْلَةٍ مِنْ أَنْفُسِهِمْ: تَطَوَّرَ الْعُجْبُ إِلَى كِبْرٍ فِيهِ غَمْطُ حَقِّ الْآخَرِينَ، وَنَسِيَ التَّوَاضُعَ. نَعَمْ، كَمَا قَالَ يُونُسُ بْنُ عُبَيْدٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَيْسَ فِي هَذِهِ الْأُمَّةِ رِيَاءٌ خَالِصٌ، وَلَا كِبْرٌ خَالِصٌ.\nفَقِيلَ لَهُ: لِمَاذَا؟\nفَقَالَ: لَا كِبْرَ مَعَ السُّجُودِ، وَلَا رِيَاءَ مَعَ التَّوْحِيدِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ هَذَا السُّجُودَ يُحَقِّقُ الْمَنْزِلَةَ الْوَاطِئَةَ الدُّنْيَا مِنَ الْفَضْلِ، وَفَوْقَهَا دَرَجَاتٌ مِنَ الْفَضْلِ تَتَصَاعَدُ حَتَّى تَسْمُوَ، وَقَدْ أُمِرْنَا بِالْإِتْقَانِ وَالْمَزِيدِ، وَإِنَّمَا ذَلِكَ دِينُ الْمُتَكَاسِلِينَ أَنْ يَرْضَوْا بِالْقَلِيلِ وَيُنَفِّذُوا الضَّرُورِيَّ الَّذِي يَرْفَعُ عَنْهُمْ شُبْهَةَ الْكُفْرِ وَالنِّفَاقِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "أدب الدنيا والدين / ٢١٠."
+            },
+            {
+              "number": 2,
+              "text": "طبقات ابن سعد ٢ / ٣٤٥."
+            }
           ]
         },
         {
@@ -1500,7 +3722,7 @@ const ALAWAIQ_DATA = {
           "paragraphs": [
             "Apakah salahnya bagi seorang da‘i Islam sekiranya dia memuaskan jiwanya—sebagai ganti daripada sikap melampau itu—dengan memiliki izzah (*isti'la'*) mengatasi pola manusia yang menyimpang, dan dalam masa yang sama menghimpunkan sifat tawaduk terhadap saudaranya? Beliau menjelaskan pegangannya kepada sesiapa yang menyangka bahawa dirinya berada dalam percanggahan, seraya berpantun:",
             "> **أَتِيهُ عَلَى كُلِّ الأَنَامِ نَزَاهَةً ... وَأَشْمَخُ، إِلَّا لِلصَّدِيقِ، فَأَدَّبُ**  <span class=\"fn-ref\" data-fn-id=\"60\" title=\"Diwan al-Baha' Zuhair, hlm. 35.\">[60]</span> \n>\n> *(Aku berasa megah mengatasi sekelian manusia demi menjaga maruah kesucian diri,*  \n> *dan aku mengangkat tinggi kepalaku sombong; melainkan kepada sahabat taulan, lalu aku beradab sopan).*",
-            "Ia adalah ketinggian maruah (*syumukh al-nazahah*) yang melapangkan dada seorang da‘i serta mencukupkannya daripada terjerumus ke dalam sifat takbur. Dan ia juga merupakan sifat tawaduk persaudaraan (*tawadu' al-ukhuwwah*) yang menghiasi adab seorang da‘i tanpa sedikit pun terpalit dengan tohmahan tunduk hina (*khunu'*). Bahkan sikap ini menyamai generasi awal pendakwah seramai lima ratus orang yang terdahulu; yang mana Imam al-Banna telah menceritakan kepada kita dalam kitab *Muzakkirat al-Da‘wah wa al-Dā‘iyah* mengenai kisah kerelaan mereka melantik seorang pekerja tukang kayu sebagai amir (ketua) ke atas mereka kerana keluasan kefahaman agama (*al-fiqh*), kesolehan, dan pengorbanan yang ada padanya; serta keengganan mereka memilih seorang yang memiliki ijazah *'Alamiyah* al-Azhar tatkala mereka mendapati tukang kayu tersebut jauh lebih utama daripadanya  <span class=\"fn-ref\" data-fn-id=\"61\" title=\"Hasan al-Banna, Muzakkirat al-Da'wah wa al-Da'iyah, hlm. 108.\">[61]</span> .",
+            "Ia adalah ketinggian maruah (*syumukh al-nazahah*) yang melapangkan dada seorang da‘i serta mencukupkannya daripada terjerumus ke dalam sifat takbur. Dan ia juga merupakan sifat tawaduk persaudaraan (*tawadu' al-ukhuwwah*) yang menghiasi adab seorang da‘i tanpa sedikit pun terpalit dengan tohmahan tunduk hina (*khunu'*). Bahkan sikap ini menyamai generasi awal pendakwah seramai lima ratus orang yang terdahulu; yang mana Imam al-Banna telah menceritakan kepada kita dalam kitab *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah* mengenai kisah kerelaan mereka melantik seorang pekerja tukang kayu sebagai amir (ketua) ke atas mereka kerana keluasan kefahaman agama (*al-fiqh*), kesolehan, dan pengorbanan yang ada padanya; serta keengganan mereka memilih seorang yang memiliki ijazah *'Alamiyah* al-Azhar tatkala mereka mendapati tukang kayu tersebut jauh lebih utama daripadanya  <span class=\"fn-ref\" data-fn-id=\"61\" title=\"Hasan al-Banna, Mudhakkirāt al-Da'wah wa al-Da'iyah, hlm. 108.\">[61]</span> .",
             "Oleh sebab itulah mereka tetap teguh berdiri, dan hati mereka diselubungi ketenangan (*al-sakīnah*) di bawah naungan dakwah.",
             "Tidakkah engkau melihat bahawa sesiapa yang mendongakkan kepalanya ke arah bumbung, nescaya bumbung itu akan memecahkan kepalanya; manakala sesiapa yang menundukkan kepalanya: nescaya bumbung itu akan menaungi dan melindunginya?",
             "Oleh itu, janganlah engkau mendongak sombong ke atas saudara-saudaramu, dan rendahkanlah sayapmu kepada orang-orang yang beriman; nescaya engkau akan mendapati bumbung dakwah ini sarat dengan naungan yang rendang dan rimbun, yang tiada seorang pun dapat menghalangmu daripadanya."
@@ -1514,7 +3736,48 @@ const ALAWAIQ_DATA = {
             {
               "id": 61,
               "number": 61,
-              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 108."
+              "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 108."
+            }
+          ],
+          "title_ar": "احْذَرِ السَّقْفَ!",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "احْذَرِ السَّقْفَ!"
+            },
+            {
+              "type": "text",
+              "text": "وَمَاذَا عَلَى دَاعِيَةِ الْإِسْلَامِ لَوْ أَشْبَعَ نَفْسَهُ بَدَلَ ذَلِكَ بِاسْتِعْلَاءٍ عَلَى نَمُوذَجِ النَّاسِ الْمُنْحَرِفِ، وَجَمَعَ فِي الْوَقْتِ نَفْسِهِ تَوَاضُعًا لِأَخِيهِ؟ وَيُبَيِّنُ مَذْهَبَهُ لِمَنْ يَظُنُّ أَنَّهُ فِي تَنَاقُضٍ فَيَقُولُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَتِيهُ عَلَى كُلِّ الْأَنَامِ نَزَاهَةً\nوَأَشْمَخُ، إِلَّا لِلصَّدِيقِ، تَأَدُّبَا"
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ شُمُوخُ النَّزَاهَةِ، يَسَعُ الدَّاعِيَةَ، يُغْنِيهِ عَنِ الْكِبْرِ. وَهُوَ تَوَاضُعُ الْإِخْوَةِ يَتَأَدَّبُ بِهِ الدَّاعِيَةُ بِلَا تُهْمَةِ خُنُوعٍ، بَلْ يَلْحَقُ بِرَعِيلٍ مِنْ دُعَاةٍ خَمْسِمِائَةٍ سَبَقُوهُ، قَصَّ الْإِمَامُ الْبَنَّا عَلَيْنَا فِي مُذَكِّرَاتِ الدَّعْوَةِ وَالدَّاعِيَةِ قِصَّةَ رِضَاهُمْ بِعَامِلِ نَجَّارٍ أَمِيرًا عَلَيْهِمْ لِمَا عِنْدَهُ مِنَ الْفِقْهِ وَالصَّلَاحِ وَالتَّضْحِيَةِ، وَإِعْرَاضِهِمْ عَمَّنْ يَحْمِلُ شَهَادَةَ الْأَزْهَرِ الْعَالَمِيَّةَ لَمَّا وَجَدُوا النَّجَّارَ أَفْضَلَ مِنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ ثَبَتُوا، وَغَشِيَتْ قُلُوبَهُمُ السَّكِينَةُ فِي ظِلَالِ الدَّعْوَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "(أَلَا تَرَى أَنَّهُ مَنْ شَمَخَ بِرَأْسِهِ إِلَى السَّقْفِ شَجَّهُ، وَمَنْ تَطَأْطَأَ: أَظَلَّهُ وَأَكَنَّهُ)؟"
+            },
+            {
+              "type": "text",
+              "text": "فَلَا تَشْمَخْ عَلَى أُخُوَّتِكَ، وَاخْفِضْ جَنَاحَكَ لِلْمُؤْمِنِينَ، تَجِدْ سَقْفَ الدَّعْوَةِ وَارِفَ الظِّلَالِ لَنْ يَحْرِمَكَ أَحَدٌ مِنْهُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "ديوان البهاء زهير / ٣٥."
+            },
+            {
+              "number": 2,
+              "text": "مذكرات الدعوة والداعية / ١٠٨."
             }
           ]
         }
@@ -1533,7 +3796,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 52,
           "number": 52,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 23."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 23."
         },
         {
           "id": 53,
@@ -1578,7 +3841,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 61,
           "number": 61,
-          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 108."
+          "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 108."
         }
       ],
       "summary": "* **Asas Penyatuan Rohani Menurut Salafussoleh:**\n\n  Jiwa manusia adalah tentera yang dikerah (*al-arwah junud mujannadah*); yang sehaluan akan berpadu dan yang berbeza akan bertelingkah. Penyatuan saf luaran (*ta’līf al-abdan*) tidak akan bertahan lama tanpa penyatuan jiwa yang mendalam (*ta’līf al-arwah*).\n\n* **Tarbiah Jama'iyah Menutup Lompang Permusuhan:**\n\n  Jemaah wajib mengamalkan perkongsian kebaikan antara ahli. Kelemahan seorang anggota ditampung oleh kelebihan anggota yang lain, sekali gus menghalang musuh daripada mengeksploitasi jurang perselisihan.\n\n* **Ukhuwah Bukan Sekadar Slogan:**\n\n  Ukhuwah sejati menuntut pengorbanan (*ithar*), berlapang dada memaafkan kesilapan sahabat, dan mendoakan saudara seperjuangan di belakang tabir."
@@ -1601,7 +3864,19 @@ const ALAWAIQ_DATA = {
             "Apabila sesuatu teori mengemukakan dakwaannya, maka detik-detik genting dan bahang cabaranlah yang pada saat itu akan membuktikan sama ada ia benar atau dusta; lantas intipatinya akan bertapak kukuh atau diabaikan, serta menjadi asas dalam muamalah dan penilaian keutamaan, ataupun ia disisihkan.",
             "Ketika 'Ubaidullah bin 'Abdillah bin 'Utbah mengemukakan teorinya berkenaan watak-watak rohani yang serasi (*al-asykal al-ruhiyah al-mu'talifah*), lalu mengujinya ke atas sahabat-sahabat dan anak-anak muridnya, sudah sewajarnya beliau menanti hari penentu (*yaum fasl*) yang akan menyokong pegangannya atau mengkhianatinya; yang seterusnya akan menjamin kelangsungan penyampaiannya kepada generasi-generasi terkemudian, ataupun membiarkannya tenggelam ditelan kelupaan."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "الْجُنْدِيَّةُ طَرِيقُ الْقِيَادَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "حِينَ تَدَّعِي نَظَرِيَّةٌ مَا دَعْوَاهَا، فَإِنَّ اللَّحَظَاتِ الْحَرِجَةَ وَحَرَارَةَ التَّحَدِّيَاتِ هِيَ الَّتِي تُكَذِّبُهَا آنَذَاكَ أَوْ تُصَدِّقُهَا، فَيَرْسَخُ مَدْلُولُهَا أَوْ يُهْمَلُ، وَيَصِيرُ أَسَاسًا فِي التَّعَامُلِ وَالتَّفَاضُلِ أَوْ يُعْرَضُ عَنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَحِينَ أَدْلَى عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بِنَظَرِيَّتِهِ فِي الْأَشْكَالِ الرُّوحِيَّةِ الْمُؤْتَلِفَةِ، وَجَرَّبَهَا فِي أَصْحَابِهِ وَتَلَامِذَتِهِ، كَانَ عَلَيْهِ أَنْ يَنْتَظِرَ يَوْمَ فَصْلٍ يُؤَيِّدُ مَذْهَبَهُ أَوْ يَخُونُهُ، فَيَتَكَفَّلَ بِنَقْلِهِ لِلْأَجْيَالِ اللَّاحِقَةِ، أَوْ يُسْلِمَهُ النِّسْيَانَ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c9_s1",
@@ -1622,6 +3897,47 @@ const ALAWAIQ_DATA = {
               "id": 62,
               "number": 62,
               "text": "Ibnu Sa‘d, *Al-Tabaqat al-Kubra*, jld. 5, hlm. 340."
+            }
+          ],
+          "title_ar": "الْإِمَارَةُ حِمْلٌ ثَقِيلٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْإِمَارَةُ حِمْلٌ ثَقِيلٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ كَانَ يَوْمُ خِلَافَةِ تِلْمِيذِهِ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ هُوَ ذَاكَ الْيَوْمَ الْفَصْلَ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَئِنْ لَمْ يَكُنْ ثَمَّةَ جَيْشٌ عَاصٍ يَتَحَدَّى تِلْمِيذَهُ وَرَاءَ أَسْوَارِ دِمَشْقَ، فَإِنَّ هُنَاكَ تَحَدِّيَاتِ نَفْسٍ مُقْبِلَةٍ عَلَى إِغْرَاءَاتِ الرِّيَاسَةِ، وَبَطَرًا اجْتِمَاعِيًّا، وَرَخَاوَةً خَلَفَ لِسَلَفِ الْهِمَّةِ وَالْجِهَادِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ كُلِّ خُطْوَةٍ لِعُمَرَ حِينَ كَانَ يَرْتَقِي الْمِنْبَرَ لِيَخْطُبَ خُطْبَتَهُ الْأُولَى: كَانَتْ تَرْتَجِفُ قُلُوبُ الَّذِينَ يَظُنُّونَ أَنَّ عُبَيْدَ اللَّهِ قَدْ أَحْيَا فِيهِمْ فِقْهًا كَادَ يَنْحَرِفُ بِالتَّأْوِيلِ، وَتَزْدَادُ دَقَّاتُ قُلُوبِهِمْ مَعَ اسْتِدَارَةِ عُمَرَ، يَخَافُونَ أَنْ تَغْلِبَ شَهْوَةٌ تُنَفِّرُ النَّاسَ عَنْ مَذْهَبِهِمُ التَّرْبَوِيِّ، وَتُزَهِّدُهُمْ فِيهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا رَجْفَةُ الْمَوْقِفِ الْحَاسِمِ، لَا الشَّكُّ فِي الْفِقْهِ الْمُسْنَدِ، إِذْ رُبَّمَا كَانَ لِلْخَوْفِ مَعْنًى لَوْ كَانَ لِسَانُ عُمَرَ يَتَكَلَّمُ أَوْ عَقْلُهُ الْمُجَرَّدُ لَكِنَّهَا كَانَتْ دُمُوعُهُ ثَمَّ، وَكَانَ قَلْبُهُ.."
+            },
+            {
+              "type": "text",
+              "text": "كَانَ فَوْقَ الْمِنْبَرِ خِرِّيجُ مَدْرَسَةٍ يُحَاوِلُ أَنْ يَفِيَ لِأُسْتَاذِهِ، وَيُطَمْئِنَ أَشْكَالَهُ، وَيَحْزَنُ مُتَوَاضِعًا لِفِتْيَانٍ لَمْ يَعْرِفُوا مَا عَرَفَ فَتَفَرَّقُوا، فَانْطَلَقَ يُعْلِنُ انْتِصَارَ عُبَيْدِ اللَّهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَلَا إِنِّي لَسْتُ بِخَيْرِكُمْ، وَلَكِنِّي رَجُلٌ مِنْكُمْ، غَيْرَ أَنَّ اللَّهَ جَعَلَنِي أَثْقَلَكُمْ حِمْلًا)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الشُّعُورُ هُوَ أَدْنَى مَا تَحُسُّ بِهِ الْأَرْوَاحُ الْمُؤَلَّفَةُ وَتَتَمَيَّزُ بِهِ عَنْ غَيْرِهَا، فَحِينَ تَزُولُ الْمَزَايَا الْمُصْطَنَعَةُ، وَالطِّبَاعُ الْمُتَكَلَّفَةُ، وَيَحُلُّ التَّوَاضُعُ، وَتَسُودُ الْأُخُوَّةُ: لَنْ يَبْقَى مِنْ مَعْنَى الْإِمَارَةِ وَالرِّئَاسَةِ إِلَّا ثِقَلُهَا الثَّقِيلُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "طبقات ابن سعد ٥ / ٣٤٠."
             }
           ]
         },
@@ -1648,7 +3964,59 @@ const ALAWAIQ_DATA = {
             "Kebimbangan beliau ini merupakan suatu kebenaran yang tidak berlebih-lebihan. Sesungguhnya syariat Allah SWT dan uruf fitrah orang-orang yang beriman sentiasa menjauhi perbuatan memburu kepimpinan. Maka sesiapa yang memburunya, pasti dia terpaksa mencari-cari dalih untuk menghalalkannya; lantas dia akan memperelok perkara yang keji, maka terjadilah bid‘ah; dan dia akan menindas serta memusuhi sesiapa yang menyelisihinya, maka merebaklah kesesatan. Sesiapa yang meneliti lembaran sejarah zaman selepas kewafatan Umar...",
             "...nescaya dia akan menyedari hakikat tersebut. Hati-hati manusia ketika itu telah berpaling menjauhi keburukan yang telah didedahkan oleh Umar dan mereka benar-benar meyakininya; melainkan satu hati sahaja daripada kalangan kerabatnya, iaitu jiwa yang mabuk gilakan takhta kepimpinan, lalu dia meracuni Umar sehingga wafat. Maka bermulalah era kesesatan dan tahun-tahun penderitaan yang kering-kontang."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "عُمَرُ يُطَوِّرُ مَذْهَبَ التَّأْلِيفِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "عُمَرُ يُطَوِّرُ مَذْهَبَ التَّأْلِيفِ"
+            },
+            {
+              "type": "text",
+              "text": "لَقَدْ أَبْرَدَ عُمَرُ حَقًّا بِكَلِمَاتِهِ هَذِهِ قُلُوبًا طَالَ هَمُّهَا وَاشْتِيَاقُهَا إِلَى رُؤْيَةِ وَاقِعٍ يَظُنُّهُ الضُّعَفَاءُ خَيَالَ مِثَالِيَّاتٍ، وَتَحْلِيقَ تَمَنِّيَاتٍ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، كَانَتْ كَلِمَاتُ عُمَرَ وَعْدًا لِمُسْتَقْبَلٍ، وَإِخْبَارًا عَنْ شُعُورٍ مُتَوَارٍ فِي كَامِنِ الصَّدْرِ، وَلَكِنْ كَفَى بِوُعُودِ الْأَحْرَارِ ضَمَانًا، وَبِأَخْبَارِهِمْ صِدْقًا."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ أَسْلَسَ لَهُ النَّاسُ الْقِيَادَ، وَحَصَلَ مِنْهُمْ تَجَاوُبٌ سَرِيعٌ مَعَهُ، أَحْسَنَ عُمَرُ اسْتِغْلَالَهُ أَيَّمَا إِحْسَانٍ، فَطَوَّرَ نَظَرِيَّةَ أُسْتَاذِهِ فِي التَّأْلِيفِ، فَجَعَلَ ابْتِدَاءَ التَّرْبِيَةِ يَنْطَلِقُ مِنْ مُعَالَجَةِ أَعْقَدِ عُقْدَتَيْنِ فِي الْجَمَاعَاتِ، عُقْدَةِ الْفَرَاغِ، وَعُقْدَةِ حُبِّ الرِّئَاسَةِ وَالتَّنَازُعِ عَلَيْهَا."
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُطَالِعُ لِسِيرَةِ عُمَرَ يَجِدُ بِشِدَّةٍ اهْتِمَامَهُ بِعِلَاجِ هَذَيْنِ الْعَيْبَيْنِ وَاضِحًا، وَظَلَّ تَأْثِيرُهُ فِي ذَلِكَ يُنْطِقُ الشَّاعِرَ بَعْدَ الشَّاعِرِ، وَالْحَكِيمَ بَعْدَ الْحَكِيمِ، يَسْتَمِدُّونَ مِنْ تَجْرِبَتِهِ مَعَانِيَ الْإِصْلَاحِ."
+            },
+            {
+              "type": "text",
+              "text": "عَرَفَ عُمَرُ سَيِّئَاتِ الْفَرَاغِ، فَأَوْجَدَ لِلنَّاسِ شُغْلَ خَيْرٍ أَلْهَاهُمْ، إِنْ لَمْ يَكُنْ عَمَلًا عُمْرَانِيًّا وَسَعْيًا فِي مَصَالِحِ الْمُسْلِمِينَ، فَشُغْلًا تَأَمُّلِيًّا مَعَ النَّفْسِ، وَفِكْرًا فِي الْقَلْبِ، يَفِيضَانِ مِنْ بَعْدُ عَزَمَاتٍ فَنَهَضَاتٍ."
+            },
+            {
+              "type": "text",
+              "text": "لَقَدْ أَخْرَجَهُمْ مِنَ الْغَفْلَةِ وَالْإِهْمَالِ وَالْبُرُودِ، إِلَى التَّذَكُّرِ وَالْفَحْصِ وَالِاسْتِدْرَاكِ، وَكَفَى بِهَذَا الْإِخْرَاجِ نَجَاحًا عِنْدَ مَنْ يَعْرِفُ تَرْبِيَةَ الْجَمَاعَاتِ. وَفِي خُطَبِهِ وَكَلِمَاتِهِ كُلِّهَا تَسْمِيَةٌ وَإِشَارَةٌ إِلَى عُيُوبِ النُّفُوسِ، وَطُرُقِ إِصْلَاحِهَا، وَتَرَقُّبِ الْمَوْتِ، وَرَجَاءِ رَحْمَةِ اللَّهِ، وَخَوْفِ عِقَابِهِ. ثُمَّ زَادَ فَاسْتَقْدَمَ الْخَوَارِجَ إِلَى دِمَشْقَ، وَأَمَرَهُمْ بِإِنْهَاءِ تَفَرُّدِهِمْ وَلُزُومِ الْجَمَاعَةِ، وَذَكَّرَهُمْ ضَرَرَ الْفُرْقَةِ، فَبَاتَ جَمِيعُ النَّاسِ فِي شُغْلٍ وَادِّكَارٍ، بِمِثْلِهِمَا انْتَفَعَ أَبُو الْعَتَاهِيَةِ مِنْ بَعْدُ، فَاتَّضَحَتْ لَهُ مَثَالِبُ الْفَرَاغِ، فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "مَا أَحْسَنَ الشُّغْلَ فِي تَدْبِيرِ مَنْفَعَةٍ\nأَهْلُ الْفَرَاغِ ذَوُو خَوْضٍ وَإِرْجَافِ"
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُشْتَغِلُ جَادٌّ فِيمَا هُوَ فِيهِ، يُرَبِّي قَلْبَهُ، وَيُعْلِي هِمَّتَهُ، وَالْفَارِغُ الْكَسُولُ يُفَتِّشُ فِي الْفِتَنِ عَنْ لَهْوٍ يُؤْنِسُهُ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ دَعَا عُمَرُ ثَانِيَةً إِلَى زُهْدٍ فِي الْمَنَاصِبِ هُوَ أَهَمُّ مِنَ الزُّهْدِ فِي الْأَمْوَالِ، وَاسْتَخْلَصَ مِنَ الْفِتَنِ الَّتِي حَدَثَتْ فِي الصَّدْرِ الْأَوَّلِ دُرُوسًا، وَوَعَظَ الْمُسْتَشْرِفِينَ لِلرِّئَاسَةِ مَوَاعِظَ أَمَاتَتْ فِيهِمْ حُبَّهَا، بِمِثْلِهَا انْتَفَعَ أَبُو الْعَتَاهِيَةِ مَرَّةً أُخْرَى، فَحَذَّرَكَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أُخَيَّ: مَنْ عَشِقَ الرِّئَاسَةَ خِفْتُ أَنْ\nيَطْغَى وَيُحْدِثَ بِدْعَةً وَضَلَالَا"
+            },
+            {
+              "type": "text",
+              "text": "وَتَخَوُّفُهُ هَذَا صَوَابٌ لَمْ يُبَالِغْ فِيهِ، فَإِنَّ شَرْعَ اللَّهِ وَعُرْفَ الْمُؤْمِنِينَ يَنْفِرَانِ عَنْ طَلَبِ الرِّئَاسَةِ، فَمَنْ طَلَبَهَا تَمَحَّلَ لِذَلِكَ وَلَا بُدَّ، فَيُزَيِّنُ الذَّمِيمَ، فَتَكُونُ الْبِدْعَةُ، وَيَقْمَعُ الْمُخَالِفَ لَهُ وَيُعَادِيهِ، فَتَكُونُ الضَّلَالَةُ، وَمَنْ نَظَرَ إِلَى عَهْدِ مَا بَعْدَ عُمَرَ أَدْرَكَ ذَلِكَ، فَإِنَّ الْقُلُوبَ عَزَفَتْ عَمَّا قَبَّحَهُ لَهَا وَآمَنَتْ، إِلَّا قَلْبًا وَاحِدًا مِنْ قُلُوبِ أَقْرِبَائِهِ، عَشِقَ الرِّئَاسَةَ، فَسَقَاهُ السُّمَّ، فَمَاتَ عُمَرُ، فَكَانَ عَصْرُ الضَّلَالَةِ، وَالسَّنَوَاتُ الْعِجَافُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c9_s3",
@@ -1670,11 +4038,75 @@ const ALAWAIQ_DATA = {
             "Sesiapa yang belum pernah melalui pengalaman amal jamā‘ī barangkali akan berasa hairan atau menganggap perkara ini mustahil; namun sesiapa yang mengalaminya pasti menyimpan pelbagai kisah yang membenarkan pandangan al-Fuḍayl ini sebenar-benar pembenaran... [bersambung ke Muka Surat 89].",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan daripada Muka Surat 88 berkaitan pandangan al-Fuḍayl bin 'Iyadh raḥimahullāh):*",
-            "...membenarkan pandangan al-Fuḍayl ini sebenar-benar pembenaran. Kerana sesungguhnya amal Islami ketika mengabaikan proses tapisan (*al-intiqā’'*), lalu dilekakan oleh keghairahan memperbanyakkan bilangan ahli (*al-takatsur bi al-a'dha'*): nescaya ia akan dimasuki oleh golongan perosak yang mencampuradukkan urusan (*ashab al-takhliț*), lantas muncul di persekitarannya orang-orang yang berpenyakit persis dengan apa yang disifatkan oleh al-Fuḍayl.",
+            "...membenarkan pandangan al-Fuḍayl ini sebenar-benar pembenaran. Kerana sesungguhnya amal Islami ketika mengabaikan proses tapisan (*al-intiqā’*), lalu dilekakan oleh keghairahan memperbanyakkan bilangan ahli (*al-takatsur bi al-a'dha'*): nescaya ia akan dimasuki oleh golongan perosak yang mencampuradukkan urusan (*aṣḥāb al-takhliț*), lantas muncul di persekitarannya orang-orang yang berpenyakit persis dengan apa yang disifatkan oleh al-Fuḍayl.",
             "Sesiapa yang tidak memiliki sifat zuhud terhadap jawatan kepimpinan, maka dia telah menjadi orang yang tiada harapan lagi kebaikannya di sisi al-Fuḍayl; iaitu sekalipun dia zuhud terhadap harta benda, kelazatan makanan, dan kecantikan wanita. Ini kerana *\"Zuhud terhadap kepimpinan itu jauh lebih sukar berbanding zuhud terhadap dunia,\"* sebagaimana yang ditegaskan oleh sahabat beliau dan sahabat al-Thawrī, iaitu tokoh yang zuhud, Yusuf bin Asbath *raḥimahullāh*.",
             "Kata-kata ini bukanlah diucapkan secara semberono atau sesuka hati; bahkan renungan mereka terhadap kesudahan generasi yang mereka kenali berfungsi persis dengan sistem jabatan perangkaan moden hari ini. Mereka menghitung sesiapa yang telah mencapai kesempurnaan dan siapa yang gugur berkurangan; siapa yang sampai ke destinasi dan siapa yang tergelincir langkahnya; serta bentuk keterlanjuran yang menjatuhkannya, sama ada ia berlaku pada permulaan jalan, di pertengahannya, atau ketika hampir tiba ke garisan penamat yang mana tidak berbaki melainkan selangkah sahaja lagi menuju kemenangan; kemudian mereka mengemukakan kepadamu hasil perangkaan tersebut dalam untaian mutiara kata mereka ini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "مَدْرَسَةُ الثَّوْرِيِّ تُوَاصِلُ التَّرْبِيَةَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مَدْرَسَةُ الثَّوْرِيِّ تُوَاصِلُ التَّرْبِيَةَ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَمَّا هَالَتِ الْمُرَبِّينَ تِلْكَ الضَّلَالَةُ الَّتِي عَكَّرَتْ صَفَاءَ تَارِيخِ الْمُسْلِمِينَ بَعْدَ عُمَرَ: أَصْفَقُوا عَلَى ذَمِّ التَّنَازُعِ عَلَى الرِّئَاسَةِ وَتَحْذِيرِ الْأَجْيَالِ اللَّاحِقَةِ مِنْهُ، وَجَعَلُوهُ أَصْلًا مُسْتَقِلًّا مِنْ أُصُولِ التَّرْبِيَةِ الْإِسْلَامِيَّةِ، يَتَجَاوَزُ أَنْ يَكُونَ مُجَرَّدَ عِلَاجِ وَاقِعٍ أَرْهَقَ الَّذِينَ بَعْدَ عُمَرَ."
+            },
+            {
+              "type": "text",
+              "text": "فَلِلثَّوْرِيِّ كَلَامٌ كَثِيرٌ جَزْلٌ فِي ذَلِكَ تَصَدَّرَ بِهِ الْمُرَبِّينَ، يَبْدَؤُهُ بِتَقْرِيرِ وَاقِعِ النَّاسِ، فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا رَأَيْتُ الزُّهْدَ فِي شَيْءٍ أَقَلَّ مِنْهُ فِي الرِّيَاسَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَرُؤْيَاهُ هَذِهِ ظَلَّتْ تُؤَرِّقُهُ، حَتَّى أَمْسَكَ بِقَلَمِهِ يَكْتُبُ رِسَالَتَهُ الْمَشْهُورَةَ إِلَى صَاحِبِهِ عَبَّادِ بْنِ عَبَّادٍ، وَإِلَى كُلِّ عَبَّادٍ مِنَ الدُّعَاةِ فِي كُلِّ الْأَجْيَالِ، أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِيَّاكَ وَحُبَّ الرِّيَاسَةِ، فَإِنَّ الرَّجُلَ تَكُونُ الرِّيَاسَةُ أَحَبَّ إِلَيْهِ مِنَ الذَّهَبِ وَالْفِضَّةِ، وَهُوَ بَابٌ غَامِضٌ لَا يُبْصِرُهُ إِلَّا الْبَصِيرُ مِنَ الْعُلَمَاءِ السَّمَاسِرَةِ، فَتَفَقَّدْ نَفْسَكَ، وَاعْمَلْ بِنِيَّةٍ)."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ جَسَّدَ حَقِيقَةً يَنْسَاهَا طُلَّابُ الرِّئَاسَةِ، فَذَكَّرَهُمْ أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ طَلَبَ الرِّيَاسَةَ قَبْلَ مَجِيئِهَا: فَرَّتْ مِنْهُ)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ: يَبْقَى عَلَيْهِ وِزْرُ الشَّوْقِ الْآثِمِ، وَزَفْرَةُ الصَّدْرِ الرَّاغِمِ، لَيْسَ إِلَّا، وَيَرْجِعُ صِفْرَ الْيَدَيْنِ، وَبِخُفَّيْ حُنَيْنٍ، لَمْ يَذْهَبْ لِأَبْعَدَ مِنْ فَضْحِ نَفْسِهِ أَمَامَ جُمْهُورِ الْعَامِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَمَا كَانَتْ نَظَرِيَّةُ الْأَشْكَالِ الْمُؤْتَلِفَةِ مَذْهَبًا لِعُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ جَسَّدَهُ فِي جَمَاعَةِ عَمَلٍ مُتَآخِيَةٍ اسْتَدْرَكَتِ التَّفَرُّقَ، كَانَ نِدَاءُ الْحَذَرِ فِي طَلَبِ الرِّئَاسَةِ مَذْهَبًا لِلثَّوْرِيِّ جَسَّدَهُ فِي جَمَاعَةِ زُهْدٍ مُحْتَسِبَةٍ. اسْتَدْرَكَتْ تَفَرُّقًا آخَرَ، وَلَانَتْ لَهَا نَفْسُ هَارُونَ الرَّشِيدِ، فَشَغَلَ النَّاسَ مَعَهُ بِحَجٍّ أَوْ بِغَزْوٍ، سَنَةً فَسَنَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَعَلَّ الْفُضَيْلَ بْنَ عِيَاضٍ هُوَ أَهَمُّ أَرْكَانِ تِلْكَ الْجَمَاعَةِ الَّتِي عَضَّدَتِ الثَّوْرِيَّ فِي شَرْحِ مَذْهَبِهِ مِنْ بَعْدِهِ، إِذْ صَحِبَهُ وَأَخَذَ عِلْمَهُ، وَتَأَخَّرَتْ وَفَاتُهُ عَنْهُ قَرَابَةَ ثَلَاثِينَ سَنَةً، كَانَ يُكْثِرُ خِلَالَهَا ذَمَّ التَّكَلُّفِ فِي طَلَبِ الرِّيَاسَاتِ، وَعَلَى الْأَخَصِّ تَرْكِيزُهُ عَلَى كَشْفِ النَّفْسِيَّةِ الْمُعَقَّدَةِ الْغَرِيبَةِ الَّتِي يَحْمِلُهَا طَالِبُ الرِّيَاسَةِ. يَقُولُ الْفُضَيْلُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا أَحَبَّ أَحَدٌ الرِّيَاسَةَ إِلَّا أَحَبَّ ذِكْرَ النَّاسِ بِالنَّقَائِصِ وَالْعُيُوبِ لِيَتَمَيَّزَ هُوَ بِالْكَمَالِ، وَيَكْرَهُ أَنْ يَذْكُرَ النَّاسُ أَحَدًا عِنْدَهُ بِخَيْرٍ. وَمَنْ عَشِقَ الرِّيَاسَةَ فَقَدْ تُوُدِّعَ مِنْ صَلَاحِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَمَنْ لَمْ يُجَرِّبِ الْأَعْمَالَ الْجَمَاعِيَّةَ يَسْتَغْرِبُ مِثْلَ هَذَا أَوْ يَسْتَبْعِدُهُ، وَلَكِنَّ الْمُمَارِسَ يَحْفَظُ قَصَصًا تُصَدِّقُ الْفُضَيْلَ أَيَّمَا تَصْدِيقٍ، فَإِنَّ الْعَمَلَ الْإِسْلَامِيَّ حِينَ يَدَعُ الِانْتِقَاءَ، وَيُلْهِيهِ التَّكَاثُرُ بِالْأَعْضَاءِ: يَدْخُلُهُ أَصْحَابُ التَّخْلِيطِ، وَيَظْهَرُ فِي مُحِيطِهِ مِثْلُ هَذَا الَّذِي وَصَفَهُ الْفُضَيْلُ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ لَمْ يَزْهَدْ فِي الرِّيَاسَةِ صَارَ مَيْؤُوسًا مِنْهُ عِنْدَ الْفُضَيْلِ، أَيْ وَإِنْ زَهِدَ فِي الْأَمْوَالِ وَأَطَايِبِ الطَّعَامِ وَجَمَالِ النِّسَاءِ، لِأَنَّ (الزُّهْدَ فِي الرِّيَاسَةِ أَشَدُّ مِنَ الزُّهْدِ فِي الدُّنْيَا). كَمَا يَقُولُ صَاحِبُهُ وَصَاحِبُ الثَّوْرِيِّ، الزَّاهِدُ يُوسُفُ بْنُ أَسْبَاطٍ."
+            },
+            {
+              "type": "text",
+              "text": "كَلَامٌ لَا يَقُولُونَهُ اعْتِبَاطًا، بَلْ كَانَتْ تَأَمُّلَاتُهُمْ فِي مَصَائِرِ الْجِيلِ الَّذِي عَرَفُوهُ تَعْمَلُ كَعَمَلِ دَوَائِرِ الْإِحْصَاءِ الْحَدِيثَةِ، يُحْصُونَ مَنْ كَمُلَ وَنَقَصَ، وَمَنْ وَصَلَ وَمَنْ خَانَتْهُ قَدَمُهُ، وَالْعَثْرَةَ الَّتِي عَثَرَهَا، إِنْ كَانَتْ فِي أَوَّلِ الطَّرِيقِ، أَوْ عِنْدَ أَوْسَطِهِ، أَوْ لَمَّا كَادَ أَنْ يَنْتَهِيَ وَلَمْ يَبْقَ لَهُ إِلَّا خُطْوَةُ الْفَوْزِ، ثُمَّ يُعْطُونَكَ نَتَائِجَ الْإِحْصَاءِ فِي أَقْوَالِهِمْ هَذِهِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c9_s4",
@@ -1689,7 +4121,39 @@ const ALAWAIQ_DATA = {
             "> **وَلِذَاكَ كَانُوا لَا يُرَأَّسُ مِنْهُمُ ... مَنْ لَمْ يُجَرِّبْ حَزْمَهُ مَرْؤُوسَا**  \n> **مَنْ لَمْ يَقُدْ فَيَطِيرَ فِي خَيْشُومِهِ ... رَهَجُ الخَمِيسِ فَلَنْ يَقُودَ خَمِيسَا**  \n>\n> *(Oleh sebab itulah mereka tidak melantik sesiapa pun menjadi ketua,*  \n> *yang belum teruji ketegasannya ketika menjadi orang bawahan.*  \n> *Sesiapa yang belum pernah dipimpin lalu hidungnya diterbangkan,*  \n> *debu kemaraan bala tentera, nescaya dia tidak akan mampu memimpin angkatan tentera).*",
             "Ia merupakan undang-undang perkembangan bertahap dan fasa ujian kelayakan. Sekiranya pekerja dakwah melakukan kesalahan adab keperajuritan (*adab al-jundiyah*) sepanjang fasa tersebut, lalu bersikap terburu-buru dan melampaui batas kedudukannya: nescaya dia akan dihukum dengan dihalang daripada memegang sebarang tanggungjawab, diseru agar bertaubat, serta dikembalikan ke titik permulaan untuk memulakan kembali usahanya dari awal."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "تَجْرِيبٌ وَتَدَرُّجٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "تَجْرِيبٌ وَتَدَرُّجٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَخَذَ الشِّعْرُ أَيْضًا دَوْرَهُ فِي التَّحْذِيرِ آنَذَاكَ، وَلَفَتَ الشُّعَرَاءُ أَنْظَارَ الْمُتَنَازِعِينَ إِلَى كَثْرَةِ الْأَعْدَاءِ مِنْ حَوْلِهِمْ، وَشَمَاتَتِهِمْ بِالَّذِي يَحْصُلُ بَيْنَ الْمُؤْمِنِينَ، وَانْتِفَاعِهِمْ بِهِ نَفْعًا مُبَاشِرًا فِي عَمَلٍ جَادٍّ إِيجَابِيٍّ يَسْتَغِلُّ فُرْصَةَ انْشِغَالِ الْمُؤْمِنِينَ بِأَنْفُسِهِمْ، فَأَرْسَلَهَا شَاعِرُ ذَاكَ الْعَصْرِ زَفْرَةَ أَلَمٍ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِنَّ التَّنَازُعَ فِي الرِّئَاسَةِ زَلَّةٌ\nلَا تُسْتَقَالُ، وَدَعْوَةٌ لَمْ تُنْصَرِ\nأَوَ مَا تَرَوْنَ الشَّامِتِينَ أَمَامَكُمْ\nوَوَرَاءَكُمْ مِنْ مُضْمِرٍ أَوْ مُظْهِرِ"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا فِي الْحَقِيقَةِ هُوَ الْوَصْفُ الدَّائِمُ لِظُرُوفِ وَآثَارِ كُلِّ نِزَاعٍ، بَلْ إِنَّ كَثْرَةَ الْأَعْدَاءِ الْيَوْمَ، وَخُطَطَهُمُ الْمُنَظَّمَةَ، تَجْعَلُ الْمِحْنَةَ الْحَالِيَةَ أَعْنَفَ مِحْنَةٍ مَرَّ بِهَا الْإِسْلَامُ فِي تَارِيخِهِ، وَتَسْتَدْعِي أَقْصَى دَرَجَاتِ الْوَحْدَةِ الْإِيمَانِيَّةِ بَيْنَ الْعَامِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَالنَّجَاةُ مِنْ فِتَنِ الْيَوْمِ لَنْ يَكُونَ إِلَّا بِاللُّجُوءِ إِلَى الشَّرْطِ الَّذِي وَضَعَهُ سَلَفُنَا بِالْأَمْسِ وَأَوْدَعُوا فِيهِ خُلَاصَةَ تَجْرِبَتِهِمْ فِي اكْتِشَافِ مَسْلَكِ الْوُصُولِ الصَّحِيحِ إِلَى الرِّئَاسَةِ، فَإِنَّهُمْ لَمْ يَعْتَرِفُوا إِلَّا بِالطَّاعَةِ طَرِيقًا إِلَى الْقِيَادَةِ، وَجَزَمُوا بِأَنَّ مَنْ لَمْ يَكُنْ فِي آخِرِ الصُّفُوفِ، تَغْمُرُهُ عَجَاجَةُ الْمُتَقَدِّمِينَ، فَلَنْ يَسْتَطِيعَ أَبَدًا قِيَادَتَهُمْ إِنْ شَغَرَ الْمَكَانُ وَاحْتِيجَ إِلَيْهِ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَلِذَاكَ كَانُوا لَا يَرْأَسُ مِنْهُمُ\nمَنْ لَمْ يُجَرَّبْ حَزْمُهُ مَرْؤُوسَا\nمَنْ لَمْ يُقَدْ فَيَطِيرَ فِي خَيْشُومِهِ\nرَهَجُ الْخَمِيسِ فَلَنْ يَقُودَ خَمِيسَا"
+            },
+            {
+              "type": "text",
+              "text": "قَانُونُ تَدَرُّجٍ، وَمَرْحَلَةُ اخْتِبَارٍ، إِذَا أَسَاءَ خِلَالَهَا الْعَامِلُ أَدَبَ الْجُنْدِيَّةِ، وَاسْتَعْجَلَ، وَتَطَاوَلَ: جُوزِيَ بِالْحِرْمَانِ، وَدُعِيَ إِلَى التَّوْبَةِ، وَأُرْجِعَ إِلَى مَحَلِّ الْبِدَايَةِ يَسْتَأْنِفُ الْمُحَاوَلَةَ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c9_s5",
@@ -1708,6 +4172,43 @@ const ALAWAIQ_DATA = {
               "id": 63,
               "number": 63,
               "text": "Al-Bukhari, *Sahih al-Bukhārī*, jld. 9, hlm. 79."
+            }
+          ],
+          "title_ar": "لَا.. يَا عِبَادَ الرَّحْمَنِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَا.. يَا عِبَادَ الرَّحْمَنِ"
+            },
+            {
+              "type": "text",
+              "text": "لَيْسَ فِي هَذَا الْقَانُونِ اعْتِدَاءٌ، وَلَا احْتِكَارٌ أَوْ تَجَبُّرٌ، وَإِنَّمَا هُوَ صِيَاغَةٌ تَجْرِيبِيَّةٌ مَحْضَةٌ لِسُنَّةِ النَّبِيِّ ﷺ فِي اخْتِيَارِ الْأُمَرَاءِ، فَإِنَّهُ كَانَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّا لَا نُوَلِّي هَذَا مَنْ سَأَلَهُ وَلَا مَنْ حَرَصَ عَلَيْهِ)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ هَذَا الْأَمْرَ مِنْ شُؤُونِ الْمُسْلِمِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَشَدَّدَ فِي النَّصِيحَةِ الصَّرِيحَةِ لِعَبْدِ الرَّحْمَنِ بْنِ سَمُرَةَ رَضِيَ اللَّهُ عَنْهُ، فَقَالَ لَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا عَبْدَ الرَّحْمَنِ بْنَ سَمُرَةَ: لَا تَسْأَلِ الْإِمَارَةَ، فَإِنَّكَ إِنْ أُعْطِيتَهَا عَنْ مَسْأَلَةٍ وُكِلْتَ إِلَيْهَا وَإِنْ أُعْطِيتَهَا عَنْ غَيْرِ مَسْأَلَةٍ أُعِنْتَ عَلَيْهَا)."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ أَنَّ عَبْدَ الرَّحْمَنِ مِنْ صَالِحِي صَحَابَتِهِ وَشُجْعَانِهِمْ، وَيَكْفِيهِ أَنَّهُ لَمَّا الْتَزَمَ وَصِيَّةَ النَّبِيِّ ﷺ هَذِهِ صَارَ قَائِدَ جَيْشِ الْمُسْلِمِينَ الَّذِي كُلِّفَ بِفَتْحِ كَابُلَ عَاصِمَةِ الْأَفْغَانِ، وَكَانَ حِصْنُهَا مِنْ أَمْنَعِ الْحُصُونِ، وَسَقَطَ عِنْدَهُ مِنْ شُهَدَاءِ الْمُسْلِمِينَ مَا لَمْ يَكُنْ فِي مَعْرَكَةٍ أُخْرَى."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح البخاري ٩ / ٧٩ - ٨٠."
             }
           ]
         },
@@ -1728,7 +4229,7 @@ const ALAWAIQ_DATA = {
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan daripada Muka Surat 94 petikan Al-Syahīd Sayyid Quṭb raḥimahullāh dalam Tafsir Fi Zilal al-Quran):*",
             "> *\"...Dan inilah titik permulaannya, yang kemudiannya disusuli oleh ujian mehnah dan dugaan—sama seperti yang berlaku pada kali pertama—maka sebahagian manusia tewas lalu murtad; sebahagian lagi menepati apa yang telah mereka janjikan kepada Allah SWT lalu menyempurnakan tempoh hayat mereka dan gugur sebagai para syuhadā’; manakala sebahagian yang lain pula bersabar, saling berpesan dengan kesabaran, dan berteguh pendirian di atas Islam; mereka amat benci untuk kembali kepada lembah jahiliah sama seperti kebencian seseorang apabila dihumban ke dalam api neraka; sehinggalah Allah SWT memutuskan keputusan antara mereka dengan kaum mereka secara hak, lalu mengurniakan kedudukan kukuh (tamkin) kepada mereka di bumi—sama seperti yang telah dianugerahkan kepada kaum Muslimin pada kali pertama—lantas tertegaklah di mana-mana bumi Allah SWT suatu sistem hidup Islam.*\n>\n> *Pada hari tersebut, sesungguhnya harakah (gerakan dakwah)—bermula daripada titik permulaan sehinggalah tertegaknya sistem Islam—telah berjaya menyaring dan membahagikan para mujahidin yang bergerak ke dalam beberapa tingkatan darjat keimanan, berpandukan neraca dan nilai-nilai keimanan yang tulen.*\n>\n> *Pada hari tersebut, mereka sama sekali tidak memerlukan pencalonan diri mahupun pujian terhadap keupayaan diri; ini kerana seluruh masyarakat mereka yang telah bersama-sama berjihad di sisi mereka sudah mengenali peribadi mereka, mengakui kelebihan mereka, serta mencalonkan mereka.*\n>\n> *Barangkali selepas ini ada yang berkata: 'Akan tetapi keadaan sebegini hanyalah berlaku pada fasa permulaan sahaja. Bagaimana pula sekiranya masyarakat telah kembali stabil selepas itu?'*\n>\n> *Pertanyaan seumpama ini hakikatnya terbit daripada orang yang tidak memahami tabiat agama ini. Sesungguhnya agama ini sentiasa bergerak dan tidak akan sesekali berhenti daripada pergerakan.*\n>\n> *Ia sentiasa bergerak untuk memerdekakan manusia—seluruh manusia, di segenap pelosok bumi—daripada perhambaan kepada selain Allah SWT, serta mengangkat darjat manusia daripada perhambaan kepada para thaghut; tanpa terhalang oleh sempadan tanah air, keturunan, bangsa, mahupun mana-mana faktor penentu daripada faktor-faktor ciptaan manusiawi yang bersifat kerdil lagi dangkal.*\n>\n> *Oleh itu, harakah ini—yang merupakan tabiat hakiki lagi asasi bagi agama ini...\"*",
-            "> *\"...akan sentiasa menyaring dan menonjolkan para pejuang yang teruji pengorbanannya (ashab al-bala'), pemilik-pemilik kecekapan, serta tokoh-tokoh yang berbakat. Harakah ini tidak akan sesekali terhenti sehingga masyarakat ini menjadi jumud, beku, dan tercemar busuk—melainkan sekiranya mereka telah menyeleweng daripada ajaran Islam.*\n>\n> *Hukum fiqh yang khusus berkaitan pengharaman memuji-muji diri sendiri serta larangan menuntut jawatan berasaskan pujian diri tersebut akan sentiasa terpakai dan berfungsi dalam persekitarannya yang sesuai—iaitu persekitaran yang sama tempat ia mula-mula lahir dan beroperasi.*\n>\n> *Kemudian ada pula yang berhujah: 'Tetapi masyarakat apabila semakin meluas, orang ramai tidak lagi mengenali antara satu sama lain; lalu golongan yang cekap dan berbakat mendapati diri mereka terpaksa mengumumkan kebolehan diri mereka, memuji kelayakan diri, serta menuntut jawatan berasaskan promosi tersebut.'*\n>\n> *Pandangan sebegini juga merupakan suatu sangkaan meleset yang lahir akibat terpengaruh dengan realiti masyarakat jahiliah masa kini. Sesungguhnya dalam masyarakat Muslim, penduduk bagi setiap kawasan kejiranan hidup dalam keadaan saling mengenali, saling berhubung, dan saling tolong-menolong—sebagaimana tabiat tarbiah, pembentukan syakhsiah, bimbingan, dan iltizam yang wujud dalam masyarakat Muslim.*\n>\n> *Justeru, penduduk di setiap kawasan kejiranan pasti mengenali siapa dalam kalangan mereka yang memiliki kecekapan dan bakat, yang mana kecekapan dan bakat ini telah ditimbang dengan neraca dan nilai-nilai keimanan. Maka tidak sukar bagi mereka untuk memilih daripada kalangan mereka orang-orang yang memiliki rekod pengorbanan, ketakwaan, dan kecekapan; sama ada untuk menganggotai Majlis Syūrā ataupun menguruskan urusan-urusan pentadbiran tempatan.*\n>\n> *Adapun bagi jawatan kepimpinan umum (al-imarah al-'ammah), ia akan dipilih oleh seorang Imam (pemimpin tertinggi)—iaitu pemimpin yang telah dipilih oleh umat selepas dicalonkan oleh ahlul halli wal 'aqdi atau ahli syūrā baginya—yang mana beliau akan memilih daripada sekumpulan tokoh pilihan yang telah disaring dan ditonjolkan oleh kancah harakah. Dan harakah itu—sebagaimana yang telah kita tegaskan—sentiasa berdenyut cergas dalam masyarakat Muslim, manakala jihad pula terus berlangsung sehinggalah Hari Kiamat.\"*  <span class=\"fn-ref\" data-fn-id=\"64\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 13, hlm. 14.\">[64]</span>",
+            "> *\"...akan sentiasa menyaring dan menonjolkan para pejuang yang teruji pengorbanannya (aṣḥāb al-bala'), pemilik-pemilik kecekapan, serta tokoh-tokoh yang berbakat. Harakah ini tidak akan sesekali terhenti sehingga masyarakat ini menjadi jumud, beku, dan tercemar busuk—melainkan sekiranya mereka telah menyeleweng daripada ajaran Islam.*\n>\n> *Hukum fiqh yang khusus berkaitan pengharaman memuji-muji diri sendiri serta larangan menuntut jawatan berasaskan pujian diri tersebut akan sentiasa terpakai dan berfungsi dalam persekitarannya yang sesuai—iaitu persekitaran yang sama tempat ia mula-mula lahir dan beroperasi.*\n>\n> *Kemudian ada pula yang berhujah: 'Tetapi masyarakat apabila semakin meluas, orang ramai tidak lagi mengenali antara satu sama lain; lalu golongan yang cekap dan berbakat mendapati diri mereka terpaksa mengumumkan kebolehan diri mereka, memuji kelayakan diri, serta menuntut jawatan berasaskan promosi tersebut.'*\n>\n> *Pandangan sebegini juga merupakan suatu sangkaan meleset yang lahir akibat terpengaruh dengan realiti masyarakat jahiliah masa kini. Sesungguhnya dalam masyarakat Muslim, penduduk bagi setiap kawasan kejiranan hidup dalam keadaan saling mengenali, saling berhubung, dan saling tolong-menolong—sebagaimana tabiat tarbiah, pembentukan syakhsiah, bimbingan, dan iltizam yang wujud dalam masyarakat Muslim.*\n>\n> *Justeru, penduduk di setiap kawasan kejiranan pasti mengenali siapa dalam kalangan mereka yang memiliki kecekapan dan bakat, yang mana kecekapan dan bakat ini telah ditimbang dengan neraca dan nilai-nilai keimanan. Maka tidak sukar bagi mereka untuk memilih daripada kalangan mereka orang-orang yang memiliki rekod pengorbanan, ketakwaan, dan kecekapan; sama ada untuk menganggotai Majlis Syūrā ataupun menguruskan urusan-urusan pentadbiran tempatan.*\n>\n> *Adapun bagi jawatan kepimpinan umum (al-imarah al-'ammah), ia akan dipilih oleh seorang Imam (pemimpin tertinggi)—iaitu pemimpin yang telah dipilih oleh umat selepas dicalonkan oleh ahlul halli wal 'aqdi atau ahli syūrā baginya—yang mana beliau akan memilih daripada sekumpulan tokoh pilihan yang telah disaring dan ditonjolkan oleh kancah harakah. Dan harakah itu—sebagaimana yang telah kita tegaskan—sentiasa berdenyut cergas dalam masyarakat Muslim, manakala jihad pula terus berlangsung sehinggalah Hari Kiamat.\"*  <span class=\"fn-ref\" data-fn-id=\"64\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 13, hlm. 14.\">[64]</span>",
             "Kalam mutiara daripada Al-Syahīd Sayyid Quṭb *raḥimahullāh* ini merupakan pandangan yang benar lagi tepat. Kebenarannya terserlah sekurang-kurangnya dalam lingkungan jemaah Islamiah harakiah, sekalipun kita berbeza pandangan dengan beliau tentang kemungkinan berlakunya fenomena sebegini secara menyeluruh dalam masyarakat awam Islam yang diperintah oleh sebuah kerajaan Islam.",
             "Bahkan sesungguhnya krisis gerakan Islam masa kini hanyalah berpunca daripada krisis kekurangan para murabbi dan pentadbir yang memiliki bakat-bakat cemerlang serta sifat-sifat keperibadian yang luhur. Tidak ada seorang pemimpin pun yang akan terlepas pandang daripada individu yang berilmu, bertakwa, lagi bersemangat waja, pada saat pemimpin itu memegang kanta pembesar mencari-cari mereka dengan penuh tekun. Akan tetapi, pengalaman para pemimpin dakwah amat menjauhi daripada melantik dan memenangkan orang yang bersikap dibuat-buat, berangan-angan merebut jawatan, lagi sombong; lantas kita menyangka bahawa pimpinan telah melupakan dirinya, padahal ia bukanlah suatu kealpaan."
           ],
@@ -1737,6 +4238,43 @@ const ALAWAIQ_DATA = {
               "id": 64,
               "number": 64,
               "text": "Sayyid Quṭb, *Fi Zilal al-Quran*, jld. 13, hlm. 14."
+            }
+          ],
+          "title_ar": "سَيِّدٌ يَشْرَحُ..",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "سَيِّدٌ يَشْرَحُ.."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا يَظُنَّنَّ ظَانٌّ أَنَّ هَذَا الْمَنْعَ عَنْ طَلَبِ الْإِمَارَةِ سَيَفُوتُ فُرْصَةَ الِالْتِفَاتِ إِلَى خَيْرِ صَاحِبِ الْكِفَايَةِ الصَّامِتِ، فَإِنَّ الْعَمَلَ الْيَوْمِيَّ يَكْشِفُ وَلَا بُدَّ كُلَّ قَابِلِيَّةٍ لَدَى الدُّعَاةِ، وَهِيَ ظَاهِرَةٌ يُؤَكِّدُهَا سَيِّدٌ قُطْبٌ تَأْكِيدًا، فَيَتَسَاءَلُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لِمَاذَا لَا يُزَكِّي النَّاسُ أَنْفُسَهُمْ فِي الْمُجْتَمَعِ الْمُسْلِمِ، وَلَا يُرَشِّحُونَ أَنْفُسَهُمْ لِلْوَظَائِفِ، وَلَا يَقُومُونَ لِأَشْخَاصِهِمْ بِدِعَايَةٍ مَا كَيْ يُخْتَارُوا لِمَجْلِسِ الشُّورَى أَوْ لِلْإِمَامَةِ أَوْ لِلْإِمَارَةِ)؟"
+            },
+            {
+              "type": "text",
+              "text": "وَيُجِيبُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ النَّاسَ فِي الْمُجْتَمَعِ الْمُسْلِمِ لَا يَحْتَاجُونَ لِشَيْءٍ مِنْ هَذَا لِإِبْرَازِ أَفْضَلِيَّتِهِمْ وَأَحَقِّيَّتِهِمْ. كَمَا أَنَّ الْمَنَاصِبَ وَالْوَظَائِفَ فِي هَذَا الْمُجْتَمَعِ تَكْلِيفٌ ثَقِيلٌ لَا يُغْرِي أَحَدًا بِالتَّزَاحُمِ عَلَيْهِ – اللَّهُمَّ إِلَّا ابْتِغَاءَ الْأَجْرِ بِالنُّهُوضِ بِالْوَاجِبِ وَلِلْخِدْمَةِ الشَّاقَّةِ ابْتِغَاءَ رِضْوَانِ اللَّهِ تَعَالَى – وَمِنْ ثَمَّ لَا يَسْأَلُ الْمَنَاصِبَ وَالْوَظَائِفَ إِلَّا الْمُتَهَافِتُونَ عَلَيْهَا لِحَاجَةٍ فِي نُفُوسِهِمْ. وَهَؤُلَاءِ يَجِبُ أَنْ يُمْنَعُوهَا.\nوَلَكِنَّ هَذِهِ الْحَقِيقَةَ لَا تُفْهَمُ إِلَّا بِمُرَاجَعَةِ النَّشْأَةِ الطَّبِيعِيَّةِ لِلْمُجْتَمَعِ الْمُسْلِمِ. وَإِدْرَاكِ طَبِيعَةِ تَكْوِينِهِ الْعُضْوِيِّ أَيْضًا.\nإِنَّ الْحَرَكَةَ هِيَ الْعُنْصُرُ الْمُكَوِّنُ لِذَلِكَ الْمُجْتَمَعِ، فَالْمُجْتَمَعُ الْمُسْلِمُ وَلِيدُ الْحَرَكَةِ بِالْعَقِيدَةِ الْإِسْلَامِيَّةِ..\nأَوَّلًا: تَجِيءُ الْعَقِيدَةُ مِنْ مَصْدَرِهَا الْإِلَهِيِّ مُتَمَثِّلَةً فِي تَبْلِيغِ الرَّسُولِ وَعَمَلِهِ – عَلَى عَهْدِ النُّبُوَّاتِ – أَوْ مُتَمَثِّلَةً فِي دَعْوَةِ الدَّاعِيَةِ بِمَا جَاءَ مِنْ عِنْدِ اللَّهِ وَمَا بَلَّغَهُ رَسُولُهُ – عَلَى مَدَارِ الزَّمَانِ بَعْدَ ذَلِكَ – فَيَسْتَجِيبُ لِلدَّعْوَةِ نَاسٌ، يَتَعَرَّضُونَ لِلْأَذَى وَالْفِتْنَةِ مِنَ الْجَاهِلِيَّةِ الْحَاكِمَةِ السَّائِدَةِ فِي أَرْضِ الدَّعْوَةِ. فَمِنْهُمْ مَنْ يُفْتَنُ وَيَرْتَدُّ، وَمِنْهُمْ مَنْ يَصْدُقُ مَا عَاهَدَ اللَّهَ عَلَيْهِ، فَيَقْضِي نَحْبَهُ شَهِيدًا، وَمِنْهُمْ مَنْ يَنْتَظِرُ حَتَّى يَحْكُمَ اللَّهُ بَيْنَهُ وَبَيْنَ قَوْمِهِ بِالْحَقِّ.\nهَؤُلَاءِ يَفْتَحُ اللَّهُ عَلَيْهِمْ، وَيَجْعَلُ مِنْهُمْ سِتَارًا لِقَدَرِهِ، وَيُمَكِّنُ لَهُمْ فِي الْأَرْضِ تَحْقِيقًا لِوَعْدِهِ بِنَصْرِ مَنْ يَنْصُرُهُ، وَالتَّمْكِينِ فِي الْأَرْضِ لَهُ، لِيُقِيمَ مَمْلَكَةَ اللَّهِ فِي الْأَرْضِ – أَيْ لِيُنَفِّذَ حُكْمَ اللَّهِ فِي الْأَرْضِ – لَيْسَ لَهُ مِنْ هَذَا النَّصْرِ وَالتَّمْكِينِ شَيْءٌ، إِنَّمَا هُوَ نَصْرٌ لِدِينِ اللَّهِ، وَتَمْكِينٌ لِرُبُوبِيَّةِ اللَّهِ فِي الْعِبَادِ.\nوَهَؤُلَاءِ لَا يَقِفُونَ بِهَذَا الدِّينِ عِنْدَ حُدُودِ أَرْضٍ مُعَيَّنَةٍ، وَلَا عِنْدَ حُدُودِ جِنْسٍ مُعَيَّنٍ، وَلَا عِنْدَ حُدُودِ قَوْمٍ أَوْ لَوْنٍ أَوْ لُغَةٍ أَوْ مُقَوِّمٍ وَاحِدٍ مِنْ تِلْكَ الْمُقَوِّمَاتِ الْبَشَرِيَّةِ الْأَرْضِيَّةِ الْهَزِيلَةِ السَّخِيفَةِ! إِنَّمَا يَنْطَلِقُونَ بِهَذِهِ الْعَقِيدَةِ الرَّبَّانِيَّةِ لِيُحَرِّرُوا الْإِنْسَانَ، كُلَّ الْإِنْسَانِ، فِي الْأَرْضِ، كُلِّ الْأَرْضِ، مِنَ الْعُبُودِيَّةِ لِغَيْرِ اللَّهِ، وَلِيَرْفَعُوهُ عَنِ الْعُبُودِيَّةِ لِلطَّوَاغِيتِ، أَيًّا كَانَتْ هَذِهِ الطَّوَاغِيتُ.\nوَفِي أَثْنَاءِ الْحَرَكَةِ بِهَذَا الدِّينِ – وَقَدْ لَاحَظْنَا أَنَّهَا لَا تَتَوَقَّفُ عِنْدَ إِقَامَةِ الدَّوْلَةِ الْمُسْلِمَةِ فِي بُقْعَةٍ مِنَ الْأَرْضِ، وَلَا تَقِفُ عِنْدَ حُدُودِ أَرْضٍ أَوْ جِنْسٍ أَوْ قَوْمٍ – تَتَمَيَّزُ أَقْدَارُ النَّاسِ، وَتَتَحَدَّدُ مَقَامَاتُهُمْ فِي الْمُجْتَمَعِ، وَيَقُومُ هَذَا التَّحْدِيدُ وَذَلِكَ التَّمْيِيزُ عَلَى مَوَازِينَ وَقِيَمٍ إِيمَانِيَّةٍ، الْجَمِيعُ يَتَعَارَفُونَ عَلَيْهَا، مِنَ الْبَلَاءِ فِي الْجِهَادِ، وَالتَّقْوَى وَالصَّلَاحِ وَالْعِبَادَةِ وَالْأَخْلَاقِ وَالْقُدْرَةِ وَالْكَفَاءَةِ، وَكُلُّهَا قِيَمٌ يَحْكُمُ عَلَيْهَا الْوَاقِعُ، وَتُبْرِزُهَا الْحَرَكَةُ، وَيَعْرِفُهَا الْمُجْتَمَعُ وَيَعْرِفُ الْمُتَّسِمِينَ بِهَا، وَمِنْ ثَمَّ لَا يَحْتَاجُ أَصْحَابُهَا أَنْ يُزَكُّوا أَنْفُسَهُمْ، وَلَا أَنْ يَطْلُبُوا الْإِمَارَةَ أَوْ مَرَاكِزَ الشُّورَى وَالتَّوْجِيهِ عَلَى أَسَاسِ هَذِهِ التَّزْكِيَةِ..\nوَفِي الْمُجْتَمَعِ الْمُسْلِمِ الَّذِي نَشَأَ هَذِهِ النَّشْأَةَ، وَقَامَ تَرْكِيبُهُ الْعُضْوِيُّ عَلَى أَسَاسِ التَّمْيِيزِ فِي أَثْنَاءِ الْحَرَكَةِ بِتِلْكَ الْقِيَمِ الْإِيمَانِيَّةِ – كَمَا حَدَثَ فِي الْمُجْتَمَعِ الْمُسْلِمِ مِنْ تَمْيِيزِ السَّابِقِينَ مِنَ الْمُهَاجِرِينَ، ثُمَّ الْأَنْصَارِ، وَأَهْلِ بَدْرٍ، وَأَهْلِ بَيْعَةِ الرِّضْوَانِ، وَمَنْ أَنْفَقَ مِنْ قَبْلِ الْفَتْحِ وَقَاتَلَ – ثُمَّ ظَلَّ يَتَمَيَّزُ النَّاسُ فِيهِ بِحُسْنِ الْبَلَاءِ فِي الْإِسْلَامِ. فِي هَذَا الْمُجْتَمَعِ لَا يَبْخَسُ النَّاسُ بَعْضُهُمْ بَعْضًا، وَلَا يُنْكِرُ النَّاسُ فَضَائِلَ الْمُتَمَيِّزِينَ – مَهْمَا غَلَبَ الضَّعْفُ الْبَشَرِيُّ أَصْحَابَهُ أَحْيَانًا فَغَلَبَتْهُمُ الْأَطْمَاعُ – وَعِنْدَئِذٍ تَنْتَفِي الْحَاجَةُ – مِنْ جَانِبٍ آخَرَ – إِلَى أَنْ يُزَكِّيَ الْمُتَمَيِّزُونَ أَنْفُسَهُمْ وَيَطْلُبُوا الْإِمَارَةَ أَوْ مَرَاكِزَ الشُّورَى وَالتَّوْجِيهِ عَلَى أَسَاسِ هَذِهِ التَّزْكِيَةِ..\nوَلَقَدْ يُخَيَّلُ لِلنَّاسِ الْآنَ أَنَّ هَذِهِ خَاصِّيَّةٌ مُتَفَرِّدَةٌ لِلْمُجْتَمَعِ الْمُسْلِمِ الْأَوَّلِ بِسَبَبِ نَشْأَتِهِ التَّارِيخِيَّةِ، وَلَكِنَّهُمْ يَنْسَوْنَ أَنَّ أَيَّ مُجْتَمَعٍ مُسْلِمٍ لَنْ يُوجَدَ إِلَّا بِمِثْلِ هَذِهِ النَّشْأَةِ.. لَنْ يُوجَدَ الْيَوْمَ أَوْ غَدًا إِلَّا أَنْ تَقُومَ دَعْوَةٌ لِإِدْخَالِ النَّاسِ فِي هَذَا الدِّينِ مِنْ جَدِيدٍ، وَإِخْرَاجِهِمْ مِنَ الْجَاهِلِيَّةِ الَّتِي صَارُوا إِلَيْهَا.. وَهَذِهِ نُقْطَةُ الْبَدْءِ، ثُمَّ تَعْقُبُهَا الْفِتْنَةُ وَالِابْتِلَاءُ – كَمَا حَدَثَ أَوَّلَ مَرَّةٍ – فَأَمَّا نَاسٌ فَيُفْتَنُونَ وَيَرْتَدُّونَ، وَأَمَّا نَاسٌ فَيَصْدُقُونَ مَا عَاهَدُوا اللَّهَ عَلَيْهِ فَيَقْضُونَ نَحْبَهُمْ وَيَمُوتُونَ شُهَدَاءَ، وَأَمَّا نَاسٌ فَيَصْبِرُونَ وَيُصَابِرُونَ وَيُصِرُّونَ عَلَى الْإِسْلَامِ، يَكْرَهُونَ أَنْ يَعُودُوا إِلَى الْجَاهِلِيَّةِ كَمَا يَكْرَهُ أَحَدُهُمْ أَنْ يُلْقَى فِي النَّارِ، حَتَّى يَحْكُمَ اللَّهُ بَيْنَهُمْ وَبَيْنَ قَوْمِهِمْ بِالْحَقِّ، وَيُمَكِّنَ لَهُمْ فِي الْأَرْضِ – كَمَا أَمْكَنَ لِلْمُسْلِمِينَ أَوَّلَ مَرَّةٍ – فَيَقُومَ فِي أَرْضٍ مِنْ أَرْضِ اللَّهِ نِظَامٌ إِسْلَامِيٌّ.. وَيَوْمَئِذٍ تَكُونُ الْحَرَكَةُ مِنْ نُقْطَةِ الْبَدْءِ إِلَى قِيَامِ النِّظَامِ الْإِسْلَامِيِّ قَدْ مَيَّزَتِ الْمُجَاهِدِينَ الْمُتَحَرِّكِينَ إِلَى طَبَقَاتٍ إِيمَانِيَّةٍ، وَفْقَ الْمَوَازِينِ وَالْقِيَمِ الْإِيمَانِيَّةِ.. وَيَوْمَئِذٍ لَنْ يَحْتَاجَ هَؤُلَاءِ إِلَى تَرْشِيحِ أَنْفُسِهِمْ وَتَزْكِيَتِهَا، لِأَنَّ مُجْتَمَعَهُمُ الَّذِي جَاهَدَ كُلُّهُ مَعَهُمْ يَعْرِفُهُمْ وَيُزَكِّيهِمْ وَيُرَشِّحُهُمْ.\nوَلَقَدْ يُقَالُ بَعْدَ هَذَا: وَلَكِنْ هَذَا يَكُونُ فِي الْمَرْحَلَةِ الْأُولَى، فَإِذَا اسْتَقَرَّ الْمُجْتَمَعُ بَعْدَ ذَلِكَ؟\nوَهَذَا السُّؤَالُ مِمَّنْ لَا يَعْرِفُ طَبِيعَةَ هَذَا الدِّينِ. إِنَّ هَذَا الدِّينَ يَتَحَرَّكُ دَائِمًا وَلَا يَكُفُّ عَنِ الْحَرَكَةِ..\n.. يَتَحَرَّكُ لِتَحْرِيرِ الْإِنْسَانِ.. كُلِّ الْإِنْسَانِ، فِي الْأَرْضِ.. كُلِّ الْأَرْضِ، مِنَ الْعُبُودِيَّةِ لِغَيْرِ اللَّهِ، وَلِيَرْفَعَهُ عَنِ الْعُبُودِيَّةِ لِلطَّوَاغِيتِ، بِلَا حُدُودٍ مِنَ الْأَرْضِ أَوِ الْجِنْسِ أَوِ الْقَوْمِ أَوْ أَيِّ مُقَوِّمٍ مِنَ الْمُقَوِّمَاتِ الْبَشَرِيَّةِ الْأَرْضِيَّةِ الْهَزِيلَةِ السَّخِيفَةِ.\nوَإِذَنْ، فَسَتَظَلُّ الْحَرَكَةُ – الَّتِي هِيَ طَبِيعَةُ هَذَا الدِّينِ الْأَصِيلَةُ – تُمَيِّزُ أَصْحَابَ الْبَلَاءِ وَأَصْحَابَ الْكِفَايَاتِ وَالْمَوَاهِبِ، وَلَا تَقِفُ أَبَدًا لِيَرْكُدَ هَذَا الْمُجْتَمَعُ وَيَأْسَنَ – إِلَّا أَنْ يَنْحَرِفَ عَنِ الْإِسْلَامِ – وَسَيَظَلُّ الْحُكْمُ الْفِقْهِيُّ – الْخَاصُّ بِتَحْرِيمِ تَزْكِيَةِ النَّفْسِ وَطَلَبِ الْعَمَلِ عَلَى أَسَاسِ هَذِهِ التَّزْكِيَةِ – قَائِمًا وَعَامِلًا فِي مُحِيطِهِ الْمُلَائِمِ.. ذَاتِ الْمُحِيطِ الَّذِي نَشَأَ أَوَّلَ مَرَّةٍ وَعَمِلَ فِيهِ.\nثُمَّ يُقَالُ: وَلَكِنَّ الْمُجْتَمَعَ حِينَ يَتَّسِعُ لَا يَعْرِفُ النَّاسُ بَعْضُهُمْ بَعْضًا، وَيُصْبِحُ الْأَكْفَاءُ الْمَوْهُوبُونَ فِي حَاجَةٍ إِلَى إِعْلَانٍ عَنْ أَنْفُسِهِمْ وَتَزْكِيَتِهَا، وَطَلَبِ الْعَمَلِ عَلَى أَسَاسِ هَذِهِ التَّزْكِيَةِ.\nوَهَذَا التَّقَوُّلُ كَذَلِكَ وَهْمٌ نَاشِئٌ مِنَ التَّأَثُّرِ بِوَاقِعِ الْمُجْتَمَعَاتِ الْجَاهِلِيَّةِ الْحَاضِرَةِ. إِنَّ الْمُجْتَمَعَ الْمُسْلِمَ يَكُونُ أَهْلُ كُلِّ مَحَلَّةٍ فِيهِ مُتَعَارِفِينَ مُتَوَاصِلِينَ مُتَكَافِلِينَ – كَمَا هِيَ طَبِيعَةُ التَّرْبِيَةِ وَالتَّكْوِينِ وَالتَّوْجِيهِ وَالِالْتِزَامِ فِي الْمُجْتَمَعِ الْمُسْلِمِ – وَمِنْ ثَمَّ يَكُونُ أَهْلُ كُلِّ مَحَلَّةٍ عَارِفِينَ بِأَصْحَابِ الْكِفَايَاتِ وَالْمَوَاهِبِ فِيهِمْ، مَوْزُونَةً هَذِهِ الْكِفَايَاتُ وَالْمَوَاهِبُ بِمَوَازِينَ وَقِيَمٍ إِيمَانِيَّةٍ، فَلَا يَعِزُّ عَلَيْهِمْ أَنْ يَنْتَدِبُوا هُمْ مِنْ بَيْنِهِمْ أَهْلَ الْبَلَاءِ وَالتَّقْوَى وَالْكِفَايَةِ، سَوَاءٌ لِمَجْلِسِ الشُّورَى أَوْ لِلشُّؤُونِ الْمَحَلِّيَّةِ. أَمَّا الْإِمَارَاتُ الْعَامَّةُ فَيَخْتَارُ لَهَا الْإِمَامُ – الَّذِي اخْتَارَتْهُ الْأُمَّةُ بَعْدَ تَرْشِيحِ أَهْلِ الْحَلِّ وَالْعَقْدِ، أَوْ أَهْلُ الشُّورَى لَهُ – يَخْتَارُ لَهَا مِنْ بَيْنِ مَجْمُوعَةِ الرِّجَالِ الْمُخْتَارِينَ الَّذِينَ مَيَّزَتْهُمُ الْحَرَكَةُ، وَالْحَرَكَةُ دَائِبَةٌ كَمَا قُلْنَا فِي الْمُجْتَمَعِ الْمُسْلِمِ، وَالْجِهَادُ مَاضٍ إِلَى يَوْمِ الْقِيَامَةِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الْكَلَامُ لِسَيِّدٍ كَلَامٌ صَحِيحٌ صَائِبٌ، يَظْهَرُ صَوَابُهُ عَلَى الْأَقَلِّ فِي الْجَمَاعَةِ الْإِسْلَامِيَّةِ الْحَرَكِيَّةِ إِنْ لَمْ نُوَافِقْهُ عَلَى احْتِمَالِ حُصُولِ هَذِهِ الظَّاهِرَةِ فِي الْمُجْتَمَعِ الْإِسْلَامِيِّ الْعَامِّ الْمَحْكُومِ بِحُكُومَةٍ إِسْلَامِيَّةٍ."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ إِنَّ أَزْمَةَ الْحَرَكَةِ الْإِسْلَامِيَّةِ الْحَاضِرَةِ إِنَّمَا هِيَ أَزْمَةُ قِلَّةِ الْمُرَبِّينَ وَالْإِدَارِيِّينَ مِنْ أَصْحَابِ الْقَابِلِيَّاتِ الْمُمْتَازَةِ وَالصِّفَاتِ الْعَالِيَةِ، وَلَنْ يَغْفُلَ قَائِدٌ عَنْ ذِي عِلْمٍ وَتَقْوَى مُتَحَمِّسٍ فِي وَقْتٍ يُمْسِكُ فِيهِ بِالْعَدَسَةِ الْمُكَبِّرَةِ يُفَتِّشُ عَنْهُمْ تَفْتِيشًا، وَلَكِنَّ تَجَارِبَ الْقَادَةِ تَكْرَهُ بَعْثَ وَتَأْمِيرَ الْمُتَكَلِّفِ الْمُسْتَشْرِفِ الْمَغْرُورِ، فَنَظُنُّ نَحْنُ أَنَّهُمْ قَدْ غَفَلُوا عَنْهُ، وَمَا هِيَ بِالْغَفْلَةِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "في ظلال القرآن ج ١٣ ص ١٤."
             }
           ]
         },
@@ -1760,6 +4298,31 @@ const ALAWAIQ_DATA = {
               "number": 65,
               "text": "Ibnu al-Qayyim, *Zad al-Ma'ad*, jld. 3, hlm. 53."
             }
+          ],
+          "title_ar": "الِاسْتِثْنَاءُ لَا يُقَلَّدُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الِاسْتِثْنَاءُ لَا يُقَلَّدُ"
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا قِصَّةُ الصُّدَائِيِّ رَضِيَ اللَّهُ عَنْهُ حِينَ طَلَبَ الْإِمَارَةَ وَأَجَابَهُ النَّبِيُّ ﷺ فَإِنَّمَا هِيَ اسْتِثْنَاءٌ اقْتَضَتْهُ الْمَصْلَحَةُ وَأَوْجَبَتْهُ الظُّرُوفُ، وَذَلِكَ أَنَّ رَسُولَ اللَّهِ ﷺ أَرْسَلَ بَعْثًا إِلَى الْيَمَنِ لِيُحَارِبَ بَنِي صُدَاءٍ، فَشَفَعَ فِيهِمْ أَحَدُهُمْ، وَأَسْلَمَ، وَجَاءَ بِوَفْدٍ مِنْهُمْ إِلَى رَسُولِ اللَّهِ ﷺ مُعْلِنِينَ إِسْلَامَهُمْ، وَكَانَ هَذَا الشَّفِيعُ مُطَاعًا فِيهِمْ، فَطَلَبَ مِنْ رَسُولِ اللَّهِ أَنْ يُؤَمِّرَهُ عَلَيْهِمْ، فَأَجَابَهُ إِلَى مَا طَلَبَ. فَفِي ذَلِكَ كَمَا يَقُولُ ابْنُ الْقَيِّمِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(جَوَازُ تَأْمِيرِ الْإِمَامِ وَتَوْلِيَتِهِ لِمَنْ سَأَلَهُ ذَلِكَ إِذَا رَآهُ كُفْؤًا، وَلَا يَكُونُ سُؤَالُهُ مَانِعًا مِنْ تَوْلِيَتِهِ. وَلَا يُنَاقِضُ هَذَا قَوْلَهُ فِي الْحَدِيثِ الْآخَرِ: إِنَّا لَنْ نُوَلِّيَ عَلَى عَمَلِنَا مَنْ أَرَادَهُ، فَإِنَّ الصُّدَائِيَّ إِنَّمَا سَأَلَهُ أَنْ يُؤَمِّرَهُ عَلَى قَوْمِهِ خَاصَّةً، وَكَانَ مُطَاعًا فِيهِمْ مُحَبَّبًا إِلَيْهِمْ، وَكَانَ مَقْصِدُهُ إِصْلَاحَهُمْ وَدُعَاءَهُمْ إِلَى الْإِسْلَامِ، فَرَأَى النَّبِيُّ ﷺ أَنَّ مَصْلَحَةَ قَوْمِهِ فِي تَوْلِيَتِهِ، فَأَجَابَهُ إِلَيْهَا، وَرَأَى أَنَّ ذَلِكَ السَّائِلَ إِنَّمَا سَأَلَهُ الْوِلَايَةَ لِحَظِّ نَفْسِهِ وَمَصْلَحَتِهِ هُوَ، فَمَنَعَهُ مِنْهَا، فَوَلَّى لِلْمَصْلَحَةِ، وَمَنَعَ لِلْمَصْلَحَةِ، فَكَانَتْ تَوْلِيَتُهُ لِلَّهِ، وَمَنْعُهُ لِلَّهِ)."
+            },
+            {
+              "type": "text",
+              "text": "فَهَا أَنْتَ تَرَى أَنَّهُ هُوَ الَّذِي اسْتَتَابَهُمْ، وَأَنَّهُمْ مِنْ بِلَادٍ بَعِيدَةٍ مُنْزَوِيَةٍ لَيْسَ فِيهِمْ لَوْ رَجَعُوا أَصْلَحُ مِنْهُ، فَأَقَرَّهُ النَّبِيُّ ﷺ عَلَى طَلَبِهِ، وَلَا نَحْفَظُ فِي السِّيرَةِ قِصَّةً أُخْرَى مُمَاثِلَةً لَهَا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "زاد المعاد ٣ / ٥٣."
+            }
           ]
         },
         {
@@ -1772,7 +4335,7 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya beliau:",
             "> *\"(Amat bijaksana dalam memilih saat yang tepat untuk permohonannya diperkenankan, demi memikul kewajipan yang amat berat lagi meletihkan dengan beban tanggungjawab yang maha besar pada saat-saat krisis yang paling gawat; serta bersedia memikul tanggungjawab memberi makan kepada seluruh rakyat sesebuah negara dan bangsa-bangsa berjiran dengannya sepanjang tujuh tahun kemarau yang berpanjangan, yang tiada padanya tanaman mahupun haiwan ternakan.*\n>\n> *Maka permohonan ini sama sekali bukanlah suatu habuan kesenangan yang dicari oleh Nabi Yusuf untuk dirinya sendiri. Sesungguhnya kesanggupan memikul tanggungjawab memberi makan kepada rakyat yang kelaparan selama tujuh tahun berturut-turut tidak akan dikatakan oleh sesiapa pun sebagai suatu habuan ghanimah...\"* [bersambung ke Muka Surat 99].",
             "*(Sambungan petikan Al-Syahīd Sayyid Quṭb raḥimahullāh dalam Fi Zilal al-Quran):*",
-            "> *\"...bahkan ia adalah beban amanah yang biasanya dielakkan dan ditakuti oleh tokoh-tokoh hebat, kerana ia boleh menuntut pengorbanan nyawa mereka sendiri).\"*  <span class=\"fn-ref\" data-fn-id=\"66\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 13, hlm. 11.\">[66]</span>",
+            "> *\"...bahkan ia adalah beban amanah yang biasanya dielakkan dan ditakuti oleh tokoh-tokoh hebat, kerana ia boleh menuntut pengorbanan nyawa mereka sendiri).\"*  <span class=\"fn-ref\" data-fn-id=\"66\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 13, hlm. 11.\">[66]</span>",
             "Faqih berbangsa Andalusia, Abu Bakr al-Turtusyi *raḥimahullāh* memahami daripada kata-kata Nabi Yusuf tersebut:",
             "> *\"Sesiapa yang berada di sisi seorang raja yang tidak mengetahui kedudukan kelayakannya, atau berada di tengah-tengah suatu umat yang tidak mengenali kemampuannya, lalu dia bimbang terhadap keselamatan dirinya, ataupun dia berhasrat menonjolkan keutamaan dirinya: maka harus baginya mengingatkan mereka akan kedudukan dan kepakaran yang dimilikinya, sama ada demi menolak kemudaratan daripada dirinya, ataupun demi menzahirkan kelebihannya agar dia ditempatkan pada posisi yang selayaknya.\"*",
             "Beliau menyambung:",
@@ -1784,7 +4347,7 @@ const ALAWAIQ_DATA = {
             "> **﴿ائْتُونِي بِهِ أَسْتَخْلِصْهُ لِنَفْسِي فَلَمَّا كَلَّمَهُ قَالَ إِنَّكَ اليَوْمَ لَدَيْنَا مَكِينٌ أَمِينٌ﴾**  \n> *(Bawalah dia kepadaku supaya aku memilihnya khusus untuk diriku sendiri. Maka apabila raja berbicara dengannya, raja berkata: Sesungguhnya engkau pada hari ini di sisi kami adalah seorang yang berkedudukan tinggi lagi dipercayai).* [Surah Yusuf: 54]",
             "Kaedah ringkasan balaghah al-Quran sengaja menggugurkan perkara yang sudah difahami secara tersirat. Utusan raja ketika itu—sebagaimana yang terserlah daripada jalan cerita—berkata kepada Nabi Yusuf: *\"Sesungguhnya raja memanggilmu, dan kami telah mendengar baginda menzahirkan hasratnya untuk melantikmu dan menyerahkan urusan pemerintahan kepadamu.\"* Dan perkara tersebut semakin diperkukuhkan lagi kepada Nabi Yusuf melalui isyarat yang jelas dalam ucapan raja ketika menyifatkannya dengan kedudukan kukuh dan sifat amanah.",
             "Oleh yang demikian: membahagikan huraian terhadap kata-kata Nabi Yusuf ini serta meletakkannya secara nisbi adalah suatu kewajipan; iaitu dengan mengetatkan syarat ke atas golongan yang ingin meniru tindakan Nabi Yusuf, dan memberikan kelonggaran kepada sebahagian yang lain.",
-            "Sesiapa dalam kalangan pendakwah yang mempunyai kedudukan rapat dengan ketua pimpinan, serta diamanahkan memegang tugas penting yang menunjukkan bahawa pimpinan menaruh sepenuh kepercayaan, memperakuinya, dan berasa selamat dengannya sehingga melantiknya dan menjadikannya sebahagian daripada barisan pembantunya: maka dibolehkan baginya—apabila dia merasakan dirinya bebas daripada sifat ujub dan bangga diri—untuk memberikan pandangan kepada pimpinan agar menggunakannya dalam tugas lain yang setaraf kepentingannya dengan tugas sedia ada, yang mana dia lebih mahir melaksanakannya, ataupun dia melihat wujud maslahat mendesak yang terlepas daripada pandangan pimpinan. Namun sepanjang proses itu, dia hendaklah sedaya upaya menggunakan bahasa kiasan (*al-ta'ridh*) tanpa berterus-terang secara melulu (*al-tashrih*), serta mengemukakan pandangannya dengan penuh kesopanan dan menggunakan lafaz yang lemah lembut.",
+            "Sesiapa dalam kalangan pendakwah yang mempunyai kedudukan rapat dengan ketua pimpinan, serta diamanahkan memegang tugas penting yang menunjukkan bahawa pimpinan menaruh sepenuh kepercayaan, memperakuinya, dan berasa selamat dengannya sehingga melantiknya dan menjadikannya sebahagian daripada barisan pembantunya: maka dibolehkan baginya—apabila dia merasakan dirinya bebas daripada sifat ujub dan bangga diri—untuk memberikan pandangan kepada pimpinan agar menggunakannya dalam tugas lain yang setaraf kepentingannya dengan tugas sedia ada, yang mana dia lebih mahir melaksanakannya, ataupun dia melihat wujud maslahat mendesak yang terlepas daripada pandangan pimpinan. Namun sepanjang proses itu, dia hendaklah sedaya upaya menggunakan bahasa kiasan (*al-ta'ridh*) tanpa berterus-terang secara melulu (*al-taṣrīḥ*), serta mengemukakan pandangannya dengan penuh kesopanan dan menggunakan lafaz yang lemah lembut.",
             "Adapun pendakwah yang belum diamanahkan memegang sebarang tugas daripada tugas-tugas dakwah, lalu dia ingin meminta sebarang bentuk tugasan walau sekecil mana sekalipun, ataupun dia telah memegang tugas... [bersambung ke Muka Surat 101: *...tugas kecil tetapi berhasrat meminta tugas besar yang tidak sepadan dengannya...*].",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan daripada Muka Surat 100):*",
@@ -1800,6 +4363,79 @@ const ALAWAIQ_DATA = {
               "id": 67,
               "number": 67,
               "text": "Abu Bakr al-Turtusyi, *Siraj al-Muluk*, hlm. 79."
+            }
+          ],
+          "title_ar": "يُوسُفُ وَالْخَزَائِنُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "يُوسُفُ وَالْخَزَائِنُ"
+            },
+            {
+              "type": "text",
+              "text": "كَذَلِكَ قَوْلُ يُوسُفَ عَلَيْهِ السَّلَامُ لِلْعَزِيزِ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ ۖ إِنِّي حَفِيظٌ عَلِيمٌ﴾"
+            },
+            {
+              "type": "quote",
+              "text": "فَإِنَّهُ (كَانَ حَصِيفًا فِي اخْتِيَارِ اللَّحْظَةِ الَّتِي يُسْتَجَابُ لَهُ فِيهَا لِيَنْهَضَ بِالْوَاجِبِ الْمُرْهِقِ الثَّقِيلِ ذِي التَّبِعَةِ الضَّخْمَةِ فِي أَشَدِّ أَوْقَاتِ الْأَزْمَةِ، وَلِيَكُونَ مَسْؤُولًا عَنْ إِطْعَامِ شَعْبٍ كَامِلٍ وَشُعُوبٍ كَذَلِكَ تُجَاوِرُهُ طِوَالَ سَبْعِ سَنَوَاتٍ، لَا زَرْعَ فِيهَا وَلَا ضَرْعَ. فَلَيْسَ هَذَا غُنْمًا يَطْلُبُهُ يُوسُفُ لِنَفْسِهِ، فَإِنَّ التَّكَفُّلَ بِإِطْعَامِ شَعْبٍ جَائِعٍ سَبْعَ سَنَوَاتٍ مُتَوَالِيَةٍ لَا يَقُولُ أَحَدٌ أَنَّهُ غَنِيمَةٌ، إِنَّمَا هِيَ تَبِعَةٌ يَهْرُبُ مِنْهَا الرِّجَالُ، لِأَنَّهَا قَدْ تُكَلِّفُهُمْ رُؤُوسَهُمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ فَهِمَ الْفَقِيهُ الْأَنْدَلُسِيُّ أَبُو بَكْرٍ الطُّرْطُوشِيُّ مِنْ قَوْلِ يُوسُفَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مَنْ حَصَلَ بَيْنَ يَدَيْ مَلِكٍ لَا يَعْرِفُ قَدْرَهُ، أَوْ أُمَّةٍ لَا يَعْرِفُونَ، فَخَافَ عَلَى نَفْسِهِ، أَوْ أَرَادَ إِبْرَازَ فَضْلِهِ: جَازَ لَهُ أَنْ يُنَبِّهَهُمْ عَنْ مَكَانِهِ وَمَا يُحْسِنُهُ، دَفْعًا لِلشَّرِّ عَنْ نَفْسِهِ، أَوْ إِظْهَارًا لِفَضْلِهِ فَيُجْعَلَ فِي مَكَانِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَفِيهِ فَائِدَةٌ أُخْرَى: وَهُوَ أَنَّهُ إِنْ رَأَى الْأُمُورَ فِي يَدِ الْخَوَنَةِ وَاللُّصُوصِ وَمَنْ لَا يُؤَدِّي الْأَمَانَةَ، وَيَعْلَمُ مِنْ نَفْسِهِ أَدَاءَ الْأَمَانَةِ مَعَ الْكِفَايَةِ: جَازَ لَهُ أَنْ يُنَبِّهَ السُّلْطَانَ عَلَى أَمَانَتِهِ وَكِفَايَتِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَلِهَذَا قَالَ بَعْضُ الْعُلَمَاءِ مِنْ أَصْحَابِ الشَّافِعِيِّ: مَنْ كَمُلَ فِيهِ الِاجْتِهَادُ وَشُرُوطُ الْقَضَاءِ: جَازَ لَهُ أَنْ يُنَبِّهَ السُّلْطَانَ عَلَى مَكَانِهِ وَيَخْطُبَهُ خُطَّةَ الْقَضَاءِ. وَقَالَ بَعْضُهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "بَلْ يَجِبُ ذَلِكَ عَلَيْهِ إِذَا كَانَ الْأَمْرُ فِي يَدَيْ مَنْ لَا يَقُومُ بِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَا ذَهَبَ إِلَيْهِ ظَاهِرُ الصَّوَابِ، أَيْ فِي مُوَاجَهَةِ الظَّالِمِ وَالضَّعِيفِ، وَعَلَى ذَلِكَ يُحْمَلُ قَوْلُ أَصْحَابِ الشَّافِعِيِّ، وَلَكِنْ يَجِبُ أَنْ لَا يَغِيبَ عَنِ الْبَالِ أَنَّ يُوسُفَ كَانَ يُخَاطِبُ مَلِكًا كَافِرًا، وَأَنَّهُ لَمْ يَطْلُبْ مَا طَلَبَ إِلَّا مِنْ بَعْدِ تَعْرِيضٍ ظَاهِرٍ بِتَأْمِيرِهِ مِنْ قِبَلِ الْعَزِيزِ، عَلَى مَا يَدُلُّ عَلَيْهِ سِيَاقُ السُّورَةِ، فَإِنَّ الْعَزِيزَ قَالَ: ﴿ائْتُونِي بِهِ أَسْتَخْلِصْهُ لِنَفْسِي ۖ فَلَمَّا كَلَّمَهُ قَالَ إِنَّكَ الْيَوْمَ لَدَيْنَا مَكِينٌ أَمِينٌ﴾."
+            },
+            {
+              "type": "text",
+              "text": "فَطَرِيقَةُ الْإِيجَازِ الْبَلَاغِيِّ الْقُرْآنِيِّ حَذَفَتْ مَا يُفْهَمُ ضِمْنًا، فَإِنَّ رَسُولَ الْمَلِكِ قَالَ لِيُوسُفَ فِيمَا يَبْدُو: إِنَّ الْمَلِكَ يَدْعُوكَ، وَقَدْ سَمِعْنَاهُ يُفْصِحُ عَنْ رَغْبَتِهِ فِي اسْتِعْمَالِكَ وَتَأْمِيرِكَ. وَتَأَكَّدَ ذَلِكَ لِيُوسُفَ فِي الْإِشَارَةِ الْوَاضِحَةِ فِي خِطَابِ الْمَلِكِ لَهُ حِينَ وَصَفَهُ بِالتَّمَكُّنِ وَالْأَمَانَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَيْهِ: فَإِنَّ تَجْزِئَةَ تَفْسِيرِ قَوْلِ يُوسُفَ وَجَعْلَهُ نَسَبِيًّا وَاجِبٌ، بِالتَّضْيِيقِ عَلَى أُنَاسٍ فِي تَقْلِيدِ يُوسُفَ، وَالتَّوْسِعَةِ عَلَى آخَرِينَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ كَانَ مِنَ الدُّعَاةِ مُقَرَّبًا مِنَ الْقَائِدِ، مُسْتَعْمَلًا فِي عَمَلٍ مُهِمٍّ يَدُلُّ عَلَى أَنَّ الْقَائِدَ وَثِقَهُ وَقَوَّاهُ وَأَمَّنَهُ إِلَى دَرَجَةٍ سَمَحَتْ لَهُ بِاسْتِعْمَالِهِ وَجَعْلِهِ مِنْ أَعْوَانِهِ، فَإِنَّهُ يَسَعُهُ – إِذَا آنَسَ مِنْ نَفْسِهِ بُعْدًا عَنِ الْغُرُورِ – أَنْ يُشِيرَ عَلَى الْقَائِدِ أَنْ يَسْتَعْمِلَهُ فِي عَمَلٍ آخَرَ قَرِيبٍ فِي أَهَمِّيَّتِهِ مِمَّا هُوَ فِيهِ، هُوَ أَكْثَرُ إِتْقَانًا لَهُ، أَوْ يَرَى أَنَّ مَصْلَحَةً مَا تُوجِبُ تِلْكَ خَفِيَتْ عَلَى الْقَائِدِ. وَيَلْجَأُ خِلَالَ ذَلِكَ إِلَى التَّعْرِيضِ دُونَ التَّصْرِيحِ مَا أَمْكَنَهُ، وَيَعْرِضُ رَأْيَهُ بِأَدَبٍ كَامِلٍ وَلَفْظٍ رَقِيقٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا مَنْ كَانَ مِنَ الدُّعَاةِ غَيْرَ مُسْتَعْمَلٍ فِي عَمَلٍ مِنْ أَعْمَالِ الدَّعْوَةِ، وَيُرِيدُ أَنْ يَطْلُبَ نَوْعَ عَمَلٍ مَهْمَا صَغُرَ، أَوْ مُسْتَعْمَلًا فِي عَمَلٍ صَغِيرٍ وَيُرِيدُ أَنْ يُسْتَعْمَلَ فِي عَمَلٍ كَبِيرٍ لَا يُقَارِبُهُ، فَالْبَابُ ضَيِّقٌ أَمَامَهُ ضِيقًا شَدِيدًا، وَتَقْيِيدُهُ بِالْأَحَادِيثِ الصَّحِيحَةِ الْوَارِدَةِ فِي الْمَنْعِ أَصْوَبُ حَتَّى وَلَوْ وَجَدَ فِي نَفْسِهِ قُوَّةً وَكِفَايَةً، وَاللَّهُ أَعْلَمُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "في ظلال القرآن ج ١٣ ص ١١."
+            },
+            {
+              "number": 2,
+              "text": "سراج الملوك / ٧٩."
             }
           ]
         },
@@ -1831,6 +4467,67 @@ const ALAWAIQ_DATA = {
               "number": 69,
               "text": "Ibnu Hajar al-‘Asqalānī, *Fatḥ al-Bārī*, jld. 1, hlm. 175."
             }
+          ],
+          "title_ar": "فِي التَّأَنِّي السَّلَامَةُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "فِي التَّأَنِّي السَّلَامَةُ"
+            },
+            {
+              "type": "text",
+              "text": "وَخَيْرٌ لَهُ مِنْ ذَلِكَ أَنْ يَتَأَنَّى فِي تَحْدِيثِ نَفْسِهِ بِالْإِمَارَةِ، فَإِنَّ التَّأَنِّيَ زَيْنٌ كُلُّهُ."
+            },
+            {
+              "type": "text",
+              "text": "يَتَأَنَّى أَوَّلًا إِلَى حِينِ اكْتِمَالِ فِقْهِهِ وَوَعْيِهِ، يُنَفِّذُ وَصِيَّةَ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ حِينَ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(تَفَقَّهُوا قَبْلَ أَنْ تُسَوَّدُوا)."
+            },
+            {
+              "type": "text",
+              "text": "فَيَجِبُ عَلَى الدَّاعِيَةِ أَنْ يَتَفَقَّهَ، لِسِيَادَةِ وَقِيَادَةِ مَنْ يَأْتِي بَعْدَهُ مِنْ أَفْوَاجِ الْآيِبِينَ إِلَى الْإِيمَانِ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَأَنَّى ثَانِيًا إِلَى حِينِ اكْتِمَالِ رُجُولَتِهِ وَتَجْرِبَتِهِ الْحَيَاتِيَّةِ، فَإِنَّ الْأَيَّامَ لَا تَزَالُ تَزِيدُ الْمَرْءَ تَجْرِبَةً وَعِلْمًا كَمَا زَادَتِ الشَّاعِرَ الَّذِي خَاطَبَكَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أُخَيَّ عِنْدِي مِنَ الْأَيَّامِ تَجْرِبَةٌ\nفِيمَا أَظُنُّ وَعِلْمٌ بَارِعٌ شَافِ"
+            },
+            {
+              "type": "text",
+              "text": "فَيُنَفِّذُ وَصِيَّةَ الْإِمَامِ الشَّافِعِيِّ حِينَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا تَصَدَّرَ الْحَدَثُ: فَاتَهُ عِلْمٌ كَثِيرٌ)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَأَنَّى ثَالِثَةً فِي ذَلِكَ أَيَّامَ الْفِتَنِ عَلَى الْأَخَصِّ، وَيَكُونُ مُتَوَقِّفًا حَذِرًا، يُنَفِّذُ وَصِيَّةَ أَبِي الْعَتَاهِيَةِ هَذِهِ الْمَرَّةَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "اصْبِرْ عَلَى الْحَقِّ تَسْتَعْذِبْ مَغَبَّتَهُ\nوَالصَّبْرُ لِلْحَقِّ أَحْيَانًا لَهُ مَضَضُ\nوَمَا اسْتَرَبْتَ فَكُنْ وَقَّافَةً حَذِرًا\nقَدْ يُبْرَمُ الْأَمْرُ أَحْيَانًا فَيُنْتَقَضُ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَقَلُّ مَا فِي الْفِتَنِ أَنَّهَا رِيبَةٌ كُلُّهَا، وَقَدْ تَرَى الْفِتْنَةُ أَنَّهَا قَدْ أَبْرَمَتْ أَمْرَهَا وَأَحْكَمَتْ خُطَّتَهَا، فَيَنْقُضُهَا وَعْيُ الدُّعَاةِ الْمُؤْمِنِينَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح البخاري ١ / ٢٨."
+            },
+            {
+              "number": 2,
+              "text": "فتح الباري ١ / ١٧٥."
+            }
           ]
         },
         {
@@ -1858,6 +4555,51 @@ const ALAWAIQ_DATA = {
               "id": 70,
               "number": 70,
               "text": "Al-Bukhari, *Sahih al-Bukhārī*, jld. 5, hlm. 213."
+            }
+          ],
+          "title_ar": "نَكِلُهَا إِلَى الْقَادَةِ أَفْضَلُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نَكِلُهَا إِلَى الْقَادَةِ أَفْضَلُ"
+            },
+            {
+              "type": "text",
+              "text": "وَالدَّاعِيَةُ الْمُتَوَاضِعُ الثِّقَةُ قَدْ تَعْزِفُ نَفْسُهُ عَنِ الْإِمَارَةِ، لَكِنَّهُ يَقَعُ فِي اخْتِلَافٍ مَعَ غَيْرِهِ عِنْدَ تَرْشِيحِهِ لِلْآخَرِينَ لِبَعْضِ الْإِمَارَاتِ، فَيُسْرِعُ الْمُخْتَلِفَانِ إِلَى التَّعَصُّبِ لِاجْتِهَادِهِمَا، فِي فَوْرَةِ مِنَ الْحَمَاسِ، وَيَجْزِمُ كُلٌّ مِنْهُمَا بِتَخْطِئَةِ صَاحِبِهِ، أَوِ الِاعْتِقَادِ بِأَنَّهُ يُخَالِفُهُ لِنَوْعِ هَوًى وَمِنْ بَابِ التَّعَسُّفِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلُ هَذِهِ الظَّاهِرَةِ خَطَرٌ وَلَا شَكَّ، لَكِنَّهَا تَسْتَحِيلُ بِسُرْعَةٍ إِلَى مُجَرَّدِ هَاجِسٍ عَابِرٍ خَالٍ مِنَ الضَّرَرِ إِذَا انْتَبَهَ كُلٌّ مِنْهُمَا إِلَى وُجُوبِ مُرَاعَاةِ الْآدَابِ الشَّرْعِيَّةِ فِي عَلَاقَاتِ الدَّعْوَةِ، كَمَا أَسْرَعَ أَبُو بَكْرٍ وَعُمَرُ رَضِيَ اللَّهُ عَنْهُمَا إِلَى مُرَاعَاتِهَا حِينَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدِمَ رَكْبٌ مِنْ بَنِي تَمِيمٍ عَلَى النَّبِيِّ ﷺ، فَقَالَ أَبُو بَكْرٍ: أَمِّرِ الْقَعْقَاعَ بْنَ مَعْبَدِ بْنِ زُرَارَةَ.\nقَالَ عُمَرُ: بَلْ أَمِّرِ الْأَقْرَعَ بْنَ حَابِسٍ.\nقَالَ أَبُو بَكْرٍ: مَا أَرَدْتَ إِلَّا خِلَافِي.\nقَالَ عُمَرُ: مَا أَرَدْتُ خِلَافَكَ.\nفَتَمَارَيَا حَتَّى ارْتَفَعَتْ أَصْوَاتُهُمَا، فَنَزَلَ فِي ذَلِكَ: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ وَرَسُولِهِ﴾)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّ تَذَكُّرَ الدُّعَاةِ دَوْمًا لِهَذَا الْأَدَبِ، وَالتَّطَلُّعَ لِقَوْلِ قَادَتِهِمْ وَإِنْفَاذِ اخْتِيَارَاتِهِمْ: يُجَرِّدُ مِثْلَ هَذِهِ الْخِلَافَاتِ مِنْ كُلِّ خَطَرٍ بَتَاتًا."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ تَشَدَّدَ الْقَادَةُ، وَأَقْصَوْا عَنِ الْمَسْؤُولِيَّةِ أَوْ عَنِ الْجَمَاعَةِ مَنْ لَانَ أَوِ انْحَرَفَ أَوْ خَالَفَ: فَبِالْحَزْمِ أَخَذُوا، لَيْسَ فِي ذَلِكَ ضَيْرٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنْ تَسَاهَلُوا، وَعَفَوْا وَتَجَاوَزُوا، فَبِسَدِّ الذَّرِيعَةِ وَقَوَاعِدِ لَمِّ الشَّمْلِ أَخَذُوا، لَيْسَ فِي ذَلِكَ ضَيْرٌ آخَرُ."
+            },
+            {
+              "type": "text",
+              "text": "كُلُّ ذَلِكَ صَوَابٌ فِي أَعْرَافِ سِيَاسَةِ الْجَمَاعَاتِ، تُؤَيِّدُ الظُّرُوفُ النِّسْبِيَّةُ الْمُخْتَلِفَةُ هَذَا الْمَسْلَكَ أَوْ ذَاكَ، مَا لَمْ يَكُنْ ثَمَّةَ هَوًى."
+            },
+            {
+              "type": "text",
+              "text": "وَرَحْمَةُ اللَّهِ عَلَى مَنْ تَجَرَّدَ وَغَلَبَ هَوَاهُ، قَائِدًا كَانَ أَوْ جُنْدِيًّا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صحيح البخاري ٥ / ٢١٣."
             }
           ]
         }
@@ -1940,6 +4682,35 @@ const ALAWAIQ_DATA = {
               "number": 71,
               "text": "Abdul Qadir al-Kailānī, *Al-Fath al-Rabbani*, hlm. 162."
             }
+          ],
+          "title_ar": "أَنْوَارُ الْفِطْنَةِ تُبَدِّدُ ظُلُمَاتِ الْفِتْنَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "الْجُنْدِيَّةُ طَرِيقُ الْقِيَادَةِ، وَيُوجَدُ ثَمَّةَ غُرُورٌ عِنْدَ الْبَعْضِ وَتَجَاوُزٌ يَجِبُ تَشْذِيبُهُمَا."
+            },
+            {
+              "type": "text",
+              "text": "كَذَلِكَ مَضَى فِقْهُ الدَّعْوَةِ صَرِيحاً حَاسِماً."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا صَرَاحَةٌ وَاللَّهِ، لَا تَظُنَّنَّ أَنَّهَا خُشُونَةٌ فَتَهْرُبَ مِنْهَا وَتَعَافَهَا نَفْسُكَ، فَإِنْ أَصْرَرْتَ عَلَى وَصْفِهَا بِأَنَّهَا خُشُونَةٌ، فَإِنَّمَا هِيَ خُشُونَةُ التَّرْبِيَةِ الَّتِي سَلَكَهَا عَبْدُ الْقَادِرِ الْكِيلَانِيُّ مِنْ قَبْلُ، فَظَنُّوا كَمَا ظَنَنْتَ، فَقَالَ لَهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا تَهْرُبُوا مِنْ خُشُونَةِ كَلَامِي، فَمَا رَبَّانِي إِلَّا الْخَشِنُ فِي دِينِ اللَّهِ عَزَّ وَجَلَّ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَنَقُولُ لِدُعَاةِ الْيَوْمِ كَمَا قَالَ: لَا تَهْرُبُوا مِنْ خُشُونَةِ كَلَامِنَا وَصَرَاحَتِهِ، فَإِنَّ كَلِمَاتِ الدِّبْلُومَاسِيَّةِ لَا تَنْفَعُ فِي تَرْبِيَةِ الدُّعَاةِ، وَلَا أَسَالِيبَ الْإِيمَاءِ، بَلْ هِيَ الْإِشَارَةُ الْوَاضِحَةُ فَحَسْبُ تُرَبِّي، بِلَا اعْتِدَاءٍ وَجَرْحٍ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْفَتْحُ الرَّبَّانِيُّ لِعَبْدِ الْقَادِرِ / ١٦٢."
+            }
           ]
         },
         {
@@ -1952,7 +4723,27 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya orang yang membiarkan dirinya tanpa hisab akan dipermainkan oleh syubhat; maka syubhat itu tidak akan berpada dengannya dengan perkara yang kecil, bahkan syubhat-syubhat itu akan mendatanginya dalam saiz yang besar, penuh kekeliruan yang rumit, serta tersembunyi jerangkap samar yang memerangkapnya. Ia mengaburkan hati lantas mengeruhkan kepekaan perasaan; atau ia menghasut lidah sehingga tersasar pertuturan; atau ia mencondongkan telinga lantas mengganggu pendengaran; atau ia merapatkan kelopak mata lantas mengaburkan pandangan.",
             "Tiada jalan lain bagi penuntut kefahaman fiqh ini melainkan mesti bermuhasabah dan mencela kekurangan diri."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "أَثْنَاءَ التَّأَنِّي يَكُونُ الْحِسَابُ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَأَوْلَى لِلدَّاعِيَةِ الْمُسْلِمِ أَنْ يَكُونَ صَرِيحاً مَعَ نَفْسِهِ قَبْلَ ذَاكَ، يَخْلُو خِلَالَ تَأَنِّيهِ فِي الْفِتَنِ، وَخِلَالَ انْتِظَارِهِ اكْتِمَالَ فِقْهِهِ، فَيُحَاسِبُ نَفْسَهُ يُعَاتِبُهَا، أَلَّا يَقَعَ فِي الشُّبُهَاتِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَمَنْ لَمْ يُحَاسِبْ نَفْسَهُ فِي أُمُورِهِ *** يَقَعْ فِي عَظِيمٍ مُشْكِلٍ مُتَشَابِهِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ مُهْمِلَ نَفْسِهِ تَزْدَرِيهِ الشُّبَهُ، فَلَا تَقْنَعُ مِنْهُ بِطَفِيفٍ، وَإِنَّمَا تَأْتِيهِ الشُّبُهَاتُ كَبِيرَةً، عَظِيمَةَ الْإِشْكَالِ، خَفِيَّةَ التَّوْرِيطِ، تُوهِمُ الْقَلْبَ، فَيَتَعَكَّرُ الشُّعُورُ. أَوْ تُؤَلِّبُ اللِّسَانَ، فَيَلْحَنُ النُّطْقُ. أَوْ تَمِيلُ بِالْأُذُنِ، فَيَتَشَوَّشُ السَّمْعُ. أَوْ تُغْلِقُ الْأَجْفَانَ، فَيَغْبَشُ النَّظَرُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا بُدَّ لِطَالِبِ الْفِقْهِ مِنْ حِسَابٍ وَعِتَابٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c10_s2",
@@ -1974,14 +4765,70 @@ const ALAWAIQ_DATA = {
             "> **تَيَقَّظْ، فَإِنَّكَ فِي غَفْلَةٍ ... يَمِيدُ بِكَ السُّكْرُ فِيمَنْ يَمِيدْ**  \n> **تُنَافِسُ فِي جَمْعِ مَالٍ حُطَامٍ ... وَكُلٌّ يَزُولُ، وَكُلٌّ يَبِيدْ**  \n> **كَأَنَّكَ لَمْ تَرَ كَيْفَ الفَنَا ... وَكَيْفَ يَمُوتُ الغُلَامُ الجَلِيدْ**  \n> **وَتُنْقَصُ فِي كُلِّ تَنْفِيسَةٍ ... وَإِنَّكَ فِي ظَنِّكَ قَدْ تَزِيدْ**  \n>\n> *(Bangunlah! Kerana sesungguhnya engkau berada dalam kelalaian,*  \n> *mabuk angan-angan menghayunmu bersama mereka yang terhayun-hayun.*  \n> *Engkau berlumba-lumba mengumpulkan harta benda yang rapuh fana,*  \n> *sedangkan segala-galanya akan sirna dan segala-galanya akan binasa.*  \n> *Seolah-olah engkau tidak pernah melihat bagaimana datangnya kebinasaan,*  \n> *dan bagaimana anak muda yang gagah perkasa menemui kematian.*  \n> *Engkau sebenarnya kian berkurang pada setiap hembusan nafas,*  \n> *sedangkan pada sangkaanmu engkau semakin bertambah).*",
             "Maka itulah angan-angan dan mimpi buruk yang memperdaya; ia mengaburi kita kononnya kita bertambah, padahal hakikatnya hembusan nafas terus-menerus menyusut, manakala mabuk perlumbaan memperbanyakkan kemewahan menghayunkan kita bersama mereka yang terhayun-hayun."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "ازْدِوَاجٌ ... وَالْقَلْبُ وَاحِدٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "يُعَاتِبُ الْقَلْبَ: لِمَ يُكْبَحُ؟ وَلِمَ يُرِيدُ قَطْعَ اسْتِرْسَالِهِ مَعَ مَعَانِي الْخَيْرِ وَعَزَمَاتِ الْعَمَلِ، وَيَأْذَنُ لِإِغْرَاءِ الدُّنْيَوِيَّاتِ أَنْ يُسَامِرَهُ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا سَاعَاتُ التَّخْلِيطِ أَصْبَحَتْ تَطُولُ فِي يَوْمِ الدُّعَاةِ، وَكَأَنَّ سَمْتَ الْأَمْسِ قَدْ تَغَيَّرَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ صَدَقَ أَحَدُنَا نَفْسَهُ، وَأَفْصَحَ عَنْ حَقِيقَتِهِ، لَاعْتَرَفَ بِالَّذِي اعْتَرَفَ بِهِ أَبُو الْعَتَاهِيَةِ حِينَ قَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "تَزَاهَدْتُ فِي الدُّنْيَا، وَإِنِّي لَرَاغِبٌ *** أَرَى رَغْبَتِي مَمْزُوجَةً بِزَهَادَتِي"
+            },
+            {
+              "type": "text",
+              "text": "فَأَكْثَرُنَا يَقَعُ فِي هَذَا التَّخْلِيطِ: قَدَمٌ فِي الدَّعْوَةِ، وَقَدَمٌ فِي الدُّنْيَوِيَّاتِ وَالرَّغَبَاتِ وَالْآمَالِ الْعِرَاضِ."
+            },
+            {
+              "type": "text",
+              "text": "لَمْ نَتَمَحَّضْ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ أَتْعَبْنَا الَّذِينَ يُرَبُّونَنَا وَأَرْهَقْنَاهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَا نَحْنُ مِمَّنْ يَيْأَسُ الْعَمَلُ مِنْهُمْ فَيَتْرُكَهُمْ وَهُوَ فِي مَأْمَنٍ مِنَ اللَّوْمِ، لِقَدَمِ الدَّعْوَةِ ذَاكَ، وَلَا نَحْنُ بِالْمُشَمِّرِينَ حَقَّ التَّشْمِيرِ فَنُرِيحَهُ، بَلْ يَعُوقُنَا قَدَمُ الدُّنْيَا عَنْ سُرْعَةِ انْطِلَاقٍ عُرِفَ بِهَا جِيلُ الدَّعْوَةِ الْأَوَّلُ إِلَى أَعْلَامٍ لَا زَالَتْ مَرْفُوعَةً وَاللَّهِ لَنَا كَمَا رُفِعَتْ لَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَا هِيَ إِلَّا سَاعَةُ عِتَابٍ وَاحِدَةٌ تُنْهِي تَعَدُّدَ الْوَلَاءِ لَوْ تَدَبَّرْنَا."
+            },
+            {
+              "type": "text",
+              "text": "هَزَّةُ إِيقَاظٍ، لِكَتِفِ غَفْلَةٍ، مِنْ لِسَانِ صَرَاحَةٍ يَعْرِفُ كَيْفَ يَقُولُ:"
+            },
+            {
+              "type": "text",
+              "text": "تَيَقَّظْ، تَيَقَّظْ ... تَيَقَّظْ."
+            },
+            {
+              "type": "poetry",
+              "text": "تَيَقَّظْ، فَإِنَّكَ فِي غَفْلَةٍ *** يَمِيدُ بِكَ السُّكْرُ فِيمَنْ يَمِيدْ\nتَنَافَسُ فِي جَمْعِ مَالٍ حُطَامٍ *** وَكُلٌّ يَزُولُ، وَكُلٌّ يَبِيدْ\nكَأَنَّكَ لَمْ تَرَ كَيْفَ الْفَنَا *** وَكَيْفَ يَمُوتُ الْغُلَامُ الْجَلِيدْ\nوَتَنْقُصُ فِي كُلِّ تَنْفِيسَةٍ *** وَإِنَّكَ فِي ظَنِّكَ قَدْ تَزِيدْ"
+            },
+            {
+              "type": "text",
+              "text": "فَهِيَ الْأَحْلَامُ وَأَضْغَاثُهَا تَخْدَعُ، تُوهِمُنَا أَنَّنَا نَزِيدُ، وَإِنَّمَا هِيَ الْأَنْفَاسُ تُوَاصِلُ نَقْصَهَا، وَالسُّكْرُ بِالتَّكَاثُرِ يَمِيدُ بِنَا فِيمَنْ يَمِيدُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c10_s3",
           "title": "Kesulitan Menghadapi Ujian... Tanpa Diam Membisu",
           "summary": "* **Peranan 'Al-Fithnah' (Kecerdikan Akal / Firasat Mukmin):**\n\n  Menghadapi fitnah tidak cukup dengan sekadar niat yang baik; ia memerlukan ketajaman akal, kecerdikan politik (*al-fithnah*), dan firasat yang disuluh cahaya Allah.\n\n* **Merungkai Kekaburan Syubhat:**\n\n  Fitnah apabila ia mendatang, ia kelihatan samar-samar dan mempesonakan (*musyabbahah*), dan hanya dikenali oleh para ulama dan pemimpin yang celik mata hatinya. Apabila ia berlalu, barulah orang jahil menyedari kebinasaannya.\n\n* **Kewajipan Mengikut Pimpinan yang Matang:**\n\n  Para anggota biasa wajib merujuk kepada panduan pimpinan dan ulama haraki yang berpengalaman, bukannya bertindak mengikut emosi sendiri yang mudah dimanipulasi musuh.",
           "paragraphs": [
-            "Kemudian pendakwah ini mencela lidahnya: Mengapakah ia menganggap halal pertuturan yang tersasar (*al-lahn*), percakapan sia-sia (*al-hadzr*), dan perbalahan (*al-jidal*)?",
+            "Kemudian pendakwah ini mencela lidahnya: Mengapakah ia menganggap halal pertuturan yang tersasar (*al-lahn*), percakapan sia-sia (*al-ḥadhr*), dan perbalahan (*al-jidal*)?",
             "Sekiranya seseorang itu benar-benar faham, nescaya dia menyedari bahawa keikhlasan tekad (*sidq al-indifa'*) sebenarnya sudah mencukupi tanpa memerlukan kepetahan lidah; lantas dia langsung tidak memerlukan banyak bercakap sekalipun kata-katanya itu benar.",
             "Seorang pendakwah mendahulukan perbuatannya sebelum berucap dengan lidahnya, mencontohi dalam hal tersebut Abu al-Fadhl bin Malik ketika anak muridnya, al-Junayd *raḥimahullāh* menyifatkannya dengan berkata:",
             "> **«يَسْبِقُ فِعْلُهُ قَوْلَهُ»**  <span class=\"fn-ref\" data-fn-id=\"72\" title=\"Al-Khatib al-Baghdadi, Tarikh Baghdad, jld. 14, hlm. 422.\">[72]</span>   \n> *(Perbuatannya sentiasa mendahului kata-katanya).*",
@@ -2014,6 +4861,87 @@ const ALAWAIQ_DATA = {
               "number": 73,
               "text": "Dr. Umar Baha' al-Amiri, *Diwan Alwan Tayf*, hlm. 400."
             }
+          ],
+          "title_ar": "مَصَاعِبُ .. وَلَا صَمْتَ لَهَا",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَيُعَاتِبُ الدَّاعِيَةُ مِنْ بَعْدُ لِسَانَهُ: لِمَ يَسْتَحِلُّ اللَّحْنَ وَالْهَذْرَ وَالْجِدَالَ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ فَقِهَ الْمَرْءُ لَأَدْرَكَ أَنَّ صِدْقَ الِانْدِفَاعِ يُغْنِي عَنْ صِدْقِ اللِّسَانِ أَصْلاً، فَهُوَ فِي غَيْرِ حَاجَةٍ إِلَى كَثْرَةِ كَلَامٍ وَلَوْ كَانَ صَادِقاً."
+            },
+            {
+              "type": "text",
+              "text": "وَالدَّاعِيَةُ يَسْبِقُ بِفِعْلِهِ قَبْلَ أَنْ يُفْصِحَ بِلِسَانِهِ، يَقْتَدِي فِي ذَلِكَ بِأَبِي الْفَضْلِ بْنِ مَالِكٍ لَمَّا وَصَفَهُ تِلْمِيذُهُ الْجُنَيْدُ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَسْبِقُ فِعْلُهُ قَوْلَهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ قَالَ وَاحْتَاجَ إِلَى النُّطْقِ: فَهُوَ الْقَوْلُ الْوَاحِدُ الَّذِي لَا يَتَبَدَّلُ، وَهُوَ الْقَوْلُ الْوَاضِحُ الَّذِي لَا تَلَعْثُمَ فِيهِ."
+            },
+            {
+              "type": "poetry",
+              "text": "إِذَا اخْتَلَفَتْ سُبُلُ الرِّجَالِ وَجَدْتَهُ *** مُقِيماً عَلَى نَهْجٍ مِنَ الْقَوْلِ وَاضِحِ"
+            },
+            {
+              "type": "text",
+              "text": "نَهْجٌ وَاحِدٌ، بِوُضُوحٍ كَامِلٍ، يَكْشِفَانِ عَنْ قَلْبٍ فِي الصَّدْرِ وَاحِدٍ، لَا قُلُوبٍ مُوَزَّعَةٍ، وَعَنْ ثَبَاتٍ فِي صَفَاءٍ، لَمْ تُكَدِّرْهُمَا رَجْرَجَةٌ وَلَا أَخْلَاطٌ، فَإِنَّ اللِّسَانَ مَا زَالَ يُتَرْجِمُ لِلْقَلْبِ، وَلَمْ تَزَلْ عِفَّتُهُمَا سَوَاءً، وَلَهُمَا شَرَفٌ وَعِرْضٌ مُشْتَرَكٌ، وَإِنَّمَا فِسْقُ الْأَلْفَاظِ مِنْ فِسْقِ الشِّغَافِ، وَمَا الْأَلْسُنُ إِلَّا مَغَارِفُ لِلْأَفْئِدَةِ، تَمَاماً كَمَا رَآهَا الْبَارِحَةَ يَحْيَى بْنُ مُعَاذٍ عَلَى حَقِيقَتِهَا، فَوَصَفَهَا لَكَ، وَنَبَّهَكَ إِلَى أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْقُلُوبَ كَالْقُدُورِ فِي الصُّدُورِ، تَغْلِي بِمَا فِيهَا، وَمَغَارِفُهَا: أَلْسِنَتُهَا. فَانْتَظِرِ الرَّجُلَ حَتَّى يَتَكَلَّمَ، فَإِنَّ لِسَانَهُ يَغْتَرِفُ لَكَ مَا فِي قَلْبِهِ، مِنْ بَيْنِ حُلْوٍ وَحَامِضٍ، وَعَذْبٍ وَأُجَاجٍ، يُخْبِرُكَ عَنْ طَعْمِ قَلْبِهِ: اغْتِرَافُ لِسَانِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "تَشْبِيهٌ قَدْ يَكُونُ سَاذَجاً كَمَا يَبْدُو لِأَوَّلِ وَهْلَةٍ، لَكِنَّ فِيهِ رَوْعَةَ الْحَقِيقَةِ، وَصِدْقَ الْوَصْفِ."
+            },
+            {
+              "type": "text",
+              "text": "اغْتِرَافُ اللِّسَانِ يُذِيقُكَ طَعْمَ الْقَلْبِ."
+            },
+            {
+              "type": "text",
+              "text": "مَا كَذَبَ وَاللَّهِ وَمَا غَلِطَ، وَلَمْ يَتَقَدَّمْ بَيْنَ يَدَيِ اللَّهِ الْمُسْتَأْثِرِ بِعِلْمِ مَا فِي الصُّدُورِ، لَكِنَّهَا فِرَاسَةُ الْإِيمَانِ: تَسْمَعُ حَرَكَاتِ اللِّسَانِ وَتُمَيِّزُ نَغَمَاتِهِ، فَتَرَى الَّذِي يَجِيشُ بَيْنَ الضُّلُوعِ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يَأْتِيكَ صَحْبٌ مِنْ دُعَاةٍ بَعْدَ هَذَا، يَمْلَؤُونَ لَيْلَهُمْ رِثَاءً وَمِرَاءً، وَتَشْقِيقَ كَلَامٍ وَتَدْقِيقَ أَلْفَاظٍ، وَالْفُرَصُ تَمُرُّ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ، يَرْقُبُونَ أَنْ تَتَدَلَّى لَهُمْ عَجِيبَةُ الدُّنْيَا الْكُبْرَى فِي اسْتِئْنَافِ الْحُكْمِ الْإِسْلَامِيِّ بِحَبْلٍ تَدَلِّياً، وَيَحْلُمُونَ بِقِطَافٍ لَمْ يُتْقِنُوا سَقْيَ ثَمَرِهِ، يَنْسَوْنَ أَنَّ الدَّهْرَ لَا يَأْتِي بِالْعَجَائِبِ، وَإِنَّمَا هِيَ تَضْحِيَاتُ الرِّجَالِ وَخَالِصَاتُ الْفِعَالِ، لَا اللَّغْوُ، وَلَا تَقْلِيبُ الْكُفُوفِ وَالْمَنَاحَةُ عَلَى وَاقِعِ الْمُسْلِمِينَ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَصِحَابٍ فِي جِدَالٍ *** وَمُضِيٍّ غَيْرِ صَائِبْ\nيَرْقُبُونَ الدَّهْرَ أَنْ *** يَأْتِيَ عَنْهُمْ بِالْعَجَائِبْ\nفَإِذَا وَاتَتْهُمُ الْأَيَّامُ *** فَالرُّبَّانُ سَائِبْ\nوَتَضِيعُ الْفُرْصَةُ الْمُثْلَى *** وَلَا تُجْدِي الْمَنَادِبْ\nضَلَّ مَنْ يَأْمَلُ أَنْ *** يَقْهَرَ بِاللَّغْوِ الْمَصَاعِبْ (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَئِنْ سَأَلْتَهُمْ: لِمَ التَّشْقِيقُ وَالتَّدْقِيقُ؟"
+            },
+            {
+              "type": "text",
+              "text": "لَيَقُولُنَّ: نُرِيدُ الْفِقْهَ، وَنَبْغِي الْوَعْيَ، وَنُتْقِنُ التَّخْطِيطَ."
+            },
+            {
+              "type": "text",
+              "text": "وَهُمْ بِذَلِكَ قَدْ أَخْطَأُوا مِنْ حَيْثُ أَصَابُوا، وَاخْتَلَطَ الْحَقُّ الَّذِي ذَهَبُوا إِلَيْهِ بِبَاطِلٍ مِنْ مُخَالَفَةِ أَحْكَامِ التَّفَاضُلِ، فَإِنَّهُمْ تَمَسَّكُوا بِفَرْعٍ عَلَى حِسَابِ أَصْلٍ، وَدَنْدَنُوا حَوْلَ سُنَنٍ قَدْ تَفُوتُ مَعَهَا فَرَائِضُ الْأُخُوَّةِ، وَوَعْيٍ قَدْ تَنْسَى الْأَرْوَاحُ بَعْدَهُ دُرُوبَ التَّأْلِيفِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ تَأَمَّلُوا بِهُدُوءٍ وَحَسَبُوا وَوَازَنُوا، لَعَرَفُوا أَنَّ لِقَاءَ الدُّعَاةِ الْهَادِئَ، تَحْتَ جَنَاحِ التَّحَابِّ وَالِاحْتِرَامِ الْمُتَبَادَلِ: خَيْرٌ مِنْ طَلَبٍ صَاخِبٍ لِلْوَعْيِ، فَإِنَّهُ لَوْ لَمْ يَكُنْ فِي اللِّقَاءِ إِلَّا تَثْبِيتُ بَعْضِ الدُّعَاةِ لِبَعْضٍ، وَإِلَّا السِّنَادُ النَّفْسِيُّ فِي مِثْلِ هَذِهِ الْمِحَنِ الشَّدِيدَةِ وَالضَّرَّاءِ الطَّوِيلَةِ، لَنَالَ لِقَاؤُهُمْ وَصْفَ النَّجَاحِ، لَكِنَّهُمْ صَحْبٌ يَسْتَعْجِلُونَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ بَغْدَادَ ٤٢٢/١٤."
+            },
+            {
+              "number": 2,
+              "text": "لِلْأَمِيرِيِّ فِي دِيوَانِ أَلْوَانِ طَيْفٍ / ٤٠٠."
+            }
           ]
         },
         {
@@ -2042,6 +4970,59 @@ const ALAWAIQ_DATA = {
               "id": 75,
               "number": 75,
               "text": "Ibnu Qayyim al-Jauziyah, *Al-Fawa'id*, hlm. 67."
+            }
+          ],
+          "title_ar": "لِمَاذَا الْجَفَافُ يَا عَيْنُ؟",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَعَبْرَ عِتَابٍ سَرِيعٍ مِنَ الدَّاعِيَةِ لِأُذُنِهِ، يَلْتَفِتُ خِلَالَهُ إِلَى مُنَادٍ يُنَادِيهِ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا أَيُّهَا الرَّجُلُ: لَا تَكُنْ كَالْمُنْخُلِ، يُرْسِلُ أَطْيَبَ مَا فِيهِ، وَيُمْسِكُ الْحُثَالَةَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَعَهَّدُ لَهُ أَنْ يُشِيعَ أَطْيَبَ مَا يَسْمَعُ، وَيَسْتُرَ لَفْظَ الْمُسْتَعْجِلِ النَّادِمِ، وَخَيَالَاتِ الْحَالِمِ النَّائِمِ:"
+            },
+            {
+              "type": "text",
+              "text": "يَنْتَقِلُ رَابِعاً إِلَى عِتَابٍ طَوِيلٍ لِعَيْنِهِ."
+            },
+            {
+              "type": "text",
+              "text": "يَسْأَلُهَا أَوَّلاً: لِمَ تُخْطِئُ فَتَخْتَارُ الْجَفَافَ وَتَقْحَطُ؟."
+            },
+            {
+              "type": "poetry",
+              "text": "* وَصَوَابٌ مِنْ مُقْلَةٍ: أَنْ تَصُوبَا *"
+            },
+            {
+              "type": "text",
+              "text": "كَمَا يَقُولُ الشَّاعِرُ."
+            },
+            {
+              "type": "text",
+              "text": "فَصَوَابُهَا أَنْ تُرْسِلَهُ وَابِلاً صَيِّباً عَلَى أَرْضِ الْأَخْطَاءِ، بَيْنَ يَدَيْ رَبٍّ عَفُوٍّ غَفُورٍ يُحِبُّ أَنْ يَتَمَلَّقَ لَهُ عَبْدُهُ بِالدَّمْعِ، وَيُحِبُّ أَنْ يَسْمَعَهُ، فِي الثُّلُثِ الْآخِرِ مِنَ اللَّيْلِ، وَبِالْعَشِيِّ وَالْإِبْكَارِ، يُحَاسِبُ نَفْسَهُ وَيَلُومُ، وَيُكَرِّرُ مَعَ ابْنِ الْقَيِّمِ يُخَاطِبُ نَفْسَهُ أَنِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ، وَاسْتَقْرَضَ مِنْكَ حَبَّةً، فَبَخِلْتَ بِهَا.\nوَخَلَقَ سَبْعَةَ أَبْحُرٍ، وَأَحَبَّ مِنْكَ دَمْعَةً، فَقَحَطَتْ بِهَا عَيْنُكَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَظَلُّ يُرَدِّدُهَا حَتَّى يَظُنَّ أَنَّهُ قَدِ اسْتَوْفَى إِنْذَارَهَا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "سِرَاجُ الْمُلُوكِ / ١٤."
+            },
+            {
+              "number": 2,
+              "text": "الْفَوَائِدُ لِابْنِ الْقَيِّمِ / ٦٧."
             }
           ]
         },
@@ -2082,6 +5063,87 @@ const ALAWAIQ_DATA = {
               "number": 77,
               "text": "Abdul Qadir al-Kailānī, *Futuh al-Ghayb*, hlm. 37."
             }
+          ],
+          "title_ar": "لَا تَظْلِمْ نَفْسَكَ بِاخْتِيَارِ الظَّلَامِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "ثُمَّ يُعَاتِبُ عَيْنَهُ مِنْ بَعْدُ ثَانِيَةً: لِمَ تَنْظُرُ ضِيَاءَ الْعَمَلِ الْإِسْلَامِيِّ ظَلَاماً؟ وَلِمَ تَتَشَاءَمُ بَدَلَ أَنْ تَتَفَاءَلَ لِدَعْوَةِ الْإِيمَانِ بِالْخَيْرِ؟"
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ صَعْبٌ هُوَ الْوُصُولُ لِدَوْلَةِ الْقُرْآنِ، وَلَنْ يَأْتِيَ الدَّهْرُ بِعَجِيبَةٍ مِنْ دُونِ جِدٍّ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّهُ ضِيَاءٌ كُلُّهُ الْعَمَلُ لَهَا، لَيْسَ بِظَلَامٍ، وَإِنْ ظَنَّ الْمُسْتَعْجِلُ وُجُودَ تَبَاطُؤٍ أَوْ تَعَثُّرٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَلْ أَسْطَعُ مِنْ ضِيَاءِ النِّيَّةِ، وَضِيَاءِ الْأَجْرِ، وَضِيَاءِ الْأُخُوَّةِ؟."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ طُولَ الطَّرِيقِ لَنْ يَعْدَمَ هَذِهِ الْأَضْوَاءَ أَبَداً، وَلَئِنْ يَرْجِعَ الدَّاعِيَةُ بِهَا وَحْدَهَا خَيْرٌ لَهُ مِنْ قُعُودٍ يُوَسْوِسُ بِهِ التَّشَاؤُمُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ بَعْضَ الدُّعَاةِ يَظْلِمُونَ أَنْفُسَهُمْ بِنَظْرَةٍ مُتَشَائِمَةٍ إِلَى مُسْتَقْبَلِ الدَّعْوَةِ، وَيَتَّهِمُونَ التَّخْطِيطَ وَالْقَادَةَ وَالرَّعِيلَ، فَيَعْتَزِلُونَ مَجَالَاتِ الْعَمَلِ الْوَضَّاءَةَ وَهِيَ مِنْ حَوْلِهِمْ تُنَادِي وَتُهِيبُ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا الظَّلَامُ ظَلَامُ الْمُتَشَائِمِ فَحَسْبُ، إِذْ حَبَسَ نَفْسَهُ عَنِ الضِّيَاءِ، وَالْأَضْوَاءُ تُنِيرُ دَرْبَ غَيْرِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَفْهِيمُ الْمُتَشَائِمِ بِهَذِهِ الْحَقِيقَةِ مُعْضِلَةٌ صَعْبَةٌ، فَإِنَّ فَاقِدَ الشَّيْءِ لَا يُعْطِيهِ، وَلَا يَسْتَطِيعُ تَصَوُّرَ مَا نَقُولُ وَالتَّصْدِيقَ بِوُجُودِ الْأَضْوَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ عَبْدَ الْوَهَّابِ عَزَّامٍ ضَرَبَ مَثَلاً تَشْبِيهِيّاً انْتَقَلَ مِنْهُ إِلَى التَّفْهِيمِ فَأَجَادَ، فَافْتَرَضَ لِلْمُتَشَائِمِ أَنَّهُ فِي حُجْرَةٍ مُقْفَلَةٍ سَوْدَاءَ، أَلَيْسَ يَبْقَى مِنْ حَوْلِهَا ضَوْءُ الشَّمْسِ؟"
+            },
+            {
+              "type": "poetry",
+              "text": "حُجْرَةٌ مِلْؤُهَا الظَّلَامُ حَوَتْنِي *** وَحَوَتْهَا أَشِعَّةُ الْقَمْرَاءِ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَمَّا أَثْبَتَ هَذِهِ الْحَقِيقَةَ: قَاسَ لِلْمُتَشَائِمِ حَالَهُ عَلَيْهَا، فَقَالَ مُعَقِّباً:"
+            },
+            {
+              "type": "poetry",
+              "text": "رُبَّ نَفْسٍ تَلُفُّهَا ظُلُمَاتٌ *** وَهِيَ فِي عَالَمٍ كَثِيرِ الضِّيَاءِ (١)"
+            },
+            {
+              "type": "text",
+              "text": "أَيْ كَذَلِكَ النَّفْسُ أَحْيَاناً، تَضَعُ نَفْسَهَا فِي الظَّلَامِ بِاخْتِيَارِهَا وَالضِّيَاءُ مِنْ حَوْلِهَا كَثِيرٌ وَافِرٌ، حَتَّى تَنْسَى تَدْرِيجِيّاً أَنَّ هُنَاكَ ثَمَّةَ ضِيَاءٍ عَافَتْهُ، فَتُنْكِرُ وُجُودَهُ، فَيَعْجَبُ الْمُسْتَنِيرُونَ، فَيَزْدَادُ الْمَحْبُوسُ الْوَاهِمُ إِنْكَاراً، وَيَظُنُّ الْعَجَبَ تَكَلُّفاً وَمُلَاحَاةً، فَيَفْتَتِنُ، وَيَصْرُخُ فِي حُجْرَتِهِ الْمُغْلَقَةِ السَّوْدَاءِ، فَلَا يَجِدُ إِلَّا صَدَى الظُّلُمَاتِ، فَيَزْدَادُ فِتْنَةً، يَظُنُّ الصَّدَى تَأْيِيداً."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ الَّذِينَ فَطِنُوا لِمِثَالِ عَزَّامٍ فِي السَّاحَاتِ وَعَرَصَاتِ الْعَمَلِ مَاضُونَ، تَغْمُرُهُمْ أَنْوَارُ الْفِطْنَةِ، وَتَغْشَاهُمُ السَّكِينَةُ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ الْخَبَرُ الْقَدِيمُ الْحَدِيثُ لِأَنْوَارِ الْآمَالِ وَظُلُمَاتِ الْفِتَنِ، لَيْسَ هُوَ خَبَرَ مَنْ نَرَاهُمُ الْيَوْمَ فَحَسْبُ، فَإِنَّ عَبْدَ الْقَادِرِ الْكِيلَانِيَّ صَادَفَ الْمُسْتَظْلِمِينَ، فَوَضَعَ لَهُمْ مُعَادَلَةً قَصِيرَةً سَهْلَةً، لَوْ أَدْرَكُوهَا لَخَرَجُوا مِنْ تِيهِهِمْ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا خَرَجَ الزُّورُ: دَخَلَ النُّورُ) (١)"
+            },
+            {
+              "type": "text",
+              "text": "زُورُ سُوءِ الظُّنُونِ فِي الْقَلْبِ، الْمُسَبِّبُ لِلتَّشَاؤُمِ وَعُبُوسِ الْوَجْهِ، فَالظَّلَامُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "دِيوَانُ الْمَثَانِي لِعَزَّامٍ / ٦٩."
+            },
+            {
+              "number": 2,
+              "text": "فُتُوحُ الْغَيْبِ لِعَبْدِ الْقَادِرِ / ٣٧."
+            }
           ]
         },
         {
@@ -2100,14 +5162,50 @@ const ALAWAIQ_DATA = {
             "*(Sambungan):*",
             "...fitnah menyerang barisan mereka yang berhati satu, dan ketika takwilan palsu menjerat para pendakwah, serta umpatan melahirkan rantaian keaiban demi keaiban, manakala syaitan melepaskan panahan tipu daya diri (*ghurur*), hawa nafsu, kesombongan, dan gilakan pujian; lantas jiwa-jiwa berpecah-belah setelah sekian lama disatukan, dan perebutan kuasa kepimpinan memuncak hebat."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "ابْتِسَامَةُ الْحَيَاءِ مِفْتَاحُ الْأَنْوَارِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَخُرُوجُ الزُّورِ يَكُونُ بِالِابْتِسَامَةِ وَبِانْشِرَاحِ الْوَجْهِ عِنْدَ اللِّقَاءِ، فَإِنَّ فِيهِمَا حِمَايَةً أَكِيدَةً مِنَ الْوُقُوعِ فِي أَخْطَاءِ الظُّنُونِ وَالتَّعَرُّضِ لِسِهَامِ الْوَسْوَسَةِ، وَمَا اكْفَهَرَّ وَجْهٌ وَعَبَسَ إِلَّا تَرَكَ فِي نَفْسِ الْمُقَابِلِ هَيْبَةً مِنَ التَّصَارُحِ وَالتَّنَاصُحِ."
+            },
+            {
+              "type": "poetry",
+              "text": "أَفَلَا تَرَى أَنَّ الطَّلَاقَةَ جُنَّةٌ *** مِنْ سُوءِ مَا تَجْنِي الظُّنُونُ وَمَعْقِلُ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَلَا يُطَاوِعُ الِابْتِسَامُ الْفَمَ إِلَّا بِلُزُومِ حُسْنِ التَّأْوِيلِ، يَرَى الدَّاعِيَةُ الْخَطَأَ وَالِاجْتِهَادَ الْمُخَالِفَ فَيَسْبِقُ صَاحِبَيْهِمَا إِلَى تَلَمُّسِ الْعُذْرِ وَالتَّبْرِيرِ، وَيَمِيلُ إِلَى أَجْمَلِ تَفْسِيرٍ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يَحْرِصُ عَلَى أَنْ يَقْرِنَ الِابْتِسَامَةَ وَالطَّلَاقَةَ بِحَيَاءٍ لِتَتَمَيَّزَ عَنِ ابْتِسَامَةِ الِاسْتِصْغَارِ، الَّتِي قَدْ يُزَيِّنُهَا الشَّيْطَانُ، بَلْ يَتَخَلَّقُ بِخُلُقِ الْبَهَاءِ زُهَيْرٍ حِينَ فَخَرَ فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِذَا قُلْتُ قَوْلاً كُنْتُ لِلْقَوْلِ فَاعِلاً *** وَكَانَ حَيَائِي كَافِلِي وَضَمِينِي\nتُبَشِّرُ عَنِّي بِالْوَفَاءِ بَشَاشَتِي *** وَيَنْطِقُ نُورُ الصِّدْقِ فَوْقَ جَبِينِي"
+            },
+            {
+              "type": "text",
+              "text": "فَهُمَا حَيَاءٌ وَبَشَاشَةٌ، يَبْدُوَانِ مَعاً."
+            },
+            {
+              "type": "text",
+              "text": "أَوْ: هِيَ الْفِطْنَةُ، مِفْتَاحُهَا: ابْتِسَامَةُ الْحَيَاءِ يَبْتَسِمُهَا الدَّاعِيَةُ، فَتَتَوَالَى الْأَنْوَارُ، وَتَفِيضُ تِبَاعاً، وَتَتَكَامَلُ، يَعْضُدُ بَعْضُهَا بَعْضاً، لِتُبَدِّدَ مَا هُنَالِكَ مِنْ ظُلُمَاتِ الْفِتْنَةِ وَتَعْصِمَ مِنْ قَوَاصِمِ الْأَغْوَاءِ.."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا مَصَادِرُ نُورٍ أَوْقَدَهَا فِقْهُ الدَّعْوَةِ مِنْ قَبْلُ، لَا تَزَالُ قَائِمَةً تُضِيءُ تَنْتَظِرُ مَنْ يَلُوذُ بِهَا مِنَ الْمُحْتَاطِينَ الْحَذِرِينَ، وَالْمُسْتَدْرِكِينَ التَّائِبِينَ، لِتُرِيَهُمْ دَرْبَ السَّلَامَةِ الصَّحِيحَ يَوْمَ تَغْزُو الْفِتَنُ زُمْرَةَ الْقَلْبِ الْوَاحِدِ، وَيَسْتَدْرِجُ التَّأْوِيلُ الدُّعَاةَ، وَتُوَلِّدُ الْغِيبَةُ سَلَاسِلَ الْعُيُوبِ، وَيَرْمِي الشَّيْطَانُ بِسِهَامِ الْغُرُورِ وَالْهَوَى وَالْكِبْرِ وَحُبِّ الْمَدْحِ، فَتَفْتَرِقُ الْأَرْوَاحُ بَعْدَ تَأْلِيفٍ، وَيَحْتَدُّ التَّنَازُعُ فِي الرِّئَاسَةِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c10_s7",
           "title": "Cahaya Pertama: Memohon Perlindungan Kepada Allah Daripada Fitnah",
           "summary": "* **Peranan 'Al-Fithnah' (Kecerdikan Akal / Firasat Mukmin):**\n\n  Menghadapi fitnah tidak cukup dengan sekadar niat yang baik; ia memerlukan ketajaman akal, kecerdikan politik (*al-fithnah*), dan firasat yang disuluh cahaya Allah.\n\n* **Merungkai Kekaburan Syubhat:**\n\n  Fitnah apabila ia mendatang, ia kelihatan samar-samar dan mempesonakan (*musyabbahah*), dan hanya dikenali oleh para ulama dan pemimpin yang celik mata hatinya. Apabila ia berlalu, barulah orang jahil menyedari kebinasaannya.\n\n* **Kewajipan Mengikut Pimpinan yang Matang:**\n\n  Para anggota biasa wajib merujuk kepada panduan pimpinan dan ulama haraki yang berpengalaman, bukannya bertindak mengikut emosi sendiri yang mudah dimanipulasi musuh.",
           "paragraphs": [
-            "Maka suluhan cahaya pertama yang diambil oleh orang yang melihat fitnah sedang mara menghampiri ialah: cahaya memohon perlindungan kepada Allah SWT (*al-isti'adzah*) daripada fitnah tersebut, sebagaimana yang diperintahkan oleh Rasulullah SAW ketika Baginda mengajar kita berdoa memohon perlindungan daripadanya secara mutlak. Dan sebagaimana yang dilakukan oleh 'Ammar bin Yasir RA ketika beliau memohon perlindungan daripada fitnah perselisihan sesama kaum muslimin, di mana beliau berkata—sebagaimana yang diriwayatkan oleh al-Bukhārī—ketika tanda-tanda fitnah itu mula menjelma:",
+            "Maka suluhan cahaya pertama yang diambil oleh orang yang melihat fitnah sedang mara menghampiri ialah: cahaya memohon perlindungan kepada Allah SWT (*al-isti‘ādhah*) daripada fitnah tersebut, sebagaimana yang diperintahkan oleh Rasulullah SAW ketika Baginda mengajar kita berdoa memohon perlindungan daripadanya secara mutlak. Dan sebagaimana yang dilakukan oleh 'Ammar bin Yasir RA ketika beliau memohon perlindungan daripada fitnah perselisihan sesama kaum muslimin, di mana beliau berkata—sebagaimana yang diriwayatkan oleh al-Bukhārī—ketika tanda-tanda fitnah itu mula menjelma:",
             "> **«أَعُوذُ بِاللهِ مِنَ الفِتَنِ»**  \n> *(Aku memohon perlindungan dengan Allah daripada pelbagai fitnah).*",
             "Padahal 'Ammar RA telah dipersaksikan oleh Baginda Nabi SAW bahawa beliau berada di pihak yang adil dan benar, dan beliau bakal dibunuh oleh kumpulan penderhaka yang melampau.",
             "Ibnu Hajar *raḥimahullāh* menegaskan dalam *Fatḥ al-Bārī*:",
@@ -2126,6 +5224,59 @@ const ALAWAIQ_DATA = {
               "id": 78,
               "number": 78,
               "text": "Ibnu Hajar al-‘Asqalānī, *Fatḥ al-Bārī*, jld. 2, hlm. 89."
+            }
+          ],
+          "title_ar": "النُّورُ الْأَوَّلُ: الِاسْتِعَاذَةُ بِاللَّهِ مِنَ الْفِتَنِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْأَوَّلُ: الِاسْتِعَاذَةُ بِاللَّهِ مِنَ الْفِتَنِ"
+            },
+            {
+              "type": "text",
+              "text": "فَأَوَّلُ قَبَسٍ يَتَنَاوَلُهُ الَّذِي يَرَى الْفِتْنَةَ مُقْبِلَةً: قَبَسُ الِاسْتِعَاذَةِ بِاللَّهِ مِنْهَا، كَمَا أَمَرَنَا رَسُولُ اللَّهِ ﷺ حِينَ لَقَّنَنَا التَّعَوُّذَ مِنْهَا بِإِطْلَاقٍ، وَكَمَا فَعَلَ عَمَّارُ بْنُ يَاسِرٍ رَضِيَ اللَّهُ عَنْهُ لَمَّا تَعَوَّذَ مِنْ فِتْنَةِ الْخِلَافِ بَيْنَ الْمُسْلِمِينَ، فَقَالَ: — فِيمَا أَخْرَجَهُ الْبُخَارِيُّ — حِينَ بَدَتْ بَوَادِرُهَا:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَعُوذُ بِاللَّهِ مِنَ الْفِتَنِ)."
+            },
+            {
+              "type": "text",
+              "text": "مَعَ أَنَّ عَمَّاراً قَدْ شَهِدَ لَهُ النَّبِيُّ ﷺ بِأَنَّهُ مِنْ فِئَةِ الْعَدْلِ، وَتَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ ابْنُ حَجَرٍ فِي الْفَتْحِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فِيهِ دَلِيلٌ عَلَى اسْتِحْبَابِ الِاسْتِعَاذَةِ مِنَ الْفِتَنِ وَلَوْ عَلِمَ الْمَرْءُ أَنَّهُ مُتَمَسِّكٌ فِيهَا بِالْحَقِّ، لِأَنَّهَا قَدْ تُفْضِي إِلَى وُقُوعِ مَا لَا يَرَى وُقُوعَهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَقُلْ مَعَ عَمَّارٍ أَيُّهَا الدَّاعِيَةُ وَرَدِّدْ: أَعُوذُ بِاللَّهِ مِنَ الْفِتَنِ، وَأَكْثِرْ مِنْهَا فِي كُلِّ أَحْوَالِكَ، يُعِيذْكَ اللَّهُ مِنْهَا وَيَقْبَلْكَ وَيَعْصِمْكَ وَإِنْ كُنْتَ سَاذَجاً، فَإِنَّهُ سُبْحَانَهُ مُعِينٌ مُعِيذٌ يَرْحَمُ رَجْفَةَ الْخَائِفِ، وَذَلِكَ الظَّنُّ بِهِ عَزَّ وَجَلَّ دَوْماً، فَإِنَّ تَجْرِبَةَ الْمُسْتَعِيذِينَ تَجْزِمُ بِأَنَّهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِذَا اعْتَصَمَ الْمَخْلُوقُ مِنْ فِتَنِ الْهَوَى *** بِخَالِقِهِ: نَجَّاهُ مِنْهُنَّ خَالِقُهْ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنِ انْتَبِهْ: لَيْسَتِ الِاسْتِعَاذَةُ الْعَابِرَةُ تُجْزِيكَ بَلِ اقْرَعْ بَابَ اللَّهِ بِإِلْحَاحٍ، وَاهْجُرْ مَنْ يَأْبَى الْقَرْعَ مَعَكَ وَتَجَنَّبْ صُحْبَتَهُ، وَاطْرَحْ نَفْسَكَ عَلَى عَتَبَةِ رَبِّكَ الْعَزِيزِ بِذُلٍّ، حَتَّى تَسْمَعَ نِدَاءَ الْأَمَانِ."
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ وَصِيَّةُ النَّاصِحِ الْحَكِيمِ، إِلَيْكَ وَإِلَى الزَّاهِدِ يُوسُفَ بْنِ الْحُسَيْنِ، لَمَّا شَكَا لَهُ يُوسُفُ مِنْ نَفْسِهِ أَخْلَاقاً لَا يَرْضَاهَا، وَرُكُوناً إِلَى الدُّنْيَا يَفْتِنُهُ، فَكَتَبَ إِلَيْهِ أَنِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ: وَصَلَ كِتَابُكَ وَفَهِمْتُ مَا ذَكَرْتَ، وَمُخَاطِبُكَ أَكْرَمَكَ اللَّهُ شَرِيكُكَ فِي شَكْوَاكَ، وَنَظِيرُكَ فِي بَلْوَاكَ. إِنْ رَأَيْتَ أَنْ تُدِيمَ الدُّعَاءَ وَقَرْعَ الْبَابِ، فَإِنَّ مَنْ قَرَعَ الْبَابَ وَلَمْ يَعْجِزْ عَنِ الْقَرْعِ: دَخَلَ، وَإِنْ تَهَيَّأَ لَكَ مَا تُرِيدُ مِنَ الصَّفَاءِ وَالطَّهَارَةِ فَدَعْ مَا أَنْتَ فِيهِ مِنَ الْبَلَاءِ وَاقْتِرَافِ مَسَاوِئَ لَا تُجْدِي عَلَيْكَ مَنْفَعَةً فِي دِينِكَ وَلَا دُنْيَاكَ، وَتَجَنَّبْ قُرْبَ مَنْ لَا تَأْمَنُهُ عَلَى نَفْسِكَ فِي مُوَاصَلَةِ الْغَفْلَةِ وَالْبَطَالَةِ، وَاسْتَعِنْ عَلَى ذَلِكَ كُلِّهِ بِالْقَنَاعَةِ وَالتَّجَزِّي، وَسَلْهُ أَنْ يَمُنَّ عَلَيْكَ بِتَوْبَةٍ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فَتْحُ الْبَارِي ٨٩/٢."
             }
           ]
         }
@@ -2192,7 +5343,7 @@ const ALAWAIQ_DATA = {
             "Demi Allah, sesungguhnya urusan al-Quran kita adalah sama seperti yang disumpahkan oleh Allah SWT:",
             "> **﴿إِنَّهُ لَقَوْلٌ فَصْلٌ * وَمَا هُوَ بِالهَزْلِ﴾**  \n> *(Sesungguhnya al-Quran itu adalah kata pemutus yang membezakan antara yang hak dan batil, dan ia sekali-kali bukanlah perkataan yang sia-sia atau mainan).* [Surah al-Tariq: 13–14]",
             "Satu peranan pemutus yang tegas lagi bersungguh-sungguh, itulah yang dikehendaki oleh Allah Taala bagi al-Quran.",
-            "Ia membentuk satu perjalanan pemisahan (*mufashalah*) yang tegas tanpa sebarang main-main; yang secara langsung mewajibkan tuntutan tersebut ke atas sesiapa yang memilih untuk menganggotai barisan pejuang saf al-Quran.",
+            "Ia membentuk satu perjalanan pemisahan (*mufāṣalah*) yang tegas tanpa sebarang main-main; yang secara langsung mewajibkan tuntutan tersebut ke atas sesiapa yang memilih untuk menganggotai barisan pejuang saf al-Quran.",
             "Maka timbullah penentangan daripada pihak lawan yang tidak menghairankan; kebatilan sentiasa berpakat menyerang demi mempertahankan kelangsungan hidupnya dan membela kepentingan-kepentingannya, membalas kesungguhan perjuangan kita.",
             "Lantas urusan dakwah Islam ini keseluruhannya adalah kesungguhan yang padu dari apa jua sudut engkau memandangnya. Seorang pendakwah Muslim sama sekali tidak boleh mengangankan sebarang angan-angan mainan atau senda gurau, bahkan tidak wajar baginya berbuat demikian; jika tidak, dia akan kehilangan keteguhan dan tumbang terguling di hadapan arus kesungguhan yang menderu deras melangkah ke hadapan.",
             "> **نَرَى الدَّهْرَ قَدْ جَدَّ فِي أَمْرِنَا ... فَيَا وَيْلَ تَدْبِيرِنَا إِنْ هَزَلْ**  \n> *(Kita melihat peredaran zaman telah begitu bersungguh-sungguh dalam urusan kita,*  \n> *maka celakalah perancangan kita sekiranya ia dibuat secara main-main).*",
@@ -2212,6 +5363,79 @@ const ALAWAIQ_DATA = {
               "number": 79,
               "text": "Dr. Umar Baha' al-Amiri, *Diwan Alwan Tayf*, hlm. 99."
             }
+          ],
+          "title_ar": "تَنَاصُحٌ وَتَغَافُرٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَاللَّهِ، إِنَّ أَمْرَ قُرْآنِنَا لَكَمَا أَقْسَمَ اللَّهُ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿إِنَّهُ لَقَوْلٌ فَصْلٌ * وَمَا هُوَ بِالْهَزْلِ﴾"
+            },
+            {
+              "type": "text",
+              "text": "دَوْرٌ فَصْلٌ جَادٌّ، أَرَادَهُ اللَّهُ تَعَالَى لِلْقُرْآنِ."
+            },
+            {
+              "type": "text",
+              "text": "وَسِيرَةُ مُفَاصَلَةٍ جَادَّةٌ، لَيْسَ مَعَهَا هَزْلٌ، فُرِضَتْ تَبَعاً لِذَلِكَ عَلَى مَنْ يَخْتَارُ الِانْتِسَابَ إِلَى سَرَايَا رِجَالِ الْقُرْآنِ."
+            },
+            {
+              "type": "text",
+              "text": "وَجِدٌّ مُقَابِلٌ لَيْسَ بِمُسْتَغْرَبٍ، مَا زَالَ يَتَدَاعَى إِلَيْهِ الْبَاطِلُ، حِفَاظاً عَلَى نَفْسِهِ، وَدِفَاعاً عَنْ مَصَالِحِهِ، يَرُدُّ بِهِ عَلَى جِدِّنَا."
+            },
+            {
+              "type": "text",
+              "text": "وَإِذَا بِأَمْرِ دَعْوَةِ الْإِسْلَامِ كُلِّهِ جِدٌّ أَنَّى نَظَرْتَهُ، لَا يَسْتَطِيعُ فِيهَا الدَّاعِيَةُ الْمُسْلِمُ أَنْ يَتَمَنَّى أُمْنِيَةً مِنْ أَمَانِيِّ الْهَزْلِ، وَلَا تَنْبَغِي لَهُ، وَإِلَّا: فَقَدَ الثَّبَاتَ، وَتَدَحْرَجَ أَمَامَ الْجِدِّ الْهَادِرِ السَّائِرِ."
+            },
+            {
+              "type": "poetry",
+              "text": "نَرَى الدَّهْرَ قَدْ جَدَّ فِي أَمْرِنَا *** فَيَا وَيْلَ تَدْبِيرِنَا إِنْ هَزَلْ"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يُلْقِي عَلَى عَاتِقِ كُلِّ جِيلٍ مِنَ الدُّعَاةِ، يُشَرِّفُهُ اللَّهُ تَعَالَى بِكِفَايَةِ حَاجَةِ مَرْحَلَةٍ مُتَمَيِّزَةٍ مِنْ مَرَاحِلِ الْمَعْرَكَةِ الْمُسْتَمِرَّةِ عَبْرَ الْقُرُونِ، وَاجِباً مِنَ التَّرْبِيَةِ الصَّعْبَةِ، وَسَمْتاً مِنَ التَّشَدُّدِ فِي الِاخْتِيَارِ، يَكْفُلُ بِهِمَا نَقَاءَ الْمَجْمُوعَةِ وَتَمَاسُكَ الْبِنَاءِ."
+            },
+            {
+              "type": "poetry",
+              "text": "إِذَا اخْتَلَّ شَيْئاً بِنَاءُ الْأَسَاسِ *** تَضَاعَفَ فِي الصَّرْحِ ذَاكَ الْخَلَلْ"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا ثَمَنُ هَذَا الْأَسَاسِ الْمَتِينِ: أَنْ يَرْفَعَ الدُّعَاةُ الْقَوَاعِدَ مِنَ التَّنْظِيمِ بِشُمُولٍ مُحِيطٍ وَمِيزَانٍ، وَأَنْ يُرَمِّمُوا مَا اسْتَهْلَكَتْهُ الشُّبُهَاتُ حِينَ كَانَتْ تَمُرُّ فِي ثَنَايَا الْأَيَّامِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَلَا بُدَّ مِنْ رَأْبِ كُلِّ الصُّدُوعِ *** وَجَمْعِ الصُّفُوفِ، وَدَرْءِ الْعِلَلْ\nوَلَا بُدَّ مِنْ قَصْدِ ذَاتِ الْإِلَهِ *** وَحَشْدِ الْقُوَى، لِيَصِحَّ الْعَمَلْ (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَمَعْنَى ذَلِكَ: أَنْ نَلْجَأَ دَوْماً إِلَى تَرْبِيَةٍ تَسْلُكُ بِنَا فِي مَسَارَيْنِ دَائِمَيْنِ، وَخَطَّيْنِ مُتَكَامِلَيْنِ:"
+            },
+            {
+              "type": "text",
+              "text": "مَسَارِ التَّجَرُّدِ الْإِيمَانِيِّ، وَنَيْلِ الرِّضَا الرَّبَّانِيِّ، بِاطِّرَاحِ شَهْوَةِ النَّفْسِ، وَتَعْلِيمِ تَمْيِيزِ الْإِلْقَاءِ الشَّيْطَانِيِّ، مِنْ خِلَالِ تَأْسِيسِ تَكَتُّلٍ يَنْوِي عَمَلاً حَرَكِيّاً فِكْرِيّاً سِيَاسِيّاً، يَتَجَاوَزُ أَشْكَالَ التَّعَاوُنِ الِاجْتِمَاعِيِّ الْخَيْرِيِّ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَسَارِ الِاسْتِدْرَاكِ، بِعِلَاجِ مَا هُنَالِكَ مِنْ عَيْبٍ طَرَأَ بَعْدَ صِحَّةٍ، أَوْ نَقْصٍ فَضَحَ الْمَنْظَرَ بَعْدَ كَمَالٍ، مِنْ خِلَافٍ، أَوْ تَخْلِيطٍ، أَوْ سَيْرٍ بِلَا تَحْدِيدِ تَخْطِيطٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَنْوَارُ الْفِطْنَةِ الَّتِي أَضَاءَ مِنْهَا أَوَّلُ مَا أَضَاءَ: نُورُ الِاسْتِعَاذَةِ بِاللَّهِ مِنَ الْفِتَنِ، هِيَ أَنْوَارٌ أُوقِدَتْ لِتُنِيرَ مَرَاحِلَ مِنْ كُلٍّ مِنْ هَذَيْنِ الْمَسَارَيْنِ، فَهِيَ تُؤْنِسُ الْمُؤَسِّسَ الرَّائِدَ، كَمَا تَهْدِي الْعَاثِرَ الْمُنِيبَ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْعَائِذُ بِاللَّهِ الْمُسْتَغْفِرُ يَتَوَغَّلُ فِي دَرْبِهِ عَلَى ضَوْءِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "هَذِهِ الْأَبْيَاتُ الْأَرْبَعَةُ لِلْأَمِيرِيِّ فِي أَلْوَانِ طَيْفٍ / ٩٩."
+            }
           ]
         },
         {
@@ -2230,7 +5454,7 @@ const ALAWAIQ_DATA = {
             "Perhatikan kata-kata beliau: *“Kerana sesungguhnya dia adalah penghalang rahmat,”* dan telitilah lembaran sejarah kita yang terdekat...",
             "*(Sambungan):*",
             "...betapa banyak kisah dan peristiwa yang menjadi saksi bisu bahawa syarat longgar yang bermudah-mudah dalam mengumpulkan anggota telah mengakibatkan terhalangnya pelbagai bentuk rahmat Allah, berupa pertolongan, kemenangan, ketenangan jiwa, kedamaian hati, serta perpaduan dan persefahaman?",
-            "Sesungguhnya banyak ketergelinciran dalam perjalanan berpunca daripada mereka yang memiliki niat berkeladak ini, yang dahulunya dirangkul oleh jemaah atas sifat kenaifan (*sadzahah*) dan kelalaian jemaah terhadap dirinya sendiri.",
+            "Sesungguhnya banyak ketergelinciran dalam perjalanan berpunca daripada mereka yang memiliki niat berkeladak ini, yang dahulunya dirangkul oleh jemaah atas sifat kenaifan (*sadhājah*) dan kelalaian jemaah terhadap dirinya sendiri.",
             "Sejak dahulu lagi Imam Ibnu al-Jawzī *raḥimahullāh* telah menyatakan dengan benar:",
             "> **«إِنَّمَا يَتَعَثَّرُ مَنْ لَمْ يُخْلِصْ»**  <span class=\"fn-ref\" data-fn-id=\"82\" title=\"Ibnu al-Jauzi, Sayd al-Khatir, hlm. 355.\">[82]</span>   \n> *(Hanyasanya yang akan tersadung dan jatuh tergelincir adalah orang yang tidak ikhlas).*",
             "Sekalipun beliau memaksudkan kata-kata itu untuk individu perseorangan, namun jemaah juga mempunyai satu hati bersama yang dikongsi bersama; ia boleh dimudaratkan oleh penyakit pada sekerat daging yang kecil daripadanya sama seperti mana penyakit pada sebahagian hati individu memudaratkan individu tersebut. Maka sekiranya seorang pendakwah dijangkiti penyakit riyak: nescaya seluruh jemaah pendakwah akan menerima mudarat akibat penyakitnya, lalu tersadung langkah dan sakit hatinya, sehinggalah orang itu menyucikan dirinya daripada riyak melalui taubat, ataupun jemaah membersihkan dirinya dengan menyingkirkannya.",
@@ -2247,7 +5471,7 @@ const ALAWAIQ_DATA = {
             "Disebabkan oleh kegelapan inilah, seorang sahabat yang zuhud, Syaddad bin Aus RA menyifatkan syahwat yang bergandingan dengannya sebagai syahwat yang tersembunyi (*al-syahwah al-khafiyah*). Ini kerana ketika menjelang kewafatan beliau dan orang ramai meminta daripadanya suatu wasiat yang merumuskan intipati kefahamannya dalam beramal, beliau berpesan:",
             "> **«إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ: الرِّيَاءُ، وَالشَّهْوَةُ الخَفِيَّةُ»**  <span class=\"fn-ref\" data-fn-id=\"85\" title=\"Ibnu al-Mubarak, Al-Zuhd, hlm. 393.\">[85]</span>   \n> *(Sesungguhnya perkara yang paling aku takuti menimpa kamu ialah: riyak, dan syahwat yang tersembunyi).*",
             "Iaitu syahwat itu menyusup masuk dengan mengeksploitasi kegelapan riyak.",
-            "Meskipun demikian, langkah pembaikan (*al-istidrāk*) dalam bab ini adalah amat mudah. Seorang tābi‘īn, Thalhah bin Musharrif *raḥimahullāh* pernah ditanya mengenainya, lalu beliau membimbing orang yang terjebak dengan riyak agar berdoa:",
+            "Meskipun demikian, langkah pembaikan (*al-istidrāk*) dalam bab ini adalah amat mudah. Seorang tābi‘īn, Thalhah bin Muṣarrif *raḥimahullāh* pernah ditanya mengenainya, lalu beliau membimbing orang yang terjebak dengan riyak agar berdoa:",
             "> **«اللَّهُمَّ اغْفِرْ لِي رِيَائِي وَسُمْعَتِي»**  \n> *(Ya Allah, ampunkanlah bagiku riyakku dan sum'ahku).*",
             "Hanya ucapan ini sahaja yang lahir daripada lidah yang penuh penyesalan!",
             "Maka mohonlah keampunan daripada sisa-sisa riyak yang tidak engkau ketahui daripada dirimu sedangkan Allah SWT mengetahuinya; dan mulakanlah lembaran baharu yang putih bersih. Kemudian kesejahteraan ke atasmu ketika engkau mengambil bagi saf keluargamu suluhan daripada:"
@@ -2283,6 +5507,151 @@ const ALAWAIQ_DATA = {
               "id": 85,
               "number": 85,
               "text": "Ibnu al-Mubārak, *Al-Zuhd*, hlm. 393."
+            }
+          ],
+          "title_ar": "النُّورُ الثَّانِي: تَنْقِيَةُ النِّيَّةِ مِمَّا عَلِقَ بِهَا مِنْ شَوَائِبَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّانِي، وَهُوَ: تَنْقِيَةُ النِّيَّةِ مِمَّا عَلِقَ بِهَا مِنْ شَوَائِبَ"
+            },
+            {
+              "type": "text",
+              "text": "نُورٌ أَنَارَهُ خَالِدٌ رَضِيَ اللَّهُ عَنْهُ يَوْمَ احْتَدَمَتِ الْيَرْمُوكُ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ هَذَا يَوْمٌ مِنْ أَيَّامِ اللَّهِ، لَا يَنْبَغِي فِيهِ الْفَخْرُ وَلَا الْبَغْيُ. أَخْلِصُوا جِهَادَكُمْ، وَأَرِيدُوا اللَّهَ بِعَمَلِكُمْ، فَإِنَّ هَذَا يَوْمٌ لَهُ مَا بَعْدَهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَنَقُولُ بِالَّذِي قَالَ:"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ أَيَّامَنَا هَذِهِ الَّتِي نُصَاوِلُ فِيهَا جَاهِلِيَّةَ الْقَرْنِ الْعِشْرِينَ لِاسْتِئْنَافِ الْحَيَاةِ الْإِسْلَامِيَّةِ إِنَّمَا هِيَ مِنْ أَيَّامِ اللَّهِ الَّتِي لَهَا مَا بَعْدَهَا، فَإِنَّهُ لَا يَنْبَغِي لِلدَّاعِيَةِ أَنْ تَجُرَّهُ فِتْنَةٌ إِلَى فَخْرٍ وَتَطَاوُلٍ عَلَى أَصْحَابِهِ، وَلَا إِلَى بَغْيٍ وَعُدْوَانٍ عَلَى ذِي إِمْرَةٍ قَدْ بُويِعَ."
+            },
+            {
+              "type": "text",
+              "text": "إِخْلَاصاً يَتَجَاوَزُ مَعْنَاهُ الْوَعْظِيَّ الْعَابِرَ الَّذِي تَلُوكُهُ أَلْسُنُ الْقُصَّاصِ، إِلَى تَأَمُّلٍ اسْتِقْرَائِيٍّ صَامِتٍ، يُحْصِي مَا جَنَتْهُ النِّيَّاتُ الْمَشُوبَةُ الْمَمْزُوجَةُ مِنْ مُوبِقَاتٍ وَكَبَائِرَ أَضَرَّتْ بِسَيْرِ الْحَرَكَةِ الْإِسْلَامِيَّةِ الْحَاضِرَةِ، وَهَزَّتْهُ وَأَرَادَتْ لَهُ الْحَيْدَةَ عَنْ خَطِّهِ الْمُسْتَقِيمِ، لَوْلَا أَنَّ اللَّهَ عَصَمَ الْقَادَةَ، وَمَنَّ عَلَيْهِمْ بِثَبَاتٍ وَسَكِينَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "مِنْ أَجْلِ ذَلِكَ أَوْصَى فِقْهُ الدَّعْوَةِ أَنَّ مَنْ لَمْ يَتَّعِظْ فَيُسَارِعَ إِلَى تَنْقِيَةِ نِيَّتِهِ: سَارَعْنَا نَحْنُ إِلَى تَنْقِيَةِ الْجَمَاعَةِ مِنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "بِهَذَا جَزَمَ الْإِمَامُ الْبَنَّا فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْإِخْلَاصَ أَسَاسُ النَّجَاحِ، وَإِنَّ اللَّهَ بِيَدِهِ الْأَمْرُ كُلُّهُ، وَإِنَّ أَسْلَافَكُمُ الْكِرَامَ لَمْ يَنْتَصِرُوا إِلَّا بِقُوَّةِ إِيمَانِهِمْ وَطَهَارَةِ أَرْوَاحِهِمْ، وَذَكَاءِ نُفُوسِهِمْ وَإِخْلَاصِ قُلُوبِهِمْ، وَعَمَلِهِمْ عَنْ عَقِيدَةٍ وَاقْتِنَاعٍ جَعَلُوا كُلَّ شَيْءٍ وَقْفاً عَلَيْهَا، حَتَّى اخْتَلَطَتْ نُفُوسُهُمْ بِعَقِيدَتِهِمْ، وَعَقِيدَتُهُمْ بِنُفُوسِهِمْ، فَكَانُوا هُمُ الْفِكْرَةَ، وَكَانَتِ الْفِكْرَةُ إِيَّاهُمْ. فَإِنْ كُنْتُمْ كَذَلِكَ فَفَكِّرُوا، وَاللَّهُ يُلْهِمُكُمُ الرُّشْدَ وَالسَّدَادَ، وَاعْمَلُوا، وَاللَّهُ يُؤَيِّدُكُمْ بِالْمَقْدِرَةِ وَالنَّجَاحِ. وَإِنْ كَانَ فِيكُمْ مَرِيضُ الْقَلْبِ، مَعْلُولُ الْغَايَةِ، مَسْتُورُ الْمَطَامِعِ، مَجْرُوحُ الْمَاضِي، فَأَخْرِجُوهُ مِنْ بَيْنِكُمْ، فَإِنَّهُ حَاجِزٌ لِلرَّحْمَةِ، حَائِلٌ دُونَ التَّوْفِيقِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "انْظُرْ قَوْلَهُ: إِنَّهُ حَاجِزٌ لِلرَّحْمَةِ، وَدَقِّقْ فِي تَارِيخِنَا الْقَرِيبِ:"
+            },
+            {
+              "type": "text",
+              "text": "كَمْ مِنْ قِصَّةٍ وَوَاقِعَةٍ لَهَا لِسَانٌ يَتَّهِمُ الشَّرْطَ الْمُتَسَاهِلَ فِي التَّجْمِيعِ بِحَجْزِ أَشْكَالِ الرَّحْمَةِ الْمُتَعَدِّدَةِ، مِنْ نَصْرٍ وَتَمْكِينٍ، وَسَكِينَةٍ وَطُمَأْنِينَةٍ، وَوَحْدَةٍ وَوِفَاقٍ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الْكَثِيرَ مِنْ عَثَرَاتِ السَّيْرِ مَرَدُّهَا إِلَى هَؤُلَاءِ أَهْلِ الشَّوَائِبِ الَّذِينَ احْتَضَنَتْهُمُ الْجَمَاعَةُ عَلَى سَذَاجَةٍ مِنْهَا، وَفِي غَفْلَةٍ مِنْ نَفْسِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدِيماً قَالَ ابْنُ الْجَوْزِيِّ صَادِقاً:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّمَا يَتَعَثَّرُ مَنْ لَمْ يُخْلِصْ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ وَإِنْ كَانَ يَعْنِي بِذَلِكَ الْفَرْدَ، إِلَّا أَنَّ لِلْمَجْمُوعَةِ أَيْضاً قَلْباً وَاحِداً مُشْتَرَكاً يَضُرُّهُ مَرَضُ الْبَضْعَةِ الصَّغِيرَةِ مِنْهُ كَمَا يَضُرُّ مَرَضُ بَعْضِ قَلْبِ الْفَرْدِ ذَاكَ الْفَرْدَ، فَإِذَا مَرِضَ دَاعِيَةٌ بِرِيَاءٍ: تَضَرَّرَتْ جَمَاعَةُ الدُّعَاةِ كُلُّهَا بِمَرَضِهِ، وَتَعَثَّرَتْ، وَمَرِضَ قَلْبُهَا، حَتَّى يَتَخَلَّصَ مِنْهُ بِتَوْبَةٍ، أَوْ تَتَخَلَّصَ مِنْهُ بِإِبْعَادٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَبْلَ ابْنِ الْجَوْزِيِّ بِقَلِيلٍ كَانَ الْكِيلَانِيُّ يُنَادِي:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا غُلَامُ: فِقْهُ اللِّسَانِ بِلَا عَمَلِ الْقَلْبِ لَا يَخْطِيكَ إِلَى الْحَقِّ خُطْوَةً. السَّيْرُ سَيْرُ الْقَلْبِ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعْنَاهُ الْجَمَاعِيُّ كَذَلِكَ أَيْضاً، فَإِنَّ مِمَّا يُخْشَى عَلَى الدَّعَوَاتِ أَنْ تُطِيلَ لِسَانَهَا، فَتُكْثِرَ مِنْ تَأْلِيفِ الْكُتُبِ، وَتَتَّخِذَ لَهَا مِنَ الصُّحُفِ مَيْدَاناً، وَتُتْعِبَ دَرَجَاتِ الْمَنَابِرِ بِخُطَبَائِهَا، وَتَتْرُكَ تَأْلِيفَ الْأَرْوَاحِ وَتَرْبِيَةَ الْقُلُوبِ، فَتَقِفَ لَا تَخْطُو نَحْوَ التَّمَكُّنِ خُطْوَةً، كَوَقْفَةِ غُلَامِ الْكِيلَانِيِّ."
+            },
+            {
+              "type": "text",
+              "text": "وَرُبَّمَا كَانَ الضَّرَرُ أَبْلَغَ مِنْ ذَلِكَ، فَإِنَّ التَّعَثُّرَ يَبْقَى السَّيْرُ مَعَهُ مُسْتَمِرّاً، وَالْوُقُوفَ يَحْفَظُ الْجَمَاعَةَ سَالِمَةً قَائِمَةً عَلَى الْأَقَلِّ، لَكِنَّ تَلَبُّسَ الْجَمَاعَةِ كُلِّهَا بِالرِّيَاءِ قَدْ يَدْفَعُهَا فِي طَرِيقِ الِاضْمِحْلَالِ الَّذِي شَاهَدَهُ التَّابِعِيُّ الرَّبِيعُ بْنُ خُثَيْمٍ فِي أَعْمَالِ الْآحَادِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كُلُّ مَا لَا يُرَادُ بِهِ وَجْهُ اللَّهِ: يَضْمَحِلُّ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَرِيَاءُ الْجَمَاعَاتِ لَيْسَ بِغَرِيبٍ، بَلْ شُوهِدَ فِي التَّارِيخِ الْفِكْرِيِّ وَالسِّيَاسِيِّ مِرَاراً، مُتَلَبِّساً شَكْلاً مِنَ التَّكَلُّفِ لِلِاصْطِلَاحَاتِ، وَمِنَ التَّبَنِّي لِلِاجْتِهَادَاتِ الشَّاذَّةِ الَّتِي رُبَّمَا زَلَّ بِهَا لِسَانُ الْفُقَهَاءِ الْأَقْدَمِينَ وَالْمُحْدَثِينَ، أَوْ مُنْدَفِعاً فِي طَرِيقِ التَّكَاثُرِ بِالْأَعْضَاءِ عَلَى حِسَابِ النَّوْعِيَّاتِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالظَّلَامُ يَزْحَفُ تَدْرِيجِيّاً مَعَ أَشْكَالِ التَّرَاجُعِ الثَّلَاثِ هَذِهِ، فَإِنَّ الْعَاثِرَ حِينَ عَثْرَتِهِ يَكُونُ رَأْسُهُ أَقْرَبَ إِلَى الْأَرْضِ، مُلْتَهِياً بِتَخْلِيصِ نَفْسِهِ مِنْ هُوِيِّهِ، فَيَنْقَطِعُ عَنْ رُؤْيَةِ الْمَنَارِ حِيناً. وَالْوَاقِفَ يُخَدِّرُهُ السُّكُونُ فَتَأْتِيهِ سِنَةٌ أَوْ نَوْمٌ، فَيَغْتَمِضُ جَفْنُهُ، وَشَأْنُ الْمُضْمَحِلِّ أَوْضَحُ، وَبِذَلِكَ يَتَحَقَّقُ كَوْنُ الرِّيَاءِ مِنْ ظُلُمَاتِ الْفِتْنَةِ، وَكَوْنُ الْإِخْلَاصِ مِنْ أَنْوَارِ الْفِطْنَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَبِسَبَبِ ظُلْمَتِهِ هَذِهِ وَصَفَ زَاهِدُ الصَّحَابَةِ شَدَّادُ بْنُ أَوْسٍ رَضِيَ اللَّهُ عَنْهُ الشَّهْوَةَ الَّتِي تَقْتَرِنُ بِهِ بِأَنَّهَا خَفِيَّةٌ. فَإِنَّهُ، حِينَ حَضَرَتْهُ الْوَفَاةُ وَطَلَبُوا مِنْهُ وَصِيَّةً يُودِعُ خِلَالَهَا خُلَاصَةَ فِقْهِهِ فِي الْعَمَلِ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ: الرِّيَاءُ، وَالشَّهْوَةُ الْخَفِيَّةُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ أَنَّهَا تَتَسَلَّلُ مُسْتَغِلَّةً ظَلَامَ الرِّيَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ هَذَا فَإِنَّ الِاسْتِدْرَاكَ فِي هَذَا الْبَابِ بَسِيطٌ جِدّاً، فَقَدْ سُئِلَ التَّابِعِيُّ طَلْحَةُ بْنُ مُصَرِّفٍ عَنْهُ، فَأَرْشَدَ الْمُرَائِيَ إِلَى أَنْ يَقُولَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اللَّهُمَّ اغْفِرْ لِي رِيَائِي وَسُمْعَتِي.)"
+            },
+            {
+              "type": "text",
+              "text": "هَذَا فَقَطْ مِنْ لِسَانٍ نَدِمَ."
+            },
+            {
+              "type": "text",
+              "text": "فَاسْتَغْفِرْ مِمَّا كَانَ مِنْ رِيَاءٍ لَا تَعْلَمُهُ مِنْ نَفْسِكَ، اللَّهُ يَعْلَمُهُ، وَابْدَأْ صَفْحَةً جَدِيدَةً بَيْضَاءَ، ثُمَّ سَلَامٌ عَلَيْكَ إِذْ تَقْتَبِسُ لِأَهْلِكَ قَبَساً مِنْ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ الطَّبَرِيِّ ٣٩٥/٣."
+            },
+            {
+              "number": 2,
+              "text": "مَجَلَّةُ (الدَّعْوَةِ) عَدَدُ ٥٠."
+            },
+            {
+              "number": 3,
+              "text": "صَيْدُ الْخَاطِرِ / ٣٥٥."
+            },
+            {
+              "number": 4,
+              "text": "الْفَتْحُ الرَّبَّانِيُّ / ٢٩."
+            },
+            {
+              "number": 5,
+              "text": "طَبَقَاتُ ابْنِ سَعْدٍ ١٨٦/٦."
+            },
+            {
+              "number": 6,
+              "text": "زُهْدُ ابْنِ الْمُبَارَكِ / ٣٩٣."
             }
           ]
         },
@@ -2329,6 +5698,79 @@ const ALAWAIQ_DATA = {
               "number": 89,
               "text": "Al-Ghazali, *Ihya' 'Ulum al-Din*, jld. 2, hlm. 183."
             }
+          ],
+          "title_ar": "النُّورُ الثَّالِثُ: قَبُولُ النَّصِيحَةِ وَطَلَبُهَا مِنَ الْخُبَرَاءِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّالِثُ، وَهُوَ: قَبُولُ النَّصِيحَةِ وَطَلَبُهَا مِنَ الْخُبَرَاءِ"
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ الْحَسَنُ الْبَصْرِيُّ مِلْحَاحاً فِي الْحَثِّ عَلَى هَذَا الْخُلُقِ، لَاهِجاً فِي تَزْيِينِهِ، حَتَّى جَعَلَهُ ثُلُثَ الْعَيْشِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَمْ يَبْقَ مِنَ الْعَيْشِ إِلَّا ثَلَاثٌ:\nأَخٌ لَكَ تُصِيبُ مِنْ عِشْرَتِهِ خَيْراً، فَإِنْ زِغْتَ عَنِ الطَّرِيقِ: قَوَّمَكَ.\nوَكَفَافٌ مِنْ عَيْشٍ لَيْسَ لِأَحَدٍ عَلَيْكَ فِيهِ تَبِعَةٌ.\nوَصَلَاةٌ فِي جَمْعٍ، تُكْفَى سَهْوَهَا، وَتَسْتَوْجِبُ أَجْرَهَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَزِينَةُ الْحَيَاةِ عِنْدَهُ، فِي جِيلِ التَّابِعِينَ ذَاكَ، كَانَتْ تَرْتَفِعُ عَنِ الْأَرْضِ وَتَتَنَاقَصُ، حَتَّى لَمْ يَبْقَ مِنْهَا مِمَّا يُرَى إِلَّا هَذِهِ الثَّلَاثُ الَّتِي يَتَقَدَّمُهَا الْأَخُ النَّاصِحُ الْمُقَوِّمُ لِاعْوِجَاجِكَ. فَكَمْ ثَمَنُ بَقِيَّةِ الزِّينَةِ هَذِهِ فِي يَوْمِنَا هَذَا؟"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ جَعَلَ الْحَسَنُ التَّقَدُّمَ بِالنَّصِيحَةِ خَصْلَةً ضَرُورِيَّةً لِلْمُؤْمِنِ الَّذِي:"
+            },
+            {
+              "type": "quote",
+              "text": "(هُوَ مِرْآةُ أَخِيهِ، إِنْ رَأَى مِنْهُ مَا لَا يُعْجِبُهُ: سَدَّدَهُ وَقَوَّمَهُ وَوَجَّهَهُ، وَحَاطَهُ فِي السِّرِّ وَالْعَلَانِيَةِ.) (٢)"
+            },
+            {
+              "type": "poetry",
+              "text": "فَالْعَيْنُ تَنْظُرُ مِنْهَا مَا دَنَا وَنَأَى *** وَلَا تَرَى نَفْسَهَا إِلَّا بِمِرْآةِ"
+            },
+            {
+              "type": "text",
+              "text": "وَعِنْدَ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ هُوَ: مِنْ إِحْسَانِ الصِّلَاتِ الْإِخْوَانِيَّةِ وَوَاجِبَاتِهَا، وَذَاكَ قَوْلُهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ وَصَلَ أَخَاهُ بِنَصِيحَةٍ لَهُ فِي دِينِهِ، وَنَظَرَ لَهُ فِي صَلَاحِ دُنْيَاهُ، فَقَدْ أَحْسَنَ صِلَتَهُ، وَأَدَّى وَاجِبَ حَقِّهِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلُ التَّقَدُّمِ بِالنَّصِيحَةِ: قَبُولُهَا."
+            },
+            {
+              "type": "text",
+              "text": "فَالصَّادِقُ يَفْرَحُ بِهَا، وَلَكِنْ (وَصَفَ اللَّهُ تَعَالَى الْكَاذِبِينَ بِبُغْضِهِمْ لِلنَّاصِحِينَ، إِذْ قَالَ: — وَلَكِنْ لَا تُحِبُّونَ النَّاصِحِينَ —.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَلِلنَّاصِحِ الْحَقُّ فِي أَنْ يَسْقُطَ مِنْ عَيْنِهِ مَنْ يَرُدُّ نَصِيحَتَهُ، وَأَنْ يَسْتَنَّ بِسُنَّةِ الشَّافِعِيِّ الَّتِي بَيَّنَهَا فِي قَوْلِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا نَصَحْتُ أَحَداً فَقَبِلَ مِنِّي إِلَّا هِبْتُهُ وَاعْتَقَدْتُ مَوَدَّتَهُ، وَلَا رَدَّ أَحَدٌ عَلَيَّ النُّصْحَ إِلَّا سَقَطَ مِنْ عَيْنِي وَرَفَضْتُهُ.)"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ بَغْدَادَ ٩٩/٦."
+            },
+            {
+              "number": 2,
+              "text": "زُهْدُ ابْنِ الْمُبَارَكِ / ٢٣٢."
+            },
+            {
+              "number": 3,
+              "text": "تَارِيخُ الطَّبَرِيِّ ٥٧٢/٦."
+            },
+            {
+              "number": 4,
+              "text": "إِحْيَاءُ عُلُومِ الدِّينِ ١٨٣/٢."
+            }
           ]
         },
         {
@@ -2348,7 +5790,7 @@ const ALAWAIQ_DATA = {
             "Bagi para pendakwah hari ini, pada perbuatan mereka terdapat pengajaran, cahaya, dan panduan yang jelas. Tiada jalan lain bagi seorang pendakwah melainkan mesti keluar daripada fitnah-fitnah yang melingkarinya dengan soalan-soalan yang penuh berkat seumpama soalan Umar dan Maymun ini, yang meniupkan semula watak ittiba' (kepatuhan meneladani salaf) dan menghidupkannya kembali. Ini kerana sekiranya bukan kerana kesombongan dan kebanggaan diri yang kita saksikan, nescaya satu generasi orang yang tertipu diri—yang begitu ramai bilangannya—sudah mampu menyedari bibit-bibit awal fitnah yang menipu. Fitnah itu telah menumbangkan mereka tersungkur ke bumi seorang demi seorang, dan menyambar mereka dengan sambaran yang dahsyat; sedangkan mereka sebenarnya mampu selamat daripadanya sekiranya mereka sudi memasang telinga mendengar nasihat, tetapi mereka adalah kaum yang berpaling ingkar.",
             "Maka lenyaplah fitnah mereka, dan kekallah pahala bagi orang-orang yang teguh tsabat, serta kekallah jalan amal yang luas lagi terbentang...",
             "*(Sambungan):*",
-            "...serta kekallah cahaya-cahaya memohon perlindungan (*al-isti'adzah*), keikhlasan (*al-ikhlas*), dan saling menasihati (*al-tanasuh*), memandu sang salik (pejuang yang menempuh jalan dakwah) menuju:"
+            "...serta kekallah cahaya-cahaya memohon perlindungan (*al-isti‘ādhah*), keikhlasan (*al-ikhlas*), dan saling menasihati (*al-tanasuh*), memandu sang salik (pejuang yang menempuh jalan dakwah) menuju:"
           ],
           "footnotes": [
             {
@@ -2361,6 +5803,63 @@ const ALAWAIQ_DATA = {
               "number": 91,
               "text": "Ibnu al-Mubārak, *Al-Zuhd*, hlm. 485."
             }
+          ],
+          "title_ar": "اتَّخِذْ صَاحِباً يُحْصِي عَلَيْكَ ..",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَلَكِنْ، إِنْ عَاشَ الشَّافِعِيُّ حَتَّى رَأَى مَنْ يَرُدُّ نَصِيحَتَهُ، فَإِنَّ التَّابِعِينَ، فِي الْجِيلِ الَّذِي قَبْلَهُ، كَانُوا يُبَادِئُونَ بِالسُّؤَالِ مُبَادَأَةً، يَرْجُونَ الْإِصْلَاحَ."
+            },
+            {
+              "type": "text",
+              "text": "فَعُمَرُ بْنُ عَبْدِ الْعَزِيزِ كَانَ يَقُولُ لِمَوْلَاهُ مُزَاحِمٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْوُلَاةَ جَعَلُوا الْعُيُونَ عَلَى الْعَوَامِّ، وَأَنَا أَجْعَلُكَ عَيْنِي عَلَى نَفْسِي، فَإِنْ سَمِعْتَ مِنِّي كَلِمَةً تَرْبَأُ بِي عَنْهَا، أَوْ فِعَالاً لَا تُحِبُّهُ، فَعِظْنِي عِنْدَهُ، وَانْهَنِي عَنْهُ) (٣)."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ سَيِّدُ تَابِعِي الشَّامِ بِلَالُ بْنُ سَعْدٍ يَقُولُ لِصَاحِبِهِ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَلَغَنِي أَنَّ الْمُؤْمِنَ مِرْآةُ أَخِيهِ، فَهَلْ تَسْتَرِيبُ مِنْ أَمْرِي شَيْئاً؟) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَأَصْرَحُ مِنْهُمَا: مَيْمُونُ بْنُ مِهْرَانَ قُدْوَةُ أَهْلِ الْجَزِيرَةِ، فَإِنَّهُ عَرَضَ نَفْسَهُ عَلَى جَمْعٍ مِنْ أَصْحَابِهِ وَقَالَ لَهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قُولُوا لِي مَا أَكْرَهُ فِي وَجْهِي، لِأَنَّ الرَّجُلَ لَا يَنْصَحُ أَخَاهُ حَتَّى يَقُولَ لَهُ فِي وَجْهِهِ مَا يَكْرَهُ.)"
+            },
+            {
+              "type": "text",
+              "text": "هَذَا فِعْلُ الصَّالِحِينَ."
+            },
+            {
+              "type": "text",
+              "text": "هُوَ ... أَوِ السَّمَاحُ لِلْعُيُوبِ بِالتَّرَاكُمِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِدَاعِيَةِ الْيَوْمِ فِي فِعْلِهِمْ مَوْعِظَةٌ وَنُورٌ وَبَلَاغٌ، وَلَا بُدَّ لَهُ أَنْ يَخْرُجَ مِنَ الْفِتَنِ الَّتِي مِنْ حَوْلِهِ بِأَسْئِلَةٍ عُمَرِيَّةٍ مَيْمُونَةٍ، تَبْعَثُ سَمْتَ الِاتِّبَاعِ ذَاكَ وَتُعِيدُهُ حَيّاً، فَإِنَّهُ لَوْلَا كِبْرٌ وَاعْتِدَادٌ رَأَيْنَاهُمَا لَعَقَلَ مُقَدِّمَاتِ الْفِتَنِ الْمُنْدَرِسَةَ جِيلٌ مِنَ الْمَغْرُورِينَ كَثِيرٌ عَدَدُهُمْ، بَطَحَتْهُمْ لِوُجُوهِهِمْ تِبَاعاً، وَأَخَذَتْهُمْ أَخْذَةً رَابِيَةً، وَكَانَ مِنَ الْمُمْكِنِ أَنْ يَنْجُوا مِنْهَا لَوْ أَعْطَوْا مِنْ أَنْفُسِهِمْ أُذُناً صَاغِيَةً، لَكِنَّهُمْ كَانُوا قَوْماً يَصُدُّونَ."
+            },
+            {
+              "type": "text",
+              "text": "وَذَهَبَتْ فِتْنَتُهُمْ، وَثَبَتَ الْأَجْرُ لِلثَّابِتِينَ، وَبَقِيَ طَرِيقُ الْعَمَلِ الْوَاسِعُ اللَّاحِبُ، وَبَقِيَتْ أَنْوَارُ الِاسْتِعَاذَةِ وَالْإِخْلَاصِ وَالتَّنَاصُحِ، تَقُودُ السَّالِكَ إِلَى:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "عُيُونُ الْأَخْبَارِ لِابْنِ قُتَيْبَةَ ١٨/٢."
+            },
+            {
+              "number": 2,
+              "text": "زُهْدُ ابْنِ الْمُبَارَكِ / ٤٨٥."
+            }
           ]
         },
         {
@@ -2368,9 +5867,9 @@ const ALAWAIQ_DATA = {
           "title": "Cahaya Ke-4: Mengutamakan Jiwa Saling Memaafkan",
           "summary": "* **Dua Sayap Keseimbangan Hubungan Ukhuwah:**\n\n  Saf dakwah memerlukan dua prinsip yang berjalan seiring:\n\n  1. **Tanasuh (Saling Menasihati):** Berani menegur kesilapan dengan hikmah demi menjaga kebenaran;\n\n  2. **Taghafur (Saling Memaafkan & Menutup Aib):** Berlapang dada memaafkan kelemahan peribadi dan tidak mencari-cari kesalahan kecil (*al-taghaful*).\n\n* **Bahaya Sikap 'Mencari Kancil' (Kritikan Membabi Buta):**\n\n  Sebahagian aktivis hanya mahir mengkritik tanpa bersedia memaafkan, manakala sebahagian lain pula berkompromi sehingga tidak sanggup menegur bidaah dan mungkar. Keseimbangan antara keduanya adalah ciri manhaj nubuwah.",
           "paragraphs": [
-            "Cahaya ini dinyalakan oleh ahli zuhud, Ibn al-Sammak *raḥimahullāh*, penasihat Khalifah Harun al-Rāsyid, ketika:",
-            "*(Seorang sahabatnya berkata kepadanya: “Janji temu antara aku dan engkau adalah esok untuk kita saling mencela dan menghitung kesilapan”).* Seolah-olah telah berlaku sedikit keterlanjuran daripada Ibn al-Sammak atau kesilapan kecil yang mengeruhkan hati sahabatnya itu.",
-            "Lalu Ibn al-Sammak *raḥimahullāh* menjawab kepadanya:",
+            "Cahaya ini dinyalakan oleh ahli zuhud, Ibnu al-Sammak *raḥimahullāh*, penasihat Khalifah Harun al-Rāsyid, ketika:",
+            "*(Seorang sahabatnya berkata kepadanya: “Janji temu antara aku dan engkau adalah esok untuk kita saling mencela dan menghitung kesilapan”).* Seolah-olah telah berlaku sedikit keterlanjuran daripada Ibnu al-Sammak atau kesilapan kecil yang mengeruhkan hati sahabatnya itu.",
+            "Lalu Ibnu al-Sammak *raḥimahullāh* menjawab kepadanya:",
             "> **«بَلْ بَيْنِي وَبَيْنَكَ غَداً نَتَغَافَرُ»**  \n> *(Bahkan janji temu antara aku dan engkau esok adalah untuk kita saling memaafkan).*",
             "Jawapan ini menyentuh lubuk hati yang paling dalam, sarat dengan kefahaman mendalam dan realisme yang matang. Ia menunjukkan adanya hati di sebalik lidah ini yang pedih terbakar melihat realiti umat Islam, serta pilu menanggung punca-punca perpecahan mereka.",
             "Demikianlah sepatutnya langkah pembetulan (*istidrāk*) yang matang dan seimbang bagi membendung ketergesaan jiwa yang terlalu sensitif.",
@@ -2393,7 +5892,79 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya saling memaafkan (*al-taghafur*) itu adalah jauh lebih baik."
           ],
           "menu_title": "Cahaya Ke-4",
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "النُّورُ الرَّابِعُ: تَغْلِيبُ نَفْسِيَّةِ التَّغَافُرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نُورٌ رَابِعٌ وَهَّاجٌ، هُوَ: تَغْلِيبُ نَفْسِيَّةِ التَّغَافُرِ"
+            },
+            {
+              "type": "text",
+              "text": "أَوْقَدَهُ الزَّاهِدُ ابْنُ السَّمَّاكِ وَاعِظُ هَارُونَ الرَّشِيدِ لَمَّا: (قَالَ لَهُ صَدِيقٌ: الْمِيعَادُ بَيْنِي وَبَيْنَكَ غَداً نَتَعَاتَبُ) كَأَنَّهَا كَانَتْ هَفْوَةً مِنَ ابْنِ السَّمَّاكِ أَوْ زَلَّةً تَعَكَّرَ لَهَا قَلْبُ صَدِيقِهِ."
+            },
+            {
+              "type": "quote",
+              "text": "(فَقَالَ لَهُ ابْنُ السَّمَّاكِ رَحِمَهُ اللَّهُ تَعَالَى:\nبَلْ بَيْنِي وَبَيْنَكَ غَداً نَتَغَافَرُ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ جَوَابٌ يَأْخُذُ بِمَجَامِعِ الْقُلُوبِ، مِلْؤُهُ فِقْهٌ وَوَاقِعِيَّةٌ، يُشِيرُ إِلَى وُجُودِ قَلْبٍ وَرَاءَ هَذَا اللِّسَانِ يَلْذَعُهُ وَاقِعُ الْمُسْلِمِينَ، وَتُؤْلِمُهُ أَسْبَابُ تَفَرُّقِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ يَكُونُ اسْتِدْرَاكُ الْوَازِنِ لِتَسَرُّعِ الْحَسَّاسِ."
+            },
+            {
+              "type": "text",
+              "text": "فَلِمَاذَا التَّعَاتُبُ الْمُكْفَهِرُّ بَيْنَ الْإِخْوَةِ؟ كُلٌّ مِنْهُمْ يَطْلُبُ مِنْ صَاحِبِهِ أَنْ يَكُونَ مَعْصُوماً."
+            },
+            {
+              "type": "text",
+              "text": "أَلَيْسَ التَّغَافُرُ أَوْلَى وَأَطْهَرَ وَأَبْرَدَ لِلْقَلْبِ؟"
+            },
+            {
+              "type": "text",
+              "text": "أَلَيْسَ جَمَالُ الْحَيَاةِ أَنْ تَقُولَ لِأَخِيكَ كُلَّمَا صَافَحْتَهُ: رَبِّ اغْفِرْ لِي وَلِأَخِي هَذَا، ثُمَّ تُضْمِرَ فِي قَلْبِكَ أَنَّكَ قَدْ غَفَرْتَ لَهُ تَقْصِيرَهُ تُجَاهَكَ؟"
+            },
+            {
+              "type": "text",
+              "text": "أَوَ لَيْسَ عُبُوسُ التَّعَاتُبِ تَعْكِيراً تَصْطَادُ الْفِتَنُ فِيهِ كَيْفَ تَشَاءُ؟"
+            },
+            {
+              "type": "text",
+              "text": "بَلَى وَاللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ كَانَ شَاعِرٌ أَسْبَقَ مِنْ دُعَاةٍ يَدَّعُونَ الْفِقْهَ، فَرَاحَ يَمْرَحُ وَيَتَغَنَّى ..."
+            },
+            {
+              "type": "poetry",
+              "text": "مِنَ الْيَوْمِ تَعَارَفْنَا *** وَنَطْوِي مَا جَرَى مِنَّا\nفَلَا كَانَ وَلَا صَارَ *** وَلَا قُلْتُمْ وَلَا قُلْنَا\nوَإِنْ كَانَ وَلَا بُدَّ *** مِنَ الْعَتْبِ فَبِالْحُسْنَى"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يَأْبَى إِلَّا أَنْ يَزِيدَ مَرَحَهُ، فَيُبَدِّلُ نَغْمَتَهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "تَعَالَوْا بِنَا نَطْوِي الْحَدِيثَ الَّذِي جَرَى *** وَلَا سَمِعَ الْوَاشِي بِذَاكَ وَلَا دَرَى\nتَعَالَوْا بِنَا حَتَّى نَعُودَ إِلَى الرِّضَا *** وَحَتَّى كَأَنَّ الْعَهْدَ لَمْ يَتَغَيَّرَا\nلَقَدْ طَالَ شَرْحُ الْقَالِ وَالْقِيلِ بَيْنَنَا *** وَمَا طَالَ ذَاكَ الشَّرْحُ إِلَّا لِيَقْصُرَا\nمِنَ الْيَوْمِ تَارِيخُ الْمَحَبَّةِ بَيْنَنَا *** عَفَا اللَّهُ عَنْ ذَاكَ الْعِتَابِ الَّذِي جَرَى"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ يُبَدِّلُ نَغْمَتَهُ ثَالِثَةً، وَيَتَمَلَّقُ أَصْحَابَهُ لِيُدِيمَ مَحَبَّةً أَخَوِيَّةً لَذِيذَةً قَدْ ذَاقَ طَعْمَهَا الْفَرِيدَ، فَيَقُولُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "تَعَالَوْا نُخْلِ الْعَتْبَ عَنَّا وَنَصْطَلِحْ *** وَعُودُوا بِنَا لِلْوَصْلِ وَالْعَوْدُ أَحْمَدُ\nوَلَا تَخْدِشُوا بِالْعَتْبِ وَجْهَ مَحَبَّةٍ *** لَهُ بَهْجَةٌ أَنْوَارُهَا تَتَوَقَّدُ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَا تَخْدِشْ أَيُّهَا الدَّاعِيَةُ، بِاللَّهِ عَلَيْكَ، وَجْهَ مَحَبَّةٍ مُنِيرَةٍ لَا زِلْتَ فَذّاً فِيهَا وَالنَّاسُ مِنْ حَوْلِكَ تَسْتَهْلِكُهُمُ الْعَدَاوَاتُ، وَإِلَّا وَضَعْتَ نَفْسَكَ عَلَى شَفِيرِ الِاسْتِهْلَاكِ. إِنَّ التَّغَافُرَ خَيْرٌ."
+            }
+          ],
+          "arabic_footnotes": []
         }
       ],
       "footnotes": [
@@ -2485,7 +6056,7 @@ const ALAWAIQ_DATA = {
             "Demikianlah juga seorang pendakwah berpengalaman yang telah dididik oleh para pakar dakwah tentang usul-usul dakwah; hatinya luluh diselubungi rasa belas kasihan dan simpati setiap kali melihat seseorang yang teraba-raba dalam kegelapan fitnah di hadapan orang-orang yang mempunyai ketamakan dan niat-niat jahat. Lantas dia memberikannya rasa aman serta membawanya pulang kepada keluarganya, sambil menemaninya sepanjang perjalanan dengan mengajarkan kedudukan gugusan bintang dan buruj-buruj di langit serta petunjuk arahnya agar dia tidak tersesat lagi untuk kali kedua, dan agar dia sendiri mampu memandu orang lain sekiranya melihatnya tersesat.",
             "Cahaya-cahaya kecerdasan ini ibarat bintang-bintang kejora yang berkilauan di langit dakwah; ia semakin bersinar dan bercahaya setiap kali kegelapan semakin pekat demi melenyapkan rasa kesepian orang yang bersendirian dan memandu orang yang tersesat mencari jalannya.",
             "### Celaan Bersulam Mukadimah Penjelasan dan Berakhir Dengan Senyuman (عِتَابٌ بِمُقَدِّمَةِ تَفْسِيرٍ وَخَاتِمَةِ ابْتِسَامٍ)",
-            "Sikap saling memaafkan (*al-taghafur*) yang ditegaskan oleh Ibn al-Sammak serta digubah dalam pelbagai alunan syair oleh sang penyair mempunyai kepentingan khusus, persis dengan kepentingan bintang kutub utara antara bintang-bintang di langit. Ini kerana sebahagian besar kejadian undur ke belakang dalam kalangan pendakwah berpunca daripada keterlanjuran lidah atau kekhilafan muamalah yang tidak mereka maafkan, padahal kemaafan itu berada amat hampir dengan mereka; atau berpunca daripada sangkaan di mana mereka mengandaikan berlakunya pencerobohan atau pengabaian terhadap diri mereka, sedangkan menyemak kesahihan berita atau meminta penjelasan daripada pihak yang berkenaan adalah lebih dekat dan wajar.",
+            "Sikap saling memaafkan (*al-taghafur*) yang ditegaskan oleh Ibnu al-Sammak serta digubah dalam pelbagai alunan syair oleh sang penyair mempunyai kepentingan khusus, persis dengan kepentingan bintang kutub utara antara bintang-bintang di langit. Ini kerana sebahagian besar kejadian undur ke belakang dalam kalangan pendakwah berpunca daripada keterlanjuran lidah atau kekhilafan muamalah yang tidak mereka maafkan, padahal kemaafan itu berada amat hampir dengan mereka; atau berpunca daripada sangkaan di mana mereka mengandaikan berlakunya pencerobohan atau pengabaian terhadap diri mereka, sedangkan menyemak kesahihan berita atau meminta penjelasan daripada pihak yang berkenaan adalah lebih dekat dan wajar.",
             "Kalaulah mereka mencela dengan nada suara yang rendah tanpa provokasi nescaya hal itu lebih baik bagi mereka, dan nescaya mereka akan mendapati orang yang memuji kebaikan budi mereka sama seperti pujian sang penyair terhadap para sahabatnya ketika celaan mereka menawan hatinya, lalu beliau berkata:",
             "> **عَتَبْتُمْ فَلَمْ نَعْلَمْ لِطِيبِ حَدِيثِكُمْ ... أَذَلِكَ عَتْبٌ أَمْ رِضىً وَتَوَدُّدُ**  \n> *(Kamu mencela kami, namun kerana kelunakan bicaramu kami tidak menyedari ... apakah itu suatu celaan, ataupun keredaan dan kasih mesra).*",
             "Kebaikan yang lebih nyata daripada itu ialah sekiranya orang yang mahu mencela itu mendahulukan celaannya dengan mukadimah penjelasan; lantas saudaranya berasa tenang bahawa pertemuan tersebut merupakan majlis saling berterus-terang dan saling memaafkan, bukan medan pertempuran untuk saling bertelagah, dan bahawa dia hanya ingin meluahkan apa yang terbuku di dadanya di hadapan saudaranya yang sekufu lagi disayangi, demi menenangkan hati dan memutuskan tipu daya syaitan, bukan untuk mencari alasan pemulauan, dan bukan pula kerana terfikir untuk melemparkan tuduhan.",
@@ -2498,7 +6069,71 @@ const ALAWAIQ_DATA = {
             "Perkara pentingnya ialah hati itu tidak berbolak-balik dengan perubahan keduniaan yang didorong oleh hawa nafsu; sebaliknya dia berpegang pada apa yang digariskan oleh kemaslahatan dakwah, lantas adakalanya dia menepati kebenaran dan adakalanya tersalah. Bagi ijtihadnya yang tepat dia beroleh ganjaran demi ganjaran, manakala bagi kesilapannya pula menantinya kemaafan sesama saudara, serta keampunan yang jauh lebih besar daripada Allah SWT.",
             "Apabila seseorang yang menelusuri jalan dakwah menyedari kemudahan saling memaafkan dan kepekatan kegelapan fitnah: timbullah keinginan dalam dirinya lalu dia bergegas mara menuju:"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "شَرْطٌ بِشَرْطٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "دَلِيلٌ مَاهِرٌ رَفِيقٌ، عَالِمٌ بِدِيَارِ آبَائِهِ وَأَجْدَادِهِ وَشِعَابِهَا، بَيْنَمَا هُوَ يَمْشِي مَعَهُ سِلَاحُهُ، فِي لَيْلَةِ غِيَابِ الْقَمَرِ، بَعِيداً عَنِ الْعُمْرَانِ: رَأَى تَائِهاً هَائِماً فِي الظَّلَامِ، لَا يُمَيِّزُ مَعَانِيَ مَوَاقِعِ النُّجُومِ، أَيَتْرُكُهُ يَهِيمُ بَيْنَ يَدَيِ الذِّئَابِ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَكَذَلِكَ الدَّاعِيَةُ الْمُجَرَّبُ الَّذِي لَقَّنَهُ الْمُحَنَّكُونَ أُصُولَ الدَّعْوَةِ يَنْكَسِرُ قَلْبُهُ شَفَقَةً وَرَحْمَةً كُلَّمَا رَأَى هَائِماً فِي ظُلُمَاتِ الْفِتْنَةِ بَيْنَ يَدَيْ أَصْحَابِ الْمَطَامِعِ وَالْأَغْرَاضِ فَيُؤَمِّنُهُ وَيُوصِلُهُ أَهْلَهُ، وَيُؤْنِسُهُ أَثْنَاءَ الطَّرِيقِ بِدُرُوسٍ فِي مَوَاقِعِ النُّجُومِ وَأَبْرَاجِ السَّمَاءِ وَدَلَالَتِهَا عَلَى الْجِهَاتِ كَيْ لَا يَضِلَّ ثَانِيَةً، وَيُوصِلَ غَيْرَهُ لَوْ رَآهُ تَائِهاً."
+            },
+            {
+              "type": "text",
+              "text": "وَأَنْوَارُ الْفِطْنَةِ هَذِهِ هِيَ: الْكَوَاكِبُ الدَّرَارِيُّ فِي سَمَاءِ الدَّعْوَةِ، تَزْدَادُ بَرِيقاً وَلَمَعَاناً كُلَّمَا زَادَ الظَّلَامُ لِتُزِيلَ وَحْشَةَ الْمُنْفَرِدِ وَتَهْدِيَ التَّائِهَ الطَّرِيقَ."
+            },
+            {
+              "type": "heading2",
+              "text": "عِتَابٌ بِمُقَدِّمَةِ تَفْسِيرٍ وَخَاتِمَةِ ابْتِسَامٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِلتَّغَافُرِ الَّذِي أَصَرَّ عَلَيْهِ ابْنُ السَّمَّاكِ وَتَنَوَّعَتْ لَهُ أَلْحَانُ الشَّاعِرِ: أَهَمِّيَّةٌ خَاصَّةٌ كَأَهَمِّيَّةِ نَجْمِ قُطْبِ الشَّمَالِ بَيْنَ نُجُومِ السَّمَاءِ، فَإِنَّ الْكَثِيرَ مِنْ حَوَادِثِ نُكُوصِ الدُّعَاةِ تَرْجِعُ إِلَى فَلْتَةِ لِسَانٍ أَوْ هَفْوَةِ تَعَامُلٍ لَمْ يَغْتَفِرُوهَا، وَالْغُفْرَانُ مِنْهُمْ قَرِيبٌ. أَوْ إِلَى ظَنٍّ يَتَوَهَّمُونَ مَعَهُ حُصُولَ تَعَدٍّ تُجَاهَهُمْ أَوْ تَقْصِيرٍ، وَتَمْحِيصُ الْأَخْبَارِ أَوْ طَلَبُ التَّعْلِيلِ مِنْهُمْ أَقْرَبُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ أَنَّهُمْ عَتَبُوا بِلِسَانٍ خَفِيضٍ مِنْ غَيْرِ اسْتِفْزَازٍ لَكَانَ خَيْراً لَهُمْ، وَلَوَجَدُوا مَنْ يُثْنِي عَلَى طِيبِهِمْ كَثَنَاءِ الشَّاعِرِ عَلَى أَصْحَابِهِ حِينَ أَسَرَ عَتْبُهُمْ قَلْبَهُ فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "عَتَبْتُمْ فَلَمْ نَعْلَمْ لِطِيبِ حَدِيثِكُمْ *** أَذَلِكَ عَتْبٌ أَمْ رِضًى وَتَوَدُّدُ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَظْهَرُ مِنْ ذَلِكَ خَيْراً لَوْ قَدَّمَ الْمُسْتَعْتِبُ بَيْنَ يَدَيْ عَتْبِهِ مُقَدِّمَةَ تَفْسِيرٍ، فَيُطَمْئِنَ صَاحِبَهُ أَنَّهَا جَلْسَةُ تَصَارُحٍ وَتَغَافُرٍ، لَا مَعْرَكَةُ تَنَاحُرٍ، وَأَنَّهُ يُرِيدُ أَنْ يُفْرِغَ مَا فِي صَدْرِهِ أَمَامَ كُفْءٍ لَهُ وَحَبِيبٍ، تَرْوِيحاً لِلْقُلُوبِ، وَقَطْعاً لِمُحَاوَلَاتِ الشَّيْطَانِ، لَا الْتِمَاساً لِسَبَبِ هَجْرٍ، وَلَا تَفْكِيراً بِاتِّهَامٍ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ كَمْ هِيَ إِيمَانِيَّةٌ هَذِهِ الْجَلْسَةُ، وَكَمْ رُوحَانِيَّتُهَا لَوْ خَتَمَهَا بِخَاتِمَةِ ابْتِسَامٍ يَقُولُ مَعَهُ لِأَخِيهِ:"
+            },
+            {
+              "type": "poetry",
+              "text": "قَدْ قَضَيْنَا لُبَانَةً مِنْ عِتَابٍ *** وَجَمِيلٍ تَعَاتُبُ الْأَكْفَاءِ\nوَمَعَ الْعَتْبِ وَالْعِتَابِ فَإِنِّي *** حَاضِرُ الصَّفْحِ وَاسِعُ الْإِعْفَاءِ"
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ تَعَاتُبُ أَحْبَابٍ، يُؤْتَى لِجَمَالِهِ، وَإِكْرَاماً لِلَّذِي يَتَوَجَّهُ إِلَيْهِ الْعِتَابُ، لَيْسَ فِيهِ نَوْعُ انْتِصَارٍ لِلنَّفْسِ، وَقَبُولُ الْعُذْرِ بَعْدَهُ يَكُونُ أَدْعَى وَآكَدَ وَأَحْرَى بِالتَّقْدِيمِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَعُذْرُكَ مَبْسُوطٌ لَدَيْنَا مُقَدَّمٌ *** وَوُدُّكَ مَقْبُولٌ بِأَهْلٍ وَمَرْحَبِ\nوَلَسْتُ بِتَقْلِيبِ اللِّسَانِ مُصَارِماً *** خَلِيلِي إِذَا مَا الْقَلْبُ لَمْ يَتَقَلَّبِ"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا هُوَ الْمُهِمُّ."
+            },
+            {
+              "type": "text",
+              "text": "الْمُهِمُّ أَنَّ الْقَلْبَ لَمْ يَتَقَلَّبْ تَقَلُّباً دُنْيَوِيّاً تُحَرِّكُهُ الْأَهْوَاءُ، وَإِنَّمَا كَانَ يَعْتَقِدُ مَا تُمْلِيهِ مَصَالِحُ الدَّعْوَةِ، فَيُصِيبُ وَيَأْتِي الْخَطَأَ، وَلِاجْتِهَادِهِ الْمُصِيبِ أَجْرٌ بَعْدَ أَجْرٍ، وَأَمَّا الْخَطَأُ فَيَنْتَظِرُهُ تَغَافُرٌ بَيْنَ الْإِخْوَةِ، وَغُفْرَانٌ مِنَ اللَّهِ أَكْبَرُ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا عَرَفَ السَّالِكُ يُسْرَ التَّغَافُرِ، وَغِلْظَةَ الظَّلَامِ: طَمِعَ وَانْدَفَعَ نَحْوَ:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c12_s1",
@@ -2520,7 +6155,7 @@ const ALAWAIQ_DATA = {
             "> **«يُعْرَفُ وَرَعُ الرَّجُلِ فِي كَلَامِهِ إِذَا تَكَلَّمَ»**  \n> *(Sifat wara' seseorang lelaki itu dikenali pada percakapannya apabila dia berbicara).*",
             "Sang penyair menganggap jawapan yang salah dan semberono itu sebagai suatu jenayah kezaliman, lalu beliau menyifatkan lawannya yang berdebat:",
             "> **أَخْطَأَ وَرَدَّ عَلَيَّ غَيْرَ جَوَابِي ... وَجَنَى عَلَيَّ فَقَالَ غَيْرَ صَوَابِ**  \n> *(Dia tersilap lalu memberikan respons kepadaku bukan pada jawapan persoalanku ... dan dia melakukan kezaliman ke atasku dengan memperkatakan perkara yang tidak benar).*",
-            "Dengan lidah yang suci bersih inilah: orang-orang terdahulu mencapai kemenangan dan kejayaan; dan seorang tokoh zuhud, Abu Bakar Badr bin al-Mundzir al-Maghazili *raḥimahullāh* mendahului para sahabatnya berperingkat-peringkat jauhnya di hadapan, sehinggakan Imam Ahmad *raḥimahullāh* berkata:",
+            "Dengan lidah yang suci bersih inilah: orang-orang terdahulu mencapai kemenangan dan kejayaan; dan seorang tokoh zuhud, Abu Bakar Badr bin al-Mundhir al-Maghazili *raḥimahullāh* mendahului para sahabatnya berperingkat-peringkat jauhnya di hadapan, sehinggakan Imam Ahmad *raḥimahullāh* berkata:",
             "> **«مَنْ مِثْلُ بَدْرٍ؟ بَدْرٌ قَدْ مَلَكَ لِسَانَهُ»**  <span class=\"fn-ref\" data-fn-id=\"95\" title=\"Al-Khatib al-Baghdadi, Tarikh Baghdad, jld. 7, hlm. 104.\">[95]</span>   \n> *(Siapakah yang setanding dengan Badr? Badr benar-benar telah menguasai lidahnya).*",
             "Beliau menguasainya, mengawalnya, dan mengendalikannya mengikut kehendak sifat wara', bukan mengikut ke mana hawa nafsunya meluru.",
             "Tokoh zuhud, Ibrahim al-Khawwas *raḥimahullāh* pernah ditanya tentang hakikat wara': \"Apakah itu wara'?\" Lantas beliau menjawab:",
@@ -2564,6 +6199,131 @@ const ALAWAIQ_DATA = {
               "number": 97,
               "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 11."
             }
+          ],
+          "title_ar": "النُّورُ الْخَامِسُ: التَّقْوَى فِي الْغَضَبِ الْهَاجِمِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نُورٌ خَامِسٌ، شُعَاعُهُ: التَّقْوَى فِي الْغَضَبِ الْهَاجِمِ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَا يَتَكَلَّمُ إِلَّا حَقّاً صِدْقاً، إِذْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُرْوَى أَنَّ الْفِتْنَةَ لَمَّا وَقَعَتْ قَالَ طَلْقُ بْنُ حَبِيبٍ: اتَّقُوهَا بِالتَّقْوَى.) .."
+            },
+            {
+              "type": "text",
+              "text": "فَهِيَ دَوَاءٌ عَامٌّ يُوصَفُ لِكُلِّ أَعْرَاضِ الْفِتَنِ، وَلَكِنْ خَصَّصَ بَكْرُ بْنُ عُبَيْدِ اللَّهِ الْمُزَنِيُّ مَذْهَبَيْنِ مِنْ مَذَاهِبِ التَّقْوَى الْمُتَعَدِّدَةِ لِأَصْحَابِ الدَّرَجَاتِ الْعَالِيَةِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَكُونُ الرَّجُلُ تَقِيّاً حَتَّى يَكُونَ تَقِيَّ الْمَطْعَمِ وَتَقِيَّ الْغَضَبِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَالدَّاعِيَةُ الْمُرْتَقِي لَا يَكْمُلُ إِلَّا بِأَنْ يَكُونَ غَضَبُهُ لِلَّهِ، فَإِنْ كَانَ: وَصَلَ إِلَى قِمَّةِ أَحْمَدَ بْنِ حَنْبَلٍ، وَشَارَكَهُ فِي الْفَخْرِ بِاعْتِلَائِهَا، فَإِنَّهُ كَانَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَغْضَبُ لِلَّهِ وَلَا يَغْضَبُ لِنَفْسِهِ، وَلَا يَنْتَصِرُ لَهَا، فَإِذَا كَانَ فِي أَمْرٍ مِنَ الدِّينِ: اشْتَدَّ غَضَبُهُ حَتَّى كَأَنَّهُ لَيْسَ هُوَ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا تَتَحَقَّقُ هَذِهِ الصُّورَةُ بِإِلْجَامِ اللِّسَانِ، فَلَا يَدَعُهُ حُرّاً، وَازِناً كُلَّ كَلِمَةٍ يَفُوهُ بِهَا، أَلَّا يَتَّهِمَ بَرِيئاً أَوْ يَحْتَجَّ بِظَنٍّ مُجَرَّدٍ أَوْ يَسْتَنْجِدَ بِسُخْرِيَةٍ وَتَنَابُزٍ، فَيَقْطَعُ الْمُحْسِنُ إِحْسَانَهُ بِسَبَبِهِ، وَيَعْتَزِلُ الْعَزِيزُ."
+            },
+            {
+              "type": "text",
+              "text": "وَذُو التَّجْرِبَةِ يَعْرِفُ مَا يَكْمُنُ فِي الْكَلَامِ وَطَبَائِعِ نَبَرَاتِهِ مِنْ إِمْكَانَاتِ الْإِصْلَاحِ وَالْإِفْسَادِ، فَيَتَعَوَّدُ الْحَذَرَ، وَيُدَقِّقُ فِي وَزْنِ حُرُوفِهِ، إِذْ هَا هُنَا يَظْهَرُ الْوَرَعُ، فَلَيْسَ غَيْرُ النَّادِرِ الشَّاذِّ مِنَ النَّاسِ يَسْتَعْمِلُ يَدَهُ وَرِجْلَهُ لِلْبَطْشِ وَالْأَذَى، لَكِنَّهُ اللِّسَانُ اللِّسَانُ الَّذِي أَشَارَ إِلَيْهِ عُمَرُ بْنُ الْخَطَّابِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يُعْجِبَنَّكُمْ مِنَ الرَّجُلِ طَنْطَنَتُهُ، وَلَكِنَّهُ مَنْ أَدَّى الْأَمَانَةَ وَكَفَّ عَنْ أَعْرَاضِ النَّاسِ فَهُوَ الرَّجُلُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "طَنْطَنَةُ التَّفَاخُرِ وَالتَّفَيْقُهِ، وَأَمَانَةُ الدَّعْوَةِ، وَأَعْرَاضُ الدُّعَاةِ الْعَامِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ قَالَ يُونُسُ بْنُ عُبَيْدٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُعْرَفُ وَرَعُ الرَّجُلِ فِي كَلَامِهِ إِذَا تَكَلَّمَ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَاعْتَبَرَ الشَّاعِرُ الرَّدَّ الْخَاطِئَ جِنَايَةً، فَقَالَ يَصِفُ مُجَادِلَهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَخْطَا وَرَدَّ عَلَيَّ غَيْرَ جَوَابِي *** وَجَنَى عَلَيَّ فَقَالَ غَيْرَ صَوَابِ"
+            },
+            {
+              "type": "text",
+              "text": "وَبِاللِّسَانِ الطَّاهِرِ: سَبَقَ مَنْ سَبَقَ، وَتَقَدَّمَ أَبُو بَكْرٍ بَدْرُ بْنُ الْمُنْذِرِ الْمَغَازِلِيُّ الزَّاهِدُ صَحْبَهُ بِمَرَاحِلَ فَقَالَ الْإِمَامُ أَحْمَدُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ مِثْلُ بَدْرٍ؟\nبَدْرٌ قَدْ مَلَكَ لِسَانَهُ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "مَلَكَهُ، وَسَيْطَرَ عَلَيْهِ، وَتَصَرَّفَ فِيهِ كَيْفَ شَاءَ الْوَرَعُ لَا كَيْفَ يَنْطَلِقُ الْهَوَى."
+            },
+            {
+              "type": "text",
+              "text": "وَسُئِلَ إِبْرَاهِيمُ الْخَوَّاصُ الزَّاهِدُ عَنِ الْوَرَعِ مَا هُوَ؟ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَنْ لَا يَتَكَلَّمَ الْعَبْدُ إِلَّا بِالْحَقِّ، غَضِبَ أَوْ رَضِيَ.) (٣)"
+            },
+            {
+              "type": "text",
+              "text": "فَجَعَلَهُ كُلَّ الْوَرَعِ."
+            },
+            {
+              "type": "text",
+              "text": "لَا يَعْنِي بِذَلِكَ نَفْيَ صُورَةٍ أُخْرَى لِلْوَرَعِ، وَإِنَّمَا رَاعَى حَاجَةَ السَّائِلِ وَطَبِيعَةَ الظَّرْفِ الَّتِي رَاعَاهَا النَّبِيُّ ﷺ فِي حَدِيثِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَأَنْوَارُ الْوَرَعِ وَافِرَةٌ، وَامْتِلَاكُ اللِّسَانِ مِنْهَا، وَمِنْهَا أَيْضاً:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْغُنْيَةُ لِلشَّيْخِ عَبْدِ الْقَادِرِ الْكِيلَانِيِّ ١٤٣/١."
+            },
+            {
+              "number": 2,
+              "text": "مَنَاقِبُ أَحْمَدَ / ٢١٨."
+            },
+            {
+              "number": 3,
+              "text": "زُهْدُ ابْنِ الْمُبَارَكِ / ٢٣٤."
+            },
+            {
+              "number": 4,
+              "text": "تَارِيخُ بَغْدَادَ ١٠٤/٧."
+            },
+            {
+              "number": 5,
+              "text": "تَارِيخُ بَغْدَادَ ٨/٦."
+            },
+            {
+              "number": 6,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١١/١."
+            }
           ]
         },
         {
@@ -2589,6 +6349,47 @@ const ALAWAIQ_DATA = {
               "id": 98,
               "number": 98,
               "text": "Ibnu al-Qayyim, *Miftah Dar al-Sa‘ādah*, jld. 1, hlm. 176."
+            }
+          ],
+          "title_ar": "النُّورُ السَّادِسُ: وَزْنُ الْمُسْلِمِ بِحَسَنَاتِهِ وَأَخْطَائِهِ مَعاً",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نُورٌ سَادِسٌ، مَصْدَرُهُ: وَزْنُ الْمُسْلِمِ بِحَسَنَاتِهِ وَأَخْطَائِهِ مَعاً"
+            },
+            {
+              "type": "text",
+              "text": "فَنَذْكُرُ لِصَاحِبِ الْهَفْوَةِ الْمُسْتَفِزَّةِ صَوَابَهُ الَّذِي قَدْ يَطْغَى عَلَيْهَا، وَنَرَى لِلْأَمِيرِ الْمُجْتَهِدِ بَذْلَهُ وَتَارِيخَهُ وَسَابِقَاتِهِ الْمُنْتِجَةَ وَعَطَاءَهُ الْمُسْتَمِرَّ إِذَا خَالَفْنَاهُ فِي مَذَاهِبِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالَّذِي يَتَأَمَّلُ الْأَعْمَالَ الْجَمَاعِيَّةَ يُدْرِكُ أَنَّ مَعَادِنَ الرِّجَالِ إِنَّمَا تَسْتَبِينُ فِي الْمَوَاطِنِ الْحَرِجَةِ الَّتِي تَسْتَدْعِي الْفِقْهَ وَالْقَلْبَ الْمُؤْمِنَ، وَبِمَوَاقِفِهِ فِيهَا يَرْجَحُ مِيزَانُهُ إِلَى إِحْدَى الْكِفَّتَيْنِ: الْجَدَارَةِ أَوِ الضَّعْفِ، كَمَوَاطِنِ الْخِلَافِ الْعَارِمَةِ الَّتِي يَطِيشُ خِلَالَهَا التَّعَامُلُ، وَالْعَذَابِ وَالْمِحَنِ الَّتِي لَا يَصْبِرُ لَهَا إِلَّا مَلِيءُ الْهِمَّةِ، وَمَوَاطِنِ الْإِغْرَاءِ وَتَسْهِيلِ كَسْبِ الْأَمْوَالِ وَالْمَنَاصِبِ الَّتِي لَا يُفَضِّلُ الِانْغِمَاسَ فِي أَعْمَالِ الدَّعْوَةِ الْيَوْمِيَّةِ عَلَيْهَا إِلَّا مَنْ يُطِلُّ بِبَصَرِهِ عَلَى جِنَانٍ عَرِيضَةٍ. أَمَّا الزَّلَّاتُ الْعَادِيَّةُ، وَاللَّمَمُ، وَالْحَرْفُ الْغَاضِبُ، وَالنَّبْرَةُ الْمُنْفَعِلَةُ، وَكَسَلُ يَوْمَيْنِ، فَلَمْ يَبْرَأْ مِنْهَا أَحَدٌ، وَلَا يَكَادُ."
+            },
+            {
+              "type": "text",
+              "text": "وَالشَّرِيعَةُ كُلُّهَا قَدْ بُنِيَتْ عَلَى مُرَاعَاةِ هَذَا التَّكَافُؤِ وَاعْتِبَارِ هَذِهِ الْقَاعِدَةِ فِي التَّرْجِيحِ، وَرَبُّ النَّاسِ يَزِنُ بِهَذَا الْمِيزَانِ يَوْمَ الْقِيَامَةِ، وَلَكِنَّ الْبَعْضَ يَنْسَى."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ أَرَادَ إِتْقَانَ أَدَبِ الْإِسْلَامِ فِي الْجَرْحِ وَالتَّعْدِيلِ: عَلَيْهِ أَنْ يَعْلَمَ أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مِنْ قَوَاعِدِ الشَّرْعِ، وَالْحِكْمَةِ أَيْضاً، أَنَّ مَنْ كَثُرَتْ حَسَنَاتُهُ وَعَظُمَتْ، وَكَانَ لَهُ فِي الْإِسْلَامِ تَأْثِيرٌ ظَاهِرٌ، فَإِنَّهُ يُحْتَمَلُ مِنْهُ مَا لَا يُحْتَمَلُ لِغَيْرِهِ، وَيُعْفَى عَنْهُ مَا لَا يُعْفَى عَنْ غَيْرِهِ، فَإِنَّ الْمَعْصِيَةَ خَبَثٌ، وَالْمَاءَ إِذَا بَلَغَ قُلَّتَيْنِ لَمْ يَحْمِلِ الْخَبَثَ، بِخِلَافِ الْمَاءِ الْقَلِيلِ، فَإِنَّهُ لَا يَحْتَمِلُ أَدْنَى خَبَثٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ هَذَا قَوْلُ النَّبِيِّ ﷺ لِعُمَرَ: «وَمَا يُدْرِيكَ لَعَلَّ اللَّهَ اطَّلَعَ عَلَى أَهْلِ بَدْرٍ فَقَالَ: اعْمَلُوا مَا شِئْتُمْ فَقَدْ غَفَرْتُ لَكُمْ.» وَهَذَا هُوَ الْمَانِعُ لَهُ ﷺ مِنْ قَتْلِ مَنْ جَسَّ عَلَيْهِ وَعَلَى الْمُسْلِمِينَ وَارْتَكَبَ مِثْلَ ذَلِكَ الذَّنْبِ الْعَظِيمِ، فَأَخْبَرَ ﷺ أَنَّهُ شَهِدَ بَدْراً، فَدَلَّ عَلَى أَنَّ مُقْتَضَى عُقُوبَتِهِ قَائِمٌ، لَكِنْ مَنَعَ مِنْ تَرَتُّبِ أَثَرِهِ عَلَيْهِ مَا لَهُ مِنَ الْمَشْهَدِ الْعَظِيمِ، فَوَقَعَتْ تِلْكَ السَّقْطَةُ الْعَظِيمَةُ مُغْتَفَرَةً فِي جَنْبِ مَا لَهُ مِنَ الْحَسَنَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَمَّا حَضَّ النَّبِيُّ ﷺ عَلَى الصَّدَقَةِ، فَأَخْرَجَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ تِلْكَ الصَّدَقَةَ الْعَظِيمَةَ قَالَ: مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَهَا.) (١)"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مِفْتَاحُ دَارِ السَّعَادَةِ لِابْنِ الْقَيِّمِ ١٧٦/١."
             }
           ]
         },
@@ -2636,6 +6437,99 @@ const ALAWAIQ_DATA = {
               "number": 100,
               "text": "*Sunan al-Nasa'i*, jld. 7, hlm. 65."
             }
+          ],
+          "title_ar": "عَائِشَةُ تُطَبِّقُ الْمِيزَانَ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ حَالُ حَسَّانَ بْنِ ثَابِتٍ رَضِيَ اللَّهُ عَنْهُ: قَذَفَ عَائِشَةَ، وَبَقِيَ حُبُّهُ فِي نَفْسِ النَّبِيِّ ﷺ وَأَصْحَابِهِ وَأَجْيَالِ الْمُسْلِمِينَ مِنْ بَعْدِهِمْ، لِلَّذِي كَانَ عَلَيْهِ مِنَ الْمُنَافَحَةِ بِشِعْرِهِ عَنْ رَسُولِ اللَّهِ ﷺ، حَتَّى إِنَّ عَائِشَةَ رَدَّتْ عَلَى ابْنِ أُخْتِهَا عُرْوَةَ بْنِ الزُّبَيْرِ بْنِ الْعَوَّامِ لَمَّا سَبَّهُ وَقَالَتْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا ابْنَ أُخْتِي: دَعْهُ، فَإِنَّهُ كَانَ يُنَافِحُ عَنْ رَسُولِ اللَّهِ ﷺ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَقَرِيبٌ مِنْ ذَلِكَ شَهَادَةٌ أُخْرَى لِعَائِشَةَ فِي أَمْرِ زَيْنَبَ بِنْتِ جَحْشٍ أُمِّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهُمَا، فَإِنَّهُ كَانَ بَيْنَهُمَا مَا يَكُونُ بَيْنَ الضَّرَائِرِ، وَكَانَ فِي زَيْنَبَ مِنَ الطِّبَاعِ مَا يُؤْخَذُ عَلَيْهَا، وَلَكِنَّ ذَلِكَ لَمْ يَمْنَعْ عَائِشَةَ مِنْ إِنْصَافِهَا وَالثَّنَاءِ عَلَى فِعَالِهَا الْإِيمَانِيَّةِ، فَقَالَتْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(هِيَ الَّتِي كَانَتْ تُسَامِينِي مِنْ أَزْوَاجِ النَّبِيِّ ﷺ فِي الْمَنْزِلَةِ عِنْدَ رَسُولِ اللَّهِ ﷺ، وَلَمْ أَرَ امْرَأَةً قَطُّ خَيْراً فِي الدِّينِ مِنْ زَيْنَبَ وَأَتْقَى لِلَّهِ عَزَّ وَجَلَّ وَأَشَدَّ ابْتِذَالاً لِنَفْسِهَا فِي الْعَمَلِ الَّذِي تَصَدَّقُ بِهِ وَتَقَرَّبُ بِهِ، مَا عَدَا سَوْرَةً مِنْ حِدَّةٍ كَانَتْ فِيهَا، تُسْرِعُ مِنْهَا الْفَيْئَةُ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "أَيْ سَرِيعَةُ الْبُرُودِ بَعْدَ احْتِدَادِ غَضَبِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ وَضَعَتْنَا عَائِشَةُ رَضِيَ اللَّهُ عَنْهَا هُنَا أَمَامَ نَمُوذَجَيْنِ يَنْتَقِلَانِ بِنَا إِلَى خِطَابَيْنِ:"
+            },
+            {
+              "type": "text",
+              "text": "نَمُوذَجِ زَيْنَبَ، وَنُخَاطِبُ بِمُنَاسَبَتِهِ هَؤُلَاءِ الدُّعَاةَ مِنْ إِخْوَانِنَا الْأَحِبَّةِ الَّذِينَ نَشْهَدُ لَهُمْ بِالدِّينِ وَصِدْقِ الْحَدِيثِ وَابْتِذَالِ أَنْفُسِهِمْ فِي أَعْمَالِ دَعْوَةِ الْإِسْلَامِ، لِمَاذَا تُلَازِمُهُمْ حَتَّى الْآنَ فَوَرَاتُ الْغَضَبِ وَحِدَّةُ الْأَلْفَاظِ وَيُغْلِقُهُمُ الْعِنَادُ الْمُتَحَدِّي؟ أَلَيْسَ الْبَحْثُ الْهَادِئُ أَوْلَى؟ أَوَ لَيْسَ الِاقْتِدَاءُ بِزَيْنَبَ فِي الرُّجُوعِ السَّرِيعِ أَجْمَلَ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَنَمُوذَجِ عَائِشَةَ نَفْسِهَا، وَنُخَاطِبُ بِمُنَاسَبَتِهِ الْمُتَزَمِّتَ الْمُبَالِغَ فِي تَشَدُّدِهِ، الَّذِي يَظْلِمُ إِخْوَانَهُ، فَلَا يَعْتَرِفُ بِفَضْلِ ذِي فَضْلٍ وَاسِعٍ إِذَا هَفَا، وَالَّذِي يَظْلِمُ الدَّعْوَةَ، فَلَا يَدَعُهَا تَنْتَفِعُ بِذِي اخْتِصَاصٍ مُفِيدٍ خَلَطَ مَعَ كِفَايَتِهِ خَصْلَةً يُعَابُ عَلَيْهَا."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ سَمْتَ التَّشَدُّدِ، وَطَلَبَ الصِّفَاتِ الْمُتَكَامِلَةِ، إِنَّمَا يَجِبُ لِلْقَادَةِ وَالْمُرَبِّينَ، وَأَمَّا مَا دُونَ ذَلِكَ فَإِنَّ الْعَمَلَ الْإِسْلَامِيَّ يَنْتَفِعُ مِنْ كُلِّ إِمْكَانِيَّةِ خَيْرٍ مَهْمَا ضَمُرَتْ وَصَغُرَتْ، وَيُدِيرُ فِي فَلَكِهِ كُلَّ مُتَعَاطِفٍ مَهْمَا أَثْقَلَتْهُ الْعُيُوبُ الَّتِي لَا تَعُودُ بِضَرَرٍ عَلَى مُجْمَلِ الدُّعَاةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَوْلَى لَنَا وَأَصْوَبُ أَنْ نَقْتَدِيَ بِعَائِشَةَ رَضِيَ اللَّهُ عَنْهَا فِي إِنْصَافِهَا، وَبِتِلْمِيذِهَا سَعِيدِ بْنِ الْمُسَيِّبِ لَمَّا أَسْرَعَ فَهْمَ طَرِيقَتِهَا فَأَوْجَزَهَا وَصَاغَهَا بَنْداً فِي قَانُونِ الْجَرْحِ وَالتَّعْدِيلِ الْإِسْلَامِيِّ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَيْسَ مِنْ شَرِيفٍ وَلَا عَالِمٍ وَلَا ذِي فَضْلٍ إِلَّا وَفِيهِ عَيْبٌ، وَلَكِنْ مِنَ النَّاسِ مَنْ لَا يَنْبَغِي أَنْ تُذْكَرَ عُيُوبُهُ، فَمَنْ كَانَ فَضْلُهُ أَكْثَرَ مِنْ نَقْصِهِ: وُهِبَ نَقْصُهُ لِفَضْلِهِ.)"
+            },
+            {
+              "type": "poetry",
+              "text": "وَالْزَمْ أَخَاكَ فَإِنَّ كُلَّ أَخٍ تَرَى *** فَلَهُ مَسَاوِئُ مَرَّةً وَمَحَاسِنُ"
+            },
+            {
+              "type": "text",
+              "text": "وَابْتَسِمْ بَعْدَ الِامْتِعَاضَةِ مِنْ قَوْلٍ تَسَرَّعَ بِهِ أَخُوكَ فَنَدِمَ، وَأَطِلِ ابْتِسَامَتَكَ، فَإِنَّنَا نُحِبُّ أَنْ نَرَاكَ بِهَا، وَنُحِبُّ أَنْ نَسْأَلَكَ عَنْهَا وَنُحِبُّ أَنْ نَسْمَعَكَ تَقُولُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَتَانِي مَقَالٌ مِنْ أَخٍ فَاغْتَفَرْتُهُ *** وَإِنْ كَانَ فِيمَا دُونَهُ وَجْهُ مَعْتَبِ\nوَذَكَّرْتُ نَفْسِي عِنْدَ امْتِعَاضِهَا *** مَحَاسِنَ تَعْفُو الذَّنْبَ عَنْ كُلِّ مُذْنِبِ"
+            },
+            {
+              "type": "text",
+              "text": "فَمَا بَالُهُ إِنْ لَمْ يَكُنْ ذَنْباً وَكَانَ مُجَرَّدَ تَدَلُّلٍ وَتَمَنُّعٍ مِمَّا يَكُونُ بَيْنَ الْأَقْرَانِ حِينَ تَأْخُذُهُمْ نَشْوَةُ الْحَمْدِ عَلَى الْهِدَايَةِ وَالْإِيمَانِ إِذْ يَرَوْنَ أَنْفُسَهُمْ — دُونَ النَّاسِ — فِي الْمَحَلِّ الْعَقَائِدِيِّ الْأَعَزِّ الْأَرْفَعِ؟"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ: إِذَا طَلَبْتَ الْأَجْمَلَ فَاسْتُرْ وَلَا تُخْبِرْ، وَتَخَلَّقْ بِخُلُقِ الْكِرَامِ، وَاكْذِبْ عَلَيْنَا وَقُلْ: مَا ثَمَّ إِلَّا خَيْرٌ وَوَفَاءٌ."
+            },
+            {
+              "type": "poetry",
+              "text": "إِنَّ الْكِرَامَ إِذَا صَحِبْتَهُمُ *** سَتَرُوا الْقَبِيحَ وَأَظْهَرُوا الْحَسَنَا"
+            },
+            {
+              "type": "text",
+              "text": "وَانْتَظِرِ التَّلَافِيَ، إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَمَا النَّاسُ إِلَّا مِنْ مُسِيءٍ وَمُحْسِنٍ *** وَكَمْ مِنْ مُسِيءٍ قَدْ تَلَافَى فَأَحْسَنَا"
+            },
+            {
+              "type": "text",
+              "text": "وَالتَّلَافِي يَقْتَضِي التَّأَنِّيَ، وَمَنْحَ فُرْصَةٍ، وَغَمْضَ جَفْنٍ، لَعَلَّ حَيَاءَهُ يُغْنِيكَ عَنْ لِسَانِكَ، وَعَسَى أَنْ يَرُدَّهُ حَلِيبٌ طَاهِرٌ رَضِعَهُ مِنْ قَبْلُ فَيُقْبِلَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ مُسْلِمٍ ١٦٣/٧."
+            },
+            {
+              "number": 2,
+              "text": "سُنَنُ النَّسَائِيِّ ٦٥/٧."
+            }
           ]
         },
         {
@@ -2667,6 +6561,67 @@ const ALAWAIQ_DATA = {
               "id": 102,
               "number": 102,
               "text": "*Musnad Ahmad*, hadis no. 80 dengan sanad hasan."
+            }
+          ],
+          "title_ar": "أُمْنِيَةٌ، وَلَا سَعْدَ لَهَا",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "أُمْنِيَةٌ، وَلَا سَعْدَ لَهَا"
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا رَسَخَ فِيكَ خُلُقُ الْإِنْصَافِ، وَوَزَنْتَ غَيْرَكَ بِصَوَابِهِ كَمَا تَزِنُهُ بِأَخْطَائِهِ: كُنْتَ أَهْلاً لِأَنْ يُصَارِحَكَ أَمِيرُكَ فِي أَمْرٍ لَعَلَّكَ تَنْسَاهُ، كَمَا صَارَحَ ذَاكَ الْخَلِيفَةُ الْقَوِيُّ الْحُجَّةِ مِنْ خُلَفَاءِ الْمُسْلِمِينَ الْأَوَائِلِ جِيلَ الْمُسْلِمِينَ الَّذِي حَكَمَهُ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَنْصِفُونَا يَا مَعَاشِرَ الرَّعِيَّةِ. تُرِيدُونَ مِنَّا أَنْ نَسِيرَ فِيكُمْ سِيرَةَ أَبِي بَكْرٍ وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، وَلَا تَسِيرُونَ فِينَا وَلَا فِي أَنْفُسِكُمْ بِسِيرَةِ رَعِيَّةِ أَبِي بَكْرٍ وَعُمَرَ!) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَنَقُولُ لَكَ كَالَّذِي قَالَ:"
+            },
+            {
+              "type": "text",
+              "text": "أَنْصِفْ أَيُّهَا الدَّاعِيَةُ، وَكُنْ عَادِلاً وَاقِعِيّاً، فَإِنَّكَ تُرِيدُ مِنَ الْقَادَةِ إِنْجَازاً لَعَلَّهُ الْآنَ فِي مِثْلِ صُعُوبَةِ فُتُوحِ أَبِي بَكْرٍ وَعُمَرَ، وَأَنْتَ لَا تَهَبُ دَعْوَتَكَ مَا وَهَبَهُ جُنْدُ أَبِي بَكْرٍ وَعُمَرَ..!"
+            },
+            {
+              "type": "text",
+              "text": "تَجْمَعُ الْأَمْوَالَ، وَتَخْشَى الْفَقْرَ، وَتُطِيلُ سَمَرَكَ مَعَ زَوْجِكَ، وَتُعْطِي الدَّعْوَةَ فُضُولَ الْأَوْقَاتِ، ثُمَّ تُرِيدُ أَنْ تَرَى الْمُعْجِزَةَ."
+            },
+            {
+              "type": "text",
+              "text": "كَلَّا، كَلَّا، بَلْ شَرْطٌ بِشَرْطٍ."
+            },
+            {
+              "type": "text",
+              "text": "مَنْ أَرَادَ أَمِيراً كَأَبِي بَكْرٍ فَلْيَكُنْ كَخَالِدٍ وَكَسَعْدٍ."
+            },
+            {
+              "type": "text",
+              "text": "رَضِيَ اللَّهُ عَنْهُمْ أَجْمَعِينَ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ لَيْسَ أَبْعَدَ مِنْ ذَلِكَ، فَإِنَّ سُنَّةَ النَّبِيِّ ﷺ لَمْ يُطِقْهَا أَبُو بَكْرٍ نَفْسُهُ، بَلْ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَيُّهَا النَّاسُ: لَوَدِدْتُ أَنَّ هَذَا كَفَانِيهِ غَيْرِي، وَلَئِنْ أَخَذْتُمُونِي بِسُنَّةِ نَبِيِّكُمْ ﷺ مَا أُطِيقُهَا، إِنْ كَانَ لَمَعْصُوماً مِنَ الشَّيْطَانِ، وَإِنْ كَانَ لَيَنْزِلُ عَلَيْهِ الْوَحْيُ مِنَ السَّمَاءِ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَئِنْ أَخَذْنَا الْقَادَةَ بِسُنَّةِ نَبِيِّنَا ﷺ مَا يُطِيقُونَهَا، وَلَكِنْ لَنَا عَلَيْهِمُ الْحِرْصُ كُلَّ الْحِرْصِ عَلَى تَحَرِّي الْأَصْوَبِ وَالْأَصْلَحِ، وَبَذْلِ الْمَجْهُودِ فِي تَحَرِّي الْمَنَافِعِ لِلْمُؤْمِنِينَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "عُيُونُ الْأَخْبَارِ لِابْنِ قُتَيْبَةَ ٩/١."
+            },
+            {
+              "number": 2,
+              "text": "مُسْنَدُ أَحْمَدَ، حَدِيثٌ رَقْمُ ٨٠ بِسَنَدٍ حَسَنٍ."
             }
           ]
         }
@@ -2749,11 +6704,11 @@ const ALAWAIQ_DATA = {
             "Kejayaan dakwah Islam pada hari ini hanya boleh diharapkan sekiranya ia menyedari hakikat klasik ini, bukan dengan perkara lain; lantas ia bersungguh-sungguh untuk menerjunkan ke medan sekularisme setiap penggerak yang aktif bergerak, beramal secara senyap, yang memperlihatkan kepada penghuni bumi kekuatan nyata daripada peribadinya, sebelum memperdengarkan kepada mereka kepetahan bicaranya daripada lidahnya...",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan daripada Muka Surat 145 mengenai penggerak dakwah yang beramal secara senyap):*",
-            "Muhammad bin Sirin *raḥimahullāh*, seorang tābi‘īn dari Basrah: merupakan salah satu teladan daripada ikon-ikon \"senyap yang berbicara\" tersebut; dan beliau memiliki pegangan dalam ketelusan jiwa (*al-tajarrud*) yang dinamakan oleh sahabatnya, Abu Qilabah al-Jarmi *raḥimahullāh* sebagai: \"menguasai diri\". Lantas beliau berbangga dengan Ibn Sirin di hadapan sekumpulan pendakwah:",
+            "Muhammad bin Sirin *raḥimahullāh*, seorang tābi‘īn dari Basrah: merupakan salah satu teladan daripada ikon-ikon \"senyap yang berbicara\" tersebut; dan beliau memiliki pegangan dalam ketelusan jiwa (*al-tajarrud*) yang dinamakan oleh sahabatnya, Abu Qilabah al-Jarmi *raḥimahullāh* sebagai: \"menguasai diri\". Lantas beliau berbangga dengan Ibnu Sirin di hadapan sekumpulan pendakwah:",
             "> **«اصْرِفُوهُ حَيْثُ شِئْتُمْ، فَلَتَجِدُنَّهُ أَشَدَّكُمْ وَرَعاً، وَأَمْلَكَكُمْ لِنَفْسِهِ»**  <span class=\"fn-ref\" data-fn-id=\"103\" title=\"Al-Khatib al-Baghdadi, Tarikh Baghdad, jld. 5, hlm. 334.\">[103]</span>   \n> *(Ujilah beliau di mana sahaja yang kamu mahukan, nescaya kamu akan mendapati beliau orang yang paling wara' antara kamu, dan orang yang paling mampu menguasai dirinya).*",
             "Maka pendakwah itu menguasai dirinya, dan dengan itu dialah yang merencana jalannya dan masa depannya, serta tidak membiarkan nafsunya menguasai dirinya. Kerana sesiapa yang tidak menguasai dirinya: dia akan kehilangan kebebasannya, dan nafsunyalah yang akan memperhambakannya. Sesungguhnya dakwah ini adalah seruan orang-orang yang merdeka lagi berbakti (*al-ahrar al-abrar*), dipimpin di barisan hadapan oleh setiap insan merdeka yang pantas langkahnya; manakala sesiapa yang rela menjadi hamba yang terbelenggu dengan rantai dan ikatan, sesungguhnya dia hanya akan berada di hujung kafilah, atau kafilah itu akan meninggalkannya lalu terus mara.",
-            "Semenjak itu, ditambah ke dalam feqah dakwah satu syarat baharu daripada syarat-syarat para pendakwah yang mewajibkan sesiapa yang memikul tanggungjawab dakwah agar menguasai dirinya sebagaimana Ibn Sirin menguasainya, serta membebaskannya daripada ikatan sebagaimana Ibn Sirin membebaskannya.",
-            "Tokoh zuhud, Ibn al-Sammak *raḥimahullāh* sebelum ini pernah berkata:",
+            "Semenjak itu, ditambah ke dalam feqah dakwah satu syarat baharu daripada syarat-syarat para pendakwah yang mewajibkan sesiapa yang memikul tanggungjawab dakwah agar menguasai dirinya sebagaimana Ibnu Sirin menguasainya, serta membebaskannya daripada ikatan sebagaimana Ibnu Sirin membebaskannya.",
+            "Tokoh zuhud, Ibnu al-Sammak *raḥimahullāh* sebelum ini pernah berkata:",
             "> **«إِنَّ الرَّجَاءَ حَبْلٌ فِي قَلْبِكَ، قَيْدٌ فِي رِجْلِكَ، فَأَخْرِجِ الرَّجَاءَ مِنْ قَلْبِكَ: تَحُلَّ القَيْدَ مِنْ رِجْلِكَ»**  <span class=\"fn-ref\" data-fn-id=\"104\" title=\"Al-Khatib al-Baghdadi, Tarikh Baghdad, jld. 5, hlm. 370.\">[104]</span>   \n> *(Sesungguhnya angan-angan keduniaan itu adalah tali di hatimu, belenggu di kakimu. Maka keluarkanlah angan-angan itu daripada hatimu: nescaya terlerailah belenggu daripada kakimu).*",
             "Yang beliau maksudkan dengan angan-angan (*al-raja'*): ialah cita-cita keduniaan; kerana sesungguhnya ia membelenggu seseorang lelaki daripada...",
             "...mara dalam kerja-kerja yang menuntut pengorbanan dan meletakkan penyerahan nyawa sebagai bekal ketabahan.",
@@ -2769,6 +6724,63 @@ const ALAWAIQ_DATA = {
               "id": 104,
               "number": 104,
               "text": "Al-Khatib al-Baghdādī, *Tarikh Baghdad*, jld. 5, hlm. 370."
+            }
+          ],
+          "title_ar": "إِنَّهُ دَمُ الدَّعْوَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "يُعْتَبَرُ تَارِيخُ الصَّدْرِ الْأَوَّلِ مِنَ السَّلَفِ الصَّالِحِ مِنْ مَصَادِرِ فِقْهِ الدَّعْوَةِ الرَّئِيسَةِ، فَإِنَّهُمْ بِأَفْعَالِهِمْ وَطَرِيقَتِهِمْ فِي الْحَيَاةِ كَانُوا أَفْصَحَ مِنْ خَلَفٍ يَنْطَلِقُ بِقَلَمِهِ لِتَدْوِينِ فِقْهِ الدَّعْوَةِ مِنْ تَأَمُّلٍ نَظَرِيٍّ مُجَرَّدٍ. وَقَدْ حَدَّدُوا بِسِيرَتِهِمْ مَا يَجِبُ لِلدَّاعِيَةِ مِنْ صِفَاتٍ، وَمَا يَسُوغُ لِلدَّعْوَةِ أَنْ تَسْلُكَهُ مِنْ أَسَالِيبَ وَوَسَائِلَ."
+            },
+            {
+              "type": "text",
+              "text": "فَبَعْضُهُمْ لَمْ يَتَكَلَّمْ بِغَيْرِ حَدِيثِ رَسُولِ اللَّهِ ﷺ إِلَّا جُمَلاً يَسِيرَةً، وَلَكِنَّهُ أَرَى النَّاسَ تَطْبِيقاً رَائِعاً لِلْحَدِيثِ وَأَفْعَالاً شَدَّتْهُمْ إِلَى الِاقْتِدَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا يُرْجَى لِدَعْوَةِ الْإِسْلَامِ النَّجَاحُ الْيَوْمَ إِذَا أَدْرَكَتْ هَذِهِ الْحَقِيقَةَ الْقَدِيمَةَ، لَا بِشَيْءٍ آخَرَ، فَتَحْرِصُ عَلَى أَنْ تُنْزِلَ سَاحَةَ الْعَلْمَانِيَّةِ كُلَّ جَوَّالٍ فَعَّالٍ صَامِتٍ، يُرِي الْأَرْضِيِّينَ مِنْ نَفْسِهِ قُوَّةً، قَبْلَ أَنْ يُسْمِعَهُمْ مِنْ لِسَانِهِ تَفَاصُحاً."
+            },
+            {
+              "type": "text",
+              "text": "وَمُحَمَّدُ بْنُ سِيرِينَ، التَّابِعِيُّ الْبَصْرِيُّ: قُدْوَةٌ مِنْ قُدْوَاتِ الصَّمْتِ النَّاطِقِ أُولَئِكَ، وَلَهُ مَذْهَبٌ فِي التَّجَرُّدِ سَمَّاهُ صَاحِبُهُ أَبُو قِلَابَةَ الْجَرْمِيُّ: امْتِلَاكَ النَّفْسِ، فَقَالَ يُفَاخِرُ بِابْنِ سِيرِينَ جَمْعاً مِنَ الدُّعَاةِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اصْرِفُوهُ حَيْثُ شِئْتُمْ، فَلَتَجِدُنَّهُ أَشَدَّكُمْ وَرَعاً، وَأَمْلَكَكُمْ لِنَفْسِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَالدَّاعِيَةُ يَمْلِكُ نَفْسَهُ، وَمِنْ ثَمَّ فَهُوَ الَّذِي يُخَطِّطُ لَهَا طَرِيقَهَا وَمُسْتَقْبَلَهَا، وَلَا يَدَعُهَا تَمْلِكُهُ، فَإِنَّ مَنْ لَمْ يَمْلِكْ نَفْسَهُ: يَفْقِدُ حُرِّيَّتَهُ، وَتَكُونُ هِيَ الْمُسْتَعْبِدَةَ لَهُ، وَإِنَّمَا هَذِهِ دَعْوَةُ الْأَحْرَارِ الْأَبْرَارِ، يَتَصَدَّرُهَا كُلُّ حُرٍّ سَرِيعِ الْخَطْوِ، وَمَنْ رَضِيَ أَنْ يَكُونَ مَمْلُوكاً وَيَرْسُفَ فِي الْأَغْلَالِ وَالْقُيُودِ فَإِنَّمَا يَكُونُ فِي آخِرِ الْقَافِلَةِ، أَوْ تَدَعُهُ وَتَمْضِي."
+            },
+            {
+              "type": "text",
+              "text": "وَمُنْذُئِذٍ أُضِيفَ إِلَى فِقْهِ الدَّعْوَةِ شَرْطٌ جَدِيدٌ مِنْ شُرُوطِ الدُّعَاةِ يُلْزِمُ الْمُتَصَدِّيَ أَنْ يَمْلِكَ نَفْسَهُ كَمَا مَلَكَهَا ابْنُ سِيرِينَ، وَأَنْ يُحَرِّرَهَا مِنَ الْقُيُودِ كَمَا حَرَّرَهَا ابْنُ سِيرِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ قَالَ ابْنُ السَّمَّاكِ الزَّاهِدُ مِنْ قَبْلُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الرَّجَاءَ حَبْلٌ فِي قَلْبِكَ، قَيْدٌ فِي رِجْلِكَ، فَأَخْرِجِ الرَّجَاءَ مِنْ قَلْبِكَ: تَحُلَّ الْقَيْدَ مِنْ رِجْلِكَ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَيَقْصِدُ بِالرَّجَاءِ: الْأَمَلَ الدُّنْيَوِيَّ، فَإِنَّهُ يُقَيِّدُ الرَّجُلَ عَنِ الِانْطِلَاقِ فِي أَعْمَالٍ تَتَطَلَّبُ التَّضْحِيَةَ وَتَضَعُ إِزْهَاقَ الرُّوحِ وِرَاداً فِي الِاحْتِمَالِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّمَا ذَلِكَ الْوَاهِمُ فَقَطْ يُغْرِيهِ الْأَمَلُ، أَمَّا الْفَطِنُ فَيُدْرِكُ أَنَّهَا قَافِلَةٌ لَيْسَتْ كَكُلِّ قَافِلَةٍ، وَيَعْلَمُ أَنَّهَا قَافِلَةُ النُّورِ هُوَ فِيهَا، وَأَنَّهَا تَسِيرُ فِي دَرْبٍ كُلُّهُ نُورٌ، قَدْ تَوَغَّلَتْ فِيهِ، فَيَحُلُّ قُيُودَ الطَّمَعِ، وَيُوَاكِبُهَا وَيُلَازِمُ أَهْلَهَا إِذْ يَرْفَعُونَ أَبْصَارَهُمْ إِلَى هَالَةِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ بَغْدَادَ ٣٣٤/٥."
+            },
+            {
+              "number": 2,
+              "text": "تَارِيخُ بَغْدَادَ ٣٧٠/٥."
             }
           ]
         },
@@ -2791,7 +6803,55 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya ia adalah jeritan amaran yang wajar dilaungkan oleh setiap pendakwah Islam pada hari ini; dan sesiapa yang pakar tentang tipu daya Iblis (*Talbis Iblis*) pasti menyedari dengan mendalam bahaya lorong-lorong gelincir dalam bab ini."
           ],
           "menu_title": "Cahaya Ke-7",
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "النُّورُ السَّابِعُ: الِالْتِفَاتُ إِلَى عَيْبِ النَّفْسِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ السَّابِعُ، وَهُوَ: الِالْتِفَاتُ إِلَى عَيْبِ النَّفْسِ"
+            },
+            {
+              "type": "text",
+              "text": "فَيَنْشَغِلُ الدَّاعِيَةُ بِإِصْلَاحِ عُيُوبِهِ، وَيَدَعُ إِعَابَةَ الْآخَرِينَ وَتَسَقُّطَ زَلَّاتِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ السَّرِيُّ السَّقَطِيُّ الْبَغْدَادِيُّ يَتَخَوَّفُ خَوْفاً عَظِيماً مِنْ سَرَيَانِ مَرَضِ تَتَبُّعِ عُيُوبِ النَّاسِ إِلَى جَمَاعَةِ السَّالِكِينَ إِلَى اللَّهِ، فَكَثُرَ تَحْذِيرُهُ مِنْهُ، وَصَنَعَ إِحْصَاءَاتٍ خُلُقِيَّةً اجْتِمَاعِيَّةً لِبَيَانِ مَدَى تَأْثِيرِهِ السَّيِّئِ وَإِظْهَارِ تَعَدُّدِ أَنْوَاعِ سَلْبِيَّاتِهِ، وَوَضَعَ تَقْرِيراً طَوِيلاً حَفِظَتْ لَنَا مِنْهُ كُتُبُ الزُّهْدِ وَالرَّقَائِقِ فَقَرَاتٍ مِنْهُ كَثِيرَةً، وَأَجْمَلَ فِي خَاتِمَتِهِ نَتِيجَةَ اسْتِقْرَائِهِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا رَأَيْتُ شَيْئاً أَحْبَطَ لِلْأَعْمَالِ، وَلَا أَفْسَدَ لِلْقُلُوبِ، وَلَا أَسْرَعَ فِي هَلَاكِ الْعَبْدِ، وَلَا أَدْوَمَ لِلْأَحْزَانِ، وَلَا أَقْرَبَ لِلْمَقْتِ، وَلَا أَلْزَمَ لِمَحَبَّةِ الرِّيَاءِ وَالْعُجْبِ وَالرِّيَاسَةِ مِنْ قِلَّةِ مَعْرِفَةِ الْعَبْدِ لِنَفْسِهِ، وَنَظَرِهِ فِي عُيُوبِ النَّاسِ)."
+            },
+            {
+              "type": "text",
+              "text": "فَهِيَ سَلْبِيَّاتٌ يُعَدِّدُهَا، كُلٌّ مِنْهَا يَكْفِي لِتَعْكِيرِ صَفْوِ السَّكِينَةِ الْإِيمَانِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ أَشَارَ فِي مُقَدِّمَةِ تَقْرِيرِهِ إِلَى أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مِنْ عَلَامَةِ الِاسْتِدْرَاجِ لِلْعَبْدِ: عَمَاهُ عَنْ عَيْبِهِ، وَاطِّلَاعُهُ عَلَى عُيُوبِ النَّاسِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَجَعَلَ بِدَايَتَهُ: اسْتِدْرَاجاً، أَيْ تَغْرِيراً مِنْ شَيْطَانٍ، يُمَنِّي ضَحِيَّتَهُ بِوُجُودِ بَعْضِ لَذَّةٍ فِي آخِرِ طَرِيقٍ وَعْرٍ بَعِيدٍ وَيُغْرِيهَا بِنَيْلِهَا، فَتَلِجُ، فَتَنْقَطِعُ، فَيَنْفَرِدُ بِهَا بِلَا نَصِيرٍ أَوْ ظَهِيرٍ، فَيَقْهَرُهَا، كَمَا يَقْهَرُ الْجَيْشُ أَعْدَاءَهُ الضِّعَافَ بِإِظْهَارِ تَرَاجُعٍ مُفْتَعَلٍ يُغْرِيهِمْ بِالتَّوَغُّلِ دُونَ حِسَابِ خَطِّ رَجْعَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَمَّا نُودِيَ عَلَى السَّرِيِّ بَعْدَ ذَلِكَ لِلْوُلُوغِ فِي أَعْرَاضِ النَّاسِ وَوُلُوجِ مَجَالِسِ إِحْصَاءِ عُيُوبِ الْآخَرِينَ نَادَاهُمْ بِأَعْلَى صَوْتِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ فِي النَّفْسِ لَشُغْلاً عَنِ النَّاسِ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهَا لَصَيْحَةٌ يَحِقُّ لَهَا أَنْ يَصْرُخَهَا كُلُّ دُعَاةِ الْإِسْلَامِ الْآنَ، وَالْخَبِيرُ بِتَلْبِيسِ إِبْلِيسَ يُدْرِكُ مَزَالِقَ هَذَا الْبَابِ جَيِّداً."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c13_s2",
@@ -2815,7 +6875,7 @@ const ALAWAIQ_DATA = {
             "Abu Hurairah RA menyebutkan perkara tersebut tentang mereka, lalu beliau berkata kepada mereka:...",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan daripada Muka Surat 150 mengenai sifat golongan yang mencari aib orang lain):*",
-            "> **«يُبْصِرُ أَحَدُكُمُ القَذَاةَ فِي عَيْنِ أَخِيهِ، وَيَنْسَى الجِذْعَ فِي عَيْنِ نَفْسِهِ!!»**  <span class=\"fn-ref\" data-fn-id=\"107\" title=\"Fadlullah al-Shamad Syarh al-Adab al-Mufrad, jld. 2, hlm. 48.\">[107]</span>   \n> *(Salah seorang daripada kamu mampu melihat habuk kecil di mata saudaranya, namun terlupa batang kayu besar di matanya sendiri!!).*",
+            "> **«يُبْصِرُ أَحَدُكُمُ القَذَاةَ فِي عَيْنِ أَخِيهِ، وَيَنْسَى الجِذْعَ فِي عَيْنِ نَفْسِهِ!!»**  <span class=\"fn-ref\" data-fn-id=\"107\" title=\"Fadlullah al-Ṣamad Syarh al-Adab al-Mufrad, jld. 2, hlm. 48.\">[107]</span>   \n> *(Salah seorang daripada kamu mampu melihat habuk kecil di mata saudaranya, namun terlupa batang kayu besar di matanya sendiri!!).*",
             "Kemudian sang penyair melihat dalam kalangan mereka orang degil yang enggan berlaku adil, lalu beliau mengulangi kepadanya kata-kata Abu Hurairah RA, mencelanya dan berkata kepadanya:",
             "> **وَتَعْذُرُ نَفْسَكَ إِمَّا أَسَأْتَ ... وَغَيْرُكَ بِالعُذْرِ لَا تَعْذُرُ!**  \n> **وَتُبْصِرُ فِي العَيْنِ مِنْهُ القَذَى ... وَفِي عَيْنِكَ الجِذْعَ لَا تُبْصِرُ!!**  \n> *(Engkau mencari alasan memaafkan dirimu sendiri apabila engkau berbuat salah ... sedangkan orang selainmu tidak pernah engkau maafkan dengan sebarang alasan!).*  \n> *(Dan engkau dapat melihat habuk kotoran di matanya ... sedangkan pada matamu sendiri ada batang kayu besar yang tidak engkau nampak!!).*",
             "### Merawat Penyakit Mencela Dengan Merasai Pengawasan Allah Yang Maha Dekat (عِلَاجُ الهَمْزِ بِرَقَابَةِ القَرِيبِ)",
@@ -2848,7 +6908,7 @@ const ALAWAIQ_DATA = {
             {
               "id": 107,
               "number": 107,
-              "text": "*Fadlullah al-Shamad Syarh al-Adab al-Mufrad*, jld. 2, hlm. 48."
+              "text": "*Fadlullah al-Ṣamad Syarh al-Adab al-Mufrad*, jld. 2, hlm. 48."
             },
             {
               "id": 108,
@@ -2864,6 +6924,163 @@ const ALAWAIQ_DATA = {
               "id": 110,
               "number": 110,
               "text": "Dr. Abdul Wahhab 'Azzam, *Diwan al-Matsani*, hlm. 97."
+            }
+          ],
+          "title_ar": "أَسْبَابُ مَرَضِ الْغَمْزِ وَأَعْرَاضُهُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "أَسْبَابُ مَرَضِ الْغَمْزِ وَأَعْرَاضُهُ"
+            },
+            {
+              "type": "text",
+              "text": "وَالَّذِينَ رَصَدُوا أَسْبَابَ هَذَا الْمَرَضِ الْخَبِيثِ يُؤَكِّدُونَ أَنَّهُ ظَاهِرَةُ دِفَاعٍ عَنِ النَّفْسِ لَيْسَ إِلَّا، فَأَصْحَابُ الْعُيُوبِ يَتَوَقَّعُونَ نَقْداً لَهُمْ مِنْ نَاصِحٍ أَمِينٍ يَظُنُّونَهُ مُهَاجِماً، فَيَتَدَاعَوْنَ إِلَى أَخْذِ زِمَامِ الْمُبَادَرَةِ وَتَحْوِيلِ الْهُجُومِ بِهَمْزٍ وَلَمْزٍ مِنْ وَرَاءِ ظَهْرٍ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَأَجْرَأُ مَنْ رَأَيْتَ بِظَهْرِ غَيْبٍ *** عَلَى عَيْبِ الرِّجَالِ: ذَوُو الْعُيُوبِ"
+            },
+            {
+              "type": "text",
+              "text": "حَتَّى بَاتَتْ هَذِهِ الْخَصْلَةُ فَاضِحَةً لِكُلِّ ذِي لِسَانٍ طَوِيلٍ، مُغْنِيَةً عَنِ الْفِرَاسَةِ، فَقَالَ السَّامِعُ لِلْمِهْذَارِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدِ اسْتَدْلَلْتُ عَلَى كَثْرَةِ عُيُوبِكَ بِمَا تُكْثِرُ مِنْ عَيْبِ النَّاسِ، لِأَنَّ الطَّالِبَ لِلْعُيُوبِ إِنَّمَا يَطْلُبُهَا بِقَدْرِ مَا فِيهِ مِنْهَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ كَانَ السَّلَفُ عُمُوماً عَلَى أَشَدِّ الْخَوْفِ مِنْ هَذَا الْخُلُقِ الرَّدِيءِ الَّذِي قَدْ يُلْبِسُهُ إِبْلِيسُ رِدَاءَ النُّصْحِ وَالْأَمْرِ بِالْمَعْرُوفِ، وَصَاحِبُ الْقَلْبِ الْحَيِّ يُمَيِّزُ هَذَا عَنْ هَذَا بِوُضُوحٍ، لَكِنَّهَا الْغَفْلَةُ الَّتِي ابْتَأَسَ لَهَا التَّابِعِيُّ عَوْنُ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ حِينَ كَانَ يُسَاعِدُ أَخَاهُ عُبَيْدَ اللَّهِ فِي تَطْبِيقِ نَظَرِيَّةِ تَأْلِيفِ الْأَرْوَاحِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا أَحْسَبُ أَحَداً تَفَرَّغَ لِعَيْبِ النَّاسِ إِلَّا مِنْ غَفْلَةٍ غَفَلَهَا عَنْ نَفْسِهِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَالْغَفْلَةُ سَبَبٌ ظَاهِرٌ وَلَا شَكَّ، لَوْلَاهَا لَاعْتَنَى بِمِلْكِهِ، وَلَشَغَلَهُ الْغَرْسُ وَجَنْيُ الثِّمَارِ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا أَهَمُّ أَعْرَاضِ مَرَضِ الْغَمْزِ فَهُوَ تَوَاصِي مَرْضَاهُ بِإِخْفَاءِ مَنَاقِبِ الْغَيْرِ وَفَضْحِ هَفَوَاتِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "رَآهُمْ كَذَلِكَ النَّسَّابَةُ الْبَكْرِيُّ، فَقَالَ لِرُؤْبَةَ بْنِ الْعَجَّاجِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا أَعْدَاءُ الْمُرُوءَةِ؟\nقَالَ: تُخْبِرُنِي.\nقَالَ: بَنُو عَمِّ السُّوءِ: إِنْ رَأَوْا حَسَناً سَتَرُوهُ، وَإِنْ رَأَوْا سَيِّئاً أَذَاعُوهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَرَآهُمُ الشَّاعِرُ أَيْضاً، فَتَعَجَّبَ مِنْ حَالِهِمْ وَكَيْفَ أَنَّهُمْ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِنْ يَسْمَعُوا الْخَيْرَ: يُخْفُوهُ، وَإِنْ سَمِعُوا *** شَرّاً: أَذَاعُوهُ، وَإِنْ لَمْ يَسْمَعُوا: كَذَبُوا"
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَرَّ عِنْدَ جَمَاعَةِ الْمُؤْمِنِينَ وَالْحَمْدُ لِلَّهِ، لَكِنَّ ذَلِكَ خُلُقَهُمْ دَائِماً، لَا يُعْجِبُهُمْ مَا عَلَيْهِ الْمُؤْمِنُونَ مِنَ الْخَيْرِ، فَإِنْ حَدَثَتْ هَفْوَةٌ يَعْلَمُونَ مَا وَرَاءَهَا مِنْ نِيَّةٍ صَادِقَةٍ: طَبَّلُوا وَزَمَّرُوا."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ أَعْرَاضِ هَذَا الْمَرَضِ أَيْضاً: التَّهْوِيلُ وَالْمُبَالَغَةُ، وَاسْتِعْمَالُ الْعَدَسَةِ الْمُكَبِّرَةِ لِلتَّفْتِيشِ عَنْ صَغَائِرِ الْغَيْرِ."
+            },
+            {
+              "type": "text",
+              "text": "ذَكَرَ أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ ذَلِكَ عَنْهُمْ، فَقَالَ لَهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُبْصِرُ أَحَدُكُمُ الْقَذَاةَ فِي عَيْنِ أَخِيهِ، وَيَنْسَى الْجِذْعَ فِي عَيْنِ نَفْسِهِ!!) (١)"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ رَأَى الشَّاعِرُ مِنْهُمْ مُعَانِداً يَأْبَى الْإِنْصَافَ، فَجَدَّدَ لَهُ قَوْلَ أَبِي هُرَيْرَةَ، وَوَبَّخَهُ، وَقَالَ لَهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "وَتَعْذُرُ نَفْسَكَ إِمَّا أَسَأْتَ *** وَغَيْرَكَ بِالْعُذْرِ لَا تَعْذُرُ!\nوَتُبْصِرُ فِي الْعَيْنِ مِنْهُ الْقَذَى *** وَفِي عَيْنِكَ الْجِذْعُ لَا تُبْصِرُ!!"
+            },
+            {
+              "type": "heading2",
+              "text": "عِلَاجُ الْهَمْزِ بِرَقَابَةِ الْقَرِيبِ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنْ مَا جَعَلَ مِنْ دَاءٍ إِلَّا وَجَعَلَ لَهُ مِنَ الْأَدْوِيَةِ مَا يَذْهَبُ بِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَأَيِّ مَرَضٍ نِفَاقِيٍّ آخَرَ فَإِنَّ الْهَمْزَ يُدَاوَى أَوَّلَ مَا يُدَاوَى بِتَذَكُّرِ رَقَابَةِ اللَّهِ، فَإِنَّهَا الدَّوَاءُ الْعَامُّ الْخَاصُّ، فَيَعْلَمُ أَنَّ اللَّهَ مِنْ قَلْبِهِ قَرِيبٌ، وَعَلَى لِسَانِهِ رَقِيبٌ، وَيَسْكُتُ تَائِباً، وَيَعْزِفُ عَنْ صَاحِبِهِ لَوْ أَتَاهُ مِنَ الْغَدِ يَدْعُوهُ إِلَى جَلْسَةِ غِيبَةٍ، وَيَشْرَحُ أَمْرَهُ، وَيُحَدِّثُهُ عَنِ النُّورِ الَّذِي أَنَارَهُ اللَّهُ فِي قَلْبِهِ فَأَضَاءَ زَاوِيَةً كَانَتْ فِيهِ مُظْلِمَةً، وَيَقُولُ لَهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "يَمْنَعُنِي مِنْ عَيْبِ غَيْرِي الَّذِي *** أَعْرِفُهُ عِنْدِي مِنَ الْعَيْبِ\nعَيْبِي لَهُمْ بِالظَّنِّ مِنِّي لَهُمْ *** وَلَسْتُ مِنْ عَيْبِي فِي رَيْبِ\nإِنْ كَانَ عَيْبِي غَابَ عَنْهُمْ فَقَدْ *** أَحْصَى ذُنُوبِي عَالِمُ الْغَيْبِ (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَيَقُولُهَا صَرِيحَةً لِصَاحِبِهِ، وَيُهَدِّدُهُ مُحَذِّراً:"
+            },
+            {
+              "type": "poetry",
+              "text": "لَا تَلْتَمِسْ مِنْ مَسَاوِي النَّاسِ مَا سَتَرُوا *** فَيَكْشِفَ اللَّهُ سِتْراً عَنْ مَسَاوِيكَا\nوَاذْكُرْ مَحَاسِنَ مَا فِيهِمْ إِذَا ذُكِرُوا *** وَلَا تَعِبْ أَحَداً مِنْهُمْ بِمَا فِيكَا (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ لَمْ يُصْغِ لَهُ: تَرَكَهُ، وَمَضَى فِي طَرِيقِ الْأَنْوَارِ، يُبَدِّدُ مَا قَدْ يَكُونُ هُنَالِكَ مِنْ بَقَايَا الظَّلَامِ بِنُورِ النُّصْحِ مَعَ اللَّهِ الَّذِي أَوْقَدَهُ لَهُ زَيْنُ الْعَابِدِينَ عَلِيُّ بْنُ الْحُسَيْنِ بْنِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُمْ لَمَّا قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا نَصَحَ الْعَبْدُ لِلَّهِ تَعَالَى فِي سِرِّهِ: أَطْلَعَهُ اللَّهُ تَعَالَى عَلَى مَسَاوِي عَمَلِهِ، فَتَشَاغَلَ بِذُنُوبِهِ عَنْ مَعَايِبِ النَّاسِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَزَيْنُ الْعَابِدِينَ يَجْعَلُ مَعْرِفَةَ الْمُسْلِمِ بِعُيُوبِهِ مِنْحَةً رَبَّانِيَّةً، وَإِنَّهَا لَكَذَلِكَ وَاللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا قَرَنَ التَّائِبُ سُكُوتَهُ وَنُصْحَهُ لِلَّهِ بِدُعَاءٍ يَتَضَرَّعُ فِيهِ: كَمُلَ نُورُهُ السَّابِعُ."
+            },
+            {
+              "type": "text",
+              "text": "وَيُسْتَحَبُّ هُنَا لَهُ أَنْ يَكُونَ خَلْفَ عَبْدِ الْوَهَّابِ عَزَّامٍ، يُرَدِّدُ مُنَاجَاتَهُ رَبَّهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِنَّ فِي النَّفْسِ بِغْضَةً لِأُنَاسٍ *** أَصْلِحَنِّي وَحَبِّبَنَّهُمُ إِلَيَّا\nوَاغْسِلِ الْحِقْدَ وَالْهَوَى مِنْ فُؤَادِي *** وَاجْعَلَنِّي لِكُلِّ حَقٍّ وَلِيَّا (١)"
+            },
+            {
+              "type": "text",
+              "text": "يَقُولُ آمِينَ، وَيَنْطَلِقُ مِنْ فَوْرِهِ بَعْدَ ذَاكَ لِإِتْمَامِ أَنْوَارِهِ، وَيَنْدَفِعُ نَحْوَ وَمَضَاتِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "عُيُونُ الْأَخْبَارِ لِابْنِ قُتَيْبَةَ ١٤/٢."
+            },
+            {
+              "number": 2,
+              "text": "مِفْتَاحُ دَارِ السَّعَادَةِ لِابْنِ الْقَيِّمِ ١٦٨/١."
+            },
+            {
+              "number": 3,
+              "text": "فَضْلُ اللَّهِ الصَّمَدِ شَرْحُ الْأَدَبِ الْمُفْرَدِ لِلْبُخَارِيِّ ٤٨/٢."
+            },
+            {
+              "number": 4,
+              "text": "تَارِيخُ بَغْدَادَ ٨٣/١٠."
+            },
+            {
+              "number": 5,
+              "text": "عُيُونُ الْأَخْبَارِ ١٨/٢."
+            },
+            {
+              "number": 6,
+              "text": "دِيوَانُ الْمَثَانِي / ٩٧."
             }
           ]
         },
@@ -2886,6 +7103,35 @@ const ALAWAIQ_DATA = {
               "number": 111,
               "text": "Al-Mawardi, *Adab al-Dunya wa al-Din*, hlm. 257."
             }
+          ],
+          "title_ar": "النُّورُ الثَّامِنُ: صَوْنُ الْأُذُنِ عَنِ اسْتِمَاعِ الْغَمْزِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّامِنُ، وَهُوَ: صَوْنُ الْأُذُنِ عَنِ اسْتِمَاعِ الْغَمْزِ"
+            },
+            {
+              "type": "text",
+              "text": "فَيَدَعُهَا فِي عَافِيَةٍ مِنْ بَعْدِ مَا عَافَى لِسَانَهُ مِنْ تَتَبُّعِ زَلَّاتِ النَّاسِ وَانْتَبَهَ لِعُيُوبِ نَفْسِهِ، إِذْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَيْسَ مِنْ جَارِحَةٍ أَشَدَّ ضَرَراً عَلَى الْعَبْدِ — بَعْدَ لِسَانِهِ — مِنْ سَمْعِهِ، لِأَنَّهُ أَسْرَعُ رَسُولٍ إِلَى الْقَلْبِ، وَأَقْرَبُ وُقُوعاً فِي الْفِتْنَةِ.)"
+            },
+            {
+              "type": "poetry",
+              "text": "فَسَمْعَكَ صُنْ عَنْ قَبِيحِ الْكَلَامِ *** كَصَوْنِ اللِّسَانِ عَنِ النُّطْقِ بِهْ\nفَإِنَّكَ عِنْدَ اسْتِمَاعِ الْقَبِيحِ *** شَرِيكٌ لِقَائِلِهِ فَانْتَبِهْ (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يَسْتَدْعِيهِ التَّعَجُّلُ الْإِيمَانِيُّ الْمُسْتَحَبُّ لِلسَّائِرِ فِي طَرِيقِ الْأَنْوَارِ، فَإِنَّ اسْتِمَاعَهُ لِلْهَمَّازِ يُضِيعُ عَلَيْهِ وَقْتَهُ الثَّمِينَ إِنْ لَمْ يَضُرَّهُ، وَيُفَوِّتُ عَلَيْهِ الِالْتِذَاذَ بِمَنْظَرِ شُرُوقِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "أَدَبُ الدُّنْيَا وَالدِّينِ / ٢٥٧."
+            }
           ]
         },
         {
@@ -2896,7 +7142,7 @@ const ALAWAIQ_DATA = {
             "Ketika Nabi SAW tidak memberikan Ju'ail bin Suraqah al-Dhamri RA sebarang harta, padahal beliau seorang Muhajir dan mujahid, sebaliknya Baginda memberikan harta kepada orang yang di bawah kedudukannya; dan Sa‘d bin Abi Waqqas RA menyangka hal itu sebagai pengabaian terhadap Ju'ail lantas mahu mengukuhkan kedudukannya: beliau bangkit menemui Nabi SAW untuk mengemukakan cadangan.",
             "Sa‘d RA menceritakan:",
             "> **«فَسَارَرْتُهُ فَقُلْتُ: مَالَكَ عَنْ فُلَانٍ، وَاللهِ إِنِّي لَأَرَاهُ مُؤْمِناً؟ قَالَ: أَوْ مُسْلِماً»**  <span class=\"fn-ref\" data-fn-id=\"112\" title=\"Sahih al-Bukhari, jld. 2, hlm. 147.\">[112]</span>   \n> *(Lalu aku berbisik secara rahsia kepada Baginda dan berkata: \"Apakah pandanganmu tentang fulan (Ju'ail), demi Allah sesungguhnya aku melihatnya sebagai seorang mukmin?\" Baginda menjawab: \"Atau seorang muslim\").*",
-            "Al-Hafiz Ibn Hajar *raḥimahullāh* menyebutkan bahawa hadis ini mengandungi kefahaman feqah:",
+            "Al-Hafiz Ibnu Hajar *raḥimahullāh* menyebutkan bahawa hadis ini mengandungi kefahaman feqah:",
             "> **«أَنَّ الإِسْرَارَ بِالنَّصِيحَةِ أَوْلَى مِنَ الإِعْلَانِ»**  \n> *(Sesungguhnya merahsiakan nasihat adalah lebih utama berbanding mengisytiharkannya secara terbuka).*",
             "Beliau berkata lagi:",
             "> **«وَقَدْ يَتَعَيَّنُ إِذَا جَرَّ الإِعْلَانُ إِلَى مَفْسَدَةٍ»**  <span class=\"fn-ref\" data-fn-id=\"113\" title=\"Ibnu Hajar, Fath al-Bari, cet. al-Babi, jld. 1, hlm. 88.\">[113]</span>   \n> *(Bahkan merahsiakan nasihat boleh menjadi wajib sekiranya menzahirkannya secara terbuka mengheret kepada kerosakan).*",
@@ -2922,6 +7168,71 @@ const ALAWAIQ_DATA = {
               "number": 114,
               "text": "*Sahih al-Bukhārī*, jld. 4, hlm. 147."
             }
+          ],
+          "title_ar": "النُّورُ التَّاسِعُ: الْمُسَارَرَةُ فِي نَصِيحَةِ الْقَادَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ التَّاسِعُ، السَّاطِعُ بِبَرِيقِ: الْمُسَارَرَةِ فِي نَصِيحَةِ الْقَادَةِ"
+            },
+            {
+              "type": "text",
+              "text": "فَلَمَّا لَمْ يُعْطِ النَّبِيُّ ﷺ جُعَيْلَ بْنَ سُرَاقَةَ الضَّمْرِيَّ رَضِيَ اللَّهُ عَنْهُ شَيْئاً مِنَ الْمَالِ، وَهُوَ الْمُهَاجِرُ الْمُجَاهِدُ، وَأَعْطَى مَنْ هُوَ دُونَهُ، وَظَنَّهَا سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللَّهُ عَنْهُ إِهْمَالاً لِجُعَيْلٍ، وَأَرَادَ تَوْثِيقَهُ: قَامَ إِلَى النَّبِيِّ ﷺ مُقْتَرِحاً."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ سَعْدٌ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَسَارَرْتُهُ فَقُلْتُ: مَالَكَ عَنْ فُلَانٍ، وَاللَّهِ إِنِّي لَأَرَاهُ مُؤْمِناً؟\nقَالَ: أَوْ مُسْلِماً.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَذَكَرَ ابْنُ حَجَرٍ أَنَّ هَذَا الْحَدِيثَ يَتَضَمَّنُ مِنَ الْفِقْهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَنَّ الْإِسْرَارَ بِالنَّصِيحَةِ أَوْلَى مِنَ الْإِعْلَانِ.)"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَقَدْ يَتَعَيَّنُ إِذَا جَرَّ الْإِعْلَانُ إِلَى مَفْسَدَةٍ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَمَّا طَلَبُوا مِنْ أُسَامَةَ بْنِ زَيْدٍ رَضِيَ اللَّهُ عَنْهُ أَنْ يُكَلِّمَ بَعْضَ الْأُمَرَاءِ حَوْلَ أَمْرٍ ضَجِرُوهُ مِنْهُ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّكُمْ لَتَرَوْنَ أَنِّي لَا أُكَلِّمُهُ؟\nإِلَّا أُسْمِعَكُمْ إِنِّي أُكَلِّمُهُ فِي السِّرِّ دُونَ أَنْ أَفْتَحَ بَاباً لَا أَكُونُ أَوَّلَ مَنْ فَتَحَهُ؟.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَأَخْبَرَهُمْ أَنَّهُ لَمْ يَغْفُلْ عَنْ ذَلِكَ، وَأَنَّهُ كَلَّمَهُ، وَلَكِنْ فِي السِّرِّ، خَوْفاً أَنْ يَسْتَغِلَّ أَهْلُ الْأَهْوَاءِ كَلَامَهُ، فَيَتَّخِذُونَهُ ذَرِيعَةً إِلَى الْفِتَنِ وَالْمَفَاسِدِ."
+            },
+            {
+              "type": "text",
+              "text": "فَلِهَذَا يُسَمَّى هَذَا النُّورُ: نُورَ أُسَامَةَ، وَمَا زَالَ يَتَوَلَّى إِيقَاظَهُ مِنْ دُعَاةِ الْيَوْمِ كُلُّ أُسَامَةَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٤٧/٢."
+            },
+            {
+              "number": 2,
+              "text": "فَتْحُ الْبَارِي طَبْعَةُ الْبَابِيِّ ٨٨/١."
+            },
+            {
+              "number": 3,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٤٧/٤."
+            }
           ]
         },
         {
@@ -2941,8 +7252,8 @@ const ALAWAIQ_DATA = {
             "Lantas beliau menjawab:",
             "> **«إِنِّي لَأَرَى ذِكْرَ مَسَاوِيءِ الرَّجُلِ عَوْناً عَلَى دَمِهِ»**  <span class=\"fn-ref\" data-fn-id=\"115\" title=\"Al-Bukhari, Al-Tarikh al-Kabir, jld. 1, bhg. 1, hlm. 32; dan Ibnu Sa'd, Al-Tabaqat al-Kubra, jld. 3, hlm. 80.\">[115]</span>   \n> *(Sesungguhnya aku memandang bahawa menyebut-nyebut kelemahan seseorang pemimpin itu adalah bantuan ke arah penumpahan darahnya).*",
             "Beliau menganggap dirinya memikul sebahagian daripada darah Uthman kerana beliau menyaksikan dengan mata kepalanya sendiri bagaimana apa yang disangkanya dan terbit dalam dirinya sebagai suatu kebenaran telah menyebabkan golongan perusuh mengeksploitasinya ketika beliau memperkatakannya, dan bagaimana mereka memperkembangkannya sehinggalah mereka membunuh Uthman RA.",
-            "Ia adalah kepekaan jiwa yang jujur dalam taubatnya yang disuarakan oleh Ibn 'Ukaim; padahal beliau tidak membenci Uthman ketika mengucapkan kata-kata tersebut, kerana anak lelakinya sendiri menegaskan:",
-            "> **«كَانَ أَبِي يُحِبُّ عُثْمَانَ»**  <span class=\"fn-ref\" data-fn-id=\"116\" title=\"Ibnu Hajar, Tahdzib al-Tahdzib, jld. 5, hlm. 324.\">[116]</span>   \n> *(Ayahku dahulu amat menyayangi Uthman).*",
+            "Ia adalah kepekaan jiwa yang jujur dalam taubatnya yang disuarakan oleh Ibnu 'Ukaim; padahal beliau tidak membenci Uthman ketika mengucapkan kata-kata tersebut, kerana anak lelakinya sendiri menegaskan:",
+            "> **«كَانَ أَبِي يُحِبُّ عُثْمَانَ»**  <span class=\"fn-ref\" data-fn-id=\"116\" title=\"Ibnu Hajar, Tahdhīb al-Tahdhīb, jld. 5, hlm. 324.\">[116]</span>   \n> *(Ayahku dahulu amat menyayangi Uthman).*",
             "Hal ini membuktikan bahawa beliau menuturkan kata-kata kritikannya dengan nada seorang pencinta yang sarat dengan kelembutan dan santun; meskipun demikian ia tetap menghasilkan kerosakan yang amat parah. Maka bagaimanakah pula sekiranya keterbukaan kritikan itu ditambah dengan lafaz yang keji, dan diungkapkan pula dengan nada yang kasar dan keras?",
             "Sesungguhnya generasi baharu daripada para tokoh gerakan Islam moden—ketika mereka menuntut ilmu hari ini dalam halaqah-halaqah pengajian bagi memperbaiki apa yang telah dirobek oleh fitnah semalam—diseru untuk memerhatikan pengajaran agung yang amat penting daripada kisah Abdullah bin 'Ukaim dan pengalamannya yang jujur ini.",
             "Janganlah engkau bersikap naif wahai pendakwah! Kerana sesungguhnya apa yang berlaku di sekelilingmu adalah hasutan-hasutan untuk menumpahkan darah dakwah.",
@@ -2958,7 +7269,92 @@ const ALAWAIQ_DATA = {
             {
               "id": 116,
               "number": 116,
-              "text": "Ibnu Hajar, *Tahdzib al-Tahdzib*, jld. 5, hlm. 324."
+              "text": "Ibnu Hajar, *Tahdhīb al-Tahdhīb*, jld. 5, hlm. 324."
+            }
+          ],
+          "title_ar": "لَا تَعِنْ سَفَّاكاً!!",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَيُصَوِّرُ لَنَا أَبُو مَعْبَدٍ عَبْدُ اللَّهِ بْنُ عُكَيْمٍ الْجُهَنِيُّ. وَهُوَ أَحَدُ قُدَمَاءِ التَّابِعِينَ الْمُخَضْرَمِينَ الثِّقَاتِ مِمَّنْ أَدْرَكَ زَمَنَ النَّبِيِّ ﷺ وَلَمْ يَرَهُ، مَبْلَغَ أَسَاهُ وَنَدَمِهِ وَحَسْرَتِهِ عَلَى كَلِمَاتٍ تَفَوَّهَ بِهَا زَمَنَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ نَصَحَهُ بِهِنَّ جِهَاراً، يَظُنُّ أَنَّ فِيهِ مَسَاوِئَ، وَحَاشَا الرَّاشِدَ الثَّالِثَ مِنَ الْمَسَاوِئِ، فَتَلَقَّفَ كَلِمَاتِهِ أَصْحَابُ الْأَغْرَاضِ، وَاسْتَبَاحُوا دَمَهُ الشَّرِيفَ بِهِنَّ وَأَمْثَالِهِنَّ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَرَامُوا دَمَ الْإِسْلَامِ لَا مِنْ جَهَالَةٍ *** وَلَا خَطَأٍ، بَلْ حَاوَلُوهُ عَلَى عَمْدِ"
+            },
+            {
+              "type": "text",
+              "text": "فَفِي حَلْقَةٍ دِرَاسِيَّةٍ انْعَقَدَتْ فِي الْمَدِينَةِ لِتَدْرِيبِ وَتَفْقِيهِ الْجِيلِ الْجَدِيدِ مِنْ رِجَالِ دَوْلَةِ الْإِسْلَامِ الْمُكَلَّفِ بِاسْتِدْرَاكِ مَا صَنَعَتْهُ الْفِتْنَةُ حَاضَرَ عَبْدُ اللَّهِ بْنُ عُكَيْمٍ، وَطَفِقَ يُلَخِّصُ لَهُمْ تَجَارِبَ الْمُخْلِصِينَ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا أُعِينُ عَلَى دَمِ خَلِيفَةٍ أَبَداً بَعْدَ عُثْمَانَ)."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَتْ كَلِمَةً مُثِيرَةً مِنْهُ حَقّاً."
+            },
+            {
+              "type": "text",
+              "text": "وَتَأْخُذُ الْجَمِيعَ إِطْرَاقَةٌ، فَمَا ثَمَّ إِلَّا عُيُونٌ تَتَبَادَلُ النَّظَرَ مُسْتَغْرِبَةً مَا يَقُولُهُ الرَّجُلُ الصَّالِحُ."
+            },
+            {
+              "type": "text",
+              "text": "مَا لِهَذَا الشَّيْخِ الْبَرِيءِ الْمُؤْمِنِ الَّذِي لَمْ يَرْفَعْ فِي وَجْهِ عُثْمَانَ سَيْفاً أَبَداً يَتَّهِمُ نَفْسَهُ وَيَلُومُهَا عَلَى مَا لَمْ يَفْعَلْ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَيَنْبَرِي جَرِيءٌ لِسُؤَالِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا أَبَا مَعْبَدٍ: أَوَ أَعَنْتَ عَلَى دَمِهِ)؟."
+            },
+            {
+              "type": "text",
+              "text": "فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنِّي لَأَرَى ذِكْرَ مَسَاوِئِ الرَّجُلِ عَوْناً عَلَى دَمِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ يَتَّهِمُ نَفْسَهُ بِجُزْءٍ مِنْ دَمِ عُثْمَانَ لِأَنَّهُ رَأَى بِأُمِّ عَيْنِهِ كَيْفَ أَنَّ مَا ظَنَّهُ وَقَامَ فِي نَفْسِهِ مِنْ أَنَّهُ الْحَقُّ قَدْ أَدَّى إِلَى اسْتِغْلَالِ الرَّعَاعِ لَهُ حِينَ تَكَلَّمَ بِهِ، وَكَيْفَ طَوَّرُوهُ حَتَّى قَتَلُوا عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا حَسَاسِيَةُ النَّفْسِ الصَّادِقَةِ فِي تَوْبَتِهَا يَنْطِقُ بِهَا ابْنُ عُكَيْمٍ، مَعَ أَنَّهُ مَا كَانَ يَكْرَهُ عُثْمَانَ حِينَ تَفَوَّهَ بِتِلْكَ الْكَلِمَاتِ، فَإِنَّ ابْنَهُ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كَانَ أَبِي يُحِبُّ عُثْمَانَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا يَقْتَضِي أَنَّهُ قَالَ كَلِمَاتِهِ النَّاقِدَةَ بِلَهْجَةِ الْمُحِبِّ وَمَا فِيهَا مِنَ الرِّفْقِ وَاللِّينِ، وَمَعَ ذَلِكَ نَتَجَ عَنْهَا مِنَ الْمَفَاسِدِ مَا نَتَجَ، فَكَيْفَ لَوِ انْضَافَ إِلَى عَلَانِيَةِ النَّقْدِ لَفْظٌ رَدِيءٌ، وَعَبَّرَتْ عَنْهُ لَهْجَةٌ عَنِيفَةٌ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الْجِيلَ الْجَدِيدَ مِنْ رِجَالِ دَعْوَةِ الْإِسْلَامِ الْحَدِيثَةِ — إِذْ هُوَ يَتَفَقَّهُ الْيَوْمَ فِي حَلَقَاتِهِ الدِّرَاسِيَّةِ لِاسْتِدْرَاكِ مَا صَنَعَتْهُ فِتَنُ الْأَمْسِ — مَدْعُوٌّ إِلَى مُلَاحَظَةِ الْمَغْزَى الْعَظِيمِ الْمُهِمِّ لِقِصَّةِ عَبْدِ اللَّهِ بْنِ عُكَيْمٍ، وَتَجْرِبَتِهِ الصَّادِقَةِ."
+            },
+            {
+              "type": "text",
+              "text": "لَا تَكُنْ سَاذَجاً أَيُّهَا الدَّاعِيَةُ، فَإِنَّهَا تَحْرِيشَاتٌ مِنْ حَوْلِكَ لِسَفْكِ دَمِ الدَّعْوَةِ."
+            },
+            {
+              "type": "text",
+              "text": "احْذَرْ، وَالْتَفِتْ إِلَى عَيْبِ نَفْسِكَ، وَصُنْ سَمْعَكَ وَسَارِرْ بِنَصِيحَتِكَ وَنَقْدِكَ، وَلَا تُعِنْ بِلِسَانِكَ ... إِنَّهُ دَمُ الدَّعْوَةِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "رَوَاهُ الْبُخَارِيُّ فِي تَارِيخِهِ الْكَبِيرِ ج١/ق٣٢/١ بِسَنَدٍ صَحِيحٍ، وَابْنُ سَعْدٍ فِي الطَّبَقَاتِ ٨٠/٣."
+            },
+            {
+              "number": 2,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٣٢٤/٥."
             }
           ]
         }
@@ -2987,7 +7383,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 107,
           "number": 107,
-          "text": "*Fadlullah al-Shamad Syarh al-Adab al-Mufrad*, jld. 2, hlm. 48."
+          "text": "*Fadlullah al-Ṣamad Syarh al-Adab al-Mufrad*, jld. 2, hlm. 48."
         },
         {
           "id": 108,
@@ -3032,7 +7428,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 116,
           "number": 116,
-          "text": "Ibnu Hajar, *Tahdzib al-Tahdzib*, jld. 5, hlm. 324."
+          "text": "Ibnu Hajar, *Tahdhīb al-Tahdhīb*, jld. 5, hlm. 324."
         }
       ],
       "summary": "* **Metfora 'Darah Dakwah':**\n\n  Iltizam kewangan dan infak fi sabilillah diibaratkan laksana darah yang mengalir dalam tubuh jasad dakwah. Tanpa pengorbanan harta (*jihad al-mal*), nadi dakwah akan terhenti dan jenteranya akan lumpuh.\n\n* **Bahaya Bakhil Terhadap Perjuangan:**\n\n  Taraf keimanan seorang da‘i diuji pada kesediaannya mengeluarkan wang poketnya sendiri demi membiayai aktiviti dakwah, membantu keluarga syuhadā’, dan menjayakan projek tarbiah.\n\n* **Tradisi Salaf & Ikhwan:**\n\n  Meneladani para sahabat RA dan generasi awal gerakan Islam yang membiayai dakwah melalui caruman sendiri, bukan mengharapkan dana pihak luar yang mengandungi jarum campur tangan."
@@ -3042,7 +7438,7 @@ const ALAWAIQ_DATA = {
       "cid": "bab13",
       "number": "Bab 13",
       "title": "BAB 13: AWAS BUNGA-BUNGA BERACUN",
-      "title_ar": "حَذَارِ أَزْهَارَ السُّمُومِ",
+      "title_ar": "دَعْوَةُ الْقَوْلِ الطَّيِّبِ",
       "total_subtopics": 7,
       "total_paragraphs": 119,
       "subtopics": [
@@ -3061,7 +7457,27 @@ const ALAWAIQ_DATA = {
             "Beliau turut menegaskan kewajipan menutup rapat kedua-dua pintu ini, yang melaluinya fitnah menerobos masuk merempuh benteng jemaah: iaitu pintu syubhat dan pintu syahwat.",
             "Akan tetapi, sekiranya para pendakwah berurusan berasaskan niat yang ikhlas, sifat qanaah, tawaduk, dan rasa syukur atas nikmat Islam serta nikmat bernisbah kepada jalan dakwah, nescaya Allah SWT akan mengurniakan mereka ketepatan langkah tanpa perlu bersusah payah (*takalluf*), dan nescaya mereka tidak memerlukan neraca mahupun penelitian yang rumit. Malah mereka akan diliputi oleh ketenangan yang menaungi lena penduduk desa, melainkan bahawa dalam kalangan mereka terdapat segelintir orang yang gemar mengurangkan timbangan (*yutaffifun*)."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "دَعْوَةُ الْقَوْلِ الطَّيِّبِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "مَنْظَرٌ جَمِيلٌ فِي كُلِّ بَلَدٍ مَنْظَرُ أُولَئِكَ الْبُسَطَاءِ الْمُتَوَاضِعِينَ مِنْ أَهْلِ الْأَرْيَافِ وَالْقُرَى حِينَ يَجْتَمِعُونَ يَوْماً فِي الْأُسْبُوعِ يُقِيمُونَ سُوقَهُمْ فِيمَا بَيْنَهُمْ، فَيَتَبَادَلُونَ إِنْتَاجَهُمْ مُقَايَضَةً، وَيَبِيعُونَ لِلْغَرِيبِ مَا جَمَعُوهُ جُمْلَةً، بِلَا مِيزَانٍ مُدَقَّقٍ أَوْ حِسَابٍ طَوِيلٍ، يَبْنُونَ تَعَامُلَهُمْ وَبُيُوعَهُمْ عَلَى النِّيَّاتِ الْبَيْضَاءِ، وَالْحَيَاءِ، وَالْقَنَاعَةِ، وَأُسُسِ الْكَرَمِ، وَشُكْرِ اللَّهِ عَلَى مَا يَمْنَحُهُمْ مِنْ رِزْقٍ، حَتَّى أَنَّ أَحَدَهُمْ لَيَذْهَبُ مِنْ سُوقِهِ لِيَبْذُرَ بَذْرَهُ، فَيَقُولُ مَعَ كُلِّ حَفْنَةِ حُبُوبٍ يَرُشُّهَا عَلَى أَرْضِهِ: لِلطَّيْرِ وَمَا قَسَمَ اللَّهُ. يَرَى لِلطَّيْرِ حَقّاً فِي كَرَمِهِ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ التَّعْقِيدَ وَالتَّدْقِيقَ إِنَّمَا يَكُونُ فِي أَسْوَاقِ الْمُدُنِ، وَنِيَّاتُ التَّطْفِيفِ تَجِدُهَا عِنْدَ كَثِيرٍ مِمَّنْ يَبِيعُ أَوْ يَشْتَرِي مِنْ أَهْلِهَا، يُرِيدُ الْبَائِعُ أَعْلَى رِبْحٍ، وَيُرِيدُ الْمُشْتَرِي أَرْخَصَ ثَمَنٍ. وَلِذَلِكَ احْتَاجُوا إِلَى الْمَوَازِينِ وَاعْتَبَرُوهَا حَكَماً بَيْنَهُمْ، وَبَاتَتْ تُبْعِدُ شُبْهَةَ التَّطْفِيفِ وَالْمُخَادَعَةِ عَنِ الطَّرَفَيْنِ، فَلَا يَبْقَى أَحَدُهُمَا قَلِقاً، كَمَا أَصْبَحَتْ تَمْنَعُ شَهْوَةَ التَّطْفِيفِ بَعْدَ ذَاكَ، فَلَا يَسْتَطِيعُ أَحَدُهُمَا التَّحَايُلَ، خَوْفاً أَنْ يَفْضَحَهُ الْمِيزَانُ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَنْوَارُ الْفِطْنَةِ هَذِهِ الَّتِي لَا زِلْنَا نَمْشِي فِي أَضْوَائِهَا إِنَّمَا هِيَ مَوَازِينُ أَيْضاً، تَرُدُّ الشُّبُهَاتِ وَتَجْلِيهَا، وَتُبَرِّدُ الشَّهَوَاتِ وَتُسَكِّنُهَا إِذَا لَفَّ التَّعْقِيدُ مُجْتَمَعَ الدُّعَاةِ وَاسْتَعَرَتِ الْفِتَنُ أَوِ اقْتَرَبَ ظَلَامُهَا، وَلِذَلِكَ كَانَ ابْنُ تَيْمِيَّةَ كَثِيراً مَا يَصِفُ الْمُؤْمِنَ بِأَنَّهُ صَاحِبُ «بَصَرٍ نَافِذٍ عِنْدَ وُرُودِ الشُّبُهَاتِ، وَعَقْلٍ كَامِلٍ عِنْدَ حُلُولِ الشَّهَوَاتِ.»، وَرَكَّزَ عَلَى وُجُوبِ غَلْقِ هَذَيْنِ الْبَابَيْنِ اللَّذَيْنِ تَقْتَحِمُ الْفِتَنُ مِنْهُمَا حِصْنَ الْجَمَاعَاتِ: الشُّبُهَاتِ وَالشَّهَوَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنْ، لَوْ تَعَامَلَ الدُّعَاةُ بِالنِّيَّاتِ، وَالْقَنَاعَةِ، وَالتَّوَاضُعِ، وَالشُّكْرِ عَلَى نِعْمَةِ الْإِسْلَامِ وَالِانْتِسَابِ لِلدَّعْوَةِ، لَوَهَبَهُمُ اللَّهُ صَوَابَ الْخَطْوِ بِلَا تَكَلُّفٍ، وَلَمَا احْتَاجُوا إِلَى مِيزَانٍ وَتَدْقِيقٍ، وَلَغَشِيَتْهُمُ السَّكِينَةُ الَّتِي يَنَامُ أَهْلُ الْأَرْيَافِ فِي ظِلِّهَا، غَيْرَ أَنَّ فِيهِمْ نَفَراً يُطَفِّفُونَ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c14_s1",
@@ -3070,7 +7486,19 @@ const ALAWAIQ_DATA = {
           "paragraphs": [
             "Sesungguhnya kita telah dicemari oleh sedikit kerumitan, telah meninggalkan penampilan kesederhanaan (*samt al-basathah*), dan sikap membebankan diri (*takalluf*) telah bercampur gaul dengan tabiat kita yang dahulunya mengalir lancar, bebas, mudah lagi lemah lembut—tabiat yang pernah disemai oleh generasi perintis terawal dalam jiwa kita. Maka tiada jalan lain bagi mengubatinya melainkan dengan terus menuntut neraca-neraca cahaya ini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "حَقِيقَةٌ يَجِبُ أَنْ نَعْتَرِفَ بِهَا",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "حَقِيقَةٌ يَجِبُ أَنْ نَعْتَرِفَ بِهَا."
+            },
+            {
+              "type": "text",
+              "text": "لَقَدْ تَعَقَّدْنَا بَعْضَ التَّعْقِيدِ، وَتَرَكْنَا سَمْتَ الْبَسَاطَةِ، وَمَازَجَ التَّكَلُّفُ طَبِيعَتَنَا الْمُنْسَابَةَ الْمُنْسَرِحَةَ الْهَيِّنَةَ اللَّيِّنَةَ الَّتِي أَوْدَعَهَا الرَّعِيلُ الرَّائِدُ فِينَا، وَلَا بُدَّ مِنْ عِلَاجٍ بِمُتَابَعَةِ طَلَبِ هَذِهِ الْمَوَازِينِ الْأَنْوَارِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c14_s2",
@@ -3080,8 +7508,8 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya beliau menyifatkan cahaya kesembilan itu sebagai sesuatu yang memancar terang, kerana tindakan berbisik (menyampaikan nasihat secara rahsia) ketika menasihati para pemimpin mempunyai kilauan bercahaya yang mampu melucutkan fitnah daripada persekitaran semula jadi tempat ia membiak.",
             "Akan tetapi, barangkali ada seorang pendakwah yang menyangka bahawa berbisik dalam memberi nasihat itu bertentangan dengan tabiat Islam dan acuannya dalam menggesa pelaksanaan amar makruf nahi mungkar. Dia melihat teguran terbuka seorang wanita terhadap Umar RA di dalam masjid secara terang-terangan sebagai dalil yang menafikan nilai cahaya nasihat secara berbisik.",
             "Hakikat perkaranya tidaklah sedemikian bagi sesiapa yang memahami maksud kami. Kerana andai kata kita menganggap sahih kisah bantahan wanita ini terhadap Umar RA—yang sebenarnya dinilai daif oleh Syeikh Muhammad Nasiruddin al-Albani *raḥimahullāh*—dan kita meneliti isi kandungannya, nescaya kita dapati ia langsung tiada kaitan dengan dasar politik, akidah, ataupun pendirian umum jemaah. Sebaliknya, ia hanya menyentuh isu kadar mahar para isteri, ataupun isu pembahagian sebahagian pemberian kepada sesiapa yang berhak dalam Baitulmal menurut riwayat lain yang dikisahkan.",
-            "Di samping itu, orang awam yang tidak dikenali yang membantah tersebut, atau wanita yang tidak dikenali itu, perbuatan mereka berdua tidak layak untuk menandingi adab terpuji yang dipilih oleh Sa‘d bin Abi Waqqas mahupun Usamah RA, sedangkan kedua-dua tokoh agung ini amat dikenali dengan kefahaman fikah dan pengalaman mereka yang mendalam. Perbuatan orang awam itu juga tidak layak dijadikan sumber bagi usul kaedah dakwah, apabila Ibn Hajar *raḥimahullāh* memberi fatwa kepadamu—menyusuli Abdullah bin 'Ukaim *raḥimahullāh*—tentang kewajipan merahsiakan nasihat ketika dibimbangi timbulnya kerosakan (*mafsadah*).",
-            "Sesungguhnya menasihati para pemimpin yang adil—iaitu mereka yang berusaha sedaya upaya untuk berjalan berpandukan kefahaman Khulafa ar-Rasyidin—adalah amat berbeza daripada pendirian tegas para ulama yang berani dalam mengingkari para pemerintah yang zalim—",
+            "Di samping itu, orang awam yang tidak dikenali yang membantah tersebut, atau wanita yang tidak dikenali itu, perbuatan mereka berdua tidak layak untuk menandingi adab terpuji yang dipilih oleh Sa‘d bin Abi Waqqas mahupun Usamah RA, sedangkan kedua-dua tokoh agung ini amat dikenali dengan kefahaman fikah dan pengalaman mereka yang mendalam. Perbuatan orang awam itu juga tidak layak dijadikan sumber bagi usul kaedah dakwah, apabila Ibnu Hajar *raḥimahullāh* memberi fatwa kepadamu—menyusuli Abdullah bin 'Ukaim *raḥimahullāh*—tentang kewajipan merahsiakan nasihat ketika dibimbangi timbulnya kerosakan (*mafsadah*).",
+            "Sesungguhnya menasihati para pemimpin yang adil—iaitu mereka yang berusaha sedaya upaya untuk berjalan berpandukan kefahaman Khulafa al-Rāsyidīn—adalah amat berbeza daripada pendirian tegas para ulama yang berani dalam mengingkari para pemerintah yang zalim—",
             "*(Sambungan perenggan daripada Muka Surat 161):*",
             "—dan golongan pelaku bidaah. Sesungguhnya kami mengajak kepada kaedah berbisik ini bukanlah dalam perkara-perkara seperti keperluan harian masyarakat dalam urusan sara hidup mereka, sebaliknya dalam perkara yang berkait dengan dasar jemaah sama ada urusan dalaman mahupun luaran serta pendirian-pendirian umumnya. Khususnya pada hari-hari fitnah yang berkecamuk, kerana dibimbangi orang-orang yang berkepentingan jahat akan mengeksploitasi kritikan terbuka tersebut, ataupun orang-orang ikhlas yang naif (lurus bendul) serta mereka yang cetek pengalamannya akan terpedaya dengan zahir kritikan itu.",
             "Hal ini kerana nasihat di suatu suasana yang dihuni oleh orang-orang seperti ini berlegar antara dua maslahat: maslahat menyuarakan kritikan secara terbuka, dan maslahat menutup peluang daripada dieksploitasi oleh petualang yang berniat jahat atau mengelakkan si naif daripada terpedaya dengannya. Ia juga berlegar antara dua mudarat: mudarat menghadkan penyampaian nasihat kepada segelintir orang sahaja, dan mudarat eksploitasi serta keterpedayaan orang ramai. Maka dalam keadaan ini, diguna pakai kaedah fikah umum iaitu: *menolak mafsadah yang lebih besar dengan menanggung mafsadah yang lebih ringan, dan meraih maslahat yang lebih utama dengan melepaskan maslahat yang lebih rendah.* Ini merupakan kaedah yang disepakati oleh seluruh fukaha tentang keabsahannya, diperakui oleh akal yang waras, dan diwajibkan oleh pengalaman yang melimpah ruah sepanjang sejarah Islam silam mahupun moden.",
@@ -3089,7 +7517,7 @@ const ALAWAIQ_DATA = {
             "> **«يَا أَمِيرَ المُؤْمِنِينَ : لَا تَفْعَلْ، فَإِنَّ المَوْسِمَ يَجْمَعُ رِعَاعَ النَّاسِ وَغَوْغَاءَهُمْ، فَإِنَّهُمْ هُمُ الَّذِينَ يَغْلِبُونَ عَلَى قُرْبِكَ حِينَ تَقُومُ فِي النَّاسِ، وَأَنَا أَخْشَى أَنْ تَقُومَ فَتَقُولَ مَقَالَةً يَطِيرُهَا عَنْكَ كُلُّ مُطِيرٍ، وَأَنْ لَا يَعُوهَا، وَأَنْ لَا يَضَعُوهَا عَلَى مَوَاضِعِهَا، فَأَمْهِلْ حَتَّى تَقْدَمَ المَدِينَةَ، فَإِنَّهَا دَارُ الهِجْرَةِ وَالسُّنَّةِ، فَتَخْلُصَ بِأَهْلِ الفِقْهِ وَأَشْرَافِ النَّاسِ، فَتَقُولَ مَا قُلْتَ مُتَمَكِّناً، فَيَعِيَ أَهْلُ العِلْمِ مَقَالَتَكَ، وَيَضَعُونَهَا عَلَى مَوَاضِعِهَا»**  \n> *(Wahai Amirul Mukminin, janganlah engkau lakukan demikian. Kerana sesungguhnya musim haji ini menghimpunkan orang-orang awam yang tiada berpendidikan dan golongan yang mudah terikut-ikut. Merekalah yang akan mendominasi kedudukan paling dekat di sekelilingmu ketika engkau bangkit berucap di hadapan manusia. Aku benar-benar bimbang sekiranya engkau bangkit lalu menyampaikan suatu ucapan, ucapanmu itu akan diterbangkan dan disebarkan ke merata tempat oleh sesiapa sahaja yang mahu membawanya terbang, dalam keadaan mereka tidak memahaminya dengan baik dan tidak meletakkannya pada tempatnya yang sebenar. Oleh itu, tangguhkanlah dahulu sehingga engkau tiba di Madinah, kerana Madinah adalah kota hijrah dan sunnah. Di sana engkau dapat bertemu secara khusus dengan para ahli fikah dan tokoh-tokoh masyarakat yang mulia, lalu engkau boleh memperkatakan apa yang ingin engkau sampaikan dengan penuh ketetapan, nescaya para ahli ilmu akan memahami ucapanmu dengan mendalam dan meletakkannya pada tempatnya yang sebenar).*",
             "*(Sambungan riwayat daripada Muka Surat 162):*",
             "> **«فَقَالَ عُمَرُ : أَمَا وَاللهِ إِنْ شَاءَ اللهُ لَأَقُومَنَّ بِذَلِكَ أَوَّلَ مَقَامٍ أَقُومُهُ بِالمَدِينَةِ»**  <span class=\"fn-ref\" data-fn-id=\"117\" title=\"Sahih al-Bukhari, jld. 8, hlm. 209.\">[117]</span>   \n> *(Lantas Umar RA menjawab: \"Demi Allah, insya-Allah aku pasti akan bangkit menyampaikannya pada ucapan pertamaku setibanya di Madinah kelak\").*",
-            "Maka lihatlah, dalil hujah kita kini semakin diperkukuh semula oleh: pandangan Ibn 'Auf dan tindakan Umar RA.",
+            "Maka lihatlah, dalil hujah kita kini semakin diperkukuh semula oleh: pandangan Ibnu 'Auf dan tindakan Umar RA.",
             "Begitulah sewajarnya peribadi seorang pendakwah: dia tidak meletakkan kata-katanya melainkan di sisi orang yang layak memahaminya. Hendaklah dia mengambil iktibar daripada apa yang telah kita saksikan ketika fitnah melanda; sesungguhnya pada peringkat awal fitnah itu bermula secara kecil dan ringan, kemudian orang-orang yang bernafsu mengejar kepimpinan menyambar kritikan daripada tokoh-tokoh yang dipercayai (*thiqah*), lalu menambah sepuluh kali ganda tokok tambah padanya, sehingga akhirnya ia menjadi suatu punca kehancuran.",
             "Sesungguhnya pendakwah yang cerdas lagi bijaksana, jika dia mempunyai suatu pandangan yang dirasakannya mesti diluahkan kepada selain para pemimpinnya, maka dia hanya akan menyampaikannya kepada pendakwah yang mendalam kefahaman fikahnya serta tokoh-tokoh mereka yang mulia, iaitu mereka yang telah sekian lama beradab dengan adab-adab sunnah. Dia membisikkannya secara rahsia, bukannya menyebarkannya ke sana dan ke sini.",
             "Dia membisikkannya, atau mencari orang-orang yang santun, mulia, berakal, dan berpengalaman terdahulu...",
@@ -3103,6 +7531,59 @@ const ALAWAIQ_DATA = {
               "id": 117,
               "number": 117,
               "text": "*Sahih al-Bukhārī*, jld. 8, hlm. 209."
+            }
+          ],
+          "title_ar": "شُبْهَةٌ مُعْتَرِضَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "شُبْهَةٌ مُعْتَرِضَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ وُصِفَ النُّورُ التَّاسِعُ بِأَنَّهُ سَاطِعٌ، لِمَا لِلْمُسَارَرَةِ فِي نَصِيحَةِ الْقَادَةِ مِنْ بَرِيقٍ لَامِعٍ يَحْرِمُ الْفِتَنَ مِنْ بِيئَتِهَا الطَّبِيعِيَّةِ الَّتِي تَتَوَالَدُ فِيهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنْ رُبَّمَا ظَنَّ دَاعِيَةٌ أَنَّ الْمُسَارَرَةَ فِي النَّصِيحَةِ تُنَافِي طَبَائِعَ الْإِسْلَامِ وَسَمْتَهُ فِي الْحَثِّ عَلَى الْأَمْرِ بِالْمَعْرُوفِ وَالنَّهْيِ عَنِ الْمُنْكَرِ، وَرَأَى فِي إِنْكَارِ الْمَرْأَةِ عَلَى عُمَرَ رَضِيَ اللَّهُ عَنْهُ فِي الْمَسْجِدِ جِهَاراً دَلِيلاً يَنْفِي نُورَانِيَّةَ الْمُسَارَرَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْأَمْرُ لَيْسَ كَذَلِكَ عِنْدَ مَنْ عَرَفَ مَقَاصِدَنَا، إِذْ لَوِ افْتَرَضْنَا صِحَّةَ قِصَّةِ إِنْكَارِ هَذِهِ الْمَرْأَةِ عَلَى عُمَرَ — الَّتِي يُضَعِّفُهَا الشَّيْخُ مُحَمَّدٌ نَاصِرُ الدِّينِ الْأَلْبَانِيُّ — وَفَحَصْنَا فَحْوَاهَا، لَمَا وَجَدْنَا لَهَا عَلَاقَةً بِسِيَاسَةٍ أَوْ عَقِيدَةٍ أَوْ مَوْقِفٍ عَامٍّ جَمَاعِيٍّ، وَإِنَّمَا تَتَنَاوَلُ أَمْرَ مُهُورِ الزَّوْجَاتِ، أَوْ أَمْرَ تَوْزِيعِ بَعْضِ الْعَطَايَا عَلَى مَنْ لَهُ حَقٌّ فِي بَيْتِ الْمَالِ، فِي قِصَّةٍ أُخْرَى تُرْوَى، فَضْلاً عَنْ أَنَّ الْعَامِّيَّ الْمَجْهُولَ الَّذِي اعْتَرَضَ، أَوِ الْمَرْأَةَ الْمَجْهُولَةَ، لَا يَصْلُحُ عَمَلُهُمَا أَنْ يُنَاهِضَ الْأَدَبَ الَّذِي اخْتَارَهُ سَعْدُ بْنُ أَبِي وَقَّاصٍ أَوْ أُسَامَةُ، وَهُمَا عَلَى مَا يُعْرَفُ عَنْهُمَا مِنَ الْفِقْهِ وَالتَّجْرِبَةِ، وَلَا أَنْ يَكُونَا مَصْدَراً لِأُصُولِ الدَّعْوَةِ وَابْنُ حَجَرٍ يُفْتِيكَ بَعْدَ ابْنِ عُكَيْمٍ بِوُجُوبِ الْإِسْرَارِ عِنْدَ خَوْفِ الْمَفْسَدَةِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ نَصِيحَةَ قَادَةِ الْعَدْلِ الَّذِينَ يَتَحَرَّوْنَ السَّيْرَ عَلَى مُوجَبِ فِقْهِ الرَّاشِدِينَ غَيْرُ مَوَاقِفِ الْعُلَمَاءِ الْجَرِيئَةِ فِي الْإِنْكَارِ عَلَى الظَّلَمَةِ وَالْمُبْتَدِعَةِ، وَإِنَّمَا نَدْعُو نَحْنُ إِلَى مُسَارَرَةٍ لَا فِي مِثْلِ هَذِهِ الْأُمُورِ الَّتِي يَحْتَاجُهَا النَّاسُ فِي أَمْرِ مَعَاشِهِمُ الْيَوْمِيِّ، بَلْ فِيمَا يَتَعَلَّقُ بِسِيَاسَةِ الْمَجْمُوعَةِ الدَّاخِلِيَّةِ وَالْخَارِجِيَّةِ وَمَوَاقِفِهَا الْعَامَّةِ، وَفِي أَيَّامِ الْفِتَنِ خَاصَّةً، خَوْفاً مِنِ اسْتِغْلَالِ أَصْحَابِ الْأَغْرَاضِ لِلنَّقْدِ الْمُعْلَنِ، أَوِ اغْتِرَارِ الْمُخْلِصِينَ السُّذَّجِ وَأَصْحَابِ التَّجْرِبَةِ الْقَلِيلَةِ بِظَاهِرِهِ، إِذْ تُصْبِحُ النَّصِيحَةُ فِي مَوْطِنٍ يُوجَدُ فِيهِ مِثْلُ هَؤُلَاءِ مُتَرَدِّدَةً بَيْنَ مَصْلَحَتَيْنِ: مَصْلَحَةِ عَلَانِيَةِ النَّقْدِ، وَمَصْلَحَةِ عَدَمِ إِتَاحَةِ فُرْصَةٍ لِاسْتِغْلَالِ الْمُغْرِضِ أَوْ لِاغْتِرَارِ السَّاذَجِ بِهِ. وَبَيْنَ ضَرَرَيْنِ: ضَرَرِ الِاقْتِصَارِ عَلَى إِسْمَاعِ النَّصِيحَةِ لِنَفَرٍ قَلِيلٍ فَقَطْ، وَضَرَرِ الِاسْتِغْلَالِ وَالِاغْتِرَارِ، فَيُعْمَلُ بِالْقَاعِدَةِ الْفِقْهِيَّةِ الْعَامَّةِ فِي دَفْعِ أَعْظَمِ الْمَفْسَدَتَيْنِ بِاحْتِمَالِ أَدْنَاهُمَا، وَجَلْبِ أَعْظَمِ الْمَصْلَحَتَيْنِ بِتَفْوِيتِ أَدْنَاهُمَا، وَهِيَ قَاعِدَةٌ أَجْمَعَ الْفُقَهَاءُ عَلَى اعْتِبَارِهَا، وَيُقِرُّهَا الْعَقْلُ، وَتُوجِبُهَا التَّجَارِبُ الْوَافِرَةُ فِي تَارِيخِ الْإِسْلَامِ الْقَدِيمِ وَالْحَدِيثِ."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ وَإِنَّ عُمَرَ رَضِيَ اللَّهُ عَنْهُ قَدْ أَسْرَعَ هُوَ نَفْسُهُ قَبْلَ غَيْرِهِ إِلَى الِامْتِنَاعِ عَنْ بَحْثِ الْأُمُورِ الْعَامَّةِ أَمَامَ الْجُمْهُورِ الْوَاسِعِ الَّذِي قَدْ يَضُمُّ الْمُغْرِضِينَ وَالسُّذَّجَ، وَاقْتَصَرَ عَلَى إِسْمَاعِ مَنْ يَظُنُّ فِيهِ الْفِقْهَ وَالنُّبْلَ فَحَسْبُ، وَذَلِكَ حِينَ أَرَادَ أَنْ يَقُومَ فِي مَكَّةَ أَيَّامَ مَوْسِمِ الْحَجِّ خَطِيباً لِيُفَنِّدَ لَغَطاً لَغَطَ بِهِ بَعْضُ الْجُهَّالِ حَوْلَ بَيْعَةِ أَبِي بَكْرٍ رَضِيَ اللَّهُ عَنْهُ وَأَحْدَاثِ يَوْمِ السَّقِيفَةِ، فَقَالَ لَهُ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ رَضِيَ اللَّهُ عَنْهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا أَمِيرَ الْمُؤْمِنِينَ: لَا تَفْعَلْ، فَإِنَّ الْمَوْسِمَ يَجْمَعُ رَعَاعَ النَّاسِ وَغَوْغَاءَهُمْ، فَإِنَّهُمْ هُمُ الَّذِينَ يَغْلِبُونَ عَلَى قُرْبِكَ حِينَ تَقُومُ فِي النَّاسِ، وَأَنَا أَخْشَى أَنْ تَقُومَ فَتَقُولَ مَقَالَةً يُطَيِّرُهَا عَنْكَ كُلُّ مُطَيِّرٍ، وَأَنْ لَا يَعُوهَا، وَأَنْ لَا يَضَعُوهَا عَلَى مَوَاضِعِهَا، فَأَمْهِلْ حَتَّى تَقْدَمَ الْمَدِينَةَ، فَإِنَّهَا دَارُ الْهِجْرَةِ وَالسُّنَّةِ، فَتَخْلُصَ بِأَهْلِ الْفِقْهِ وَأَشْرَافِ النَّاسِ، فَتَقُولَ مَا قُلْتَ مُتَمَكِّناً، فَيَعِي أَهْلُ الْعِلْمِ مَقَالَتَكَ، وَيَضَعُونَهَا عَلَى مَوَاضِعِهَا.\nفَقَالَ عُمَرُ: أَمَا وَاللَّهِ إِنْ شَاءَ اللَّهُ لَأَقُومَنَّ بِذَلِكَ أَوَّلَ مَقَامٍ أَقُومُهُ بِالْمَدِينَةِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَهَا قَدْ تَظَافَرَ لِدَلِيلِنَا مِنْ جَدِيدٍ: رَأْيُ ابْنِ عَوْفٍ، وَفِعْلُ عُمَرَ، رَضِيَ اللَّهُ عَنْهُمَا."
+            },
+            {
+              "type": "text",
+              "text": "وَهَكَذَا الدَّاعِيَةُ: لَا يَضَعُ كَلَامَهُ إِلَّا عِنْدَ مَنْ هُوَ أَهْلٌ لِوَعْيِهِ، وَلْيَعْتَبِرْ بِمَا رَأَيْنَا فِي الْفِتَنِ، فَإِنَّهَا تَكُونُ أَوَّلَ مَا تَكُونُ خَفِيفَةً، ثُمَّ يَتَلَقَّفُ أَصْحَابُ شَهْوَةِ الرِّيَاسَةِ نَقْدَ الثِّقَاتِ، وَيَزِيدُونَ فِيهِ عَشَرَةَ أَمْثَالِهِ، فَيَكُونُ هَدْماً."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الدَّاعِيَةَ الْفَطِنَ الْكَيِّسَ إِنْ كَانَ عِنْدَهُ قَوْلٌ يَرَى أَنَّ لَا بُدَّ مِنْ قَوْلِهِ لِغَيْرِ قَادَتِهِ فَإِنَّمَا يَقُولُهُ لِأَهْلِ الْفِقْهِ مِنَ الدُّعَاةِ وَأَشْرَافِهِمُ الَّذِينَ تَأَدَّبُوا بِآدَابِ السُّنَّةِ طَوِيلاً، وَيُسَارِرُ بِهِ، لَا يُوَزِّعُهُ هَا هُنَا وَهَا هُنَا."
+            },
+            {
+              "type": "text",
+              "text": "يُسَارِرُ، أَوْ يَتَحَرَّى الْحُلَمَاءَ النُّبَلَاءَ الْعُقَلَاءَ الْقُدَمَاءَ، أَصْحَابَ الْأَقْدَامِ الْمَنْظُورَةِ الْمَأْثُورَةِ، ثُمَّ يُسْرِعُ بَعْدَ أَنْ أَلْقَى التَّبِعَةَ نَحْوَ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٢٠٩/٨."
             }
           ]
         },
@@ -3128,7 +7609,67 @@ const ALAWAIQ_DATA = {
             "Lidah merupakan anak kunci yang diberkati, yang melahirkan pelbagai kebaikan. Sesiapa yang memperelokkannya, nescaya akan terbukalah mata hatinya, lalu dia meninggalkan dosa-dosa besar mahupun dosa-dosa kecil."
           ],
           "menu_title": "Cahaya Ke-10",
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "النُّورُ الْعَاشِرُ: الْإِقْلَالُ مِنَ الْكَلَامِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْعَاشِرُ، وَهُوَ: الْإِقْلَالُ مِنَ الْكَلَامِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّمَا يَسْأَلُكَ اللَّهُ عَنْ فَصَاحَةِ قَلْبِكَ لَا عَنْ فَصَاحَةِ لِسَانِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّهَا مَسْأَلَةٌ نِسْبِيَّةٌ مَسْأَلَةُ اللِّسَانِ، فَلَيْسَ أَحْسَنَ وَأَبْلَغَ مِنْ سُكُوتٍ إِذَا كَثُرَ اللَّغَطُ، وَلَا أَجْمَلَ مِنْ كَلَامِ النَّاصِحِ الْآمِرِ بِالْمَعْرُوفِ إِذَا أَصْلَحَ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُؤْمِنُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَحْسَبُهُ الْجَاهِلُ صِمِّيتاً عَيِيّاً، وَحِكْمَتُهُ أَصْمَتَتْهُ. وَيَحْسَبُهُ الْأَحْمَقُ مِهْذَاراً، وَالنَّصِيحَةُ لِلَّهِ أَنْطَقَتْهُ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ ذَاكَ النَّمُوذَجُ الَّذِي رَآهُ الشَّاعِرُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "ضَحُوكُ السِّنِّ: إِنْ نَطَقُوا بِخَيْرٍ *** وَعِنْدَ الشَّرِّ: مِطْرَاقٌ عَبُوسُ"
+            },
+            {
+              "type": "text",
+              "text": "فَطَلَبَ مِنْكَ تَقْلِيدَهُ بَعْدَ أَنْ رَأَى جَمَالَ تَقَلُّبِهِ فِي الْحَالَتَيْنِ فَقَالَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "تَكَلَّمْ وَسَدِّدْ مَا اسْتَطَعْتَ فَإِنَّمَا *** كَلَامُكَ حَيٌّ وَالسُّكُوتُ جَمَادُ\nفَإِنْ لَمْ تَجِدْ قَوْلاً سَدِيداً تَقُولُهُ *** فَصَمْتُكَ عَنْ غَيْرِ السَّدَادِ سَدَادُ"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا هُوَ عَيْنُ الصَّلَاحِ الَّذِي أَرَادَهُ الصَّالِحُونَ لِكُلِّ لِسَانٍ، فَمَنْ صَلَحَ لِسَانُهُ عِنْدَهُمْ، أَيْ نَطَقَ بِالْخَيْرِ وَسَكَتَ حِينَ الْفِتَنِ: صَلَحَ عَمَلُهُ كُلُّهُ. وَفِي ذَلِكَ كَانَ التَّابِعِيُّ يُونُسُ بْنُ عُبَيْدٍ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(خَصْلَتَانِ إِذَا صَلَحَتَا مِنَ الْعَبْدِ صَلَحَ مَا سِوَاهُمَا: أَمْرُ صَلَاتِهِ، وَلِسَانُهُ.)"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ زَادَ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا صَلَحَ لِسَانُ أَحَدٍ إِلَّا وَصَلَحَ سَائِرُ عَمَلِهِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ الْمِفْتَاحُ الْمُبَارَكُ، وَلُودُ الْخَيْرَاتِ، مَنْ أَصْلَحَهُ تَفَتَّحَتْ فِيهِ الْبَصَائِرُ، وَهَجَرَ الْكَبَائِرَ وَالصَّغَائِرَ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c14_s4",
@@ -3142,14 +7683,14 @@ const ALAWAIQ_DATA = {
             "—darjat pelakunya beberapa darjat, sebagaimana sabda Nabi SAW:",
             "> **«إِنَّ العَبْدَ لَيَتَكَلَّمُ بِالكَلِمَةِ مِنْ رِضْوَانِ اللهِ لَا يُلْقِي لَهَا بَالاً يَرْفَعُ اللهُ بِهَا دَرَجَاتٍ»**  <span class=\"fn-ref\" data-fn-id=\"118\" title=\"Sahih al-Bukhari, jld. 8, hlm. 125; dan Sahih Muslim, jld. 1, hlm. 50.\">[118]</span>   \n> *(Sesungguhnya seorang hamba menuturkan satu kalimah daripada perkara yang diredhai Allah tanpa dia mempedulikannya, namun Allah mengangkatnya beberapa darjat dengan sebab kalimah itu).*",
             "Atas dasar itulah Baginda SAW memberikan galakan terhadap kalimah-kalimah yang baik ini, seraya bersabda:",
-            "> **«أَطِيبُوا الكَلَامَ»**  <span class=\"fn-ref\" data-fn-id=\"119\" title=\"Al-Albani, Sahih al-Jami' al-Shaghir, jld. 1, hlm. 340.\">[119]</span>   \n> *(Perelokkanlah tutur kata kamu).*",
+            "> **«أَطِيبُوا الكَلَامَ»**  <span class=\"fn-ref\" data-fn-id=\"119\" title=\"Al-Albani, Sahih al-Jami' al-Ṣaghīr, jld. 1, hlm. 340.\">[119]</span>   \n> *(Perelokkanlah tutur kata kamu).*",
             "Baginda menunjukkan kepada mereka pintu darjat-darjat kemuliaan serta tangga ketinggian; kerana tiada yang lebih hebat berbanding sepatah kata benar yang terbit daripadamu, ataupun kata-kata yang mendatangkan perbaikan, ketika lidah orang selainmu sedang dilanda fitnah.",
             "Sekiranya seseorang itu tidak mampu melakukannya, maka jalan terbaik baginya adalah berdiam diri. Hal ini kerana barangkali satu kalimah sahaja mampu menterbalikkan neraca amalnya lantas membinasakannya, sebagaimana sabda Nabi SAW:",
             "> **«إِنَّ العَبْدَ لَيَتَكَلَّمُ بِالكَلِمَةِ مِنْ سَخَطِ اللهِ لَا يُلْقِي لَهَا بَالاً، يَهْوِي بِهَا فِي جَهَنَّمَ»**  <span class=\"fn-ref\" data-fn-id=\"118\" title=\"Sahih al-Bukhari, jld. 8, hlm. 125; dan Sahih Muslim, jld. 1, hlm. 50.\">[118]</span>   \n> *(Sesungguhnya seorang hamba menuturkan satu kalimah daripada perkara yang dimurkai Allah tanpa dia mempedulikannya, lantas dia dihumbankan ke dalam Neraka Jahanam kerananya).*",
             "Neraca penimbang dalam hal ini—sama ada dalam perkataan mahupun perbuatan—adalah sabda Rasulullah SAW:",
-            "> **«إِذَا حَاكَ فِي نَفْسِكَ شَيْءٌ فَدَعْهُ»**  <span class=\"fn-ref\" data-fn-id=\"120\" title=\"Al-Albani, Sahih al-Jami' al-Shaghir, jld. 1, hlm. 191.\">[120]</span>   \n> *(Apabila terdetik keraguan dalam dirimu tentang sesuatu perkara, maka tinggalkanlah ia).*",
+            "> **«إِذَا حَاكَ فِي نَفْسِكَ شَيْءٌ فَدَعْهُ»**  <span class=\"fn-ref\" data-fn-id=\"120\" title=\"Al-Albani, Sahih al-Jami' al-Ṣaghīr, jld. 1, hlm. 191.\">[120]</span>   \n> *(Apabila terdetik keraguan dalam dirimu tentang sesuatu perkara, maka tinggalkanlah ia).*",
             "Kerana sesungguhnya:",
-            "> **«أَكْثَرُ خَطَايَا ابْنِ آدَمَ فِي لِسَانِهِ»**  <span class=\"fn-ref\" data-fn-id=\"121\" title=\"Al-Albani, Sahih al-Jami' al-Shaghir, jld. 1, hlm. 385.\">[121]</span>   \n> *(Kebanyakan kesalahan anak Adam itu berpunca daripada lidahnya).*",
+            "> **«أَكْثَرُ خَطَايَا ابْنِ آدَمَ فِي لِسَانِهِ»**  <span class=\"fn-ref\" data-fn-id=\"121\" title=\"Al-Albani, Sahih al-Jami' al-Ṣaghīr, jld. 1, hlm. 385.\">[121]</span>   \n> *(Kebanyakan kesalahan anak Adam itu berpunca daripada lidahnya).*",
             "Maka hendaklah setiap pendakwah memerhatikan dirinya, berlemah lembut terhadap jiwanya, serta melazimi susunan ayat yang bermanfaat—",
             "*(Sambungan daripada Muka Surat 166):*",
             "—dan huruf-huruf yang membina. Hendaklah dia memperelokkan kata-katanya, menjadi insan yang berkeperibadian mulia yang menyampaikan kata-kata yang baik; kerana separuh daripada proses tarbiah itu terletak pada tutur kata yang terarah. Hendaklah dia meninggalkan sebarang ungkapan yang mendatangkan keraguan dalam dada; kerana syaitan sentiasa mencucuk jarum hasutan, memesongkan jiwa untuk menuntut kemenangan dan penguasaan peribadi, lantas lahirlah sindiran yang menyakitkan, tuduhan melulu yang tergesa-gesa, serta gelaran-gelaran yang buruk. Atau sebaliknya syaitan mendorong jiwa untuk mencari keselamatan dan keselesaan diri semata-mata, lantas terlontarlah ungkapan yang terlalu bermanis muka.",
@@ -3174,22 +7715,147 @@ const ALAWAIQ_DATA = {
             {
               "id": 119,
               "number": 119,
-              "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 340."
+              "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 340."
             },
             {
               "id": 120,
               "number": 120,
-              "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 191."
+              "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 191."
             },
             {
               "id": 121,
               "number": 121,
-              "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 385."
+              "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 385."
             },
             {
               "id": 122,
               "number": 122,
               "text": "Ibnu Sa‘d, *Al-Tabaqat al-Kubra*, jld. 2, hlm. 337."
+            }
+          ],
+          "title_ar": "الْكَلِمَةُ الطَّيِّبَةُ تَرْفَعُ دَرَجَاتٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْكَلِمَةُ الطَّيِّبَةُ تَرْفَعُ دَرَجَاتٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ كَثُرَ كَلَامُ رَسُولِ اللَّهِ ﷺ فِي بَيَانِ أَهَمِّيَّةِ اللِّسَانِ، وَجَعَلَ سُكُوتَهُ فِي مَوْطِنِ الشُّبْهَةِ تَرْجَمَةَ الْإِيمَانِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ)، وَفِي لَفْظٍ: (أَوْ لِيَسْكُتْ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَقَوْلُ الْخَيْرِ مِنَ الْإِيمَانِ، حَتَّى إِنَّ الْكَلِمَةَ الْوَاحِدَةَ لَتَرْفَعُ صَاحِبَهَا دَرَجَاتٍ، كَمَا فِي قَوْلِ النَّبِيِّ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ رِضْوَانِ اللَّهِ لَا يُلْقِي لَهَا بَالاً يَرْفَعُ اللَّهُ بِهَا دَرَجَاتٍ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ أَجْلِ ذَلِكَ رَغَّبَ فِي هَذِهِ الْكَلِمَاتِ الْخَيِّرَةِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَطِيبُوا الْكَلَامَ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "يَدُلُّهُمْ عَلَى بَابِ الدَّرَجَاتِ، وَسُلَّمِ الْعُلُوِّ، إِذْ لَيْسَ أَرْوَعُ مِنْ كَلِمَةِ حَقٍّ مِنْكَ، أَوْ إِصْلَاحٍ، حِينَ يَفْتَتِنُ لِسَانُ غَيْرِكَ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ عَجَزَ الْمَرْءُ: فَإِنَّهُ السُّكُوتُ، إِذْ رُبَّمَا تُبَدِّلُ الْكَلِمَةُ الْوَاحِدَةُ مِيزَانَهُ فَيَرْدَى، كَمَا قَالَ النَّبِيُّ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ سَخَطِ اللَّهِ لَا يُلْقِي لَهَا بَالاً، يَهْوِي بِهَا فِي جَهَنَّمَ) (٣)."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمِيزَانُ فِي هَذَا، هُنَا فِي الْأَقْوَالِ كَمَا فِي الْأَعْمَالِ، هُوَ قَوْلُ رَسُولِ اللَّهِ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا حَاكَ فِي نَفْسِكَ شَيْءٌ فَدَعْهُ) (٤)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ (أَكْثَرَ خَطَايَا ابْنِ آدَمَ فِي لِسَانِهِ.) (٥)"
+            },
+            {
+              "type": "text",
+              "text": "فَلْيَنْظُرْ دَاعِيَةٌ نَفْسَهُ، وَلْيَرْفُقْ بِهَا، وَلْيَلْزَمِ الْجُمَلَ الْمُفِيدَةَ، وَحُرُوفَ الْبِنَاءِ، وَلْيُطِبْ كَلَامَهُ، يَكُونُ طَيِّباً يَهْدِي مِنَ الْقَوْلِ طَيِّباً، فَإِنَّ نِصْفَ التَّرْبِيَةِ قَوْلٌ مُوَجَّهٌ، وَلْيَدَعْ حَرْفاً حَاكَ فِي الصَّدْرِ، فَإِنَّ الشَّيْطَانَ يَؤُزُّ، يَحْرِفُ النَّفْسَ إِلَى طَلَبِ انْتِصَارٍ وَغَلَبَةٍ، فَتَكُونُ الْوَخْزَةُ، وَالتُّهْمَةُ الْمُتَسَرِّعَةُ، وَالنَّبْزَةُ. أَوْ يُشَجِّعُهَا عَلَى طَلَبِ سَلَامَةٍ وَدَعَةٍ، فَتَكُونُ حُرُوفُ اللِّينِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالطَّرِيقُ الْأَقْرَبُ لِهَذَا الرِّفْقِ الطَّيِّبِ: أَنْ يَتَشَبَّهَ الدَّاعِيَةُ بِعَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ، وَيُقَلِّدَهُ فِي خُلُقِهِ، لِتَشْمَلَهُ دَعْوَةُ النَّبِيِّ ﷺ حِينَ دَعَا لَهُ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اللَّهُمَّ اهْدِ قَلْبَهُ وَثَبِّتْ لِسَانَهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَلَمْ يَتَقَلَّبْ لِسَانُ عَلِيٍّ."
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ: لَمْ يَكْتَفِ حَتَّى ذَكَرَ اللِّسَانَ، وَبَيَّنَ أَنَّ ثَبَاتَ اللِّسَانِ قَرِينُ هِدَايَةِ الْقَلْبِ أَوْ نِتَاجُهَا!"
+            },
+            {
+              "type": "text",
+              "text": "وَإِلَّا، فَإِنَّ لَنَا حِينَ نَرَى لِسَاناً قَلِقاً لَاحِناً أَنْ نَتَّهِمَ الْقَلْبَ الَّذِي تَحْتَهُ بِعَدَمِ اسْتِكْمَالِ الْهِدَايَةِ، وَأَنَّهُ بِحَاجَةٍ إِلَى الْوَاعِظِ النَّاصِحِ الَّذِي يُعَلِّمُهُ الْفَصَاحَةَ فِي الْحَقِّ، وَيَدُقُّ لَهُ وَتِداً يُثَبِّتُهُ فِي تَيَّارَاتِ الْأَهْوَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا هُوَ نَمُوذَجُ دُعَاءٍ حَفِظَهُ الرُّوَاةُ فَرَوَوْهُ لَكَ، تَعْلِيماً لِلُغَةِ الدُّعَاءِ وَتَلْقِيناً، كَيْ تَقُولَ لِأَخِيكَ يَوْمَ تَرَى بَوَادِرَ الْفِتَنِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اللَّهُمَّ اهْدِ قَلْبَهُ وَثَبِّتْ لِسَانَهُ)"
+            },
+            {
+              "type": "text",
+              "text": "تَقُولُهَا بَعْدَ قَوْلِكَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(اللَّهُمَّ اغْفِرْ لِي وَلِأَخِي هَذَا)"
+            },
+            {
+              "type": "text",
+              "text": "مَعاً، مَرَّةً بَعْدَ مَرَّةٍ، كُلَّمَا لَقِيتَهُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٢٥/٨، صَحِيحُ مُسْلِمٍ ٥/١."
+            },
+            {
+              "number": 2,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٢٥/٨."
+            },
+            {
+              "number": 3,
+              "text": "صَحِيحُ الْجَامِعِ الصَّغِيرِ لِلْأَلْبَانِيِّ ٣٤٠/١."
+            },
+            {
+              "number": 4,
+              "text": "صَحِيحُ الْجَامِعِ الصَّغِيرِ ١٩١/١."
+            },
+            {
+              "number": 5,
+              "text": "صَحِيحُ الْجَامِعِ الصَّغِيرِ ٣٨٥/١."
+            },
+            {
+              "number": 6,
+              "text": "طَبَقَاتُ ابْنِ سَعْدٍ ٣٣٧/٢."
             }
           ]
         },
@@ -3203,7 +7869,7 @@ const ALAWAIQ_DATA = {
             "> **«أَقْلِلْ مِنَ الكَلَامِ، فَإِنَّمَا لَكَ مَا وَعِيَ عَنْكَ»**  <span class=\"fn-ref\" data-fn-id=\"123\" title=\"Al-Tabari, Tarikh al-Umam wa al-Muluk, riwayat wasiat Abu Bakar al-Siddiq RA.\">[123]</span>   \n> *(Kurangkanlah bercakap, kerana sesungguhnya apa yang dikira bagimu hanyalah apa yang difahami daripada kata-katamu).*",
             "Atau meneliti wasiat Umar al-Faruq RA ketika beliau mendoakan rahmat seraya berkata:",
             "> **«رَحِمَ اللهُ امْرَأً أَمْسَكَ فَضْلَ القَوْلِ وَقَدَّمَ فَضْلَ العَمَلِ»**  <span class=\"fn-ref\" data-fn-id=\"124\" title=\"Abu Nu'aim, Hilyat al-Auliya', riwayat atsar Umar bin al-Khattab RA.\">[124]</span>   \n> *(Semoga Allah merahmati seseorang yang menahan lebihan kata-katanya dan mendahulukan lebihan amalnya).*",
-            "Atau merenungi wasiat Abu al-Dardā’' RA ketika beliau berterus-terang dengan ungkapan yang lebih mendalam berbanding keduanya, seraya berkata:",
+            "Atau merenungi wasiat Abu al-Dardā’ RA ketika beliau berterus-terang dengan ungkapan yang lebih mendalam berbanding keduanya, seraya berkata:",
             "> **«أَنْصِفْ أُذُنَيْكَ مِنْ فِيكَ، فَإِنَّمَا جُعِلَ لَكَ أُذُنَانِ اثْنَتَانِ وَفَمٌ وَاحِدٌ، لِتَسْمَعَ أَكْثَرَ مِمَّا تَقُولُ»**  <span class=\"fn-ref\" data-fn-id=\"125\" title=\"Ibnu 'Abd al-Barr, Jami' Bayan al-'Ilm wa Fadlih, atsar Abu al-Darda' RA.\">[125]</span>   \n> *(Berlakulah adil terhadap kedua-dua telingamu berbanding mulutmu; sesungguhnya dijadikan bagimu dua telinga dan hanya satu mulut adalah supaya engkau mendengar lebih banyak daripada apa yang engkau perkatakan).*",
             "Itulah wasiat-wasiat mereka.",
             "Mereka merupakan generasi jihad dan pembinaan yang diasuh oleh kepayahan serta amalan praktikal, dan ditempa oleh—",
@@ -3233,14 +7899,108 @@ const ALAWAIQ_DATA = {
             {
               "id": 125,
               "number": 125,
-              "text": "Ibnu 'Abd al-Barr, *Jami' Bayan al-'Ilm wa Fadlih*, atsar Abu al-Dardā’' RA."
+              "text": "Ibnu 'Abd al-Barr, *Jami' Bayan al-'Ilm wa Fadlih*, atsar Abu al-Dardā’ RA."
             },
             {
               "id": 126,
               "number": 126,
               "text": "Al-Turtusyi, *Siraj al-Muluk*, hlm. 375."
             }
-          ]
+          ],
+          "title_ar": "صَوَابُ الْقَوْلِ مِنْ صَوَابِ الْعَمَلِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "صَوَابُ الْقَوْلِ مِنْ صَوَابِ الْعَمَلِ"
+            },
+            {
+              "type": "text",
+              "text": "وَبِهَذَا تَكُونُ قَدْ أَدَّيْتَ وَاجِبَكَ، وَأَحْسَنْتَ أَجْمَلَ الْإِحْسَانِ الْأَخَوِيِّ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا فِقْهُ الدَّعْوَةِ، فَمِنْ وَاجِبِهِ أَنْ يَسْتَمِرَّ فِي عَرْضِ غُرَرِ النَّصَائِحِ، عَلَّ حَرِيصاً يَنْتَفِعُ، أَوْ جَرِيئاً يَتَأَنَّى، لِيَتَأَمَّلَ وَصِيَّةَ أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ إِذْ يَقُولُ لَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَقْلِلْ مِنَ الْكَلَامِ، فَإِنَّمَا لَكَ مَا وُعِيَ عَنْكَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ وَصِيَّةَ عُمَرَ الْفَارُوقِ رَضِيَ اللَّهُ عَنْهُ إِذْ يَتَرَحَّمُ فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(رَحِمَ اللَّهُ امْرَأً أَمْسَكَ فَضْلَ الْقَوْلِ وَقَدَّمَ فَضْلَ الْعَمَلِ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ وَصِيَّةَ أَبِي الدَّرْدَاءِ رَضِيَ اللَّهُ عَنْهُ لَمَّا ذَهَبَ فِي الصَّرَاحَةِ لِأَبْعَدَ مِنْهُمَا فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَنْصِفْ أُذُنَيْكَ مِنْ فِيكَ، فَإِنَّمَا جُعِلَ لَكَ أُذُنَانِ اثْنَتَانِ وَفَمٌ وَاحِدٌ، لِتَسْمَعَ أَكْثَرَ مِمَّا تَقُولُ.) (٣)"
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ وَصَايَاهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "كَانُوا جِيلَ جِهَادٍ وَبِنَاءٍ، رَبَّتْهُ الْمُعَانَاةُ وَالْمُمَارَسَةُ، وَصَقَلَتْهُ الشَّدَائِدُ، وَعَرَفُوا مِنْ خِلَالِهَا قُدْرَةَ الْبَذْلِ الصَّامِتِ عَلَى تَنَاوُشِ الْغَايَاتِ، فَخَافُوا أَنْ يَقْطَعَ هَذْرُهَا نَصْرَهُمُ الْمُسْتَرْسِلَ فِي سَيْرِهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ اللَّغْوَ شَيْنٌ كُلُّهُ، وَضَرَرَهُ أَيَّامَ التَّمْكِينِ لَيْسَ أَقَلَّ مِنْ ضَرَرِهِ أَيَّامَ الْمِحَنِ."
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَى دُعَاةِ الْإِسْلَامِ أَنْ يَنْطَلِقُوا الْيَوْمَ مِنْ هَذِهِ الْحَقِيقَةِ، فَيَنْطِقُوا فِيمَا بَيْنَهُمْ بِالْخَيْرِ الْوَاسِعِ، وَالْمَعْنَى الْكَبِيرِ، وَالْفِقْهِ الْمُفِيدِ، فِي عِبَارَةٍ ضَيِّقَةِ الْمَبْنَى مُوجَزَةٍ، فَإِنَّ الْإِكْثَارَ مَظِنَّةُ الْخَطَأِ، مِنْ غِيبَةٍ، أَوْ تُهْمَةِ بَرِيءٍ، أَوِ اضْطِرَارٍ لِاسْتِعْمَالِ دَلِيلٍ ضَعِيفٍ، وَمَنْ وَجَدَ فِي نَفْسِهِ بَقِيَّةَ شَوْقٍ إِلَى تَحْرِيكِ اللِّسَانِ فَدُونَهُ الْقُرْآنُ، وَمَزِيدُ التَّسْبِيحِ، وَالْحَمْدِ. وَدُونَهُ مَجَالِسُ الْوَاهِمِينَ وَالدُّنْيَوِيِّينَ، يَصْدَعُ فِيهَا بِحَقِّ الْإِسْلَامِ مَا شَاءَ."
+            },
+            {
+              "type": "text",
+              "text": "نَمَطٌ تَرْبَوِيٌّ لَا بُدَّ مِنْهُ لِجِيلِنَا، كَيْ تَتَهَيَّأَ الْجَوَارِحُ لِفَضْلٍ فَائِضٍ مِنَ الْعَمَلِ، بِمِثْلِهِ أَمَاتَ عُمَرُ الْفِتَنَ فِي جِيلِهِ. فَانْبَغَتْ لَهُ الْفُتُوحُ."
+            },
+            {
+              "type": "text",
+              "text": "وَفَتْحُنَا الْمُنْتَظَرُ رَهْنٌ بِطَرِيقَةِ عُمَرَ."
+            },
+            {
+              "type": "text",
+              "text": "هَذَا، أَوِ التَّرَدِّي الْمُعَاكِسُ الَّذِي لَا يَقِفُ، بَلْ يَسْتَمِرُّ نَازِلاً هَاوِياً، فَإِنَّ الْقَوْلَ وَالْعَمَلَ مُرْتَبِطَانِ، فَإِنْ أَخْطَأْتَ الْعَمَلَ: احْتَاجَتْ نَفْسُكَ إِلَى سَتْرِ الْخَطَأِ بِخَطَأٍ مِنَ الْقَوْلِ آخَرَ زُوراً."
+            },
+            {
+              "type": "text",
+              "text": "ذَلِكَ مَا لَاحَظَهُ أَحَدُ الصَّالِحِينَ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَنْ يُضِيعَ امْرُؤٌ صَوَابَ الْقَوْلِ حَتَّى يُضِيعَ صَوَابَ الْعَمَلِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا، فِي مُتَوَالِيَةٍ رَدِيئَةٍ، تُقَدَّمُ سَتْرُ الْفَضِيحَةِ عَلَى قَوْلِ الْحَقِيقَةِ، وَالتَّبْرِيرُ الْمُدَلَّسُ عَلَى التَّوْبَةِ وَالِاعْتِذَارِ، فِي ظَنٍّ بَعِيدٍ مِنَ الِانْتِصَارِ يَرَاهُ قَرِيباً، وَاللَّحْنُ يَهْتِكُ حِجَابَهُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ الطَّبَرِيِّ (وَصِيَّةُ أَبِي بَكْرٍ لِعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا)."
+            },
+            {
+              "number": 2,
+              "text": "حِلْيَةُ الْأَوْلِيَاءِ لِأَبِي نُعَيْمٍ (أَثَرُ عُمَرَ بْنِ الْخَطَّابِ)."
+            },
+            {
+              "number": 3,
+              "text": "جَامِعُ بَيَانِ الْعِلْمِ وَفَضْلِهِ لِابْنِ عَبْدِ الْبَرِّ (أَثَرُ أَبِي الدَّرْدَاءِ)."
+            },
+            {
+              "number": 4,
+              "text": "سِرَاجُ الْمُلُوكِ لِلطَّرْطُوشِيِّ / ٣٧٥."
+            }
+          ],
+          "arabic_missing_note": "تنبيه التحقيق: الحواشي الثلاث الأولى (١–٣) المذكورة في صفحة ١٦٨ لم يُطبع حيزها في أسفل الصفحة ١٦٨ من النسخة المصوّرة؛ أُثبتت هنا إحالات المصادر وفق التوثيق المطابق للترجمة المعتمدة في الموضع نفسه."
         },
         {
           "id": "c14_s6",
@@ -3263,10 +8023,10 @@ const ALAWAIQ_DATA = {
             "Maka sikap memandang kecil dunia serta sifat kesetiaan tidak akan terpancar keindahan sempurnanya melainkan apabila kedua-duanya digandingkan dengan sifat diam.",
             "Seterusnya, tokoh ikutan sifat zuhud pada generasi berikutnya: Bisyr bin al-Harith al-Hafi *raḥimahullāh*, pendamping setia Imam Ahmad bin Hanbal *raḥimahullāh*.",
             "Para ulama berkata mengenai beliau:",
-            "> **«مَا أَخْرَجَتْ بَغْدَادُ أَتَمَّ عَقْلاً وَلَا أَحْفَظَ لِلِسَانِهِ مِنْ بِشْرٍ»**  <span class=\"fn-ref\" data-fn-id=\"129\" title=\"Ibnu Hajar, Tahdzib al-Tahdzib, jld. 1, hlm. 445.\">[129]</span>   \n> *(Kota Baghdad tidak pernah melahirkan insan yang lebih sempurna akalnya dan lebih memelihara lidahnya berbanding Bisyr).*",
+            "> **«مَا أَخْرَجَتْ بَغْدَادُ أَتَمَّ عَقْلاً وَلَا أَحْفَظَ لِلِسَانِهِ مِنْ بِشْرٍ»**  <span class=\"fn-ref\" data-fn-id=\"129\" title=\"Ibnu Hajar, Tahdhīb al-Tahdhīb, jld. 1, hlm. 445.\">[129]</span>   \n> *(Kota Baghdad tidak pernah melahirkan insan yang lebih sempurna akalnya dan lebih memelihara lidahnya berbanding Bisyr).*",
             "Melalui ungkapan ini, mereka menerangkan—daripada satu sudut yang lain—pertalian erat antara memelihara lidah dengan kesempurnaan akal. Beliau telah memelihara lidahnya daripada kata-kata yang sia-sia, lantas Allah mengurniakan kepadanya lidah yang berani lagi tegas menyatakan pendirian yang benar di hadapan seorang pemerintah yang terpedaya dengan bidaah. Beliau menjelajahi jalan-jalan kota Baghdad pada hari Imam Ahmad diseksa, membela perjuangan Imam Ahmad, meneguhkan ketabahan orang ramai, serta memimpin orang ramai yang berkumpul di hadapan istana Khalifah al-Mu'tasim.",
             "Lidah yang sebegini—demi Allah—adalah lidah yang wajib dipelihara oleh para pendakwah, dan dengannyalah mereka berbangga.",
-            "Lidah yang sentiasa basah menyebut hadis-hadis dalam *Musnad Ahmad*, menyebarkan akidah Imam Ahmad, serta memimpin sesiapa yang menelusuri jalan Ahmad dan jalan tokoh-tokoh terdahulu mahupun yang terkemudian daripada kalangan para imam fikah dan kemuliaan; bukannya lidah yang melemahkan semangat (*al-tathbit*) dan meruntuhkan perjuangan (*al-takhdzil*).",
+            "Lidah yang sentiasa basah menyebut hadis-hadis dalam *Musnad Ahmad*, menyebarkan akidah Imam Ahmad, serta memimpin sesiapa yang menelusuri jalan Ahmad dan jalan tokoh-tokoh terdahulu mahupun yang terkemudian daripada kalangan para imam fikah dan kemuliaan; bukannya lidah yang melemahkan semangat (*al-tathbit*) dan meruntuhkan perjuangan (*al-takhdhīl*).",
             "Semoga Allah merahmati seorang pendakwah yang menahan lebihan kata-katanya dan mendahulukan lebihan amalnya.",
             "Ia adalah kalimah yang pernah diucapkan oleh Umar RA, bukannya perkara yang kita ada-adakan sendiri!",
             "### — [TAMAT BAB 13] —"
@@ -3285,7 +8045,108 @@ const ALAWAIQ_DATA = {
             {
               "id": 129,
               "number": 129,
-              "text": "Ibnu Hajar, *Tahdzib al-Tahdzib*, jld. 1, hlm. 445."
+              "text": "Ibnu Hajar, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 445."
+            }
+          ],
+          "title_ar": "وَذَهَبَ الصَّمْتُ عُرْفاً!",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "وَذَهَبَ الصَّمْتُ عُرْفاً!"
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ نِتَاجُ ذَاكَ الْحِرْصِ الرَّاشِدِ عَلَى الصَّمْتِ الْفَعَّالِ فَوْجاً آخَرَ مِنَ التَّابِعِينَ يَتَرَادَفُونَ عَلَى دَرْبِ الْعَمَلِ وَيُجَدِّدُونَ النُّصْحَ التَّرْبَوِيَّ بِإِقْلَالِ الْكَلَامِ."
+            },
+            {
+              "type": "text",
+              "text": "مِنْهُمُ التَّابِعِيُّ الْمُهَلَّبُ بْنُ أَبِي صُفْرَةَ الْأَزْدِيُّ حِينَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يُعْجِبُنِي أَنْ أَرَى عَقْلَ الرَّجُلِ الْكَرِيمِ زَائِداً عَلَى لِسَانِهِ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "كَلِمَةٌ تَسْتَوِي فِي ظَاهِرِهَا مَعَ مَا نَسْمَعُ مِنْ طَرَفِ لِسَانِ أَكْثَرِ الْوُعَّاظِ، لَكِنَّهَا عِنْدَ مَنْ يَعْرِفُ الْمُهَلَّبَ قَائِداً مُتَحَمِّساً لِقِتَالِ الْخَوَارِجِ تُمَثِّلُ حَسَاسِيَةَ رُوحٍ وَخَزَهَا شُذُوذُ الْخَوَارِجِ عَنْ إِجْمَاعِ الْمُسْلِمِينَ، وَلَذْعَةَ قَلْبٍ كَوَاهُ تَفَاصُحُهُمْ وَتَبَجُّحُهُمُ الزَّائِدُ إِزَاءَ عَقْلٍ يُنَادِيهِمْ بِاجْتِمَاعٍ تَتَمَكَّنُ مَعَهُ جُيُوشُ الْإِسْلَامِ مِنْ مُوَاصَلَةِ الزَّحْفِ عَلَى مَعَاقِلِ الْكُفْرِ بَدَلَ تَطَاحُنٍ دَاخِلِيٍّ بَيْنَ طَرَفَيْنِ كِلَاهُمَا مُوَحِّدٌ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ الَّذِي يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ عَدَّ كَلَامَهُ مِنْ عَمَلِهِ: قَلَّ كَلَامُهُ) (١)"
+            },
+            {
+              "type": "text",
+              "text": "يُذَكِّرُكَ، لَعَلَّكَ نَسِيتَ، أَنَّكَ تُحَاسَبُ عَلَى الْكَلَامِ حِسَاباً مِثْلَ الَّذِي عَلَى عَمَلِ الْجَوَارِحِ."
+            },
+            {
+              "type": "text",
+              "text": "وَانْظُرِ التَّرَابُطَ بَيْنَ مُشَاهَدَتِهِ الْوَاضِحَةِ لِهَذِهِ الْحَقِيقَةِ، وَبَيْنَ رُشْدِهِ وَعَدْلِهِ وَطَبِيعَةِ حُكْمِهِ الْفَذَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "حَتَّى إِنَّ الْمُطَالِعَ لِكُتُبِ الْمَوَاعِظِ لَيَكَادُ يَرَى تَوَاطُؤاً بَيْنَهُ وَبَيْنَ أَسَاتِذَةِ التَّرْبِيَةِ الَّذِينَ عَضَّدُوهُ عَلَى إِقْرَارِ الْإِقْلَالِ مِنَ الْكَلَامِ خَطّاً تَرْبَوِيّاً لِلْمُجْتَمَعِ، وَمِنْ أَبْرَزِ هَؤُلَاءِ: الْحَسَنُ الْبَصْرِيُّ، وَمَيْمُونُ بْنُ مِهْرَانَ، وَعُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، وَبَقِيَّةُ فُقَهَاءِ الْمَدِينَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَنَقْلَةٌ قَرِيبَةٌ إِلَى الْجِيلِ الَّذِي بَعْدَهُمْ تُرِينَا اسْتِمْرَارَ هَذَا السَّمْتِ عِنْدَ الثِّقَاتِ، فَفِي مَرْثِيَةِ الْمُحَدِّثِ الثِّقَةِ مُحَمَّدِ بْنِ كُنَاسَةَ الْكُوفِيِّ لِخَالِهِ الزَّاهِدِ الْمَشْهُورِ إِبْرَاهِيمَ بْنِ أَدْهَمَ إِشَادَةٌ بِهَذَا الْخُلُقِ وَبَيَانُ تَكَامُلِهِ مَعَ الصِّفَاتِ الْإِيمَانِيَّةِ الْأُخْرَى وَارْتِبَاطِهِ بِهَا، فَيَقُولُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "زَهُودٌ يَرَى الدُّنْيَا صَغِيراً عَظِيمُهَا *** وَفِيٌّ لِحَقِّ اللَّهِ فِيهَا مُعَظِّمَا\nوَأَكْثَرَ مَا تَلْقَاهُ فِي الْقَوْمِ صَامِتاً *** فَإِنْ قَالَ: بَذَّ الْقَائِلِينَ وَأَحْكَمَا"
+            },
+            {
+              "type": "text",
+              "text": "فَاسْتِصْغَارُ الدُّنْيَا، وَالْوَفَاءُ، لَا يَبْدُو جَمَالُهُمَا الْكَامِلُ إِلَّا إِذَا اقْتَرَنَا بِصَمْتٍ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ أُسْتَاذُ الزُّهْدِ فِي الْجِيلِ التَّالِي: بِشْرُ بْنُ الْحَارِثِ الْحَافِي، عَضِيدُ أَحْمَدَ بْنِ حَنْبَلٍ."
+            },
+            {
+              "type": "text",
+              "text": "قَالُوا:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا أَخْرَجَتْ بَغْدَادُ أَتَمَّ عَقْلاً وَلَا أَحْفَظَ لِلِسَانِهِ مِنْ بِشْرٍ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَأَبَانُوا — مِنْ وَجْهٍ آخَرَ — ارْتِبَاطَ حِفْظِ اللِّسَانِ بِالْعَقْلِ، فَهُوَ قَدْ حَفِظَ لِسَانَهُ مِنَ اللَّغْوِ، فَوَهَبَهُ اللَّهُ لِسَاناً جَرِيئاً فِي مَوْقِفِ صِدْقٍ إِزَاءَ أَمِيرٍ خَدَعَتْهُ الْبِدْعَةُ، فَكَانَ يَجُوبُ شَوَارِعَ بَغْدَادَ يَوْمَ تَعْذِيبِ الْإِمَامِ أَحْمَدَ. يَنْتَصِرُ لَهُ، وَيُثَبِّتُ النَّاسَ، وَيَقُودُ جُمْهُورَ مُحِبِّيهِ الْمُتَكَتِّلَ أَمَامَ قَصْرِ الْمُعْتَصِمِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا اللِّسَانُ — لَعَمْرُو اللَّهِ — هُوَ اللِّسَانُ الَّذِي يَجِبُ أَنْ يَحْرِصَ عَلَيْهِ الدُّعَاةُ، وَبِهِ يَفْخَرُونَ."
+            },
+            {
+              "type": "text",
+              "text": "لِسَانُ اللَّهْجِ بِحَدِيثٍ فِي مُسْنَدِ أَحْمَدَ، وَالتَّرْوِيجِ لِعَقِيدَةِ أَحْمَدَ، وَقِيَادَةِ مَنْ يَقْتَفِي طَرِيقَةَ أَحْمَدَ وَطُرُقَ مَنْ سَبَقَ أَحْمَدَ وَمَنْ خَلَفَهُ مِنْ أَئِمَّةِ الْفِقْهِ وَالْفَضْلِ، لَا لِسَانِ التَّثْبِيطِ وَالتَّخْذِيلِ."
+            },
+            {
+              "type": "text",
+              "text": "وَرَحِمَ اللَّهُ دَاعِيَةً أَمْسَكَ فَضْلَ الْقَوْلِ وَقَدَّمَ فَضْلَ الْعَمَلِ."
+            },
+            {
+              "type": "text",
+              "text": "كَلِمَةٌ قَالَهَا عُمَرُ، لَمْ نَبْتَدِعْهَا نَحْنُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ بَغْدَادَ ٣٠٠/٩."
+            },
+            {
+              "number": 2,
+              "text": "الزُّهْدُ لِابْنِ الْمُبَارَكِ / ١٢٩."
+            },
+            {
+              "number": 3,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٤٤٥/١."
             }
           ]
         }
@@ -3304,17 +8165,17 @@ const ALAWAIQ_DATA = {
         {
           "id": 119,
           "number": 119,
-          "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 340."
+          "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 340."
         },
         {
           "id": 120,
           "number": 120,
-          "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 191."
+          "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 191."
         },
         {
           "id": 121,
           "number": 121,
-          "text": "Al-Albani, *Sahih al-Jami' al-Shaghir*, jld. 1, hlm. 385."
+          "text": "Al-Albani, *Sahih al-Jami' al-Ṣaghīr*, jld. 1, hlm. 385."
         },
         {
           "id": 122,
@@ -3334,7 +8195,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 125,
           "number": 125,
-          "text": "Ibnu 'Abd al-Barr, *Jami' Bayan al-'Ilm wa Fadlih*, atsar Abu al-Dardā’' RA."
+          "text": "Ibnu 'Abd al-Barr, *Jami' Bayan al-'Ilm wa Fadlih*, atsar Abu al-Dardā’ RA."
         },
         {
           "id": 126,
@@ -3354,7 +8215,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 129,
           "number": 129,
-          "text": "Ibnu Hajar, *Tahdzib al-Tahdzib*, jld. 1, hlm. 445."
+          "text": "Ibnu Hajar, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 445."
         }
       ],
       "summary": "* **Hakikat 'Bunga Racun':**\n\n  Perangkap duniawi yang kelihatan indah dan harum dari luar tetapi membawa maut di dalamnya: jawatan pangkat, gelaran kehormat, kekayaan mewah, dan percampuran bebas dengan golongan thaghut atau ahli dunia.\n\n* **Kecurian Perlahan Jiwa Pejuang:**\n\n  Dunia meracuni da‘i secara beransur-ansur; bermula dengan minat santai, kemudian terbiasa dengan gaya hidup mewah, hingga akhirnya hilang sensitiviti terhadap penderitaan umat dan merasa berat untuk turun ke medan juang.\n\n* **Penawar:** Zuhud dalam erti kata meletakkan dunia di tangan, bukan di dalam hati."
@@ -3364,7 +8225,7 @@ const ALAWAIQ_DATA = {
       "cid": "bab14",
       "number": "Bab 14",
       "title": "BAB 14: KEMULIAAN YANG ENGGAN MERENDAH DIRI",
-      "title_ar": "عِزَّةٌ تَأْبَى الدَّنِيَّةَ",
+      "title_ar": "خَيْرٌ يَعَافُ الصَّاخِبِينَ",
       "total_subtopics": 5,
       "total_paragraphs": 105,
       "subtopics": [
@@ -3400,6 +8261,67 @@ const ALAWAIQ_DATA = {
               "number": 130,
               "text": "*Sahih al-Bukhārī*, jld. 9, hlm. 65."
             }
+          ],
+          "title_ar": "خَيْرٌ يَعَافُ الصَّاخِبِينَ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "بَذْلٌ لَذِيذٌ، وَنَصْرٌ يَتَوَالَى."
+            },
+            {
+              "type": "text",
+              "text": "عُنْوَانٌ صَادِقٌ لِلسَّنَوَاتِ الْأَخِيرَةِ مِنْ عَهْدِ رَسُولِ اللَّهِ ﷺ، عَكَسَ طَابَعَهُ الْكَامِلَ عَلَى الْمُهَاجِرِينَ وَالْأَنْصَارِ رِضْوَانُ اللَّهِ عَلَيْهِمْ، فَتَرَكَهُمْ يَتَقَلَّبُونَ فِي أَنْوَاعٍ مِنَ الْفَرَحِ غَامِرَةٍ. يَسْتَشْعِرُونَ حَمْداً تَفِيضُ بِهِ قُلُوبُهُمْ عَلَى نِعْمَةِ الْإِسْلَامِ وَالصُّحْبَةِ، وَيُرَاقِبُونَ خَيْراً جَامِعاً مِنْ أَحْكَامِ الْفُرُوضِ وَالْمَنْدُوبَاتِ وَالْحَرَامِ وَالْمَكْرُوهَاتِ يَنْزِلُ بِهِ جِبْرِيلُ مِنَ السَّمَاءِ كُلَّ يَوْمٍ، أَوْ يَنْطِقُ بِهِ النَّبِيُّ ﷺ، فَيَنْحَسِرُ مَعَ كُلِّ نُزُولٍ وَنُطْقٍ خُلُقٌ مِنَ الْجَاهِلِيَّةِ بَشِعٌ، وَيُكْتَبُ عَلَيْهِ الْجَلَاءُ وَيُزَاحُ، لِيُتَاحَ لَهُمْ مَجَالٌ أَنْ يَسْأَلُوا عَنْ مُكَمِّلَاتِ الْخَيْرِ الَّذِي هُمْ فِيهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِلَّا حُذَيْفَةُ بْنُ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ، كَانَ لَا يَقْنَعُ. فَمَا إِنْ يُشَارِكُ إِخْوَتَهُ مِنَ الصَّحَابَةِ فَرَحَهُمْ هَذَا حَتَّى تَلْذَعَ ابْتِسَامَةَ قَلْبِهِ تَخَوُّفَاتٌ مِنِ احْتِمَالَاتِ شَرٍّ مُبْهَمٍ يَرَاهُ مُقْبِلاً، يَجْهَلُ صِفَتَهُ وَعَلَامَتَهُ، فَيَظَلُّ قَلِقاً وَجِلاً، حَتَّى يَنْعَتَهُ لَهُ رَسُولُ اللَّهِ ﷺ، وَيَذْكُرَ لَهُ بَوَادِرَهُ وَمُقَدِّمَاتِهِ الَّتِي سَتُنَبِّهُهُ يَوْماً مَا إِلَى الِاحْتِيَاطِ وَرَفْعِ صَوْتِهِ بِآذَانِ التَّحْذِيرِ."
+            },
+            {
+              "type": "text",
+              "text": "كَانَ يُرِيدُ عِلْماً يُكْمِلُ عِلْمَ الْخَيْرِ، فَصَارَ يَحْرِصُ عَلَى أَنْ يَخْلُوَ بِرَسُولِ اللَّهِ ﷺ يَسْأَلُهُ."
+            },
+            {
+              "type": "text",
+              "text": "يَقُولُ حُذَيْفَةُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كَانَ النَّاسُ يَسْأَلُونَ رَسُولَ اللَّهِ ﷺ عَنِ الْخَيْرِ، وَكُنْتُ أَسْأَلُهُ عَنِ الشَّرِّ، مَخَافَةَ أَنْ يُدْرِكَنِي.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَأَتْقَنَ عِلْمَ الشَّرِّ بِهَذَا الْحِرْصِ، وَأَحَاطَ خُبْراً بِمَا سَيَكُونُ مِنْ فِتَنٍ وَسُوءٍ وَنِفَاقٍ، حَتَّى احْتَاجَ إِلَى عِلْمِهِ كِبَارُ الصَّحَابَةِ، وَطَفِقَ مِثْلُ عُمَرَ رَضِيَ اللَّهُ عَنْهُ يَسْأَلُهُ وَيَسْتَشِيرُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمَغْزَى الْأَكْبَرُ هُنَا يَكْمُنُ فِي اسْتِجَابَةِ رَسُولِ اللَّهِ ﷺ لِحُذَيْفَةَ، وَجَوَابِهِ لَهُ، وَقَبُولِهِ تَعْلِيمَهُ عِلْمَ الشَّرِّ."
+            },
+            {
+              "type": "text",
+              "text": "لَمْ يَقُلْ لَهُ: إِنَّنَا فِي خَيْرٍ، وَنَسِيرُ مِنْ نَصْرٍ إِلَى نَصْرٍ، فَاصْرِفْ عَنْكَ الْهَوَاجِسَ، بَلْ أَجَابَهُ وَأَعْلَمَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا نَسْتَمِدُّ نَحْنُ مُسَوِّغَاتِ تَطَرُّقِ بُحُوثِ فِقْهِ الدَّعْوَةِ لِعِلْمِ الْفِتَنِ وَالْقَوَاصِمِ، وَمَا يُنَجِّي مِنْهَا مِنَ الْأَنْوَارِ وَالْعَوَاصِمِ، مِنْ مُوَاطَأَةِ النَّبِيِّ ﷺ لِحُذَيْفَةَ، وَتَزْوِيدِهِ لَهُ بِمَا أَرَادَ."
+            },
+            {
+              "type": "text",
+              "text": "نَتَعَلَّمُ عِلْمَ الشَّرِّ كَيْ نَرَاهُ وَنُمَيِّزَهُ قَبْلَ أَنْ يَغْزُوَنَا."
+            },
+            {
+              "type": "text",
+              "text": "فَفِي الزَّمَنِ النَّبَوِيِّ الْكَرِيمِ لَمْ تَكُنْ هُنَاكَ فِتْنَةٌ عَارِمَةٌ غَيْرَ فِتْنَةِ النِّفَاقِ الَّتِي تَتَابَعَتْ آيَاتُ الْقُرْآنِ تَجْزِمُ أَنَّهَا غَيْرُ ضَارَّةٍ مَسِيرَةَ الْإِسْلَامِ، فَكَانَ الصَّحَابَةُ يُوَاجِهُونَهَا وَهُمْ عَلَى يَقِينٍ تَامٍّ مِنَ التَّغَلُّبِ عَلَيْهَا، يَرَوْنَهَا شَوْكَةً فِي الطَّرِيقِ لَيْسَ غَيْرُ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنْ مِنْ شَأْنِ الْجَمَاعَاتِ الْعَامِلَةِ أَنْ يَكُونَ فِيهَا خِلَافٌ فِي وُجُهَاتِ النَّظَرِ وَاجْتِهَادٌ مُتَبَايِنٌ، وَأَنْ يَنْدَسَّ فِيهَا الضَّعِيفُ الطَّامِعُ، وَالْعَدُوُّ الْمُخَرِّبُ، فَأَرَادَ حُذَيْفَةُ أَنْ يَحْتَاطَ، فَقَبِلَ النَّبِيُّ ﷺ احْتِيَاطَهُ، فَحَدَّثَهُ وَشَرَحَ لَهُ، لِنَنْقُلَ نَحْنُ لِدُعَاةِ الْإِسْلَامِ الْيَوْمَ حَدِيثَهُ، وَحَدِيثَ مَنْ شَرَحَ حَدِيثَهُ مِنْ فُقَهَاءِ الْعَمَلِ، وَنَتَأَمَّلَ فِيمَا تَحَقَّقَ مِنْهُ وَوَعَتْهُ الْأُمَّةُ تَجْرِبَةً مِنْ تَجَارِبِهَا، فَنَقِيسَ عَلَيْهِ، وَنَسْتَخْلِصَ مِنْهُ الْعِبَرَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٦٥/٩."
+            }
           ]
         },
         {
@@ -3431,13 +8353,13 @@ const ALAWAIQ_DATA = {
             "...sedangkan al-Fuḍayl *raḥimahullāh* meluap kemarahannya seraya menyeru dengan lantang:",
             "> **«مَهْلاً يَا وَرَثَةَ الأَنْبِيَاءِ، مَهْلاً يَا وَرَثَةَ الأَنْبِيَاءِ، إِنَّكُمْ أَئِمَّةٌ يُقْتَدَى بِكُمْ»**  \n> *(Bertenanglah wahai para pewaris nabi! Bertenanglah wahai para pewaris nabi! Sesungguhnya kamu adalah para pemimpin ikutan yang diteladani!).*",
             "Sesungguhnya ia adalah suatu hakikat yang diperingatkan oleh al-Fuḍayl kepada kita yang tidak sepatutnya luput daripada ingatan kita. Sekadar memikul al-Quran dan menuntut ilmu hadis sahaja telah meletakkan kita pada maqam qudwah (teladan) dan kepimpinan, lantas maqam ini wajib ditunaikan haknya dengan sempurna.",
-            "Jalan keheningan diam ini turut membawa kita melewati seorang lagi tokoh zuhud bernama: Daud al-Tha'i *raḥimahullāh*. Beliau melangkah lebih jauh apabila membeli dengan sikap diamnya suatu persaksian kebaikan daripada manusia yang akan bersuara pada hari Allah mempersoalkannya kelak. Persaksian itu diserahkan kepadanya oleh Ibn al-Sammak pada hari kematiannya, ketika berdiri di sisi kuburnya sebaik sahaja mereka selesai mengebumikannya, lalu Ibn al-Sammak memanggilnya di hadapan khalayak ramai yang berhimpun:",
+            "Jalan keheningan diam ini turut membawa kita melewati seorang lagi tokoh zuhud bernama: Daud al-Tha'i *raḥimahullāh*. Beliau melangkah lebih jauh apabila membeli dengan sikap diamnya suatu persaksian kebaikan daripada manusia yang akan bersuara pada hari Allah mempersoalkannya kelak. Persaksian itu diserahkan kepadanya oleh Ibnu al-Sammak pada hari kematiannya, ketika berdiri di sisi kuburnya sebaik sahaja mereka selesai mengebumikannya, lalu Ibnu al-Sammak memanggilnya di hadapan khalayak ramai yang berhimpun:",
             "> **«يَا دَاوُدُ : كُنْتَ تَسْهَرُ لَيْلَكَ إِذِ النَّاسُ يَنَامُونَ، وَكُنْتَ تَرْبَحُ إِذِ النَّاسُ يَخْسَرُونَ، وَكُنْتَ تَسْلَمُ إِذِ النَّاسُ يَخُوضُونَ»**  <span class=\"fn-ref\" data-fn-id=\"134\" title=\"Al-Khatib al-Baghdadi, Tarikh Baghdad, jld. 8, hlm. 355.\">[134]</span>   \n> *(Wahai Daud: engkau berjaga pada waktu malam ketika manusia sedang lena tidur. Engkau beroleh keuntungan ketika manusia sedang menanggung kerugian. Dan engkau terselamat ketika manusia sedang tenggelam dalam perbualan kosong).*",
-            "Maka semua hadirin yang hadir memohon keampunan baginya. Persaksian itu menjadi hujah di tangan kanannya pada hari pertemuan dengan Allah, dan ia termaktub di dalam kitab sebagai peringatan bagi orang-orang yang berakal yang mendorong mereka untuk membeli keselamatan daripada pewaris Ibn al-Sammak.",
+            "Maka semua hadirin yang hadir memohon keampunan baginya. Persaksian itu menjadi hujah di tangan kanannya pada hari pertemuan dengan Allah, dan ia termaktub di dalam kitab sebagai peringatan bagi orang-orang yang berakal yang mendorong mereka untuk membeli keselamatan daripada pewaris Ibnu al-Sammak.",
             "Di atas jalan keheningan diam ini jua, melangkah seorang pakar bahasa bernama al-Jawaliqi—",
             "*(Sambungan daripada Muka Surat 178):*",
             "—pengarang kitab *I'rab al-Qur’ān*, salah seorang tokoh ulama berwibawa (*thiqah*) dalam kalangan fuqahā’ Hanabilah di Baghdad, di mana peribadi beliau adalah:",
-            "> **«طَوِيلَ الصَّمْتِ، لَا يَقُولُ الشَّيْءَ إِلَّا بَعْدَ التَّحْقِيقِ وَالفِكْرِ الطَّوِيلِ»**  <span class=\"fn-ref\" data-fn-id=\"135\" title=\"Ibnu Rajab al-Hanbali, Dzail Tabaqat al-Hanabilah, jld. 1, hlm. 205.\">[135]</span>   \n> *(Seorang yang panjang diamnya, tidak memperkatakan sesuatu melainkan setelah membuat penelitian rapi dan berfikir panjang).*"
+            "> **«طَوِيلَ الصَّمْتِ، لَا يَقُولُ الشَّيْءَ إِلَّا بَعْدَ التَّحْقِيقِ وَالفِكْرِ الطَّوِيلِ»**  <span class=\"fn-ref\" data-fn-id=\"135\" title=\"Ibnu Rejab al-Hanbali, Dhayl Tabaqat al-Hanabilah, jld. 1, hlm. 205.\">[135]</span>   \n> *(Seorang yang panjang diamnya, tidak memperkatakan sesuatu melainkan setelah membuat penelitian rapi dan berfikir panjang).*"
           ],
           "footnotes": [
             {
@@ -3463,7 +8385,128 @@ const ALAWAIQ_DATA = {
             {
               "id": 135,
               "number": 135,
-              "text": "Ibnu Rajab al-Hanbali, *Dzail Tabaqat al-Hanabilah*, jld. 1, hlm. 205."
+              "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 205."
+            }
+          ],
+          "title_ar": "قَافِلَةُ السَّكِينَةِ تَتَهَادَى",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "قَافِلَةُ السَّكِينَةِ تَتَهَادَى"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ طَبِيعَةِ أَنْوَارِ الْفِطْنَةِ أَنَّهَا مُسْتَمِرَّةُ الْإِشْعَاعِ، وَلِذَلِكَ نَرَى نُورَ الْإِقْلَالِ مِنَ الْكَلَامِ يُرْسِلُ حُزْمَةَ ضَوْءٍ هَادِيَةً أُخْرَى تَسْتَهِلُّ بِسَبَبٍ ثَانٍ يَدْعُو عُمَرَ بْنَ عَبْدِ الْعَزِيزِ إِلَى السُّكُوتِ، فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنِّي لَأَدَعُ كَثِيراً مِنَ الْكَلَامِ مَخَافَةَ الْمُبَاهَاةِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مِنْ أَخْفَى الْأَبْوَابِ الَّتِي يَقْتَحِمُ مِنْهَا الشَّيْطَانُ عَلَى الدَّاعِيَةِ، إِذْ تَأْتِيهِ بَعْضُ الْبَلَاغَةِ، سَلِيقَةً أَوْ تَكَلُّفاً وَتَصَنُّعاً، فَتُعْجِبُهُ، فَيَقُولُهَا مِنْ غَيْرِ نِيَّةِ تَعْلِيمٍ أَوْ نُصْحٍ، فَلَا يُبَارِكُ اللَّهُ بِهَا، وَلَا يَأْبَهُ أَصْحَابُهُ لَهَا بَالاً، فَيَتَعَصَّبُ لَهَا، وَيَجِدُ فِي قَلْبِهِ شَيْئاً تُجَاهَهُمْ يُضْعِفُ مَشَاعِرَهُ الْأَخَوِيَّةَ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَظَلُّ مُبَرِّرَاتُ الصَّمْتِ الْأُخْرَى مِنْ بَعْدِ هَذَا تَسْتَجْلِبُ لَهَا خِيَاراً آخَرِينَ، كَمَا اسْتَجْلَبَتِ الْمُهَلَّبَ وَبِشْراً الْحَافِي، فَيَقُولُ التَّابِعِيُّ الْكَبِيرُ عَطَاءُ بْنُ أَبِي رَبَاحٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مَنْ كَانَ قَبْلَكُمْ كَانُوا يَكْرَهُونَ فُضُولَ الْكَلَامِ، وَكَانُوا يَعُدُّونَ فُضُولَ الْكَلَامِ مَا عَدَا ثَلَاثاً:\nكِتَابَ اللَّهِ أَنْ يَتْلُوهُ.\nأَوْ أَمْراً بِمَعْرُوفٍ، أَوْ نَهْياً عَنْ مُنْكَرٍ.\nوَأَنْ يَنْطِقَ بِحَاجَتِهِ الَّتِي لَا بُدَّ مِنْهَا.)"
+            },
+            {
+              "type": "text",
+              "text": "وَيَضْرِبُ الْحَسَنُ الْبَصْرِيُّ — إِذْ يَخْتَارُ لِنَفْسِهِ الصَّمْتَ — مَثَلاً لِلْمُفَكِّرِ وَالْمِهْذَارِ يَقُولُ فِيهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كَانُوا يَقُولُونَ: إِنَّ لِسَانَ الْحَكِيمِ مِنْ وَرَاءِ قَلْبِهِ، فَإِذَا أَرَادَ أَنْ يَقُولَ: يَرْجِعُ إِلَى قَلْبِهِ، فَإِنْ كَانَ لَهُ: قَالَ، وَإِنْ كَانَ عَلَيْهِ: أَمْسَكَ. وَإِنَّ الْجَاهِلَ قَلْبُهُ فِي طَرَفِ لِسَانِهِ لَا يَرْجِعُ إِلَى الْقَلْبِ، فَمَا أَتَى عَلَى لِسَانِهِ تَكَلَّمَ بِهِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَوَلَّى عِلْمُ السِّيَرِ تَعْرِيفَنَا بِحَكِيمٍ مِنْ هَؤُلَاءِ الَّذِينَ عَنَاهُمُ الْحَسَنُ، يَعْرِضُ كَلَامَهُ عَلَى قَلْبِهِ، فَلَا يَنْطِقُ قَبْلَ أَنْ يُعِدَّ لِنَفْسِهِ جَوَاباً."
+            },
+            {
+              "type": "text",
+              "text": "اسْمُهُ: حَاتِمٌ الْأَصَمُّ. زَاهِدٌ قَدِيمٌ رَأَوْهُ قَلِيلَ الْكَلَامِ، فَسَأَلُوهُ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنِّي لَا أُحِبُّ أَنْ أَتَكَلَّمَ كَلِمَةً قَبْلَ أَنْ أُعِدَّ جَوَابَهَا لِلَّهِ، فَإِذَا قَالَ اللَّهُ تَعَالَى لِي يَوْمَ الْقِيَامَةِ: لِمَ قُلْتَ كَذَا؟ قُلْتُ: يَا رَبِّ: لِكَذَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَعَدَّ الْفُضَيْلُ بْنُ عِيَاضٍ كَثْرَةَ الْكَلَامِ خَصْلَةً مِنْ ثَلَاثِ خِصَالٍ تُقَسِّي الْقَلْبَ، وَزَادَ فَجَعَلَهُ مَرَّةً أُخْرَى عَلَامَةً مِنْ عَلَامَاتِ النِّفَاقِ إِذَا اقْتَرَنَ بِقِلَّةِ الْعَمَلِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْمُؤْمِنُ قَلِيلُ الْكَلَامِ كَثِيرُ الْعَمَلِ، وَالْمُنَافِقُ كَثِيرُ الْكَلَامِ قَلِيلُ الْعَمَلِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَطَلَبَ مِنْ حَمَلَةِ الْقُرْآنِ، مِنْ أَجْلِ ذَلِكَ، أَنْ يُقْفِلُوا أَفْوَاهَهُمْ إِلَّا مِنْ حَدِيثِ خَيْرٍ، فَإِنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(حَامِلَ الْقُرْآنِ حَامِلُ رَايَةِ الْإِسْلَامِ، لَا يَنْبَغِي لَهُ أَنْ يَلْغُوَ مَعَ مَنْ يَلْغُو، وَلَا أَنْ يَلْهُوَ مَعَ مَنْ يَلْهُو، وَلَا يَسْهُوَ مَعَ مَنْ يَسْهُو.)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ أَوْعَظَ مِنْ أَنْ يَتَصَوَّرَ أَحَدُنَا نَفْسَهُ مَعَ أُولَئِكَ اللَّاغِينَ الْمَازِحِينَ مِنْ طَلَبَةِ الْحَدِيثِ الْمُخَالِفِينَ لِأَعْرَافِ شُيُوخِهِمْ، وَالْفُضَيْلُ يَشْتَاطُ غَضَباً وَيُنَادِي:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَهْلاً يَا وَرَثَةَ الْأَنْبِيَاءِ. مَهْلاً يَا وَرَثَةَ الْأَنْبِيَاءِ، إِنَّكُمْ أَئِمَّةٌ يُقْتَدَى بِكُمْ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهَا لَحَقِيقَةٌ يُذَكِّرُنَا بِهَا الْفُضَيْلُ يَجِبُ أَنْ لَا تَغِيبَ عَنْ بَالِنَا."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ مُجَرَّدَ حَمْلِنَا لِلْقُرْآنِ، وَطَلَبِنَا لِلْحَدِيثِ، يَضَعُنَا فِي مَقَامِ الْقُدْوَةِ وَالْإِمَامَةِ، وَلَا بُدَّ مِنْ وَفَاءِ حَقِّ هَذَا الْمَقَامِ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَمُرُّ بِنَا طَرِيقُ الصَّمْتِ عَلَى آخَرَ مِنَ الزُّهَّادِ اسْمُهُ: دَاوُدُ الطَّائِيُّ، زَادَ فَاشْتَرَى مِنَ النَّاسِ بِصَمْتِهِ شَهَادَةَ خَيْرٍ تَنْطِقُ يَوْمَ يَسْأَلُهُ اللَّهُ، سَلَّمَهُ إِيَّاهَا ابْنُ السَّمَّاكِ يَوْمَ مَوْتِهِ، فِي وَقْفَةٍ عَلَى قَبْرِهِ، حِينَ فَرَغُوا مِنْ دَفْنِهِ، فَنَادَاهُ أَمَامَ الْجَمْعِ الْمُحْتَشِدِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا دَاوُدُ:\nكُنْتَ تَسْهَرُ لَيْلَكَ إِذِ النَّاسُ يَنَامُونَ.\nوَكُنْتَ تَرْبَحُ إِذِ النَّاسُ يَخْسَرُونَ.\nوَكُنْتَ تَسْلَمُ إِذِ النَّاسُ يَخُوضُونَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَاسْتَغْفَرَ لَهُ مَنْ حَضَرَ، فَهِيَ فِي يَمِينِهِ حُجَّةٌ يَوْمَ اللِّقَاءِ، وَهِيَ فِي الْكِتَابِ مَوْعِظَةٌ لِأُولِي الْأَلْبَابِ تُحَرِّكُهُمْ إِلَى شِرَاءِ السَّلَامَةِ مِنْ وَرِيثٍ لِابْنِ السَّمَّاكِ."
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَى دَرْبِ الصَّمْتِ نَفْسِهِ سَارَ الْجَوَالِيقِيُّ اللُّغَوِيُّ، صَاحِبُ إِعْرَابِ الْقُرْآنِ، وَأَحَدُ أَعْيَانِ ثِقَاتِ فُقَهَاءِ الْحَنَابِلَةِ بِبَغْدَادَ، فَكَانَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(طَوِيلَ الصَّمْتِ، لَا يَقُولُ الشَّيْءَ إِلَّا بَعْدَ التَّحْقِيقِ وَالْفِكْرِ الطَّوِيلِ.) (١)"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "طَبَقَاتُ ابْنِ سَعْدٍ ٣٦٨/٥."
+            },
+            {
+              "number": 2,
+              "text": "الزُّهْدُ لِابْنِ الْمُبَارَكِ / ١٣١."
+            },
+            {
+              "number": 3,
+              "text": "تَارِيخُ بَغْدَادَ ٢٤٥/٨."
+            },
+            {
+              "number": 4,
+              "text": "تَارِيخُ بَغْدَادَ ٣٥٥/٨."
+            },
+            {
+              "number": 5,
+              "text": "ذَيْلُ طَبَقَاتِ الْحَنَابِلَةِ ٢٠٥/١."
             }
           ]
         },
@@ -3489,6 +8532,59 @@ const ALAWAIQ_DATA = {
               "id": 136,
               "number": 136,
               "text": "Abdul Qadir al-Kailānī, *Al-Fath al-Rabbani*, hlm. 38, 46."
+            }
+          ],
+          "title_ar": "صَمْتُ السِّنْدَانِ!",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "صَمْتُ السِّنْدَانِ!"
+            },
+            {
+              "type": "text",
+              "text": "وَتَلَاهُ الشَّيْخُ الْعَارِفُ عَبْدُ الْقَادِرِ الْكِيلَانِيُّ، قُدْوَةُ الْحَنَابِلَةِ بِالْعِرَاقِ فِي الْقَرْنِ السَّادِسِ، وَالْمُرَبِّي الْمُسْتَدْرِكُ، فَقَدْ عَرَفَ خَبَرَ مَنْ تَقَدَّمَهُ، وَرَأَى أَثَرَ مَنْقَبَتِهِمْ، ثُمَّ الْتَفَتَ فَرَأَى وَاقِعاً يَعْبَثُ فِيهِ اللَّهْوُ فَسَاداً، وَبَقَايَا أَنْصَارِ الْبِدَعِ الْبُوَيْهِيَّةِ وَفُلُولَ الْمُعْتَزِلَةِ تَتَرَبَّصُ لِاغْتِنَامِ فُرْصَةِ عَوْدَةٍ إِلَى التَّسَلُّطِ، فَصَارَ يُرَكِّزُ فِي تَرْبِيَتِهِ لِلْأُلُوفِ الَّتِي تَحْضُرُ مَوَاعِظَهُ عَلَى ضَرُورَةِ الْعَمَلِ الصَّامِتِ."
+            },
+            {
+              "type": "quote",
+              "text": "(أُرِيدُ مِنْكُمْ أَعْمَالاً بِلَا كَلَامٍ.\nالْعَارِفُ الْعَامِلُ لِوَجْهِ اللَّهِ سِنْدَانٌ يُدَقُّ عَلَيْهِ وَهُوَ لَا يَنْطِقُ.\nأَرْضٌ يُمْشَى عَلَيْهَا وَتُغَيَّرُ وَتُبَدَّلُ وَهُوَ أَخْرَسُ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا، كَالْأَرْضِ الْمِعْطَاءَةِ الْخَيِّرَةِ هُوَ الدَّاعِيَةُ، تَخْضَرُّ، وَيَعْلُو نَبَاتُهَا وَيُحْصَدُ، فَيَنْفَعُ النَّاسَ، مِنْهُمُ الشَّكُورُ وَمِنْهُمُ الْكَفُورُ، وَهِيَ سَاكِنَةٌ رَاضِيَةٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَكِسِنْدَانِ الْحَدَّادِ، كُتْلَةُ صُلْبٍ، تَنْزِلُ عَلَيْهِ الْمِطْرَقَةُ مَرَّةً بَعْدَ مَرَّةٍ، شَدِيدَةً مُوجِعَةً، وَهُوَ هَادِئٌ، قَانِعٌ بِمَا يَحْمِلُ لِلنَّاسِ مِنْ خَيْرٍ وَنَفْعٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَوْ: هُوَ كَغُلَامِ الطَّبِيبِ جَالِينُوسَ، فَقَدْ كَانَ جَالِينُوسُ لَا يُعَلِّمُ أَحَداً، وَلَا يُوَظِّفُ مُسَاعِداً، خَوْفاً مِنْ شُيُوعِ أَسْرَارِ طِبِّهِ، فَتَظَاهَرَ غُلَامٌ بِالتَّخَارُسِ وَالسَّذَاجَةِ، فَقَبِلَهُ جَالِينُوسُ وَاخْتَارَهُ مُسَاعِداً، حَتَّى حَفِظَ عِلْمَهُ عَلَى غَفْلَةٍ مِنْ أُسْتَاذِهِ، فَنَطَقَ."
+            },
+            {
+              "type": "quote",
+              "text": "(أَمَا سَمِعْتَ بِغُلَامِ جَالِينُوسَ الْحَكِيمِ كَيْفَ تَخَارَسَ وَتَبَالَهَ وَتَسَاكَتَ حَتَّى حَفِظَ كُلَّ عِلْمٍ عِنْدَهُ؟) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ الْعُلُومُ وَالْحِكَمُ، تَتَعَزَّزُ وَتَتَأَبَّى، تُرِيدُ مَنْ يَتَمَلَّقُ لَهَا بِالْوَدَاعَةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَقَارِنْ بَيْنَ أَرْضٍ صَامِتَةٍ، وَسِنْدَانٍ قَانِعٍ صَابِرٍ، وَبَيْنَ صَوْتٍ أَزْعَجَ الْأَسَدَ، فَأَرْسَلَ كَلِيلَةَ وَدِمْنَةَ يَسْتَجْلِيَانِ الْخَبَرَ، فَوَجَدَاهُ طَبْلاً مُعَلَّقاً فِي شَجَرَةٍ تُحَرِّكُ الرِّيحُ غُصْناً فَيَقْرَعُهُ، فَشَقَّاهُ بِأَظَافِرِهِمَا، فَنَامَ مَلِكُ الْغَابَةِ مُسْتَرِيحاً!!"
+            },
+            {
+              "type": "text",
+              "text": "وَلْيَكُنْ شِعَارُكَ أَنْ: لَا لَغْوَ، وَلَا أَصْوَاتَ، بَلِ اسْتِمْتَاعٌ بِأَضْوَاءٍ بَعْدَ أَضْوَاءٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْتَفِتْ يَمِيناً الْآنَ، تَجِدْ مِصْبَاحَ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْفَتْحُ الرَّبَّانِيُّ / ٣٨، ٤٦."
             }
           ]
         },
@@ -3527,6 +8623,79 @@ const ALAWAIQ_DATA = {
               "number": 137,
               "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 20."
             }
+          ],
+          "title_ar": "النُّورُ الْحَادِي عَشَرَ: الْإِمْسَاكُ عَنِ الْجَدَلِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْحَادِي عَشَرَ، يَلْمَعُ بِفَضَائِلِ: الْإِمْسَاكِ عَنِ الْجَدَلِ"
+            },
+            {
+              "type": "text",
+              "text": "وَيُقَالُ لَهُ أَيْضاً: الْمِرَاءُ، وَهُوَ مِنْ لَوَازِمِ إِقْلَالِ الْكَلَامِ وَنَاتِجِهِ، وَمِنْ مُكَمِّلَاتِهِ الَّتِي تَتِمُّ زَيْنَهُ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْجَدَلُ خُلُقٌ رَدِيءٌ كَثِيرُ السُّوءِ، وَتَتَجَسَّمُ آثَارُهُ فِي الْجَمَاعَاتِ بِشَكْلٍ أَبْرَزَ مِمَّا يَلْحَقُ الْأَفْرَادَ مِنْهُ، فَإِنَّ الْفَرْدَ قَدْ لَا يَتَجَاوَزُ أَنْ يَجِدَ ضِيقاً فِي صَدْرِهِ إِذَا تَجَادَلَ مَعَ صَاحِبٍ لَهُ بِمَعْزِلٍ وَعَلَى انْفِرَادٍ، وَلَكِنَّ الْجَمَاعَةَ الَّتِي يَتَجَادَلُ فِيهَا اثْنَانِ، عَلَى مَسْمَعٍ مِنَ الْبَقِيَّةِ، تُحْرَمُ مِنَ الْخَيْرِ الْمُقْتَرِبِ مِنْهَا، وَلَوْ لَمْ تَتَعَدَّدْ فِيهَا جِهَاتُ الْجَدَلِ وَأَعْدَادُ الْمُتَجَادِلِينَ، كَأَنَّ مِنْ طَبِيعَةِ الْخَيْرِ أَنْ يَجْفُلَ مِنْ قَلِيلِ الصَّخَبِ، وَيَأْبَى الدُّخُولَ عَلَى قَوْمٍ لَا يَسْتَقْبِلُونَهُ بِسُكُونٍ، وَلَوْ كَانُوا صَالِحِينَ."
+            },
+            {
+              "type": "text",
+              "text": "فَفِي صَحِيحِ الْبُخَارِيِّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ رَسُولَ اللَّهِ ﷺ خَرَجَ يُخْبِرُ بِلَيْلَةِ الْقَدْرِ، فَتَلَاحَى رَجُلَانِ مِنَ الْمُسْلِمِينَ، فَقَالَ: إِنِّي خَرَجْتُ لِأُخْبِرَكُمْ بِلَيْلَةِ الْقَدْرِ، وَإِنَّهُ تَلَاحَى فُلَانٌ وَفُلَانٌ فَرُفِعَتْ، وَعَسَى أَنْ يَكُونَ خَيْراً لَكُمْ. الْتَمِسُوهَا فِي التِّسْعِ وَالسَّبْعِ وَالْخَمْسِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمُلَاحَاةُ: هِيَ الْمُنَازَعَةُ وَالْمُخَاصَمَةُ الَّتِي تَتَضَمَّنُ جَدَلاً، وَفِي صَحِيحِ مُسْلِمٍ أَنَّهُمَا كَانَا: (يَحْتَقَّانِ)، أَيْ يَدَّعِي كُلٌّ مِنْهُمَا أَنَّهُ الْمُحِقُّ دُونَ صَاحِبِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَعْبِيرُهُ ﷺ بِعَسَى: مِنْ بَابِ التَّأْوِيلِ بِالْمُسْتَحَبِّ، أَوْ إِشَارَةٌ إِلَى مَا سَيَكُونُ مِنْ زِيَادَةِ بَذْلِ الْمَجْهُودِ فِي الْتِمَاسِهَا، وَإِلَّا فَإِنَّ فِي الْجَزْمِ بِتَعْيِينِ لَيْلَةِ الْقَدْرِ مِنَ الْخَيْرِ لِلْأُمَّةِ الْإِسْلَامِيَّةِ فِي جَمِيعِ أَجْيَالِهَا مَا هُوَ ظَاهِرٌ لِمَنْ عَرَفَ قِيمَةَ الدُّعَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِمِثْلِ هَذَا السَّلْبِ جَعَلَهُ التَّابِعِيُّ مُسْلِمُ بْنُ يَسَارٍ جَهْلاً يَجِدُ الشَّيْطَانُ خِلَالَهُ مَجَالاً، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِيَّاكُمْ وَالْمِرَاءَ، فَإِنَّهَا سَاعَةُ جَهْلِ الْعَالِمِ، وَبِهَا يَبْتَغِي الشَّيْطَانُ زَلَّتَهُ.)"
+            },
+            {
+              "type": "text",
+              "text": "بَلْ هِيَ أَكْثَرُ مِنْ زَلَّةٍ وَأَكْثَرُ مِنْ سُوءٍ، فَإِنَّ الْإِمَامَ الْأَوْزَاعِيَّ قَدْ أَحْصَاهَا فَوَجَدَهَا خَمْسَ زَلَّاتٍ قَبِيحَاتٍ تَزِيدُ طَرْدَ الْخَيْرِ قُبْحاً، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(دَعْ مِنَ الْجِدَالِ مَا:\nيَفْتِنُ الْقَلْبَ.\nوَيُنْبِتُ الضَّغِينَةَ.\nوَيُجْفِي الْقَلْبَ.\nوَيُرِقُّ الْوَرَعَ فِي الْمَنْطِقِ.\nوَالْفِعْلِ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا إِثْقَالٌ وَاضِحٌ لِكِفَّةِ الشِّمَالِ مِنْ مِيزَانِ الْمُتَجَادِلِ يُنْبِئُ عَنْ خَسَارَتِهِ وَالْعِيَاذُ بِاللَّهِ، خَسَارَةٍ يَصْعُبُ مَعَهَا الرَّجَاءُ إِذَا اقْتَرَنَتْ بِلَجَاجَةٍ وَإِعْجَابٍ، إِذْ تَتِمُّ حِينَذَاكَ، كَمَا رَآهَا التَّابِعِيُّ بِلَالُ بْنُ سَعْدٍ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا رَأَيْتَ الرَّجُلَ لَجُوجاً مُمَارِياً مُعْجَباً بِرَأْيِهِ فَقَدْ تَمَّتْ خَسَارَتُهُ.)"
+            },
+            {
+              "type": "text",
+              "text": "قَوْلُ خَبِيرٍ لَيْسَ بِكَاذِبٍ وَلَا مُبَالِغٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمَخْرَجُ مِنْ ذَلِكَ سَهْلٌ بَسِيطٌ لَيْسَ بِالصَّعْبِ عِنْدَ الْمُوَفَّقِ، لَا يَسْتَدْعِي أَكْثَرَ مِنْ إِغْلَاقٍ وَفَتْحٍ."
+            },
+            {
+              "type": "text",
+              "text": "يُغْلِقُ وَيُقْفِلُ بَابَ الْجَدَلِ، وَيَرْمِي بِالْمِفْتَاحِ بَعِيداً. ثُمَّ فِي حَرَكَةٍ سَرِيعَةٍ يَفْتَحُ بَابَ الْعَمَلِ، لِيَجِدَ نَفْسَهُ فِي إِطْلَالَةٍ بَدِيعَةٍ تَأْخُذُ بِمَجَامِعِ فُؤَادِهِ عَلَى أَلْوَانٍ مُتَمَوِّجَةٍ تَفِيضُ مِنْ مِشْكَاةِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٢٠/١."
+            }
           ]
         },
         {
@@ -3547,7 +8716,7 @@ const ALAWAIQ_DATA = {
             "Sedangkan mimpi Rasulullah SAW tidak memperlihatkan melainkan kebenaran yang hakiki.",
             "Justeru hendaklah orang yang mengikut hawa nafsu berwaspada daripada mereka-reka pembohongan yang digunakan untuk memenangkan hawa nafsunya bagi tempoh yang sementara dan cepat lenyap; lalu pembohongannya itu tersebar luas merentasi seluruh ufuk, diangkut oleh pos dan surat, serta dicetak di atas helaian akhbar dan percetakan, lantas menyebabkan kaki-kaki ramai orang tergelincir kerananya. Akhirnya para malaikat Zabaniyah akan memperlakukan terhadap sudut mulutnya, hidungnya, dan matanya sama seperti apa yang dilakukan terhadap lelaki yang dilihat oleh Nabi SAW tersebut.",
             "Atas dasar pertimbangan inilah orang-orang yang berakal sentiasa memandang kedudukan kejujuran pada martabat yang jauh lebih tinggi berbanding apa yang dinilai oleh orang awam. Tokoh seperti Iyas bin Mu'awiyah bin Qurrah *raḥimahullāh*, seorang pemimpin ulama berwibawa (*thiqah*) dan tokoh ilmuwan yang amat cerdik lagi tajam akalnya, pernah berkata:",
-            "> **«امْتَحَنْتُ خِصَالَ الرِّجَالِ، فَوَجَدْتُ أَشْرَفَهَا : صِدْقُ اللِّسَانِ»**  <span class=\"fn-ref\" data-fn-id=\"140\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 1, hlm. 391.\">[140]</span>   \n> *(Aku telah menguji sifat-sifat peribadi para lelaki, lalu aku mendapati sifat yang paling mulia antara semuanya ialah: kejujuran lidah).*",
+            "> **«امْتَحَنْتُ خِصَالَ الرِّجَالِ، فَوَجَدْتُ أَشْرَفَهَا : صِدْقُ اللِّسَانِ»**  <span class=\"fn-ref\" data-fn-id=\"140\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 1, hlm. 391.\">[140]</span>   \n> *(Aku telah menguji sifat-sifat peribadi para lelaki, lalu aku mendapati sifat yang paling mulia antara semuanya ialah: kejujuran lidah).*",
             "Sesungguhnya kejujuran dalam tawar-menawar membeli makanan di pasar adalah terlalu kecil untuk diraikan dan diberi perhatian sebesar ini oleh tokoh genius terbilang ini; sebaliknya beliau memaksudkan suatu makna yang lebih mendalam di sebalik itu, makna yang hanya difahami oleh tokoh-tokoh pejuang dakwah.",
             "Kejujuran sebegini telah dihayati sepenuhnya oleh seorang al-Hafiz, ahli hadis terkemuka, Ishaq bin Rahawaih al-Hanzhali *raḥimahullāh*—",
             "—di mana beliau berpegang teguh dengannya, lantas kejujuran itu membawanya ke puncak kepimpinan (*imamah*) dan pengaruh yang disegani di seluruh ufuk penjuru dunia. Sehinggakan murid beliau, Imam al-Darimi *raḥimahullāh* menegaskan:",
@@ -3571,12 +8740,105 @@ const ALAWAIQ_DATA = {
             {
               "id": 140,
               "number": 140,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 1, hlm. 391."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 391."
             },
             {
               "id": 141,
               "number": 141,
               "text": "Al-Subki, *Tabaqat al-Syafi'iyah al-Kubra*, jld. 2, hlm. 86."
+            }
+          ],
+          "title_ar": "النُّورُ الثَّانِي عَشَرَ: الْمُبَالَغَةُ فِي الصِّدْقِ يَوْمَ الْفِتْنَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّانِي عَشَرَ، وَتَنْبَعِثُ بِشُعَاعِ: الْمُبَالَغَةِ فِي الصِّدْقِ يَوْمَ الْفِتْنَةِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّهُ لَا طَرِيقَ أَقْرَبُ مِنَ الصِّدْقِ."
+            },
+            {
+              "type": "text",
+              "text": "وَحِينَ تَابَ اللَّهُ عَلَى كَعْبِ بْنِ مَالِكٍ رَضِيَ اللَّهُ عَنْهُ لَمَّا افْتُتِنَ فَتَخَلَّفَ فِي الثَّلَاثَةِ الَّذِينَ خُلِّفُوا، قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا رَسُولَ اللَّهِ: إِنَّ اللَّهَ إِنَّمَا نَجَّانِي بِالصِّدْقِ، وَإِنَّ مِنْ تَوْبَتِي أَنْ لَا أُحَدِّثَ إِلَّا صِدْقاً مَا بَقِيتُ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَغَدَا الصِّدْقُ مِنْ يَوْمِ اخْتَارَهُ كَعْبٌ سُنَّةً لِتَوْبَةِ الْمُفْتَتِنِينَ، وَكِفَايَةً لِاحْتِيَاطِ الْحَذِرِينَ."
+            },
+            {
+              "type": "text",
+              "text": "صِدْقاً يَتَجَاوَزُ مِقْدَارَهُ الْعُرْفِيَّ الَّذِي تَدِينُ بِفَضِيلَتِهِ كُلُّ الْأُمَمِ حِينَ يَتَعَامَلُ أَفْرَادُهَا فِي أَسْوَاقِهِمْ وَزِيجَاتِهِمْ، وَيَتَعَدَّاهُ، لِيَكُونَ نَوْعاً مِنَ الْحَسَاسِيَةِ الْإِيمَانِيَّةِ تَسْتَشْعِرُ الرَّقَابَةَ الرَّبَّانِيَّةَ، حِينَ تُرْسِلُ الْفِتَنُ الْمُتَرَبِّصَةُ لِغَزْوِنَا مَنْ يُوَسْوِسُ فِي صُدُورِنَا وَيُشَجِّعُنَا عَلَى الِانْتِصَارِ لِنُفُوسِنَا عِنْدَ الْخِلَافِ بِزِيَادَةِ كَلِمَةٍ نَتَأَوَّلُ فِي إِضَافَتِهَا أَنَّهَا تُفَسِّرُ كَلَامَ الْمُخَالِفِ، أَوْ بِحَذْفِ كَلِمَةٍ بِتَأْوِيلٍ مُقَارِبٍ، أَوْ بِاخْتِيَارِ لَهْجَةٍ لِرِوَايَةِ الْكَلَامِ تَصْرِفُهُ مِنْ مَقَاصِدِهِ الظَّاهِرَةِ وَتُحَمِّلُهُ مَا لَا يَحْتَمِلُ مِنَ الْمَعَانِي الْمَعِيبَةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنِ انْضَافَ إِلَى مِثْلِ هَذِهِ الْكَذْبَةِ فِي الزِّيَادَةِ، أَوِ النُّقْصَانِ، أَوْ لَهْجَةِ الرِّوَايَةِ، نَشْرٌ لَهَا فِي الْمَجَالِسِ، وَسَفَرٌ رَسَّلَ صَاحِبَهَا بِهَا فِي الْأَقْطَارِ وَالْأَمْصَارِ: خِيفَ عَلَى صَاحِبِهَا أَنْ يَكُونَ ذَاكَ الرَّجُلَ الَّذِي رَآهُ النَّبِيُّ ﷺ فِي رُؤْيَاهُ الْمُرْعِبَةِ الْمُخِيفَةِ لَمَّا أَتَاهُ آتِيَانِ فَانْطَلَقَا بِهِ، فَمَرَّا بِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(عَلَى رَجُلٍ مُسْتَلْقٍ لِقَفَاهُ، وَإِذَا آخَرُ قَائِمٌ عَلَيْهِ بِكَلُّوبٍ مِنْ حَدِيدٍ، وَإِذَا هُوَ يَأْتِي أَحَدَ شِقَّيْ وَجْهِهِ، فَيُشَرْشِرُ شِدْقَهُ إِلَى قَفَاهُ، وَمَنْخَرَهُ إِلَى قَفَاهُ، وَعَيْنَهُ إِلَى قَفَاهُ، ثُمَّ يَتَحَوَّلُ إِلَى الْجَانِبِ الْآخَرِ فَيَفْعَلُ بِهِ مِثْلَ مَا فَعَلَ بِالْجَانِبِ الْأَوَّلِ، فَمَا يَفْرُغُ مِنْ ذَلِكَ الْجَانِبِ حَتَّى يَصِحَّ ذَلِكَ الْجَانِبُ كَمَا كَانَ، ثُمَّ يَعُودُ عَلَيْهِ فَيَفْعَلُ مِثْلَ مَا فَعَلَ الْمَرَّةَ الْأُولَى.\nقَالَ: قُلْتُ: سُبْحَانَ اللَّهِ! مَا هَذَا؟\nقَالَا:\nإِنَّهُ الرَّجُلُ يَغْدُو مِنْ بَيْتِهِ فَيَكْذِبُ الْكَذْبَةَ تَبْلُغُ الْآفَاقَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَرَسُولُ اللَّهِ ﷺ لَا يَرَى إِلَّا حَقّاً."
+            },
+            {
+              "type": "text",
+              "text": "فَلْيَحْذَرْ صَاحِبُ الْهَوَى أَنْ يَكْذِبَ كَذْبَةً يَنْصُرُ بِهَا هَوَاهُ إِلَى حِينٍ سَرِيعِ الزَّوَالِ، فَتَبْلُغَ كَذْبَتُهُ الْآفَاقَ، وَيَحْمِلَهَا الْبَرِيدُ، وَتَنْزِلَ بِهَا حُرُوفُ الْمَطَابِعِ، فَتَزِلَّ بِهَا أَقْدَامٌ، فَيَفْعَلَ الزَّبَانِيَةُ بِشِدْقِهِ وَمَنْخَرِهِ وَعَيْنِهِ مِثْلَ مَا فَعَلُوا بِهَذَا الَّذِي رَآهُ النَّبِيُّ ﷺ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِمِثْلِ هَذَا كَانَ عُقَلَاءُ النَّاسِ دَوْماً يَرَوْنَ لِلصِّدْقِ مَكَانَةً أَرْفَعَ مِنْ مَكَانَتِهِ الَّتِي يَرَاهَا لَهُ الْعَامَّةُ، مِثْلِ إِيَاسِ بْنِ مُعَاوِيَةَ بْنِ قُرَّةَ الَّذِي هُوَ مِنْ سَادَةِ الثِّقَاتِ وَدُهَاةِ الْعُلَمَاءِ، فَإِنَّهُ كَانَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(امْتَحَنْتُ خِصَالَ الرِّجَالِ، فَوَجَدْتُ أَشْرَفَهَا: صِدْقَ اللِّسَانِ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّ صِدْقاً فِي مُسَاوَمَةٍ عَلَى شِرَاءِ طَعَامٍ فِي سُوقٍ لَهُوَ أَهْوَنُ مِنْ أَنْ يَحْفِلَ بِهِ هَذَا النَّابِغَةُ هَذَا الِاحْتِفَالَ، لَكِنَّهُ كَانَ يُرِيدُ مَعْنىً وَرَاءَ ذَلِكَ، يَعْرِفُهُ الرِّجَالُ."
+            },
+            {
+              "type": "text",
+              "text": "صِدْقاً عَرَفَهُ الْحَافِظُ الْمُحَدِّثُ إِسْحَاقُ بْنُ رَاهَوَيْهِ الْحَنْظَلِيُّ، فَتَنَاوَلَهُ، فَأَدَّى بِهِ إِلَى الْإِمَامَةِ وَسِيَادَةِ الْآفَاقِ، فَقَالَ تِلْمِيذُهُ الْإِمَامُ الدَّارِمِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(سَادَ إِسْحَاقُ أَهْلَ الْمَشْرِقِ وَالْمَغْرِبِ بِصِدْقِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَثِقَاتُ الْمُحَدِّثِينَ الصَّادِقِينَ مِنْ أَهْلِ زَمَانِهِ كَثِيرٌ عَدَدُهُمْ أُلُوفٌ بَعْدَ أُلُوفٍ، لَكِنَّهَا الْمُبَالَغَةُ فِي الصِّدْقِ سَوَّدَتْ إِسْحَاقَ عَلَيْهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْقَلْبُ الْحَيُّ يَرَى فِي تَوْبَةِ كَعْبٍ وَطَرِيقِ إِسْحَاقَ مَوَاعِظَ، وَدَعْوَةً لِلِاقْتِدَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِلْمَفْتُونِ مَا يَخْتَارُ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٨/٦."
+            },
+            {
+              "number": 2,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٥٦/٩."
+            },
+            {
+              "number": 3,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٣٩١/١."
+            },
+            {
+              "number": 4,
+              "text": "طَبَقَاتُ الشَّافِعِيَّةِ ٨٦/٢."
             }
           ]
         }
@@ -3610,7 +8872,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 135,
           "number": 135,
-          "text": "Ibnu Rajab al-Hanbali, *Dzail Tabaqat al-Hanabilah*, jld. 1, hlm. 205."
+          "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 205."
         },
         {
           "id": 136,
@@ -3635,7 +8897,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 140,
           "number": 140,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 1, hlm. 391."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 391."
         },
         {
           "id": 141,
@@ -3669,7 +8931,35 @@ const ALAWAIQ_DATA = {
             "Oleh sebab itulah hikmah 'Umariyah menjadi tangga pendakian bagi orang yang ingin mendalami ilmu. Oleh sebab itu jua beliau mendahului orang lain.",
             "Dan oleh sebab itu jualah... beliau menjadi pemenang..."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "النَّجْوَى طَرِيقُ الْبَطَالَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "رَائِعٌ هُوَ فِقْهُ الْفَارُوقِ حَقّاً."
+            },
+            {
+              "type": "text",
+              "text": "فَالْحِكَمُ الْعُمَرِيَّةُ، فِي إِجْمَالِ قَوَاعِدِ الْإِيمَانِ وَمَوَازِينِ الْإِسْلَامِ وَأُصُولِ الدَّعْوَةِ، هِيَ أَوْضَحُ وَأَحْسَنُ تَفْسِيرٍ شَامِلٍ لِلْقُرْآنِ الْكَرِيمِ وَلِحَدِيثِ رَسُولِ اللَّهِ ﷺ، وَيَشْعُرُ الْفَاحِصُ لِأَقْوَالِهِ رَضِيَ اللَّهُ عَنْهُ أَنَّهَا نِتَاجُ تَأَمُّلٍ، صَنَّفَ عُمَرُ خِلَالَهُ النُّصُوصَ التَّفْصِيلِيَّةَ وَجُزْئِيَّاتِ الشَّرِيعَةِ وَالْعَقِيدَةِ إِلَى مَجَامِيعَ مُتَقَارِبَةٍ فِي مَعَانِيهَا وَعِلَلِهَا، وَأَلْحَقَ كُلَّ حُكْمٍ بِنَظِيرِهِ وَشَبَهِهِ، ثُمَّ رَأَى مِنْ بَعْدُ الْقَاسِمَ الْمُشْتَرَكَ الَّذِي يَنْظِمُ كُلَّ مَجْمُوعَةٍ، فَاسْتَلَّ مِنْ ذَاكَ الْقَاسِمِ قَاعِدَةً أَوْ مِيزَاناً أَوْ أَصْلاً."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ نَمَطٌ مِنَ الِاجْتِهَادِ الِاسْتِنْبَاطِيِّ الَّذِي لَمْ يُفْصِحْ عَنْ خُطُوَاتِهِ عُمَرُ، وَلَمْ يُسَجِّلْ مَرَاحِلَهُ أَحَدٌ، وَلَكِنَّ مَنْ يُعَانِي التَّفَقُّهَ يُدْرِكُ أَنَّهُ مِنَ الْمُفْتَرَضَاتِ الْبَدِيهِيَّةِ الَّتِي كَانَتْ سَابِقَةً حَتْماً لِنُطْقِ الرَّاشِدِ الثَّانِي رَضِيَ اللَّهُ عَنْهُ بِمَا نَطَقَ، فَإِنَّ الْحِكْمَةَ تَنْقَدِحُ فِي قَلْبِهِ فِي سَاعَةِ تَفَكُّرٍ، فَتَظَلُّ تَتَقَلَّبُ وَتَجِيشُ فِي صَدْرِهِ مُدَّةً، حَتَّى تُصَادِفَ ذُرْوَةَ خُشُوعٍ فِي إِحْدَى صَلَوَاتِهِ، فَيَرْجَحُ عِنْدَهُ صَوَابُهَا مَعَ ذَاكَ التَّصَاعُدِ، فَيُدِعُهَا بَعْدَ انْفِلَاتِهِ مِنْ صَلَاتِهِ مَوْعِظَةً سَائِرَةً عَلَى مَدَى الْأَجْيَالِ لِأُولِي الِاعْتِبَارِ."
+            },
+            {
+              "type": "text",
+              "text": "كُلُّ فِقْهِهِ وَفِعْلِهِ كَانَ كَذَلِكَ رَضِيَ اللَّهُ عَنْهُ، حَتَّى إِنَّهُ كَانَ يُخَطِّطُ لِجُيُوشِ الْفُتُوحِ وَهُوَ فِي صَلَاتِهِ، كَمَا أَخْبَرَ عَنْ نَفْسِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ كَانَتِ الْحِكْمَةُ الْعُمَرِيَّةُ مِرْقَاةَ الْمُتَفَقِّهِ. وَلِذَلِكَ كَانَ السَّابِقَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ أَيْضاً ... كَانَ الْمُنْتَصِرَ ..."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c16_s1",
@@ -3717,6 +9007,107 @@ const ALAWAIQ_DATA = {
               "number": 144,
               "text": "Ibnu Taimiyah, *Majmu' al-Fatāwā*, jld. 10, hlm. 301."
             }
+          ],
+          "title_ar": "الْفِتَنُ بَقِيَّةُ جَاهِلِيَّةٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْفِتَنُ بَقِيَّةُ جَاهِلِيَّةٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَمَقَالَتُهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّمَا تُنْقَضُ عُرَى الْإِسْلَامِ عُرْوَةً عُرْوَةً: إِذَا نَشَأَ فِي الْإِسْلَامِ مَنْ لَمْ يَعْرِفِ الْجَاهِلِيَّةَ.)"
+            },
+            {
+              "type": "text",
+              "text": "مَقَالَةٌ جَمَعَتْ كُلَّ ضُرُوبِ فِقْهِهِ ذَاكَ، فَهِيَ قَاعِدَةٌ إِيمَانِيَّةٌ إِنْ شِئْتَ، وَهِيَ مِيزَانٌ، كَمَا أَنَّهَا أَصْلٌ مِنْ أُصُولِ الدَّعْوَةِ أَصِيلٌ."
+            },
+            {
+              "type": "text",
+              "text": "لَا بُدَّ مِنْ مَعْرِفَةِ الْجَاهِلِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "يُسَمِّيهَا الْجَاهِلِيَّةَ مُتَابَعَةً لِلْقُرْآنِ وَلِرَسُولِ اللَّهِ ﷺ، وَهِيَ الشَّرُّ كَذَلِكَ، وَالشِّرْكُ، صَغِيراً كَانَ أَمْ كَبِيراً، وَحُكْمُ الطَّاغُوتِ. وَهِيَ الْمَعَاصِي غَيْرُ الْمُكَفِّرَةِ صَاحِبَهَا أَيْضاً."
+            },
+            {
+              "type": "text",
+              "text": "كُلُّ ذَلِكَ يَعْنِيهِ عُمَرُ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَشْهَدُ لَنَا فِي أَنَّهَا الْمَعَاصِي أَيْضاً، لَمَمُهَا وَكَبَائِرُهَا، قَوْلُ رَسُولِ اللَّهِ ﷺ لِأَبِي ذَرٍّ حِينَ عَيَّرَ بِلَالاً بِأُمِّهِ السَّوْدَاءِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّكَ امْرُؤٌ فِيكَ جَاهِلِيَّةٌ)"
+            },
+            {
+              "type": "text",
+              "text": "فَسَمَّاهَا جَاهِلِيَّةً، لِأَنَّهَا بَقِيَّةٌ بَاقِيَةٌ مِنْ خُلُقِ الْجَاهِلِيَّةِ وَإِنْ لَمْ تَنْقُلْ أَبَا ذَرٍّ وَرَاءَ حَائِطِ الْإِسْلَامِ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الْبُخَارِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْمَعَاصِي مِنْ أَمْرِ الْجَاهِلِيَّةِ، وَلَا يُكَفَّرُ صَاحِبُهَا بِارْتِكَابِهَا إِلَّا بِالشِّرْكِ، لِقَوْلِ النَّبِيِّ ﷺ: إِنَّكَ امْرُؤٌ فِيكَ جَاهِلِيَّةٌ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ ابْنُ حَجَرٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَيْ إِنَّ كُلَّ مَعْصِيَةٍ تُؤْخَذُ مِنْ تَرْكِ وَاجِبٍ أَوْ فِعْلِ مُحَرَّمٍ فَهِيَ مِنْ أَخْلَاقِ الْجَاهِلِيَّةِ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَكَذَا تَوَافَقَ رَأْيُ عُمَرَ مَعَ فِعْلِ حُذَيْفَةَ بْنِ الْيَمَانِ فِي سُؤَالِهِ الرَّسُولَ ﷺ عَنِ الشَّرِّ وَالْفِتَنِ مِمَّا عَرَفْنَاهُ عَنْهُ حِينَ رُؤْيَتِنَا الْمَاضِيَةِ لِدَوْرِ الصَّخَبِ فِي إِجْلَاءِ الْخَيْرِ. وَالْفِتْنَةُ مَعْصِيَةٌ، فَهِيَ جَاهِلِيَّةٌ وَإِنْ لَمْ تَسْحَبْ صِفَةَ الْكُفْرِ عَلَى مُقَارِفِهَا، وَلَا بُدَّ مِنْ مَعْرِفَتِنَا بِهَا، وَتَفْقِيهِ الدُّعَاةِ بِأَوْصَافِهَا وَعِلَاجِهَا، وَإِلَّا نُقِضَ الْإِسْلَامُ عُرْوَةً بَعْدَ عُرْوَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "بَلِ الْحَقِيقَةُ أَنَّ التَّفَرُّقَ وَالْخِلَافَ كَانَ مِنْ أَبْرَزِ ظَوَاهِرِ جَاهِلِيَّةِ الْعَرَبِ، وَأَوْلَى الْمَعَاصِي بِتَطَرُّقِ فِقْهِ الدَّعْوَةِ لَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَذَلِكَ مُبَرِّرٌ جَدِيدٌ، عُمَرِيُّ النِّسْبَةِ، يُشَجِّعُ بُحُوثَنَا عَلَى فَضْحِ أَبَاطِيلِ الْفِتَنِ وَالْمُفْتَتِنِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْفِتَنُ أَنْوَاعٌ وَضُرُوبٌ، مِنْهَا الَّتِي فِي الْعَقِيدَةِ، وَمِنْهَا الَّتِي فِي التَّعَامُلِ وَالسُّلُوكِ وَالْحَلَالِ وَالْحَرَامِ. وَمِنْهَا الطَّفِيفَةُ، وَمِنْهَا الْغَلِيظَةُ. وَنَحْنُ نَتَعَلَّمُ مِنْهَا هَا هُنَا فِتَنَ التَّعَامُلِ الْجَمَاعِيِّ الَّتِي تَطْرَأُ عَلَى الْمَجْمُوعَةِ الْمُتَعَاهِدَةِ عَلَى الدَّعْوَةِ إِلَى اللَّهِ، السَّاعِيَةِ لِإِقَامَةِ حُكْمِ اللَّهِ، أَوِ الْحَاكِمَةِ بِهِ."
+            },
+            {
+              "type": "text",
+              "text": "يَجِبُ أَنْ نَعْرِفَ جَاهِلِيَّةَ الْخِلَافِ وَخَلْعِ الطَّاعَةِ وَنَكْثِ الْعَهْدِ وَالتَّخْذِيلِ، وَإِلَّا نُقِضَتْ وَهُدِمَتْ عُرَى الدَّعْوَةِ عُرْوَةً إِثْرَ عُرْوَةٍ وَتَقَاعَدَ الدُّعَاةُ عَنِ الْعَمَلِ فَوْجاً تِلْوَ فَوْجٍ، وَارْتَفَعَتْ مَعَانِي الْأُخُوَّةِ مِنْ سَاحَتِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ ابْنُ تَيْمِيَّةَ رَحِمَهُ اللَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَهُوَ كَمَا قَالَ عُمَرُ. فَإِنَّ كَمَالَ الْإِسْلَامِ هُوَ الْأَمْرُ بِالْمَعْرُوفِ وَالنَّهْيُ عَنِ الْمُنْكَرِ، وَتَمَامُ ذَلِكَ بِالْجِهَادِ فِي سَبِيلِ اللَّهِ.\nوَمَنْ نَشَأَ فِي الْمَعْرُوفِ لَمْ يَعْرِفْ غَيْرَهُ فَقَدْ لَا يَكُونُ عِنْدَهُ مِنَ الْعِلْمِ بِالْمُنْكَرِ وَضَرَرِهِ مَا عِنْدَ مَنْ عَلِمَهُ، وَلَا يَكُونُ عِنْدَهُ مِنَ الْجِهَادِ لِأَهْلِهِ مَا عِنْدَ الْخَبِيرِ بِهِمْ، وَلِهَذَا يُوجَدُ عِنْدَ الْخَبِيرِ بِالشَّرِّ وَأَسْبَابِهِ — إِذَا كَانَ حَسَنَ الْقَصْدِ عِنْدَهُ — مِنَ الِاحْتِرَازِ عَنْهُ وَمَنْعِ أَهْلِهِ وَالْجِهَادِ لَهُمْ مَا لَيْسَ عِنْدَ غَيْرِهِ.\nوَلِهَذَا كَانَ الصَّحَابَةُ رَضِيَ اللَّهُ عَنْهُمْ أَعْظَمَ إِيمَاناً وَجِهَاداً مِمَّنْ بَعْدَهُمْ، لِكَمَالِ مَعْرِفَتِهِمْ بِالْخَيْرِ وَالشَّرِّ، وَكَمَالِ مَحَبَّتِهِمْ لِلْخَيْرِ وَبُغْضِهِمْ لِلشَّرِّ، لِمَا عَلِمُوهُ مِنْ حُسْنِ حَالِ الْإِسْلَامِ وَالْإِيمَانِ وَالْعَمَلِ الصَّالِحِ، وَقُبْحِ حَالِ الْكُفْرِ وَالْمَعَاصِي) (١)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٥/١."
+            },
+            {
+              "number": 2,
+              "text": "فَتْحُ الْبَارِي ٩٢/١."
+            },
+            {
+              "number": 3,
+              "text": "مَجْمُوعُ الْفَتَاوَى ٣٠١/١٠."
+            }
           ]
         },
         {
@@ -3742,6 +9133,55 @@ const ALAWAIQ_DATA = {
               "number": 145,
               "text": "Ibnu Taimiyah, *Majmu' al-Fatāwā*, jld. 10, hlm. 302."
             }
+          ],
+          "title_ar": "وَعْيٌ يَفْضَحُ الْمُخَادِعَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "وَعْيٌ يَفْضَحُ الْمُخَادِعَ"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ حِكْمَةِ عُمَرَ فِي هَذَا الْبَابِ أَيْضاً قَوْلُهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَسْتُ بِخَبٍّ، وَلَا يَخْدَعُنِي الْخَبُّ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَالْخَبُّ، بِفَتْحِ الْخَاءِ وَكَسْرِهَا، هُوَ: الْمُخَادِعُ الْخَبِيثُ الَّذِي يَسْعَى بَيْنَ النَّاسِ بِالْفَسَادِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الدَّعْوَةُ مُبَارَكَةٌ، تُرَبِّي أَبْنَاءَهَا عَلَى أَنْ لَا يَكُونُوا أَخْبَاباً، بَلْ تُؤَلِّفُ أَرْوَاحَهُمْ، وَتُرِيهِمْ أَنْوَارَ الْفِطْنَةِ، وَتُعَلِّمُهُمُ النِّيَّةَ الصَّالِحَةَ وَالْقَوْلَ الطَّيِّبَ، وَتُحَذِّرُهُمْ سِهَامَ الشَّيْطَانِ، وَالتَّأْوِيلَ الْمُسْتَدْرِجَ، ثُمَّ تُوَجِّهُ الرَّهْطَ الْمُخْطِئَ مِنْهُمْ نَحْوَ تَرْبِيَةٍ تَسْتَدْرِكُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّهَا دَعْوَةٌ مُفَتَّحَةُ الْأَبْوَابِ، قَدْ يَخْتَلِسُ الْخَبُّ فُرْصَةً، فَيَلِجُ عَلَى حِينِ غَفْلَةٍ مِنَ الْحَارِسِ، وَيَتَخَفَّى دَهْراً."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ وَجَبَ عَلَى هَذِهِ الدَّعْوَةِ الْمُبَارَكَةِ أَنْ تُرَبِّيَ أَبْنَاءَهَا أَيْضاً عَلَى اكْتِشَافِ مُخَادَعَةِ الْخَبِّ، كُلِّ خَبٍّ، وَتَصِفَ لَهُمْ لَحْنَ قَوْلِهِ، وَظُلُمَاتِ دُرُوبِهِ، وَخُرُوقَ اسْتِدْلَالَاتِهِ."
+            },
+            {
+              "type": "quote",
+              "text": "(فَالْقَلْبُ السَّلِيمُ الْمَحْمُودُ هُوَ الَّذِي يُرِيدُ الْخَيْرَ لَا الشَّرَّ، وَكَمَالُ ذَلِكَ بِأَنْ يَعْرِفَ الْخَيْرَ وَالشَّرَّ، فَأَمَّا مَنْ لَا يَعْرِفُ الشَّرَّ فَذَاكَ نَقْصٌ فِيهِ لَا يُمْدَحُ بِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "قَالَهَا ابْنُ تَيْمِيَّةَ ثَانِيَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ كَانَ الْجَدَلُ، وَالْكَذْبَةُ الَّتِي تَطُوفُ الْآفَاقَ، مِنْ آخِرِ أَسَالِيبِ الْأَخْبَابِ الَّتِي فَضَحَتْهَا أَنْوَارُنَا، وَمَا زَالَتِ الْفِطْنَةُ، الْعُمَرِيَّةُ السَّمْتِ، تَتَوَهَّجُ، لِتُؤْنِسَ مَسِيرَتَكَ بِلَأْلَأَةِ أَلْوَانِ طَيْفِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مَجْمُوعُ الْفَتَاوَى ٣٠٢/١٠."
+            }
           ]
         },
         {
@@ -3749,7 +9189,7 @@ const ALAWAIQ_DATA = {
           "title": "Cahaya Ke-13: Meninggalkan Bisikan Rahsia",
           "summary": "* **Sebab & Hikmah Tindakan Penyingkiran (*Al-Iqsa'*):**\n\n  Penyingkiran atau penggantungan seseorang anggota daripada saf adalah tindakan pembedahan yang pahit tetapi wajib diambil apabila anggota tersebut enggan bertaubat, menyebarkan perpecahan, atau menjadi duri dalam daging.\n\n* **Menjaga Keselamatan Majoriti Saf:**\n\n  Kesucian dan keutuhan jemaah mengatasi kepentingan individu. Membiarkan anasir perosak demi menjaga hati individu akan membinasakan keseluruhan saf.\n\n* **Adab Menghadapi Penyingkiran:**\n\n  Jika seseorang disingkirkan kerana salah faham atau ijtihad pimpinan, dia wajib bersabar, tidak membalas dendam dengan membuka rahsia jemaah, dan terus beramal sebagai muslim biasa sambil menanti rahmat Allah.",
           "paragraphs": [
-            "Sesungguhnya majlis-majlis orang yang beriman tidak mengenali matlamat melainkan pertambahan iman semata-mata. Abdullah bin Rawahah RA pernah memegang tangan Abu al-Dardā’' RA seraya berkata:",
+            "Sesungguhnya majlis-majlis orang yang beriman tidak mengenali matlamat melainkan pertambahan iman semata-mata. Abdullah bin Rawahah RA pernah memegang tangan Abu al-Dardā’ RA seraya berkata:",
             "> **«تَعَالَ نُؤْمِنْ سَاعَةً»**  <span class=\"fn-ref\" data-fn-id=\"146\" title=\"Ibnu al-Mubarak, Kitab al-Zuhd, hlm. 490.\">[146]</span>   \n> *(Marilah kita memperbaharui dan menambah iman kita untuk sesaat).*",
             "Lalu kedua-duanya saling memperingatkan tentang urusan keimanan, saling berkenalan—",
             "—mengenai laluan-laluan taubat, serta saling berpesan agar bersedekah, melakukan kebajikan, atau mendamaikan perselisihan sesama manusia.",
@@ -3778,6 +9218,83 @@ const ALAWAIQ_DATA = {
               "number": 147,
               "text": "*Sahih al-Bukhārī*, jld. 1, hlm. 35."
             }
+          ],
+          "title_ar": "النُّورُ الثَّالِثَ عَشَرَ: تَرْكُ النَّجْوَى",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّالِثَ عَشَرَ، مِنْ شَمْسِ: تَرْكِ النَّجْوَى"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ مَجَالِسَ الْمُؤْمِنِينَ لَمْ تَعْرِفْ إِلَّا زِيَادَةَ الْإِيمَانِ لَهَا هَدَفاً، وَكَانَ ابْنُ رَوَاحَةَ يَأْخُذُ بِيَدِ أَبِي الدَّرْدَاءِ، رَضِيَ اللَّهُ عَنْهُمَا، وَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(تَعَالَ نُؤْمِنْ سَاعَةً) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَيَتَذَاكَرَانِ أَمْرَ الْإِيمَانِ، وَيَتَعَرَّفَانِ عَلَى مَسَالِكِ التَّوْبَةِ، وَيَتَآمَرَانِ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَاحٍ بَيْنَ النَّاسِ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ يَأْمُرُ أَبَا بَكْرِ بْنَ عَمْرِو بْنِ حَزْمٍ، رَحِمَهُمَا اللَّهُ، بِالْجُلُوسِ لِلتَّعْلِيمِ، وَيَقُولُ لَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَلْتَجْلِسُوا، حَتَّى يَعْلَمَ مَنْ لَا يَعْلَمُ، فَإِنَّ الْعِلْمَ لَا يَهْلِكُ حَتَّى يَكُونَ سِرّاً.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَجَعَلَ أَحْمَدُ بْنُ أَبِي الْحَوَارِيِّ الدِّمَشْقِيُّ الْمُجَالَسَةَ دَوَاءَ قَسْوَةِ الْقَلْبِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا رَأَيْتَ مِنْ قَلْبِكَ قَسْوَةً فَجَالِسِ الذَّاكِرِينَ، وَاصْحَبِ الزَّاهِدِينَ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَمَجَالِسُ الْمُؤْمِنِ عَزِيزَةٌ، وَلَا يَنْبَغِي لَهُ أَنْ يَجْلِسَ إِلَّا بِنِيَّةِ أَنْ يُؤْمِنَ سَاعَةً ثُمَّ يَقُومَ، مُتَدَاوِلاً آيَةً أَوْ حَدِيثاً أَوْ وَصِيَّةَ حَكِيمٍ مِنْ صَالِحِ الْمُؤْمِنِينَ، وَلَيْسَ مِنْ حَقِّهِ أَنْ يَمِيلَ بِالْجَالِسِينَ مَعَهُ إِلَى نَقْدِ اجْتِهَادَاتِ قَادَتِهِ بِمَا يَهَابُ أَنْ يَذْكُرَهُ لَهُمْ صَرِيحاً."
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ غَدَوَاتُ الْمُؤْمِنِينَ وَرَوْحَاتُهُمْ، فَإِنَّهَا ثَمِينَةٌ مِثْلُ مَجَالِسِهِمْ، وَمَنْ لَمْ يَجِدْ عِنْدَ الَّذِينَ حَوْلَهُ فِقْهاً فَإِنَّ عَلَيْهِ أَنْ يَسِيحَ طَلَباً لَهُ، كَمَا كَانَ التَّابِعِيُّ عَلْقَمَةُ بْنُ قَيْسٍ النَّخَعِيُّ الْكُوفِيُّ يَقُولُ لِأَصْحَابِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(امْشُوا بِنَا نَزْدَدْ إِيمَاناً، يَعْنِي يَتَفَقَّهُونَ.)"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ يَذْهَبُ إِلَى مَنْ يَرْجُو أَنْ يُلِينَ لَهُ قَلْبَهُ، إِذَا أَلْهَاهُ الصَّفْقُ بِالْأَسْوَاقِ وَأَحَادِيثُ الرَّوَاتِبِ وَفَرْقُ الْأَسْعَارِ، كَمَا كَانَ التَّابِعِيُّ مَيْمُونُ بْنُ مِهْرَانَ يَذْهَبُ إِلَى سَيِّدِ التَّابِعِينَ الْحَسَنِ الْبَصْرِيِّ وَيَطْرُقُ بَابَهُ وَيَقُولُ لَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا أَبَا سَعِيدٍ: قَدْ آنَسْتُ مِنْ قَلْبِي غِلَاظَةً، فَاسْتَلِنْ لِي مِنْهُ)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ لَمْ يَجِدِ الصَّاحِبَ الْجَلِيسَ الصَّالِحَ، وَالْمُدَاوِيَ الْمُلَيِّنَ، فَإِنَّ أَمَامَهُ خَلْوَةَ سَاعَةٍ تُذِيقُهُ حَقِيقَةَ اللَّذَّةِ، فَإِنَّهُ (مَا تَلَذَّذَ الْمُتَلَذِّذُونَ بِمِثْلِ الْخَلْوَةِ بِمُنَاجَاةِ اللَّهِ عَزَّ وَجَلَّ.)، كَمَا يَقُولُ التَّابِعِيُّ مُسْلِمُ بْنُ يَسَارٍ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ أَمَامَهُ الْمِحْرَابُ، يُذَكِّرُهُ بِهِ التَّابِعِيُّ بَكْرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ وَيَتَسَاءَلُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ مِثْلُكَ يَا ابْنَ آدَمَ؟\nخُلِّيَ بَيْنَكَ وَبَيْنَ الْمِحْرَابِ تَدْخُلُ مِنْهُ إِذَا شِئْتَ عَلَى رَبِّكَ، لَيْسَ بَيْنَكَ وَبَيْنَهُ حِجَابٌ وَلَا تَرْجُمَانٌ)."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "كِتَابُ الزُّهْدِ لِابْنِ الْمُبَارَكِ / ٤٩٠."
+            },
+            {
+              "number": 2,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٣٥/١."
+            }
           ]
         },
         {
@@ -3796,7 +9313,7 @@ const ALAWAIQ_DATA = {
             "—kepada tindakan membelot (*al-khuruj*) dan memungkiri bay‘ah. Ia tidak lebih daripada peringkat awal bagi sesiapa yang melangkah di lorong fitnah, sama ada dia menyedarinya ataupun tidak. Hujah yang dikemukakan oleh orang yang berbisik-bisik tidak berbeza dengan hujah yang dipegang oleh pemberontak Khawarij; kedua-duanya mendakwa bermatlamatkan maslahat Islam dan menganggap diri mereka sedang melakukan sejenis ibadah, padahal kesilapan membelenggu mereka sepenuhnya:",
             "> **كُلُّ الخَوَارِجِ مُخْطٍ فِي مَقَالَتِهِ ... وَإِنْ تَعَبَّدَ فِيمَا قَالَ وَاجْتَهَدَا**  \n> *(Setiap kaum Khawarij adalah tersilap dalam dakwaannya ... sekalipun dia beribadah dan bersungguh-sungguh berijtihad dalam apa yang dikatakannya).*",
             "Ketetapan-ketetapan Sayyid Quṭb *raḥimahullāh* mengenai ruang lingkup bisikan rahsia (*al-najwa*) yang dicela di dalam al-Quran al-Karim amat bertepatan dengan apa yang kita perkatakan ini. Pandangan beliau melangkah jauh melangkaui sangkaan sesetengah pihak yang menyangka bahawa Allah Taala mencela bisikan rahsia pada zaman kehidupan Rasulullah SAW sahaja. Beliau mengulas firman Allah yang mulia:",
-            "> **«لَا خَيْرَ فِي كَثِيرٍ مِنْ نَجْوَاهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَاحٍ بَيْنَ النَّاسِ، وَمَنْ يَفْعَلْ ذَلِكَ ابْتِغَاءَ مَرْضَاةِ اللهِ فَسَوْفَ نُؤْتِيهِ أَجْراً عَظِيماً»**  \n> *(Tidak ada kebaikan pada kebanyakan bisikan-bisikan rahsia mereka, melainkan bisikan orang yang menyuruh bersedekah, atau berbuat kebaikan, atau mendamaikan perselisihan antara manusia. Dan sesiapa yang berbuat demikian kerana mencari keredaan Allah, maka Kami akan memberikannya ganjaran pahala yang amat besar).* [Surah an-Nisa': 114]",
+            "> **«لَا خَيْرَ فِي كَثِيرٍ مِنْ نَجْوَاهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَاحٍ بَيْنَ النَّاسِ، وَمَنْ يَفْعَلْ ذَلِكَ ابْتِغَاءَ مَرْضَاةِ اللهِ فَسَوْفَ نُؤْتِيهِ أَجْراً عَظِيماً»**  \n> *(Tidak ada kebaikan pada kebanyakan bisikan-bisikan rahsia mereka, melainkan bisikan orang yang menyuruh bersedekah, atau berbuat kebaikan, atau mendamaikan perselisihan antara manusia. Dan sesiapa yang berbuat demikian kerana mencari keredaan Allah, maka Kami akan memberikannya ganjaran pahala yang amat besar).* [Surah al-Nisā’: 114]",
             "Beliau berkata:",
             "> *(Sesungguhnya larangan daripada berbisik-bisik rahsia telah berulang kali ditegaskan dalam al-Quran; iaitu apabila satu kelompok berhimpun secara terpencil jauh daripada jemaah Muslimah dan kepimpinan Muslimah untuk merancang pakatan pada waktu malam...)*",
             "*(Bersambung ke Muka Surat 197...)*",
@@ -3808,7 +9325,7 @@ const ALAWAIQ_DATA = {
             "Konteks ini merupakan salah satu tempat yang mengandungi larangan terhadap amalan berbisik-bisik rahsia (*al-tanaji*) dan merancang komplot pada waktu malam secara terpencil daripada jemaah Islam serta kepimpinannya.",
             "Masjid merupakan pusat perhimpunan dan permesyuaratan (*nadwah*) bagi jemaah Islam; di sanalah mereka saling bertemu dan berhimpun untuk mendirikan solat serta menguruskan urusan-urusan kehidupan. Seluruh masyarakat Islam pada masa itu merupakan suatu masyarakat yang terbuka; segala permasalahannya—yang bukan merupakan rahsia pimpinan dalam medan peperangan atau seumpamanya, dan bukan pula urusan peribadi yang pemiliknya tidak suka dihebohkan—dibentangkan secara terbuka di hadapan khalayak umum. Lantaran keterbukaan inilah masyarakat tersebut menjadi masyarakat yang suci bersih serta segar udaranya; tiada sesiapa yang menjauhkan diri daripadanya untuk merancang komplot di belakangnya melainkan orang-orang yang berkomplot menentangnya atau menentang salah satu prinsipnya—iaitu golongan munafik pada kebiasaannya—sebab itulah amalan bisikan rahsia (*al-najwa*) sering digandingkan dengan kaum munafik dalam kebanyakan tempat.",
             "Hakikat ini memberi manfaat yang amat besar kepada kita; kerana sesungguhnya masyarakat Islam wajib bersih—",
-            "—daripada fenomena sebegini, dan anggota-anggotanya mestilah merujuk terus kepada jemaah serta kepimpinan umum mereka mengenai apa sahaja lintasan fikiran yang terbit dalam benak mereka, ataupun perancangan, kecenderungan, dan permasalahan yang dihadapi oleh mereka.  <span class=\"fn-ref\" data-fn-id=\"149\" title=\"Sayid Qutb, Fi Zilal al-Qur'an, jld. 5, hlm. 226.\">[149]</span>",
+            "—daripada fenomena sebegini, dan anggota-anggotanya mestilah merujuk terus kepada jemaah serta kepimpinan umum mereka mengenai apa sahaja lintasan fikiran yang terbit dalam benak mereka, ataupun perancangan, kecenderungan, dan permasalahan yang dihadapi oleh mereka.  <span class=\"fn-ref\" data-fn-id=\"149\" title=\"Sayyid Quṭb, Fi Zilal al-Qur'an, jld. 5, hlm. 226.\">[149]</span>",
             "Demikianlah orang yang dikurniakan taufik keluar daripada kesempitan majlis bisikan rahsia menuju kelapangan musyawarah yang luas dan kegembiraan usaha mendamaikan perselisihan sesama manusia demi mengharapkan keredaan Allah SWT. Sesungguhnya Allah SWT adalah Cahaya langit dan bumi; lantas Dia menjadikan buatnya satu cahaya baharu yang menambahkan ketajaman pandangan mata hatinya, serta mendorongnya untuk bersegera lari menuju Allah SWT. Maka dia melangkah beriringan dengan pelitanya—iaitu pelita cahaya baharu ini—sambil menoleh ke arahnya untuk menghitung kurniaan limpah kurnia Allah ke atas dirinya, lalu dia mendapati bahawa cahaya itu ialah:"
           ],
           "footnotes": [
@@ -3822,6 +9339,79 @@ const ALAWAIQ_DATA = {
               "number": 149,
               "text": "Sayyid Quṭb, *Fi Zilal al-Qur’ān*, jld. 5, hlm. 226."
             }
+          ],
+          "title_ar": "الِاجْتِهَادُ لَا يَنْمُو فِي الْجُيُوبِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الِاجْتِهَادُ لَا يَنْمُو فِي الْجُيُوبِ"
+            },
+            {
+              "type": "text",
+              "text": "فَأَمَّا مُنْصِفُ نَفْسِهِ فَيَطْلُبُ ذَلِكَ، مِنْ مَجْلِسٍ أَوْ رِحْلَةٍ أَوْ خَلْوَةٍ أَوْ لُبْثٍ بِمِحْرَابٍ، يَأْنَسُ بِمُخَالَطَةِ مَنْ شَاءَ مِنْ أَفْرَادِ جَمَاعَةِ الْإِيمَانِ، أَوْ يَقْتَدِي بِمَا يُرْوَى لَهُ مِنْ فِعْلِ الْمُهْتَدِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا الْمُشْرِفُ عَلَى ضَلَالَةٍ، فَإِنَّهُ يَتَوَارَى مَعَ صَحْبٍ لَهُ عَنِ الْعُيُونِ، وَيَكْتُمُ سِرَّهُ عَنِ الْجَمَاعَةِ، وَيَبُثُّهُ لِمَنْ يَهْوَاهُ، فَيَؤُزُّ بَعْضُهُمُ الْحَمِيَّةَ النَّفْسِيَّةَ فِي الْبَعْضِ الْآخَرِ، فَيَكُونُ حَنَقٌ، فَتَثْبِيطٌ، فَتَبْرِيرٌ لَا يَبْرَأُ مِنْ تَدْلِيسٍ، فَإِذَا هُوَ افْتِتَانٌ."
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ الَّتِي عَرَفَهَا عُمَرُ بْنُ عَبْدِ الْعَزِيزِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا انْتَجَى قَوْمٌ فِي دِينِهِمْ دُونَ جَمَاعَتِهِمْ إِلَّا كَانُوا عَلَى تَأْسِيسِ ضَلَالَةٍ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ هِيَ بِدَايَةُ كُلِّ بِدْعَةٍ فِي تَارِيخِ الْمُسْلِمِينَ، تَبْدَأُ بِالنَّجْوَى، ثُمَّ يَكُونُ الِاسْتِدْرَاجُ."
+            },
+            {
+              "type": "text",
+              "text": "فَالنَّجْوَى دُونَ الْجَمَاعَةِ فِي الْمَفَاهِيمِ الَّتِي هِيَ مِنَ الدِّينِ، أَوْ فِي خَلْعِ الطَّاعَةِ الشَّرْعِيَّةِ الَّتِي هِيَ مِنَ الدِّينِ أَيْضاً، وَالَّتِي بِسَبَبِهَا سُمِّيَ الْخَوَارِجُ الْخَالِعِينَ لِلطَّاعَةِ: مُبْتَدِعَةً، يُقْرَنُ ذِكْرُهُمْ بِالْجَهْمِيَّةِ وَالْمُرْجِئَةِ، كُلُّ ذَلِكَ ضَلَالَةٌ دَاخِلَةٌ فِي قَوْلِ عُمَرَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا تُغَيِّرُ النِّيَّةُ الصَّالِحَةُ فِي طَبِيعَةِ النَّجْوَى أَوْ تَسْحَبُ عَلَيْهَا ذَيْلَ الصَّلَاحِ تَبَعاً، وَلَا ادِّعَاءُ الِاجْتِهَادِ وَطَلَبِهِ مِنْ خِلَالِهَا، فَإِنَّ الِاجْتِهَادَ لَا يَتَرَعْرَعُ سِرّاً، لِاحْتِيَاجِهِ دَوْماً إِلَى التَّقْوِيمِ، وَإِلَى الشَّهَادَةِ لَهُ أَوْ عَلَيْهِ مِنْ قِبَلِ الْآخَرِينَ وَلَيْسَ يُتَاحُ ذَلِكَ فِي أَجْوَاءِ التَّنَاجِي الْمُتَوَارِي الْمُسْتَخْفِي الَّذِي يُشْبِهُ التَّهَامُسَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ أَظْهَرَتْ لَنَا التَّجَارِبُ الْكَثِيرَةُ أَنَّ مُعْظَمَ التَّنَاجِي يُؤَدِّي إِلَى الْخُرُوجِ وَنَكْثِ الْبَيْعَةِ، وَلَا يَتَجَاوَزُ أَنْ يَكُونَ مَرْحَلَةً أَوَّلِيَّةً لِلْمَاشِي فِي دَرْبِ الْفِتْنَةِ، دَرَى أَوْ لَمْ يَدْرِ، وَلَا تَتَجَاوَزُ حُجَّةُ الْمُتَنَاجِي أَنْ تَكُونَ هِيَ نَفْسَهَا حُجَّةَ الْخَارِجِ، كِلَاهُمَا يَدَّعِي أَنَّهُ يُرِيدُ مَصْلَحَةَ الْإِسْلَامِ، وَأَنَّهُ يُمَارِسُ ضَرْباً مِنَ الْعِبَادَةِ، وَالْخَطَأُ يَلُفُّهُمَا لَفّاً."
+            },
+            {
+              "type": "poetry",
+              "text": "كُلُّ الْخَوَارِجِ مُخْطٍ فِي مَقَالَتِهِ *** وَإِنْ تَعَبَّدَ فِيمَا قَالَ وَاجْتَهَدَا"
+            },
+            {
+              "type": "text",
+              "text": "وَتَقْرِيرَاتُ سَيِّدٍ قُطْبٍ رَحِمَهُ اللَّهُ لِمَجَالَاتِ النَّجْوَى الْمَذْمُومَةِ فِي الْقُرْآنِ الْكَرِيمِ تَلْتَقِي مَعَ هَذَا الَّذِي نَقُولُ، وَيَذْهَبُ لِأَبْعَدَ مِمَّنْ يَتَوَهَّمُ أَنَّ اللَّهَ تَعَالَى قَدْ ذَمَّ النَّجْوَى فِي حَيَاةِ رَسُولِ اللَّهِ ﷺ فَقَطْ. فَهُوَ يُعَقِّبُ عَلَى الْآيَةِ الْكَرِيمَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "(لَا خَيْرَ فِي كَثِيرٍ مِنْ نَجْوَاهُمْ، إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ، أَوْ مَعْرُوفٍ، أَوْ إِصْلَاحٍ بَيْنَ النَّاسِ، وَمَنْ يَفْعَلْ ذَلِكَ ابْتِغَاءَ مَرْضَاةِ اللَّهِ، فَسَوْفَ نُؤْتِيهِ أَجْراً عَظِيماً)."
+            },
+            {
+              "type": "text",
+              "text": "فَيَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَقَدْ تَكَرَّرَ فِي الْقُرْآنِ النَّهْيُ عَنِ النَّجْوَى، وَهِيَ أَنْ تَجْتَمِعَ طَائِفَةٌ بَعِيداً عَنِ الْجَمَاعَةِ الْمُسْلِمَةِ وَعَنِ الْقِيَادَةِ الْمُسْلِمَةِ، لِتَبْيِيتِ أَمْرٍ. وَكَانَ اتِّجَاهُ التَّرْبِيَةِ الْإِسْلَامِيَّةِ، وَاتِّجَاهُ التَّنْظِيمِ الْإِسْلَامِيِّ كَذَلِكَ أَنْ يَأْتِيَ كُلُّ إِنْسَانٍ بِمُشْكِلَتِهِ أَوْ بِمَوْضُوعِهِ، فَيَعْرِضَهُ عَلَى النَّبِيِّ ﷺ، مُسَارَّةً إِنْ كَانَ أَمْراً شَخْصِيّاً لَا يُرِيدُ أَنْ يَشِيعَ عَنْهُ فِي النَّاسِ. أَوْ مُسَاءَلَةً عَلَنِيَّةً إِنْ كَانَ مِنَ الْمَوْضُوعَاتِ ذَاتِ الصِّبْغَةِ الْعَامَّةِ، الَّتِي لَيْسَتْ مِنْ خُصُوصِيَّاتِ هَذَا الشَّخْصِ.\nوَالْحِكْمَةُ فِي هَذِهِ الْخُطَّةِ، هُوَ أَلَّا تَتَكَوَّنَ جُيُوبٌ فِي الْجَمَاعَةِ الْمُسْلِمَةِ، وَأَلَّا تَنْعَزِلَ مَجْمُوعَاتٌ مِنْهَا بِتَصَوُّرَاتِهَا وَمُشْكِلَاتِهَا، أَوْ بِأَفْكَارِهَا وَاتِّجَاهَاتِهَا، وَأَلَّا تُبَيِّتَ مَجْمُوعَةٌ مِنَ الْجَمَاعَةِ الْمُسْلِمَةِ أَمْراً بِلَيْلٍ، وَتُوَاجِهَ بِهِ الْجَمَاعَةَ أَمْراً مُقَرَّراً مِنْ قَبْلُ، وَتُوَاجِهَ عَنِ الْجَمَاعَةِ وَتَسْتَخْفِيَ بِهِ عَنْ أَعْيُنِهَا، وَإِنْ كَانَتْ لَا تَخْتَفِي بِهِ عَنِ اللَّهِ، وَهُوَ مَعَهُمْ إِذْ يُبَيِّتُونَ مَا لَا يَرْضَى مِنَ الْقَوْلِ.\nوَهَذَا الْمَوْضِعُ أَحَدُ الْمَوَاضِعِ الَّتِي وَرَدَ فِيهَا هَذَا النَّهْيُ عَنِ التَّنَاجِي وَالتَّبْيِيتِ بِمَعْزِلٍ عَنِ الْجَمَاعَةِ الْمُسْلِمَةِ وَقِيَادَتِهَا.\nوَلَقَدْ كَانَ الْمَسْجِدُ هُوَ نَدْوَةُ الْجَمَاعَةِ الْمُسْلِمَةِ، تَتَلَاقَى فِيهِ وَتَتَجَمَّعُ لِلصَّلَاةِ وَلِشُؤُونِ الْحَيَاةِ، وَكَانَ الْمُجْتَمَعُ الْمُسْلِمُ كُلُّهُ مُجْتَمَعاً مَفْتُوحاً، تُعْرَضُ مُشْكِلَاتُهُ — الَّتِي لَيْسَتْ بِأَسْرَارٍ لِلْقِيَادَةِ فِي الْمَعَارِكِ وَغَيْرِهَا، وَالَّتِي لَيْسَتْ بِمَسَائِلَ شَخْصِيَّةٍ بَحْتَةٍ لَا يُحِبُّ أَصْحَابُهَا أَنْ تَلُوكَهَا الْأَلْسُنُ — عَرْضاً عَامّاً. وَكَانَ هَذَا الْمُجْتَمَعُ الْمَفْتُوحُ مِنْ ثَمَّ مُجْتَمَعاً نَظِيفاً طَلْقَ الْهَوَاءِ، لَا يَتَجَنَّبُهُ لِيُبَيِّتَ مِنْ وَرَاءِ ظَهْرِهِ إِلَّا الَّذِينَ يَتَآمَرُونَ عَلَيْهِ، أَوْ عَلَى مَبْدَأٍ مِنْ مَبَادِئِهِ — مِنَ الْمُنَافِقِينَ غَالِباً — وَكَذَلِكَ اقْتَرَنَتِ النَّجْوَى بِالْمُنَافِقِينَ فِي مُعْظَمِ الْمَوَاضِعِ.\nوَهَذِهِ حَقِيقَةٌ تَنْفَعُنَا. فَالْمُجْتَمَعُ الْمُسْلِمُ يَجِبُ أَنْ يَكُونَ بَرِيئاً مِنْ هَذِهِ الظَّاهِرَةِ، وَأَنْ يَرْجِعَ أَفْرَادُهُ إِلَيْهِ وَإِلَى قِيَادَتِهِمُ الْعَامَّةِ بِمَا يَخْطُرُ لَهُمْ مِنَ الْخَوَاطِرِ، أَوْ بِمَا يَعْرِضُ لَهُمْ مِنْ خُطَطٍ وَاتِّجَاهَاتٍ أَوْ مُشْكِلَاتٍ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَكَذَا يَخْرُجُ الْمُوَفَّقُ مِنْ ضِيقِ مَجْلِسِ النَّجْوَى إِلَى رِحَابِ التَّشَاوُرِ الْوَاسِعَةِ وَبَهْجَةِ الْإِصْلَاحِ بَيْنَ النَّاسِ، ابْتِغَاءَ مَرْضَاةِ اللَّهِ، وَاللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ، فَيَجْعَلُ اللَّهُ لَهُ نُوراً جَدِيداً، يَزِيدُ قُوَّةَ إِبْصَارِهِ، وَيُشَجِّعُهُ عَلَى سُرْعَةِ الْفِرَارِ إِلَى اللَّهِ، فَيَمُرُّ فِي مُحَاذَاةِ مِصْبَاحِهِ، مِصْبَاحِ هَذَا النُّورِ الْجَدِيدِ، وَيَلْتَفِتُ إِلَيْهِ لِيُحْصِيَ فَضْلَ اللَّهِ عَلَيْهِ، فَإِذَا هُوَ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "كِتَابُ الزُّهْدِ لِلْإِمَامِ أَحْمَدَ / ٢٩١."
+            },
+            {
+              "number": 2,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ٢٢٦/٥."
+            }
           ]
         },
         {
@@ -3832,23 +9422,23 @@ const ALAWAIQ_DATA = {
             "Sesungguhnya seseorang mukmin dituntut untuk mengingkari dengan hatinya segala jenis fitnah, serta merasakan keaibannya sekalipun dia tidak terlibat secara langsung di dalamnya; kerana perasaan menganggap elok (*al-istihsan*) terhadap sesuatu fitnah dibimbangi akan memikat pemiliknya untuk melangkah masuk ke dalamnya.",
             "Oleh sebab itulah tiada seorang pun daripada kita dianggap bebas dan bersih sepenuhnya daripada fitnah-fitnah ini melainkan sekiranya dia memiliki pandangan jijik dan keji terhadapnya.",
             "Sejak dahulu lagi Qadhi Syuraih *raḥimahullāh* enggan mencemarkan kemuliaan dan keutamaannya dengan sebarang—",
-            "—kesan fitnah. Beliau menghabiskan masa selama sembilan tahun penuh mengasingkan diri daripada kancah fitnah peperangan pada zaman Abdullah bin al-Zubair mengutuskan saudaranya Mus'ab untuk berperang bagi pihaknya dan memerintah Iraq atas namanya. Sepanjang tempoh sembilan tahun tersebut, Syuraih berpegang teguh pada prinsipnya: *(Tidak menyampaikan berita dan tidak pula bertanya khabar tentangnya)*, padahal Ibn al-Zubair memiliki takwil yang benar lebih banyak berbanding pihak lain. Lantas dikatakan kepada Syuraih:",
+            "—kesan fitnah. Beliau menghabiskan masa selama sembilan tahun penuh mengasingkan diri daripada kancah fitnah peperangan pada zaman Abdullah bin al-Zubair mengutuskan saudaranya Mus'ab untuk berperang bagi pihaknya dan memerintah Iraq atas namanya. Sepanjang tempoh sembilan tahun tersebut, Syuraih berpegang teguh pada prinsipnya: *(Tidak menyampaikan berita dan tidak pula bertanya khabar tentangnya)*, padahal Ibnu al-Zubair memiliki takwil yang benar lebih banyak berbanding pihak lain. Lantas dikatakan kepada Syuraih:",
             "> **«قَدْ سَلِمْتَ !»**  \n> *(Sesungguhnya engkau telah terselamat!).*",
             "Beliau menjawab:",
             "> **«فَكَيْفَ بِالهَوَى ؟»**  <span class=\"fn-ref\" data-fn-id=\"150\" title=\"Ibnu Sa'ad, Al-Tabaqat al-Kubra, jld. 6, hlm. 141.\">[150]</span>   \n> *(Bagaimana pula dengan kecenderungan hawa nafsu?).*",
-            "Kecenderungan hatinya ketika itu memihak kepada Ibn al-Zubair.",
-            "Maksudnya beliau tetap mencurigai dirinya belum bebas sepenuhnya daripada dosa fitnah sekalipun beliau tidak terlibat dalam pertempuran dan tidak pula berdiri berpidato memberikan sokongan; ini kerana hatinya cenderung memihak kepada Ibn al-Zubair.",
+            "Kecenderungan hatinya ketika itu memihak kepada Ibnu al-Zubair.",
+            "Maksudnya beliau tetap mencurigai dirinya belum bebas sepenuhnya daripada dosa fitnah sekalipun beliau tidak terlibat dalam pertempuran dan tidak pula berdiri berpidato memberikan sokongan; ini kerana hatinya cenderung memihak kepada Ibnu al-Zubair.",
             "Sekiranya sekadar kecenderungan hati sahaja telah dinilai sedemikian rupa, maka apatah lagi tindakan berwala' (memberikan kesetiaan) kepada pendokong fitnah dan menzahirkan keredaan terhadap perbuatan mereka; ia sama hukumnya seperti terjun ke dalam fitnah itu sendiri, ataupun menduduki martabat yang amat hampir dengannya, sekalipun orang yang reda itu cuba mengekalkan gambaran bahawa dirinya masih setia dengan bay‘ah dan enggan menisbahkan dirinya kepada kelompok mereka yang terfitnah.",
             "Sewaktu Imam Ahmad *raḥimahullāh* menghuraikan sifat-sifat orang zuhud dan tingkatan-tingkatan mereka, beliau menyampaikan kepada kita satu nasihat yang amat jelas, yang melaluinya beliau menghidupkan semula kefahaman fiqh al-Ḥasan al-Baṣrī *raḥimahullāh*, penghulu para tābi‘īn. Beliau meriwayatkan pertanyaan fatwa seorang tābi‘īn, Abdul Wahid bin Zaid *raḥimahullāh* kepada al-Ḥasan—",
             "—di mana Abdul Wahid berkata:",
-            "> **«قُلْتُ لِلحَسَنِ : يَا أَبَا سَعِيدٍ : أَخْبِرْنِي عَنْ رَجُلٍ لَمْ يَشْهَدْ فِتْنَةَ ابْنِ المُهَلَّبِ، إِلَّا أَنَّهُ عَاوَنَ بِلِسَانِهِ وَرَضِيَ بِقَلْبِهِ ! !»**  \n> *(Aku bertanya kepada al-Ḥasan: \"Wahai Abu Sa‘īd: beritahukan kepadaku tentang seorang lelaki yang tidak menghadiri dan tidak menyertai fitnah Ibn al-Muhallab, melainkan dia hanya membantu dengan lidahnya dan reda dengan hatinya?!\").*",
+            "> **«قُلْتُ لِلحَسَنِ : يَا أَبَا سَعِيدٍ : أَخْبِرْنِي عَنْ رَجُلٍ لَمْ يَشْهَدْ فِتْنَةَ ابْنِ المُهَلَّبِ، إِلَّا أَنَّهُ عَاوَنَ بِلِسَانِهِ وَرَضِيَ بِقَلْبِهِ ! !»**  \n> *(Aku bertanya kepada al-Ḥasan: \"Wahai Abu Sa‘īd: beritahukan kepadaku tentang seorang lelaki yang tidak menghadiri dan tidak menyertai fitnah Ibnu al-Muhallab, melainkan dia hanya membantu dengan lidahnya dan reda dengan hatinya?!\").*",
             "Al-Hasan menjawab:",
             "> **«يَا ابْنَ أَخِي : كَمْ يَدٌ عَقَرَتِ النَّاقَةَ ؟»**  \n> *(Wahai anak saudaraku: berapakah bilangan tangan yang telah menyembelih unta Nabi Soleh?).*",
             "Aku menjawab:",
             "> **«يَدٌ وَاحِدَةٌ»**  \n> *(Hanya satu tangan).*",
             "Al-Hasan menegaskan:",
             "> **«أَلَيْسَ قَدْ هَلَكَ القَوْمُ جَمِيعاً بِرِضَاهُمْ وَتَمَالِئِهِمْ ؟»**  <span class=\"fn-ref\" data-fn-id=\"151\" title=\"Imam Ahmad, Kitab al-Zuhd, hlm. 289.\">[151]</span>   \n> *(Bukankah seluruh kaum itu telah dibinasakan oleh Allah semuanya disebabkan oleh keredaan dan persepakatan mereka?!).*",
-            "Ibn al-Muhallab yang dimaksudkan ini ialah Yazid bin al-Muhallab bin Abi Sufrah, anak kepada pahlawan pembasmi Khawarij. Beliau merasa kagum dengan dirinya sendiri dan terpedaya dengan kedudukan harta pusaka ayahnya, lantas beliau mabuk gilakan kepimpinan lalu mengisytiharkan pemisahan diri daripada daulah Islamiah yang masih muda.",
+            "Ibnu al-Muhallab yang dimaksudkan ini ialah Yazid bin al-Muhallab bin Abi Sufrah, anak kepada pahlawan pembasmi Khawarij. Beliau merasa kagum dengan dirinya sendiri dan terpedaya dengan kedudukan harta pusaka ayahnya, lantas beliau mabuk gilakan kepimpinan lalu mengisytiharkan pemisahan diri daripada daulah Islamiah yang masih muda.",
             "Maka berwala' (memberikan sokongan jiwa) adalah sama hukumnya seperti melangkah masuk ke dalam fitnah; tiada sebarang perbezaan antara kedua-duanya di sisi tokoh utama fuqahā’ tābi‘īn ini.",
             "Begitulah juga keadaannya di sisi ulama selepas beliau; sebahagian mereka menjadikan keselesaan seseorang dan persahabatannya dengan orang-orang yang berakhlak dengan akhlak pencetus fitnah sebagai alasan kukuh bagi kita untuk mengklasifikasikan dirinya bersama mereka. Beliau menegaskan:",
             "> • **«دَلِيلُ وَحْشَتِهِمْ : أُنْسُهُمْ بِالمُسْتَوْحِشِينَ»**  \n> *(Bukti kerenggangan jiwa mereka daripada kebenaran ialah: kemesraan mereka dengan orang-orang yang renggang).*  \n> • **«وَدَلِيلُ بَطَالَتِهِمْ : صُحْبَتُهُمْ لِلْبَطَّالِينَ»**  \n> *(Bukti pengangguran dakwah mereka ialah: persahabatan mereka dengan orang-orang yang menganggur daripada beramal).*  \n> • **«وَدَلِيلُ تَخْلِيطِهِمْ : صُحْبَتُهُمْ لِلْمُخَلِّطِينَ»**  \n> *(Bukti kecelaruan fikrah mereka ialah: persahabatan mereka dengan orang-orang yang mencampuradukkan kebenaran dan kebatilan).*",
@@ -3868,6 +9458,95 @@ const ALAWAIQ_DATA = {
               "id": 151,
               "number": 151,
               "text": "Imam Ahmad, *Kitab al-Zuhd*, hlm. 289."
+            }
+          ],
+          "title_ar": "النُّورُ الرَّابِعَ عَشَرَ: حَمْلُ الْقَلْبِ عَلَى اسْتِقْبَاحِ الْفِتَنِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الرَّابِعَ عَشَرَ، الْمُتَدَلِّي مِنْ ثُرَيَّا: حَمْلِ الْقَلْبِ عَلَى اسْتِقْبَاحِ الْفِتَنِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ الْمَرْءَ مُطَالَبٌ بِأَنْ يُنْكِرَ بِقَلْبِهِ كُلَّ أَنْوَاعِ الْفِتَنِ، وَأَنْ يَسْتَشْعِرَ عَيْبَهَا، وَلَوْ لَمْ يَدْخُلْ طَرَفاً فِيهَا، فَإِنَّ الِاسْتِحْسَانَ يُوشِكُ أَنْ يُغْرِيَ صَاحِبَهُ بِالْوُلُوجِ."
+            },
+            {
+              "type": "text",
+              "text": "لِذَلِكَ لَا يُعَدُّ أَحَدُنَا بَرِيئاً مِنْ هَذِهِ الْفِتَنِ تَمَامَ الْبَرَاءَةِ إِلَّا بِمِثْلِ هَذَا الِاسْتِقْبَاحِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدِيماً أَبَى شُرَيْحٌ الْقَاضِي أَنْ يَمْزُجَ نُبْلَهُ وَفَضْلَهُ بِشَيْءٍ مِنْ آثَارِ الْفِتَنِ، فَلَبِثَ تِسْعَ سِنِينَ كَامِلَاتٍ مُعْتَزِلاً فِتْنَةَ الْقِتَالِ أَيَّامَ أَرْسَلَ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ أَخَاهُ مُصْعَباً لِيُقَاتِلَ عَنْهُ وَيَحْكُمَ الْعِرَاقَ بِاسْمِهِ، كَانَ شُرَيْحٌ خِلَالَهُنَّ: (لَا يُخْبِرُ وَلَا يَسْتَخْبِرُ.)، مَعَ أَنَّ ابْنَ الزُّبَيْرِ كَانَ لَهُ مِنَ التَّأْوِيلِ الصَّادِقِ أَكْثَرُ مِنْ غَيْرِهِ، فَقِيلَ لِشُرَيْحٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قَدْ سَلِمْتَ!\nقَالَ: فَكَيْفَ بِالْهَوَى) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ هَوَاهُ مَعَ ابْنِ الزُّبَيْرِ.."
+            },
+            {
+              "type": "text",
+              "text": "أَيْ أَنَّهُ كَانَ يَتَّهِمُ نَفْسَهُ بِعَدَمِ الْبَرَاءَةِ وَإِنْ لَمْ يَشْتَرِكْ فِي قِتَالٍ أَوْ يَقِفْ خَطِيباً مُؤَيِّداً، لِأَنَّ قَلْبَهُ كَانَ يَمِيلُ إِلَى ابْنِ الزُّبَيْرِ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا كَانَ شَأْنُ مُجَرَّدِ الْمَيْلِ الْقَلْبِيِّ كَذَلِكَ، فَمِنْ بَابِ أَوْلَى أَنْ تَكُونَ مُوَالَاةُ أَهْلِ الْفِتْنَةِ، وَالتَّصْرِيحُ بِالرِّضَا عَنْ فِعْلِهِمْ، كَالدُّخُولِ فِي فِتْنَتِهِمْ نَفْسِهَا، أَوْ مَنْزِلَةٍ قَرِيبَةٍ مِنَ الدُّخُولِ، وَإِنْ أَبْقَى الرَّاضِي لِنَفْسِهِ صُورَةَ الْوَفَاءِ بِالْبَيْعَةِ، وَلَمْ يَنْسِبْ نَفْسَهُ إِلَى جُمْهُورِ الْمُفْتَتِنِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَخِلَالَ سَرْدِ الْإِمَامِ أَحْمَدَ لِأَوْصَافِ الزَّاهِدِ وَطَبَقَاتِ الزُّهَّادِ وَعَظَنَا مَوْعِظَةً صَرِيحَةً، أَحْيَا بِهَا فِقْهَ الْحَسَنِ الْبَصْرِيِّ إِمَامِ التَّابِعِينَ فَرَوَى اسْتِفْتَاءَ التَّابِعِيِّ عَبْدِ الْوَاحِدِ بْنِ زَيْدٍ لِلْحَسَنِ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ عَبْدُ الْوَاحِدِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(قُلْتُ لِلْحَسَنِ: يَا أَبَا سَعِيدٍ: أَخْبِرْنِي عَنْ رَجُلٍ لَمْ يَشْهَدْ فِتْنَةَ ابْنِ الْمُهَلَّبِ، إِلَّا أَنَّهُ عَاوَنَ بِلِسَانِهِ وَرَضِيَ بِقَلْبِهِ!!\nقَالَ: يَا ابْنَ أَخِي: كَمْ يَدٍ عَقَرَتِ النَّاقَةَ؟\nقُلْتُ: يَدٌ وَاحِدَةٌ.\nقَالَ: أَلَيْسَ قَدْ هَلَكَ الْقَوْمُ جَمِيعاً بِرِضَاهُمْ وَتَمَالُئِهِمْ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَابْنُ الْمُهَلَّبِ هَذَا هُوَ ابْنُ الْمُهَلَّبِ بْنِ أَبِي صُفْرَةَ الْبَطَلِ مُبِيدِ الْخَوَارِجِ، أَعْجَبَتْهُ نَفْسُهُ، وَغَرَّهُ مَا وَرِثَهُ مِنْ جَاهِ أَبِيهِ، فَعَشِقَ الرِّئَاسَةَ، فَأَعْلَنَ الِانْفِصَالَ عَنِ الدَّوْلَةِ الْإِسْلَامِيَّةِ الْفَتِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُوَالَاةُ كَالدُّخُولِ، لَيْسَ مِنْ فَرْقٍ بَيْنَهُمَا عِنْدَ رَأْسِ فُقَهَاءِ التَّابِعِينَ بِإِحْسَانٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهِيَ كَذَلِكَ عِنْدَ الَّذِينَ بَعْدَهُ، فَجَعَلَ بَعْضُهُمُ اسْتِئْنَاسَ الْمَرْءِ وَصُحْبَتَهُ لِلْمُتَخَلِّقِينَ بِأَخْلَاقِ الْمُفْتَتِنِينَ مُسَوِّغاً لَنَا لِتَصْنِيفِنَا إِيَّاهُمْ مَعَهُمْ. فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(دَلِيلُ وَحْشَتِهِمْ: أُنْسُهُمْ بِالْمُسْتَوْحِشِينَ.\nوَدَلِيلُ بَطَالَتِهِمْ: صُحْبَتُهُمْ لِلْبَطَّالِينَ.\nوَدَلِيلُ تَخْلِيطِهِمْ: صُحْبَتُهُمْ لِلْمُخَلِّطِينَ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَعَمْرُو اللَّهِ مَا تَجَنِّي وَلَا ظُلْمٌ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْعَمَلُ الْإِسْلَامِيُّ رَحْبٌ، كُلُّهُ أَجْرٌ وَمَثُوبَةٌ وَنُورٌ، وَلِمِثْلِهِ يَبْتَسِمُ الْعَاقِلُ مُسْتَبْشِراً، فَإِنِ اسْتَوْحَشَ بَعْضُ مَنْ يَدَّعِيهِ، وَعَبَسَ وَبَسَرَ، ثُمَّ اسْتَأْنَسَ بِوَحْشَةِ آخَرَ: فَإِنَّهُ شَرِيكُهُ دُونَ رَيْبٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الْفِتَنُ كُلُّهَا بَطَالَةٌ وَسَلْبِيَّاتٌ، وَقُعُودٌ عَنِ الْعَمَلِ وَانْزِوَاءٌ، وَانْحِدَارٌ تَدْرِيجِيٌّ نَحْوَ الرُّكُودِ، ثُمَّ سُبَاتٌ وَغَطِيطٌ، وَصَاحِبُ أَصْحَابِهَا مِنْهُمْ دُونَ رَيْبٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهِيَ كُلُّهَا اسْتِعَارَاتٌ، وَتَرْقِيعَاتٌ، وَمَزْجٌ لِلْبَاطِلِ بِالْحَقِّ، وَتَدْخِينٌ وَتَخْلِيطٌ، وَمَنْ رَضِيَ أَنْ يَقْعُدَ بِبَابِ دُكَّانِ صَاحِبِهِ الْحَدَّادِ، لِتُطْرِبَهُ الْأَنْغَامُ النَّشَازُ الَّتِي تَبْعَثُهَا مَطَارِقُ الْحَدَّادِينَ، فَلَا يَعْجَبَنَّ إِنْ ظَنَّهُ النَّاسُ حَدَّاداً."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "طَبَقَاتُ ابْنِ سَعْدٍ ١٤١/٦."
+            },
+            {
+              "number": 2,
+              "text": "كِتَابُ الزُّهْدِ لِلْإِمَامِ أَحْمَدَ / ٢٨٩."
             }
           ]
         }
@@ -3947,7 +9626,23 @@ const ALAWAIQ_DATA = {
             "Peta inilah yang merumuskan segala natijah pemerhatian menyeluruh terhadap kesan-kesan perancangan berfasa, serta mengandungi khabar meyakinkan yang bersandarkan dalil kukuh mengenai kesudahan orang-orang yang menyertai kafilah ini—",
             "—sepanjang peredaran tahun demi tahun; sama ada mereka yang tetap teguh lalu beroleh kejayaan, ataupun mereka yang terpesong lalu tersungkur rebah. Peta ini merupakan antara khazanah paling bernilai yang dimiliki oleh seorang pendakwah yang mendalami ilmu dan menuntut kesedaran, serta antara faktor paling berkat yang melipatgandakan kecemburuannya terhadap agama. Peta inilah yang membezakannya daripada seorang Muslim individu biasa yang cuba mencari kemaslahatan Islam semata-mata melalui lingkungan pandangannya yang sempit dan pengalamannya yang terhad."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "اللَّهَبُ الْبَارِدُ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "مَهْمَا عَصَفَتِ الْفِتَنُ وَآذَتْ، فَإِنَّ إِجَالَةً سَرِيعَةً لِأَبْصَارِنَا فِي مُحِيطِ هَذَا الْجِيلِ الْمُوَفَّقِ مِنَ الدُّعَاةِ تَتْرُكُ بِسُرْعَةٍ أَثَراً مِنَ السَّكِينَةِ فِي قُلُوبِنَا تُصَغِّرُ أَشْبَاحَ الْمُفْتَتِنِينَ فِيهَا، بَلْ تَدَعُهَا بَدَداً، حَتَّى تَخْلُوَ مِنَ الرَّهْبَةِ لَهُمْ تَمَاماً."
+            },
+            {
+              "type": "text",
+              "text": "هَذَا مَا كَانَ مِرَاراً، كُلَّمَا شِيكَتِ الدَّعْوَةُ بِشَوْكَةٍ مِنْ صَاحِبِ هَوىً أَوْ عَاشِقِ رِيَاسَةٍ، وَهَذَا مَا سَيَكُونُ وَيَسْتَمِرُّ، مَا بَقِيَتْ هَذِهِ الْمَعَادِنُ الْبَيْضَاءُ النَّقِيَّةُ الَّتِي تَشْتَدُّ غَيْرَتُهَا عَلَى دَعْوَتِهَا، فَتُبَادِرُ إِلَى إِنْكَارِ الْفِتْنَةِ عَلَى أَهْلِهَا، وَتَتَنَاوَشُ الِاسْتِدْرَاكَ مِنْ قَرِيبٍ، مِنْ حَيْثُ يُؤَشِّرُ لَهَا الْمُخَضْرَمُونَ نِقَاطَ تَوَاجُدِهِ عَلَى خَارِطَةِ التَّجَارِبِ الْعَمَلِيَّةِ لِتَارِيخِ الْعَمَلِ الْإِسْلَامِيِّ، الْقَدِيمِ وَالْحَاضِرِ."
+            },
+            {
+              "type": "text",
+              "text": "فَهَذِهِ الْخَارِطَةُ الَّتِي لَخَّصَتْ نَتَائِجَ الْمَسْحِ الشَّامِلِ لِآثَارِ الْخُطَطِ الْمَرْحَلِيَّةِ، وَأَوْجَزَتِ الْخَبَرَ الْيَقِينَ الْمُعَلَّلَ لِمَصَائِرِ مَنِ الْتَحَقَ بِالرَّكْبِ عَلَى مَدَارِ السِّنِينَ فَثَبَتَ وَنَجَحَ، أَوْ غَوَى فَانْكَبَحَ، هِيَ مِنْ أَثْمَنِ مَا يَحُوزُهُ الدَّاعِيَةُ الْمُتَفَقِّهُ طَالِبُ الْوَعْيِ، وَمِنْ أَبْرَكِ الْعَوَامِلِ الَّتِي تُضَاعِفُ شِدَّةَ غَيْرَتِهِ، وَتُمَيِّزُهُ عَنِ الْمُسْلِمِ الْفَرْدِ الَّذِي يَلْتَمِسُ الْمَصَالِحَ لِلْإِسْلَامِ مِنْ خِلَالِ دَائِرَتِهِ الضَّيِّقَةِ وَتَجْرِبَتِهِ الْمَحْدُودَةِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c17_s1",
@@ -3963,7 +9658,51 @@ const ALAWAIQ_DATA = {
             "> **مَجَالِسُهُمْ مِثْلُ الرِّيَاضِ أَنِيقَةٌ ... لَقَدْ طَابَ مِنْهَا الرِّيحُ وَاللَّوْنُ وَالطَّعْمُ**  \n> *(Majlis-majlis mereka ibarat taman-taman yang indah berseri ... sungguh harum aromanya, memikat warnanya, dan lazat rasanya).*",
             "Kepada *Majlis Saat Keimanan* inilah perancangan tarbiah disandarkan, dan ke atas wataknya yang serius lagi berdisiplin kita wajib memeliharanya; kita tidak sesekali membenarkan pemilik ijtihad yang ganjil atau pihak yang menentang kerana merebut kepimpinan mengeksploitasinya untuk berbisik-bisik secara rahsia dan melemahkan semangat (*tathbit*)."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "مَجَالِسُ السَّاعَةِ الْإِيمَانِيَّةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مَجَالِسُ السَّاعَةِ الْإِيمَانِيَّةِ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدِ اقْتَرَنَتْ إِشَارَاتُ الْخَطَرِ الْحَمْرَاءُ الَّتِي رَسَمَتْهَا التَّجْرِبَةُ عَلَى الطَّرِيقِ الِانْتِجَائِيِّ الْقَائِدِ إِلَى مَفَاوِزِ الْبَطَالَةِ بِإِشَارَاتِ سَلَامَةٍ وَاضِحَاتٍ تُبْرِزُ أَهَمِّيَّةَ الْمَجْلِسِ وَالْمَعِيَّةِ وَالْخُطُوَاتِ الْمُشْتَرَكَةِ إِلَى مَنَاجِمِ الْخَيْرِ."
+            },
+            {
+              "type": "text",
+              "text": "عَلَامَاتٌ عَتِيدَةٌ وَضَعَهَا الصَّحَابَةُ وَالتَّابِعُونَ عَلَى خَارِطَةِ التَّجْرِيبِ الْقَيِّمَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "• اجْلِسْ بِنَا نُؤْمِنْ سَاعَةً.\n• تَعَالَ نُؤْمِنْ سَاعَةً.\n• امْشُوا بِنَا نَزْدَدْ إِيمَاناً.\n• اجْلِسُوا، حَتَّى يَعْلَمَ مَنْ لَا يَعْلَمُ.\n• آنَسْتُ غِلْظَةً، فَأَلِنْ لِي قَلْبِي.\n• إِلَى مُنَاجَاةٍ فِي الْمِحْرَابِ."
+            },
+            {
+              "type": "text",
+              "text": "لَافِتَاتٌ تَطْلُبُ مِنْكَ الدُّخُولَ.\nأَوْ هِيَ هِتَافَاتٌ."
+            },
+            {
+              "type": "text",
+              "text": "سَمِّهَا كَيْفَمَا شِئْتَ، لَكِنَّهَا قَاعِدَةٌ فِي الْعَمَلِ التَّرْبَوِيِّ غَنِيَّةٌ عَنِ الِاسْمِ، تَفْرِضُ نَفْسَهَا فَرْضاً عَلَى أَجْيَالِ السَّائِرِينَ فِي دُرُوبِ تَأْلِيفِ الْأَرْوَاحِ، تُذَكِّرُهُمْ بِأَنَّ لُزُومَ مُجْتَمَعِنَا الْخَاصِّ، وَالْعَيْشَ فِي أَجْوَاءِ الدُّعَاةِ الْجَمَاعِيَّةِ يَكْفُلَانِ حُلُولاً أَكِيدَةً لِلْكَثِيرِ مِنْ مَشَاكِلِ الْعَمَلِ، ابْتِدَاءً بِالْفُتُورِ الطَّارِئِ، وَانْتِهَاءً بِالْفِتَنِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالدَّاعِيَةُ سَائِحٌ جَوَّالٌ، يُشْغَفُ ارْتِيَادَ الرُّبُوعِ الْخَالِيَةِ حُبّاً، لَكِنَّهُ يَجِبُ أَنْ يَأْوِيَ إِلَى أَجْوَاءِ الْإِخَاءِ الْإِيمَانِيِّ وَرُكْنِهَا الشَّدِيدِ، لِيَسْتَرْوِحَ قَلْبَهُ، وَيَسْتَشْعِرَ السَّكِينَةَ فِي ظِلَالٍ جَمَاعِيَّةٍ، كَمَا تَعُودُ الْأَطْيَارُ إِلَى وُكْنَاتِهَا وَمَحَطِّ سِرْبِهَا مَعَ كُلِّ مَغِيبٍ لِتَسْكُنَ إِلَى أَشْكَالِهَا."
+            },
+            {
+              "type": "text",
+              "text": "لِذَلِكَ يَجِبُ أَنْ يَسُودَ الْجَمَاعَةَ عُرْفٌ بَالِغُ الْحَسَاسِيَةِ يَسْتَنْكِرُ التَّنَاجِيَ، وَيَتَعَاهَدُ (مَجَالِسَ السَّاعَةِ الْإِيمَانِيَّةِ) بِالْإِدَامَةِ وَالْإِحْيَاءِ، وَتَعْمِيرِهَا بِالْفَوَائِدِ الْمُنَاسِبَةِ لِكُلِّ مُسْتَوًى، بِحَيْثُ يَجِدُ فِيهَا الْقَدِيمُ الْمُتَوَغِّلُ نَوْعاً مِنَ الْأُنْسِ وَالسَّلْوَةِ يُقَارِبُ مَا يَجِدُهُ النَّاشِئُ الْمُبْتَدِئُ."
+            },
+            {
+              "type": "poetry",
+              "text": "مَجَالِسُهُمْ مِثْلُ الرِّيَاضِ أَنِيقَةٌ *** لَقَدْ طَابَ مِنْهَا الرِّيحُ وَاللَّوْنُ وَالطَّعْمُ"
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَى مَجَالِسِ السَّاعَةِ الْإِيمَانِيَّةِ هَذِهِ تُعَوِّلُ الْخُطَّةُ التَّرْبَوِيَّةُ، وَعَلَى سَمْتِهَا الْجِدِّيِّ النِّظَامِيِّ يَجِبُ أَنْ نُحَافِظَ، وَأَنْ لَا نَسْمَحَ لِذِي الِاجْتِهَادِ الْغَرِيبِ أَوِ الْمُخَالِفِ الْمُنَازِعِ فِي الرِّئَاسَةِ بِاسْتِغْلَالِهَا لِمُسَارَرَةٍ وَنَجْوٍ وَتَثْبِيطٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c17_s2",
@@ -3977,7 +9716,35 @@ const ALAWAIQ_DATA = {
             "Sesiapa yang mendengar pada musim-musim fitnah sebarang bentuk keraguan, tuduhan, atau tohmahan yang dihamburkan oleh orang yang ingkar, sedangkan dia mengetahui bahawa anggota-anggota lain yang thiqah yang jauh daripada keingkaran belum mendengar keraguan tersebut dan berada dalam keadaan selamat daripadanya: maka hendaklah dia merahsiakannya daripada mereka. Ini kerana dia tidak mengetahui apa yang dibimbangi akan melekat di dalam hati sebahagian daripada mereka akibat keraguan itu dengan hasutan syaitan; dan cukuplah baginya menyampaikan berita tersebut kepada pimpinannya sahaja.",
             "Adapun kepada saudara-saudaranya yang lain, maka dia membuka untuk mereka satu tingkap harapan yang membolehkan mereka menikmati pandangan terbitnya fajar baharu yang memberi khabar gembira tentang hampirnya pancaran:"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "هَجْرُ الْكَلَامِ الرَّدِيءِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "هَجْرُ الْكَلَامِ الرَّدِيءِ"
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ أَرَتْنَا الْأَيَّامُ أَنَّ مُجَرَّدَ مِثْلِ هَذَا الْكَلَامِ فِي ذَمِّ النَّجْوَى لَا يُقَيِّدُ الْمُخَالِفَ عَنِ الِاسْتِرْسَالِ فِي هَوَاهُ وَمُحَاوَلَةِ الْخَلْوَةِ مَعَ الْعَامِلِينَ لِيَطْلُبَ نُصْرَتَهُمْ لَهُ، وَلَكِنَّ الْعُنْصُرَ الْفَعَّالَ فِي إِبْطَالِ النَّجْوَاتِ وَتَضْيِيقِ الْمَجَالِ عَلَيْهَا إِنَّمَا هُوَ الدَّاعِيَةُ الثِّقَةُ النَّبِهُ، بِأَنْ يَقُومَ بِدَوْرِ السُّكُوتِ عَنِ التَّكَلُّمِ إِلَى غَيْرِهِ وَعَدَمِ إِشَاعَةِ مَا نُوجِيَ بِهِ، أَلَّا يَعْلَقَ الْمَعْنَى الْمَعِيبُ فِي قَلْبٍ سَاذَجٍ، أَوْ جَدِيدٍ لَمْ يَخْبُرِ الْأُمُورَ بَعْدُ."
+            },
+            {
+              "type": "text",
+              "text": "وَهِيَ وَصِيَّةُ سُفْيَانَ الثَّوْرِيِّ فِي التَّحْذِيرِ مِنْ رِوَايَةِ الْمَعَانِي الْمُبْتَدَعَةِ وَلَوْ عَلَى سَبِيلِ الْإِخْبَارِ إِذَا لَمْ يَعْلَمْهَا أَحَدٌ، إِذْ أَرْشَدَ إِلَى وُجُوبِ كَبْتِهَا وَحَصْرِهَا فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ سَمِعَ بِدْعَةً فَلَا يَحْكِهَا لِجُلَسَائِهِ، لَا يُلْقِيهَا فِي قُلُوبِهِمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَالْبِدَعُ بِدَعُ عَمَلٍ كَمَا هِيَ بِدَعُ اعْتِقَادٍ، وَكَلَامُ أَهْلِ الْفِتَنِ يَخْتَلِطُ بِشَيْءٍ كَثِيرٍ مِنْ هَذِهِ الْبِدَعِ الَّتِي حَذَّرَ مِنْهَا الثَّوْرِيُّ، وَأُسْلُوبُهُمْ بِحَدِّ ذَاتِهِ بِدْعَةٌ غَلِيظَةٌ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ سَمِعَ أَيَّامَ الْفِتَنِ نَوْعَ تَشْكِيكٍ أَوِ اتِّهَامٍ أَوْ طَعْنٍ يَفُوهُ بِهِ عَاصٍ، وَعَلِمَ أَنَّ غَيْرَهُ مِنَ الثِّقَاتِ الْبَعِيدِينَ عَنِ الْعِصْيَانِ لَمْ يَسْمَعُوا بِهَذَا التَّشْكِيكِ وَأَنَّهُمْ فِي عَافِيَةٍ مِنْهُ، فَلْيَسْتُرْهُ عَنْهُمْ، فَإِنَّهُ لَا يَدْرِي مَا عَسَى أَنْ يَعْلَقَ بِقُلُوبِ بَعْضِهِمْ مِنْ هَذَا التَّشْكِيكِ بِإِغْرَاءِ الشَّيْطَانِ، وَلْيُوصِلِ الْخَبَرَ إِلَى أَمِيرِهِ فَحَسْبُ. أَمَّا إِخْوَانُهُ فَيَفْتَحُ لَهُمْ نَافِذَةً يَسْتَمْتِعُونَ مِنْ خِلَالِهَا بِالنَّظَرِ إِلَى بُزُوغِ فَجْرٍ جَدِيدٍ يُبَشِّرُ بِقُرْبِ انْتِشَارِ:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c17_s3",
@@ -4015,6 +9782,83 @@ const ALAWAIQ_DATA = {
               "id": 153,
               "number": 153,
               "text": "Ibnu Taimiyah, *Majmu' Fatawa*, jld. 7, hlm. 10."
+            }
+          ],
+          "title_ar": "النُّورُ الْخَامِسَ عَشَرَ: عِلْمُكَ بِأَنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْخَامِسَ عَشَرَ، الَّذِي يُوقِدُهُ: عِلْمُكَ بِأَنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ"
+            },
+            {
+              "type": "text",
+              "text": "كَمَا كَتَبَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ رَحِمَهُ اللَّهُ إِلَى أَحَدِ وُلَاتِهِ وَصِيَّةً جَامِعَةً مِنْ دُونِ تَطْوِيلٍ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَمَّا بَعْدُ:\nفَاعْمَلْ عَمَلَ رَجُلٍ يَعْلَمُ أَنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهِيَ جُمْلَةٌ وَاحِدَةٌ مُوجَزَةٌ جَمَعَتِ الْخَيْرَ مِنْ أَطْرَافِهِ، وَوَضَعَتْكَ أَمَامَ حَقِيقَةٍ فَاصِلَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا كَانَ أَمْرُ اللَّهِ هُوَ النَّافِذَ فِي هَذِهِ الْحَيَاةِ، وَقَدْ كَتَبَ اللَّهُ عَلَى نَفْسِهِ أَنَّهُ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ، وَلَا يُحِبُّ كُلَّ خَوَّانٍ أَثِيمٍ، كَانَ ذَلِكَ فِي الْكِتَابِ مَسْطُوراً، فَلِمَ خِدَاعُ النَّفْسِ؟ وَلِمَ تَمَنَّيْتَهَا بِانْتِصَارٍ بُنِيَ عَلَى أَوَّلِيَّاتٍ وَمُقَدِّمَاتٍ فَاسِدَةٍ بَيِّنَةِ الْعَوَارِ، صَاحِبُهَا أَدْرَى النَّاسِ بِاعْوِجَاجِهَا؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ هَذَا الِاسْتِشْعَارَ بِحَتْمِيَّةِ قَدَرِ اللَّهِ الَّذِي وَعَدَ بِهِ، إِنَّمَا هُوَ نُورٌ سَاطِعٌ يُخَفِّفُ جُرْأَةَ الْجَرِيءِ عَلَى مُقَارَفَةِ الِافْتِتَانِ إِذَا تَذَكَّرَ بِهِ حِينَ يُجَالِسُهُ دَاعِيَةُ فِتْنَةٍ فِي ظُلْمَةٍ يُسَوِّغُ لَهُ الْمُشَارَكَةَ فِيمَا هُوَ فِيهِ، وَالْمُؤْمِنُ لَا يَزْنِي سَاعَةَ يَزْنِي وَهُوَ مُؤْمِنٌ، وَلَا يَسْرِقُ وَهُوَ مُؤْمِنٌ، وَكَذَلِكَ لَا يَنْكُثُ بَيْعَةً وَهُوَ مُؤْمِنٌ. كَمَا أَنَّهُ قَدْ يَقِفُ عَلَى بَابِ الْإِثْمِ فَيُذَكِّرُهُ مُذَكِّرٌ بِاللَّهِ فَيَرْجِعُ، كَمَا فِي حَدِيثِ الْبُخَارِيِّ عَنِ الْمَرْأَةِ الَّتِي أَرَادَ ابْنُ عَمِّهَا السُّوءَ مَعَهَا فَذَكَّرَتْهُ بِاللَّهِ، فَعَفَّ بَعْدَمَا أَوْشَكَ وَشَارَفَ، فَوَهَبَهُ اللَّهُ بَعْدَ دَهْرٍ اسْتِجَابَةً مِنْهُ لِدُعَائِهِ، وَرَفَعَ الصَّخْرَةَ الَّتِي سَدَّتْ فَتْحَةَ الْكَهْفِ عَلَيْهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَكَذَا كُهُوفُ التَّخْذِيلِ وَالْإِرْجَافِ، قَدْ يَجِدُ الْمَرْءُ نَفْسَهُ حَبِيساً فِيهَا عَلَى غَفْلَةٍ مِنْ نَفْسِهِ، فَيَدْعُو بِدُعَاءِ عَمَّارٍ: نَعُوذُ بِاللَّهِ مِنَ الْفِتَنِ. فَتَتَدَحْرَجُ صَخْرَةُ الْأَوْهَامِ عَنْ بَابِ سِجْنِهِ، وَيَتَنَفَّسُ الصُّعَدَاءَ، وَيَعُودُ إِلَى عَرَصَاتِ الْعَمَلِ الْفَسِيحَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الْبَابُ مِنْ أَبْوَابِ التَّقْوَى فِي الِاسْتِسْلَامِ لِقَدَرِ اللَّهِ بِلُزُومِ أَمْرِ اللَّهِ وَنَهْيِهِ، وَدَلَالَةِ مَا يُحِبُّهُ اللَّهُ وَمَا يَكْرَهُهُ، جِدُّ مُفِيدٍ فِي اتِّقَاءِ الْخِلَافِ خَاصَّةً، وَالْعُزُوفِ عَنِ التَّفْكِيرِ بِكَيْدٍ وَخَدِيعَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَضَمَانَتُهُ الْعَامَّةُ: الْإِسْرَاعُ إِلَى الْإِصْلَاحِ الَّذِي أَرْشَدَكَ إِلَيْهِ سُفْيَانُ بْنُ عُيَيْنَةَ حِينَ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ أَصْلَحَ مَا بَيْنَهُ وَبَيْنَ اللَّهِ: أَصْلَحَ اللَّهُ مَا بَيْنَهُ وَبَيْنَ النَّاسِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَصُلْحُ الْمَرْءِ مَعَ اللَّهِ، بِحَيْثُ لَا يَكُونُ مُؤْذِناً بِحَرْبٍ مِنْهُ، وَلَا مَكْرُوهاً عِنْدَهُ: طَرِيقٌ لِصُلْحِهِ مَعَ النَّاسِ وَصُلْحِ النَّاسِ مَعَهُ، فِي رِحَابٍ أَخَوِيَّةٍ، بِلَا خِلَافٍ، وَلَا تَطَاوُلٍ، وَلَا تَحَدِّيَاتٍ."
+            },
+            {
+              "type": "text",
+              "text": "كَمَا أَنَّ صُلْحَهُ هَذَا مَعَ اللَّهِ هُوَ مِنْ بَابٍ ثَانٍ بِدَايَةُ تَوَارُدِ الْخَوَاطِرِ الْإِيجَابِيَّةِ عَلَى قَلْبِهِ، وَتَزَاحُمِ الْأَفْكَارِ الْجِدِّيَّةِ فِيهِ، الَّتِي تُخْرِجُهُ مِنْ سُكُونِ الْكَسَلِ، وَإِيثَارِ الدَّعَةِ، إِلَى طَلَبِ لَذَّةِ التَّضْحِيَةِ وَرُكُوبِ الْمَتَاعِبِ، فَتَتَجَدَّدُ لَهُ حَالَةٌ كَانَ هَارُونُ الرَّشِيدُ، الْخَلِيفَةُ الْحَاجُّ الْغَازِي، عَلَى مِثْلِهَا، فَاسْتَوْقَفَ جَمَالُهَا كُلْثُومَ ابْنَ عَمْرٍو الْعَتَّابِيَّ، حَفِيدَ صَاحِبِ الْمُعَلَّقَةِ سَمِيِّهِ، فَقَالَ يَمْدَحُهُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "مُسْتَنْبِطٌ عَزَمَاتِ الْقَلْبِ مِنْ فِكَرٍ *** مَا بَيْنَهُنَّ وَبَيْنَ اللَّهِ مَعْمُورُ"
+            },
+            {
+              "type": "text",
+              "text": "فَعَزْمَةُ الْقَلْبِ الْخَيِّرَةِ بِنْتُ فِكْرَةٍ تَسْتَمِدُّ جُرْأَتَهَا مِنَ الْعُمْرَانِ الَّذِي شَيَّدَهُ صَاحِبُهَا بَيْنَهُ وَبَيْنَ اللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "عُمْرَانٍ بِمَعَانِي التَّوْحِيدِ لِلَّهِ، وَالتَّوَكُّلِ عَلَيْهِ، وَالْإِخْبَاتِ إِلَيْهِ، وَالْخَوْفِ مِنْهُ، وَرَجَاءِ نَيْلِ رِضْوَانِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَعُمْرَانٍ آخَرَ لِدَوْرِ الْأَنْصَارِ الْجُدُدِ، فِي صَحْرَاءِ جَاهِلِيَّةِ الْكُفْرِ، أَوْ صَحْرَاءِ جَاهِلِيَّةِ الْمَعَاصِي، بِتَرْبِيَتِهِ لَهُمْ، وَإِسْكَانِهِ إِيَّاهُمْ فِيهَا لِيُوقِدُوا إِذَا طَالَ عَلَى الْقَوَافِلِ مَدَاهَا، فَتَسْتَأْنِسَ بِنَارِهِمْ حِيناً، وَتَزُولَ وَحْشَتُهَا، وَتَلْبَثَ سَائِرَةً فِي صُحْبَتِهَا، حَتَّى يَبْدُوَ لَهَا:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَارِيخُ الطَّبَرِيِّ ٥٦٧/٦."
+            },
+            {
+              "number": 2,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ١٠/٧."
             }
           ]
         },
@@ -4057,6 +9901,87 @@ const ALAWAIQ_DATA = {
               "number": 156,
               "text": "Mustafa Sadiq al-Rāfi‘ī, petikan daripada *Wahy al-Qalam*, jld. 3, hlm. 7."
             }
+          ],
+          "title_ar": "النُّورُ السَّادِسَ عَشَرَ: إِدَانَةُ السُّوءِ الظَّاهِرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ السَّادِسَ عَشَرَ، الْهَادِي إِلَى: إِدَانَةِ السُّوءِ الظَّاهِرِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ الْعَمَلَ الْخَاطِئَ لَا يَصِحُّ مَعَهُ ادِّعَاءُ الصَّلَاحِ، وَلَا تُبَرِّرُهُ النِّيَّةُ الْحَسَنَةُ، وَالضَّرَرُ يُزَالُ وَيُتَجَنَّبُ وَلَوْ لَمْ يَقْصِدْ فَاعِلُهُ الْإِسَاءَةَ وَكُلُّ نَاوٍ فَلَهُ مَا نَوَى."
+            },
+            {
+              "type": "text",
+              "text": "فَمِنَ الدُّعَاةِ أُنَاسٌ يُرِيدُونَ الْخَيْرَ لِلدَّعْوَةِ، لَكِنَّهُمْ وَرِثُوا سَذَاجَةَ أَصْحَابِ السَّفِينَةِ الَّذِينَ قَصَّ عَلَيْنَا رَسُولُ اللَّهِ ﷺ خَبَرَهُمْ فَقَالَ، كَمَا فِي لَفْظِ الْبُخَارِيِّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَثَلُ الْمُدْهِنِ فِي حُدُودِ اللَّهِ وَالْوَاقِعِ فِيهَا مَثَلُ قَوْمٍ اسْتَهَمُوا سَفِينَةً، فَصَارَ بَعْضُهُمْ فِي أَسْفَلِهَا، وَصَارَ بَعْضُهُمْ فِي أَعْلَاهَا، فَكَانَ الَّذِي بِأَسْفَلِهَا يَمُرُّونَ بِالْمَاءِ عَلَى الَّذِينَ فِي أَعْلَاهَا، فَتَأَذَّوْا بِهِ، فَأَخَذَ فَأْساً، فَجَعَلَ يَنْقُرُ أَسْفَلَ السَّفِينَةِ فَأَتَوْهُ فَقَالُوا: مَالَكَ؟ قَالَ: تَأَذَّيْتُمْ بِي، وَلَا بُدَّ لِي مِنَ الْمَاءِ!\nفَإِنْ أَخَذُوا عَلَى يَدَيْهِ: أَنْجَوْهُ وَنَجَّوْا أَنْفُسَهُمْ، وَإِنْ تَرَكُوهُ أَهْلَكُوهُ وَأَهْلَكُوا أَنْفُسَهُمْ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي لَفْظِ ابْنِ الْمُبَارَكِ أَنَّ النُّعْمَانَ بْنَ بَشِيرٍ رَضِيَ اللَّهُ عَنْهُ كَانَ إِذَا أَرَادَ سَرْدَ هَذَا الْحَدِيثِ يَقُولُ قَبْلَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا أَيُّهَا النَّاسُ: خُذُوا عَلَى أَيْدِي سُفَهَائِكُمْ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا سَرَدَهُ عَادَ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(خُذُوا عَلَى أَيْدِي سُفَهَائِكُمْ قَبْلَ أَنْ تَهْلَكُوا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ صَدَقَ الصَّادِقُ الْمَصْدُوقُ ﷺ، وَصَدَقَ النُّعْمَانُ، فَكَمْ مِنْ مُخْلِصٍ جَاهِلٍ يَسْلُكُ سَبِيلَ صَاحِبِ الْفَأْسِ هَذَا فِي سَفِينَةِ الدَّعْوَةِ؟"
+            },
+            {
+              "type": "text",
+              "text": "ذَاكَ حَمَلَ فَأْساً .. وَصَاحِبُنَا يَحْمِلُ اللِّسَانَ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ يَهْدِمُ وَيُشَكِّكُ وَيُثَبِّطُ وَيُفَرِّقُ وَيَعْصِي، كُلُّ ذَلِكَ بِدَعَاوَى حُسْنِ النِّيَّةِ وَالنَّقْدِ الذَّاتِيِّ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ يَجْهَلُ أَنَّ الْقَانُونَ عَلَى السَّفِينَةِ إِنَّمَا هُوَ قَانُونُ الْعَاقِبَةِ دُونَ غَيْرِهَا، فَالْحُكْمُ لَا يَكُونُ عَلَى الْعَمَلِ بَعْدَ وُقُوعِهِ، بَلْ عَلَى الشُّرُوعِ فِيهِ، بَلْ عَلَى تَوْجِيهِ النِّيَّةِ إِلَيْهِ، فَلَا حُرِّيَّةَ هُنَا فِي عَمَلٍ يُفْسِدُ السَّفِينَةَ مَا دَامَتْ مُلَجِّجَةً فِي بَحْرِهَا، سَائِرَةً إِلَى غَايَتِهَا."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ كَلِمَةَ (الْخَرْقِ) لَا تَحْمِلُ فِي السَّفِينَةِ مَعْنَاهَا الْأَرْضِيَّ، بَلْ مَعْنَاهَا الْبَحْرِيُّ، فَهُنَاكَ لَفْظَةُ (أَصْغَرُ خَرْقٍ) لَيْسَ لَهَا إِلَّا مَعْنَى (أَوْسَعُ قَبْرٍ) .. فِي قَاعِ الْمُحِيطِ الْمُظْلِمِ، لَوْ تُرِكَ هَذَا الْخَرْقُ الصَّغِيرُ وَشَأْنُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَا حُسْنُ النِّيَّةِ. إِنَّهُ لَا يَحْمِلُ عِنْدَنَا فِي عَلَاقَاتِنَا مَعْنَاهُ الْأُخْرَوِيَّ الَّذِي يُحَاسِبُ اللَّهُ بِمُوجَبِهِ عِبَادَهُ، فَالْإِفْسَادُ وَاحِدٌ حَتَّى وَإِنْ كَانَ بِنِيَّةٍ حَسَنَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَفَمَا رَأَيْتَ حَالَةَ هَذِهِ الطَّائِفَةِ الَّتِي فِي (الْأَسْفَلِ) تَعْمَلُ لِرَحْمَةِ مَنْ هُمْ فِي (الْأَعْلَى)؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهَا قِصَّةُ الْقَوَاعِدِ السَّاذَجَةِ مَعَ الْقِيَادَاتِ الْعَامِلَةِ.\nعَاطِفَةٌ مُلْتَهِبَةٌ .. لَكِنَّهَا بَارِدَةٌ.\nوَمَشَاعِرُ صَادِقَةٌ .. لَكِنَّهَا كَاذِبَةٌ.\nوَرَحْمَةٌ خَالِصَةٌ .. لَكِنَّهَا مُهْلِكَةٌ.\nإِنَّهُمُ الْمُصْلِحُونَ إِصْلَاحاً مَخْرُوقاً. (١)"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٢٢٥/٣."
+            },
+            {
+              "number": 2,
+              "text": "كِتَابُ الزُّهْدِ لِابْنِ الْمُبَارَكِ / ٤٧٥."
+            },
+            {
+              "number": 3,
+              "text": "اقْتِبَاسَاتٌ مِنْ وَحْيِ الْقَلَمِ ٧/٣."
+            }
           ]
         },
         {
@@ -4071,7 +9996,7 @@ const ALAWAIQ_DATA = {
             "*(Bersambung ke Muka Surat 213...)*",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan dari Muka Surat 212...)*",
-            "...dan mereka menunaikan solat itu sebagai suatu ibadah yang difardukan. Mereka sentiasa mengambil berat agar imam dapat melaksanakan kepimpinannya dengan sebaik mungkin serta membantunya dalam hal tersebut. Sekiranya imam melakukan kesilapan, mereka memperingatkannya dengan penuh kelembutan yang membetulkan apa yang tersilap padanya, tanpa sebarang tindakan mengaibkan atau mendedahkannya secara terbuka (*la tashhir ma'ah*).",
+            "...dan mereka menunaikan solat itu sebagai suatu ibadah yang difardukan. Mereka sentiasa mengambil berat agar imam dapat melaksanakan kepimpinannya dengan sebaik mungkin serta membantunya dalam hal tersebut. Sekiranya imam melakukan kesilapan, mereka memperingatkannya dengan penuh kelembutan yang membetulkan apa yang tersilap padanya, tanpa sebarang tindakan mengaibkan atau mendedahkannya secara terbuka (*la tasyhīr ma'ah*).",
             "Kepimpinan gerakan dakwah bukanlah kerusi kuasa pemerintahan yang direbut-rebut sebagaimana pertikaian parti-parti politik duniawi; sebaliknya ia merupakan amanah tanggungjawab yang amat besar, dan suatu kedudukan kepimpinan dalam urusan agama (*imamah fi din*), sama seperti kedudukan imam di dalam solat.",
             "Bagi syaitan, terdapat terlalu banyak pintu masuk yang amat halus dan terselindung yang boleh menyebabkan seorang pendakwah tergelincir ke dalamnya. Akibatnya, bercampur-baurlah antara nasihat yang tulus bersih dengan cercaan yang bermusuhan; dan bercampur-baurlah antara keprihatinan terhadap dakwah dengan dorongan hawa nafsu diri; serta pelbagai lagi kekeliruan lain yang hanya diketahui oleh orang yang lama meneliti selok-belok jiwa dan getaran lubuk hati. Benteng penyelamat daripada semua itu ialah: Berpegang teguh dengan tataetika dan disiplin amal jamā‘ī; menasihati pihak yang dinasihati secara rahsia adalah lebih disukainya berbanding menasihatinya secara terang-terangan; melihat ketua itu kekal istiqamah adalah lebih disukainya daripada melihatnya jatuh ke dalam kesilapan; serta dia amat berharap sekiranya ada orang lain yang mengambil alih bebanan menyampaikan nasihat tersebut. Sikap-sikap seumpama inilah yang menjadi tanda keselamatan seorang pendakwah daripada terjerat ke dalam perangkap syaitan.",
             "Inilah hakikat makna yang telah difahami sedalam-dalamnya oleh para ulama salaf. Apabila diriwayatkan ucapan Syaddad bin Aus RA: *\"Wahai saki-baki bangsa Arab: Sesungguhnya perkara yang paling aku takuti menimpa kamu ialah riak dan syahwat yang tersembunyi (*al-syahwah al-khafiyah*).\"*\nMaka ditanyakan kepada Abu Dawud al-Sijistani *raḥimahullāh*: *\"Apakah yang dimaksudkan dengan syahwat yang tersembunyi itu?\"*\nBeliau menjawab: *\"Ia adalah gilakan kepimpinan (*hubb al-riyasah*).\"*",
@@ -4084,6 +10009,63 @@ const ALAWAIQ_DATA = {
               "id": 157,
               "number": 157,
               "text": "Ibnu Taimiyah, *Majmu' Fatawa*, jld. 16, hlm. 346."
+            }
+          ],
+          "title_ar": "إِمَامَةُ الدَّعْوَةِ كَإِمَامَةِ الصَّلَاةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "إِمَامَةُ الدَّعْوَةِ كَإِمَامَةِ الصَّلَاةِ"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ تَكْوِينَ جَبَهَاتِ الْمُعَارَضَةِ لَا تَعْرِفُهَا أَخْلَاقُ الْإِسْلَامِ، وَلَا يَسْتَزِلُّ الشَّيْطَانُ بِهَذِهِ الذَّرِيعَةِ إِلَّا صَاحِبَ الْفِقْهِ الضَّعِيفِ."
+            },
+            {
+              "type": "text",
+              "text": "وَنَهْجُ إِشَاعَةِ النَّقْدِ نَهْجٌ بَاطِلٌ، لَا أَصْلَ لَهُ فِي كِتَابِ اللَّهِ وَلَا سُنَّةِ رَسُولِهِ، وَلَا قَالَهُ أَحَدٌ مِنْ سَلَفِ الْأُمَّةِ وَلَا أَئِمَّتِهَا، وَلَا سَلَكَهُ دَاعِيَةٌ ذُكِرَ عَنْهُ الثَّبَاتُ عَلَى الْعَمَلِ بَعْدَ إِتْيَانِهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ طَرِيقٌ إِلَى الْفُرْقَةِ وَالتَّبَاغُضِ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَنَّ الْعَمَلَ الْإِسْلَامِيَّ قَائِمٌ عَلَى مَعْنىً عِبَادِيٍّ نَحْتَسِبُ فِيهِ الْأَجْرَ عِنْدَ اللَّهِ كَقِيَامِ الْمُصَلِّينَ مَعَ إِمَامِهِمْ فِي الصَّلَاةِ يَحْتَسِبُونَ فِيهِ الْأَجْرَ وَيُؤَدُّونَ بِهِ عِبَادَةً مَفْرُوضَةً، يَحْرِصُونَ عَلَى إِجَادَةِ الْإِمَامِ لِإِمَامَتِهِ وَيُعِينُونَهُ عَلَى ذَلِكَ، فَإِذَا أَخْطَأَ نَبَّهُوهُ بِرِفْقٍ يُصْلِحُ مَا أَخْطَأَ فِيهِ، لَا تَشْهِيرَ مَعَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَقِيَادَةُ الدَّعَوَاتِ لَيْسَتْ كَرَاسِيَّ حُكْمٍ يُتَنَازَعُ عَلَيْهَا كَمَا تَتَنَازَعُ الْأَحْزَابُ الْأَرْضِيَّةُ، وَلَكِنَّهَا مَسْؤُولِيَّةٌ ضَخْمَةٌ، وَإِمَامَةٌ فِي دِينٍ، كَالْإِمَامَةِ فِي الصَّلَاةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِلشَّيْطَانِ مَدَاخِلُ كَثِيرَةٌ جِدّاً وَدَقِيقَةٌ لِلْغَايَةِ، قَدْ يَقَعُ فِيهَا الدَّاعِيَةُ، فَيَخْتَلِطُ عَلَيْهِ التَّنَاصُحُ الصَّافِي مَعَ التَّنَابُذِ الْعِدَائِيِّ، وَالْحِرْصُ عَلَى الدَّعْوَةِ مَعَ الْحِرْصِ عَلَى أَهْوَاءِ النَّفْسِ، إِلَى غَيْرِ ذَلِكَ مِنَ الِاخْتِلَاطَاتِ الَّتِي يَعْرِفُهَا مَنْ أَطَالَ التَّأَمُّلَ فِي دَقَائِقِ النُّفُوسِ وَخَلَجَاتِ الْأَفْئِدَةِ، وَالْعَاصِمُ مِنْ كُلِّ ذَلِكَ: الِالْتِزَامُ بِقَوَاعِدِ الْعَمَلِ الْجَمَاعِيِّ، وَأَنْ يَكُونَ النُّصْحُ لِلْمَنْصُوحِ فِي السِّرِّ أَحَبَّ إِلَيْهِ فِي الْعَلَنِ، وَأَنْ تَكُونَ اسْتِقَامَةُ الْمَسْؤُولِ أَحَبَّ إِلَيْهِ مِنْ وُقُوعِهِ فِي الْخَطَأِ، وَأَنْ يَوَدَّ لَوْ أَنَّ غَيْرَهُ كَفَاهُ مَؤُونَةَ النُّصْحِ، فَهَذِهِ وَنَحْوُهَا مِنْ عَلَامَاتِ نَجَاةِ الدَّاعِيَةِ مِنَ التَّوَرُّطِ فِي حَبَائِلِ الشَّيْطَانِ."
+            },
+            {
+              "type": "text",
+              "text": "مَعَانٍ أَدْرَكَهَا السَّلَفُ، فَإِنَّهُ لَمَّا رُوِيَ قَوْلُ شَدَّادِ بْنِ أَوْسٍ رَضِيَ اللَّهُ عَنْهُ: (يَا بَقَايَا الْعَرَبِ: إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ: الرِّيَاءُ، وَالشَّهْوَةُ الْخَفِيَّةُ.):"
+            },
+            {
+              "type": "quote",
+              "text": "(قِيلَ لِأَبِي دَاوُدَ السِّجِسْتَانِيِّ: مَا الشَّهْوَةُ الْخَفِيَّةُ؟\nقَالَ: حُبُّ الرِّيَاسَةِ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَقَالَ ابْنُ تَيْمِيَّةَ مُعَقِّباً:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَهِيَ خَفِيَّةٌ، تَخْفَى عَنِ النَّاسِ، وَكَثِيراً مَا تَخْفَى عَلَى صَاحِبِهَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَأَحَدُهُمْ يُنَازِعُ وَيُخَاصِمُ تَعَبُّداً وَتَقَرُّباً إِلَى اللَّهِ فِي ظَنِّهِ، وَلَا يَدْرِي أَنَّ حُسْنَ مَقْصِدِهِ لَا يُغَيِّرُ مِنْ حَقِيقَةِ التَّنَازُعِ شَيْئاً."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ٣٤٦/١٦."
             }
           ]
         },
@@ -4137,6 +10119,131 @@ const ALAWAIQ_DATA = {
               "id": 161,
               "number": 161,
               "text": "Sahih: Diriwayatkan oleh Ibnu al-Najjar daripada Abu Zar RA; dinilai sahih oleh al-Albani dalam *Sahih al-Jami' al-Saghir*, jld. 1, hlm. 361, no. 1099."
+            }
+          ],
+          "title_ar": "سِيمَاءُ السُّوءِ وَاضِحَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "سِيمَاءُ السُّوءِ وَاضِحَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا كَانَتِ الْجَمَاعَةُ مُطَالَبَةً بِإِزَالَةِ الضَّرَرِ الَّذِي يَقَعُ مِنْ قِبَلِ الْمُخْلِصِينَ أَحْيَاناً عَلَى سَذَاجَةٍ، أَوْ بِشَهْوَةٍ خَفِيَّةٍ، فَمِنْ بَابٍ آكَدَ أَنْ تُسَارِعَ إِلَى إِزَالَةِ ضَرَرِ مَنْ تَسُوقُهُمُ الشَّهْوَةُ الْمَفْضُوحَةُ إِلَى اتِّبَاعِ غَيْرِ سَبِيلِ الْمُؤْمِنِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا تَقُلْ: كَيْفَ نُمَيِّزُ بَيْنَ الطَّائِفَتَيْنِ؟ فَإِنَّ الْفِرَاسَةَ الْإِيمَانِيَّةَ تَتَكَفَّلُ بِذَلِكَ، كَمَا تَكَفَّلَتْ فِرَاسَةُ الْمُحَدِّثِينَ بِفَضْحِ الْحَدِيثِ الْمَوْضُوعِ أَحْيَاناً، فَإِنَّكَ تَجِدُ عِنْدَهُمْ مِثْلَ قَوْلِ الْحَاكِمِ النَّيْسَابُورِيِّ فِي كَثِيرِ بْنِ عَبْدِ اللَّهِ النَّاجِي:"
+            },
+            {
+              "type": "quote",
+              "text": "(زَعَمَ أَنَّهُ يَسْمَعُ مِنْ أَنَسٍ، وَرَوَى عَنْهُ أَحَادِيثَ يَشْهَدُ الْقَلْبُ أَنَّهَا مَوْضُوعَةٌ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "فَالدَّاعِيَةُ لَا يَتْرُكُ حَذَرَهُ إِذَا لَمْ يَرَ الدَّلِيلَ الْوَاضِحَ وُضُوحَ الشَّمْسِ، بَلْ تَكْفِيهِ شَهَادَةُ قَلْبِهِ لِلِاحْتِيَاطِ فِي كَثِيرٍ مِنَ الْأُمُورِ إِذَا تَجَنَّبَ الْهَوَى."
+            },
+            {
+              "type": "text",
+              "text": "فَالْقَلْبُ رَاءٍ مَا لَا يَرَى الْبَصَرُ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مِنَ الْمَعَانِي الَّتِي تَوَاطَأَ النَّاسُ عَلَى تَأْكِيدِهَا، فَكَانَ ابْنُ تَيْمِيَّةَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّهُ مَا أَسَرَّ أَحَدٌ سَرِيرَةً إِلَّا أَبْدَاهَا اللَّهُ عَلَى صَفَحَاتِ وَجْهِهِ وَفَلَتَاتِ لِسَانِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي الشِّعْرِ الْقَدِيمِ:"
+            },
+            {
+              "type": "poetry",
+              "text": "لَا تَسْأَلِ الْمَرْءَ عَنْ خَلَائِقِهِ *** فِي وَجْهِهِ شَاهِدٌ مِنَ الْخَبَرِ"
+            },
+            {
+              "type": "text",
+              "text": "وَفِيهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "إِنَّ الصُّدُورَ يُؤَدِّي غَيْبَهَا النَّظَرُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ الشِّعْرُ الْحَدِيثُ أَجْوَدَ فِي تَطَرُّقِهِ لِهَذَا الْمَعْنَى، فَقَالَ عَبْدُ الْوَهَّابِ عَزَّامٍ:"
+            },
+            {
+              "type": "poetry",
+              "text": "إِنْ يَكُنْ فِي الْكَلَامِ صِدْقٌ وَكَذْبٌ *** وَلَدَى الْقَلْبِ سِرُّهُ الْمَكْنُونُ\nفَعَلَى الصِّدْقِ فِي الْعُيُونِ دَلِيلٌ *** وَعَلَى الْوَجْهِ شَاهِدٌ لَا يَمِينُ (٢)"
+            },
+            {
+              "type": "text",
+              "text": "أَيْ أَنَّهُ شَاهِدٌ لَا يَكْذِبُ."
+            },
+            {
+              "type": "text",
+              "text": "هَذَا مِنْ مُجَرَّدِ النَّظَرِ إِلَى الْوَجْهِ، فَإِنِ انْضَافَ إِلَى ذَلِكَ سَمَاعُ كَلَامِهِ: كَانَ الِاسْتِدْلَالُ أَقْوَى، كَمَا قَالَ اللَّهُ تَعَالَى:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿وَلَتَعْرِفَنَّهُمْ فِي لَحْنِ الْقَوْلِ﴾."
+            },
+            {
+              "type": "text",
+              "text": "بَلِ الْخَبِيرُ يَعْرِفُهُمْ فِي لَحْنِ السُّكُوتِ أَيْضاً، فَكَمْ مِنْ سُكُوتٍ يَعْرِفُ الْمُقَابِلُ فِيهِ انْطِوَاءَهُ عَلَى الْغَضَبِ وَتَرَبُّصِ الْفُرْصَةِ لِلِانْتِقَامِ وَالْكَيْدِ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا انْضَافَ إِلَى الْكَلَامِ فِعْلٌ، فَإِنَّ مَا فِي الْقَلْبِ يَتَّضِحُ تَمَاماً، وَإِنْ حَلَفَ لَكَ صَاحِبُهُ وَنَفَى."
+            },
+            {
+              "type": "poetry",
+              "text": "وَيُخْبِرُنِي عَنْ غَائِبِ الْمَرْءِ فِعْلُهُ *** كَفَى الْفِعْلُ عَمَّا غَيَّبَ الْمَرْءُ مُخْبِرَا"
+            },
+            {
+              "type": "text",
+              "text": "وَهَبْهُ دَلَّسَ عَلَيْنَا وَخَدَعَ، أَفَعَلَى اللَّهِ تَمُرُّ الْخَدَعَاتُ؟\nكَلَّا وَالَّذِي بَرَأَ نَسَمَتَهُ."
+            },
+            {
+              "type": "poetry",
+              "text": "كُلُّ مُسْتَخْفٍ بِسِرٍّ *** فَمِنَ اللَّهِ بِمَرْأَى\nلَا تَرَى شَيْئاً عَلَى اللَّهِ *** مِنَ الْأَشْيَاءِ يَخْفَى"
+            },
+            {
+              "type": "text",
+              "text": "فَاللَّهُ رَقِيبٌ حَسِيبٌ، يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ، وَالْعَاقِلُ مَنِ اتَّقَاهُ، وَتَرَكَ شَهْوَتَهُ وَهَوَاهُ."
+            },
+            {
+              "type": "text",
+              "text": "نُسَمِّيهِ تَرْكاً وَهُوَ أَفْضَلُ الْجِهَادِ، فَإِنَّ رَسُولَ اللَّهِ ﷺ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَفْضَلُ الْجِهَادِ أَنْ يُجَاهِدَ الرَّجُلُ نَفْسَهُ وَهَوَاهُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا تَسْتَغْرِبَنَّ ذَلِكَ، فَإِنَّ قِتَالَ الْكُفْرِ لَا يَنْفِرُ لَهُ عَبْدُ رِيَاسَةٍ أَوْ دِرْهَمٍ وَدِينَارٍ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٤١٨/٨."
+            },
+            {
+              "number": 2,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ٢٧٢/١٨."
+            },
+            {
+              "number": 3,
+              "text": "دِيوَانُ الْمَثَانِي / ٣٠."
+            },
+            {
+              "number": 4,
+              "text": "صَحِيحُ الْجَامِعِ الصَّغِيرِ لِلْأَلْبَانِيِّ ٣٦١/١."
             }
           ]
         }
@@ -4216,7 +10323,23 @@ const ALAWAIQ_DATA = {
             "—setelah kegelapan memutuskan laluan pulangnya, dan pemandangan di hadapannya menjadi sama sahaja gelapnya dengan apa yang ada di belakangnya. Tidak mustahil pula dia akhirnya terbiasa dengan keasingan kegelapan tersebut, merasa serasi dengannya, lalu meninggalkan terus sebarang hasrat untuk berpatah balik.",
             "Bandingan orang yang tewas kepada godaan ini adalah sama seperti seorang pedagang yang berjalan bermusafir dengan membawa modal hartanya. Sekiranya dia seorang yang cerdik dan peka, lalu dia menghampiri sebuah kota yang berpenghuni ketika matahari terbenam: Nescaya dia akan bermalam di kota itu dan meneruskan perjalanannya apabila siang telah terang-benderang. Namun sekiranya dia bukan seorang yang sedemikian, bahkan dia tidak memiliki kepekaan berhati-hati dan berwaspada: Maka keindahan mega merah senja (*al-syafaq*) akan memukau pandangannya, sedangkan dia tidak menyedari kegelapan malam yang bakal menyusul selepasnya. Lantas dia terus berjalan sehinggalah dia berada di tengah-tengah padang pasir yang tandus dan sunyi, lalu menjadi sukar baginya sama ada untuk meneruskan perjalanan mahupun untuk berpatah balik. Sekiranya pada langkah awalnya itu ada seorang perompak yang bersamanya sengaja meniupkan rasa cintanya terhadap mega merah itu secara berlebihan, serta membawakan kepadanya ungkapan-ungkapan para sasterawan yang paling indah tentang keindahan senja, dan mendorongnya untuk mengejarnya sebelum ufuk malam meragut keindahannya: Maka perompak itu akhirnya akan menyendiri bersamanya, lalu merompak seluruh kekayaannya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "مُهَاجِرُونَ يَأْبَوْنَ التَّعَرُّبَ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "كَانَ مِنْ خَبَرِ حُذَيْفَةَ بْنِ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ إِزَاءَ عِلْمِ الشَّرِّ مَا قَصَصْنَاهُ آنِفاً، وَعَلِمْنَا مِقْدَارَ حِرْصِهِ عَلَى تَمْيِيزِ الْفِتَنِ، وَمِقْدَارَ تَطَلُّعِهِ لِنَيْلِ أَجْرِ النَّذَارَةِ لِقَوْمِهِ، وَالتَّيَقُّظِ لِفَضْحِ اقْتِرَابِهَا الْمُسْتَتِرِ بِأَنْوَاعِ التَّدْلِيسِ، وَالْمُتَخَفِّي بِظَلَامِ الشُّبَهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالَّذِي يَبْدُو لِلْمُتَأَمِّلِ فِي تَوَارِيخِ الْفِتَنِ وَتَسَلْسُلِهَا أَنَّ (ظَلَامَ الشُّبُهَاتِ) هَذَا يَكَادُ أَنْ يَكُونَ هُوَ الظَّرْفَ الْمِثَالِيَّ الَّذِي تَفَضَّلَ اخْتِيَارُهُ لِبَدْءِ تَغْرِيرِهَا بِالْمُؤْمِنِينَ، إِذْ لَا يَزَالُ ظَلَامُ الْحَرَامِ الْبَيِّنِ دَامِسٌ مُخِيفٌ يُرْهِبُ أَقَلَّ النَّاسِ إِيمَاناً أَنْ يَلِجَ فِيهِ، وَلَكِنَّ ظَلَامَ الشُّبْهَةِ أَقَلُّ اسْوِدَاداً، وَهُوَ بِالْغَبَشِ أَشْبَهُ مِنْهُ بِالْحَلَاكَةِ، وَرُبَّمَا تَخَلَّلَتْهُ وَمْضَةٌ، وَخَفَّفَتْ مِنْهُ بَقِيَّةُ خَيْطٍ أَبْيَضَ، فَيَتَوَهَّمُ الْمُؤْمِنُ، فَيَلِغُ، وَفِي ظَنِّهِ أَنْ لَا خَلَابَةَ ثَمَّ، حَتَّى يَسْتَغْلِقَ الظَّلَامُ مِنْ حَوْلِهِ، فَيَؤُوبُ نَاجِياً بِمَشَقَّةٍ وَقَلْبٍ رَاجِفٍ وَاجِفٍ، أَوْ يَرْهَبُ الْأَوْبَةَ بَعْدَ إِذْ قَطَعَ الظَّلَامُ عَلَيْهِ طَرِيقَ رُجُوعِهِ وَاسْتَوَى مَا هُوَ قُدَّامَهُ وَخَلْفَهُ. وَلَا يَبْعُدُ أَنْ يَعْتَادَ وَحْشَةَ الظَّلَامِ، وَيَأْلَفَهَا، وَيَتْرُكَ التَّفْكِيرَ بِعَوْدَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "مَثَلُ صَرِيعِ الْإِغْرَاءِ فِي ذَلِكَ مَثَلُ التَّاجِرِ الْمَاشِي فِي سَفَرٍ وَمَعَهُ رَأْسُ مَالِهِ، فَإِنْ كَانَ نَبِهاً، وَقَارَبَ مِصْراً آهِلاً حِينَ الْغُرُوبِ: بَاتَ فِيهِ وَاسْتَأْنَفَ مَعَ وَضَحِ النَّهَارِ، وَإِنْ لَمْ يَكُنْ كَذَلِكَ، وَكَانَ مَحْرُوماً حَاسَّةَ الِاحْتِيَاطِ وَالْحَذَرِ، فَإِنَّ الشَّفَقَ يَشْدَهُهُ، وَلَا يَفْطِنُ لِمَا بَعْدَهُ مِنْ عَتْمَةٍ، فَيَظَلُّ سَائِراً، حَتَّى يَتَوَسَّطَ الْقَفْرَ، وَيَصْعُبَ عَلَيْهِ التَّقَدُّمُ أَوِ الرُّجُوعُ. فَإِذَا كَانَ مَعَهُ لِصٌّ فِي خَطْوِهِ الْأَوَّلِ يُهَيِّجُ غَرَامَهُ بِالشَّفَقِ زِيَادَةً، وَيَأْتِيهِ بِأَبْلَغِ أَقْوَالِ الْأُدَبَاءِ فِي جَمَالِهِ، وَيُرَغِّبُهُ بِنَيْلِهِ قَبْلَ اعْتِدَاءِ الْأُفُقِ عَلَيْهِ: فَإِنَّ اللِّصَّ يَنْفَرِدُ بِهِ بَعْدُ، وَيَسْلُبُهُ ثَرْوَتَهُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c18_s1",
@@ -4241,6 +10364,63 @@ const ALAWAIQ_DATA = {
               "id": 162,
               "number": 162,
               "text": "Ibnu Taimiyah, *Majmu' Fatawa*, jld. 20, hlm. 45; dan jld. 10, hlm. 578 / hlm. 216."
+            }
+          ],
+          "title_ar": "سِرَاجٌ وَقُودُهُ التَّوْبَةُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "سِرَاجٌ وَقُودُهُ التَّوْبَةُ"
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ انْتَهَتْ دِرَاسَةُ حُذَيْفَةَ رَضِيَ اللَّهُ عَنْهُ لِمِثْلِ هَذِهِ التَّغْرِيرَاتِ إِلَى الْجَزْمِ بِأَنَّ هُنَاكَ نُوراً إِيمَانِيّاً فِي قَلْبِ الْمُؤْمِنِ يُنِيرُ لَهُ طَرِيقَهُ فِي الظُّلْمَةِ الَّتِي اسْتُدْرِجَ إِلَيْهَا، تَفْشَلُ مَعَهُ خُطَطُ اللُّصُوصِ هَؤُلَاءِ، وَيَسْتَطِيعُ الرُّجُوعَ عَلَى ضَوْئِهِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ فِي قَلْبِ الْمُؤْمِنِ سِرَاجاً يَزْهَرُ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ يَزْهَرُ كَمَا يَقُولُ، أَيْ يَتَأَلَّقُ وَيَسْطَعُ سَنَاهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْإِيمَانُ يَزِيدُ وَيَنْقُصُ، فَرُبَّمَا خَفَتَ السِّرَاجُ فِي سَاعَةِ جَزْرٍ، فَيُسْتَدْرَجُ الْمُؤْمِنُ، لَكِنَّهُ سُرْعَانَ مَا يَعُودُ إِلَى الْإِزْهَارِ مَعَ الْمَدِّ الْإِيمَانِيِّ، طَالَمَا أَنَّ أَصْلَ الْإِيمَانِ أَرْجَحُ فِيهِ مِنْ أُصُولِ الشَّهَوَاتِ، فَتَكُونُ النَّجَاةُ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْعُرْفُ الْإِيمَانِيُّ يَحْفَظُ لِكُلِّ مَعْصِيَةٍ تَوْبَةً نِسْبِيَّةً خَاصَّةً، مَا زَالَ الْمُؤْمِنُونَ يَسْتَدْرِكُونَ بِهِنَّ التَّفْرِيطَ، وَلَكِنَّ أَكْثَرَهُمْ مَا زَالَ يَجْهَلُ التَّوْبَةَ مِنْ طَلَبِ الرِّئَاسَةِ وَأَمْثَالِهَا مِنْ مُقَدِّمَاتِ الْفِتَنِ، فَفَطِنَ ابْنُ تَيْمِيَّةَ لِهَذِهِ الْغَفْلَةِ عَنْ هَذِهِ التَّوْبَةِ، وَطَفِقَ يُذَكِّرُنَا بِأَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَابَ التَّوْبَةِ مَفْتُوحٌ، فَإِنَّ الرَّجُلَ قَدْ يَسْأَلُ الْإِمَارَةَ فَيُوكَلُ إِلَيْهَا، ثُمَّ يَنْدَمُ فَيَتُوبُ مِنْ سُؤَالِهِ، فَيَتُوبُ اللَّهُ عَلَيْهِ وَيُعِينُهُ:\nإِمَّا عَلَى إِقَامَةِ الْوَاجِبِ.\nوَإِمَّا عَلَى الْخَلَاصِ مِنْهَا) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَتَوْبَةُ اللَّهِ عَلَى طَالِبِ الرِّئَاسَةِ بِإِعَانَتِهِ عَلَى الْقِيَامِ بِوَاجِبِهَا أَثْمَنُ مِنَ الْخَلَاصِ مِنْهَا وَلَا شَكَّ، لِتَضَمُّنِهَا مَعْنَى السَّتْرِ وَأَمْنِ الِانْفِضَاحِ، وَإِتَاحَتِهَا لِلتَّائِبِ مَجَالَ الِاكْتِيَالِ مِنْ أَجْرِ الْإِمَامَةِ الَّذِي لَا يَكَادُ يَعْدِلُهُ أَجْرٌ."
+            },
+            {
+              "type": "text",
+              "text": "فَهَذَا صَاحِبُ السِّرَاجِ: إِنْ لَمْ يُنِرْ لَهُ نُورُ عِصْمَةٍ: أَنَارَ لَهُ نُورُ تَوْبَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا الَّذِي أَطْفَأَتْ رِيحُ الشَّهَوَاتِ سِرَاجَهُ، فَفِي وَادٍ آخَرَ، وَشَأْنٍ مُخْتَلِفٍ، وَاضْطِرَابٍ مُتْعِبٍ، حَتَّى إِنَّ ابْنَ تَيْمِيَّةَ انْكَسَرَ قَلْبُهُ عَلَيْهِ لَمَّا رَآهُ فِي تَقَلُّبِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَجْتَذِبُهُ الشَّرَفُ وَالرِّئَاسَةُ، فَتُرْضِيهِ الْكَلِمَةُ، وَتُغْضِبُهُ الْكَلِمَةُ، وَيَسْتَعْبِدُهُ مَنْ يُثْنِي عَلَيْهِ وَلَوْ بِالْبَاطِلِ، وَيُعَادِي مَنْ يَذُمُّهُ وَلَوْ بِالْحَقِّ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ تَرَدِّيَاتٌ تُثِيرُ الشَّفَقَةَ دُونَ رَيْبٍ، وَتَدْعُونَا إِلَى تَعْمِيمِ الِاحْتِيَاطِ مِنْهَا، بِزِيَادَةِ إِيقَادِ أَنْوَارِ الْفِطْنَةِ فِي قُلُوبِ الْمُؤْمِنِينَ، وَتَنَاوُشِ قَبَسٍ ذَكِيٍّ يَجِدُ الدُّعَاةُ عَلَيْهِ هُدىً، وَيَسْعَى جَمَالُهُ بَيْنَ أَيْدِيهِمْ يَدْعُوهُ الْفِقْهُ بِاسْمِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ٤٥/٢٠، ٢١٦، ٥٧٨/١٠."
             }
           ]
         },
@@ -4275,6 +10455,79 @@ const ALAWAIQ_DATA = {
               "number": 163,
               "text": "*Sahih al-Bukhārī*, jld. 4, hlm. 127; dan jld. 9, hlm. 72 (Kitab al-Jizyah wa al-Muwada'ah, hadis no. 3186, 3188; Kitab al-Fitan, hadis no. 7111)."
             }
+          ],
+          "title_ar": "النُّورُ السَّابِعَ عَشَرَ: اتِّقَاءُ الْغَدْرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ السَّابِعَ عَشَرَ، وَيُزَيِّنُ: اتِّقَاءَ الْغَدْرِ"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ نُورٌ يُوقِدُهُ وُضُوحُ الْإِشَارَةِ الشَّرْعِيَّةِ وَالْعُرْفِيَّةِ لِقُبْحِ إِثْمِ الْغَدْرِ بِالْبَيْعَةِ الرِّضَائِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَعَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ وَأَنَسِ بْنِ مَالِكٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَا: قَالَ النَّبِيُّ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لِكُلِّ غَادِرٍ لِوَاءٌ يُنْصَبُ يَوْمَ الْقِيَامَةِ يُعْرَفُ بِهِ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ فَسَّرَ ابْنُ عُمَرَ هَذَا الْحَدِيثَ بِأَنَّهُ الْغَدْرُ بِبَيْعَةِ الْأُمَرَاءِ (٣) قَاطِعاً الطَّرِيقَ عَلَى مَنْ يُرِيدُ أَنْ يَتَأَوَّلَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ يُقَالُ:"
+            },
+            {
+              "type": "text",
+              "text": "ثَلَاثٌ مَنْ كُنَّ فِيهِ: كُنَّ عَلَيْهِ:"
+            },
+            {
+              "type": "text",
+              "text": "الْبَغْيُ: لِقَوْلِ اللَّهِ تَعَالَى: (يَا أَيُّهَا النَّاسُ إِنَّمَا بَغْيُكُمْ عَلَى أَنْفُسِكُمْ)."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمَكْرُ: لِقَوْلِ اللَّهِ تَعَالَى: (وَلَا يَحِيقُ الْمَكْرُ السَّيِّئُ إِلَّا بِأَهْلِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَالنَّكْثُ: لِقَوْلِهِ عَزَّ وَجَلَّ: (فَمَنْ نَكَثَ فَإِنَّمَا يَنْكُثُ عَلَى نَفْسِهِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الْبَيْعَةُ الْمَعْرُوفَةُ الْآنَ فِي الدَّعْوَةِ، وَالَّتِي تُوجِبُ حُقُوقاً لِمَنْ بُويِعَ وَبَايَعَ بِالتَّبَادُلِ، وَفْقاً لِشُرُوطٍ تَفْصِيلِيَّةٍ، إِنَّمَا هِيَ مِنَ الْبَيْعَاتِ الَّتِي يَجِبُ الْوَفَاءُ بِهَا شَرْعاً، إِذِ الْمُؤْمِنُونَ عِنْدَ شُرُوطِهِمْ، وَقَدْ أَلْزَمَ الدُّعَاةُ أَنْفُسَهُمْ بِهَا عَنْ رِضاً كَامِلٍ وَاخْتِيَارٍ، وَقَبِلُوا الْحَدَّ مِنْ بَعْضِ حُرِّيَّتِهِمْ فِي الِاجْتِهَادِ تَمْكِيناً لِمُمَارَسَةِ عَمَلٍ جَمَاعِيٍّ لَا تَتَحَقَّقُ آمَالُ الدُّعَاةِ فِي اسْتِئْنَافِ الْحَيَاةِ الْإِسْلَامِيَّةِ وَتَحْقِيقِ مَصَالِحِ الْأُمَّةِ إِلَّا بِوَاسِطَتِهِ، وَلَا يَسْتَمِرُّ إِلَّا بِمِثْلِ هَذَا الْحَدِّ مِنْ حُرِّيَّةِ الْمُشَارِكِ فِيهِ وَتَفْوِيضِ قَادَتِهِ صَلَاحِيَةَ الْأَمْرِ وَمَنْحِهِمُ الطَّاعَةَ، وَكَلَامُ ابْنِ تَيْمِيَّةَ فِي أَوَّلِ الْجُزْءِ التَّاسِعِ وَالْعِشْرِينَ مِنْ مَجْمُوعِ فَتَاوِيهِ عَنِ الْقَوَاعِدِ الْفِقْهِيَّةِ الْعَامَّةِ الَّتِي تَحْكُمُ شُرُوطَ الْمُسْلِمِينَ فِي عُقُودِهِمْ وَبُيُوعِهِمْ لَيْسَ فِيهِ مَا يَمْنَعُ مِنَ الْعَمَلِ بِهَذِهِ الشُّرُوطِ الرِّضَائِيَّةِ الَّتِي يُوجِبُهَا الدَّاعِيَةُ عَلَى نَفْسِهِ بِكَامِلِ اخْتِيَارِهِ طَمَعاً فِي أَجْرٍ وَثَوَابِ الْعَمَلِ الْجَمَاعِيِّ، وَرَغْبَةً فِي الْوُصُولِ إِلَى اسْتِدْرَاكٍ سَرِيعٍ لِحَالِ الْأُمَّةِ يُبَرِّدُ لَذَعَاتِ قَلْبِهِ الْيَوْمِيَّةَ الَّتِي تُسَبِّبُهَا الْمَآسِي الْمُتَكَرِّرَةُ، وَالْفَجَائِعُ الْمُؤْلِمَةُ، ابْتِدَاءً بِضَيَاعِ فِلَسْطِينَ، وَمَجَازِرِ زَنْجِبَارَ وَقُبْرُصَ وَإِرِتْرِيَا وَالْفِلِبِّينِ، وَمُرُوراً بِصِرَاعِ الْقَوْمِيَّاتِ الدَّمَوِيِّ فِي الْبَنْغَالِ وَدِيَارِ الْأَكْرَادِ، وَانْتِهَاءً بِخُطَطِ الْمَاسُونِيَّةِ وَالتَّنْصِيرِ وَتَمْكِينِ الْمَمَالِيكِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْحَقِيقَةُ أَنَّ نَاكِثَ الْبَيْعَةِ يُوقِعُ نَفْسَهُ فِي جُمْلَةِ أُمُورٍ رَدِيئَةٍ حَتَّى وَلَوِ اعْتَزَلَ وَلَمْ يُؤْذِ جَمَاعَةَ الْعَامِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "• فَهُوَ وَاقِعٌ فِي إِثْمِ عَدَمِ الْوَفَاءِ بِالْعَهْدِ، وَعَلَى مَقْرُبَةٍ مِنْ خَصْلَةٍ مِنَ النِّفَاقِ بَغِيضَةٍ، فَإِنَّ الْمُنَافِقَ إِذَا عَاهَدَ غَدَرَ، وَأَقَلُّ مَا يُقَالُ فِي هَذَا الْعَهْدِ الَّذِي أَعْطَاهُ إِنَّهُ آكَدُ مِنَ النَّذْرِ الَّذِي يَنْذُرُهُ عَلَى نَفْسِهِ، وَالنَّذْرُ وَاجِبُ الْوَفَاءِ، يَشْغَلُ الذِّمَّةَ بِمُجَرَّدِ النُّطْقِ."
+            },
+            {
+              "type": "text",
+              "text": "• وَهُوَ وَاقِعٌ أَيْضاً فِي إِثْمِ النُّكُوصِ عَلَى الْعَقِبِ، الْمَذْمُومِ فِي الْقُرْآنِ، فَلَيْسَ هُوَ مُجَرَّدَ وُقُوفٍ سَلْبِيٍّ لَا يَتَقَدَّمُ بِوَفَاءٍ وَلَا يَزْدَادُ مِنَ الْخَيْرَاتِ، وَإِنَّمَا هُوَ رُجُوعٌ أَيْضاً يَسْتَهْلِكُ مَا ادَّخَرَهُ مِنَ الْحَسَنَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "• كَمَا أَنَّهُ قَدْ دَخَلَ فِي سُنَّةٍ نَافِلَةٍ تَطَوَّعَ بِهَا إِنْ لَمْ نَقُلْ بِوُجُوبِ الْعَمَلِ الْجَمَاعِيِّ، وَالْمُتَطَوِّعُ بِسُنَّةٍ عَلَيْهِ أَنْ يُتِمَّهَا كَمَا يَقُولُ جُمْهُورُ الْفُقَهَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "• ثُمَّ إِنَّ النَّاكِثَ يَقَعُ رَابِعاً فِي إِثْمِ انْتِصَابِهِ قُدْوَةً سَيِّئَةً لِغَيْرِهِ يُشَجِّعُ مَنْ بَعْدَهُ عَلَى تَقْلِيدِهِ وَتَسْوِيغِ النَّكْثِ احْتِجَاجاً بِسَابِقَتِهِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٢٧/٤، ٧٢/٩."
+            }
           ]
         },
         {
@@ -4293,7 +10546,51 @@ const ALAWAIQ_DATA = {
             "> **أُولَئِكَ إِخْوَانِي الَّذِينَ أُحِبُّهُمْ ... وَأُوثِرُهُمْ بِالوُدِّ مِنْ بَيْنِ إِخْوَانِي**  \n> **وَمَا مِنْهُمُ إِلَّا كَرِيمٌ مُهَذَّبٌ ... حَبِيبٌ إِلَى إِخْوَانِهِ غَيْرُ خَوَّانِ**  \n> *(Merekalah saudara-saudaraku yang amat aku cintai ... dan aku utamakan mereka dengan kasih sayang dalam kalangan saudara-saudaraku;*  \n> *Tiada seorang pun daripada mereka melainkan insan mulia yang berhemah tinggi ... dikasihi oleh saudara-saudaranya dan tidak sesekali khianat).*",
             "Ganjaran bagi mereka adalah kita memimpin tangan mereka, agar kita melangkah maju bersama-sama di atas jalan cahaya yang luas terbentang, dan kita membawa mereka melintasi:"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "نُطِيعُ اللَّهَ فِي الْعَاصِي",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نُطِيعُ اللَّهَ فِي الْعَاصِي"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ هُنَا كَانَتْ عُقُوبَةُ النَّاكِثِ بَلِيغَةً فِي الْعُرْفِ الْعَمَلِيِّ، وَوَجَبَ عَلَى الدُّعَاةِ أَنْ لَا يَأْتَمِنُوا نَاكِثاً نَقَضَ عَهْداً، بَلْ يُجَرِّدُونَهُ مِمَّا هُوَ فِيهِ مِنَ الْعَمَلِ حَتَّى يُحْدِثَ لِنَفْسِهِ تَوْبَةً تُصَدِّقُهَا اسْتِقَامَةُ دَهْرٍ بَعْدَ إِعْلَانِهَا."
+            },
+            {
+              "type": "text",
+              "text": "لَسْنَا نَبْتَدِعُ ذَلِكَ، وَإِنَّمَا هِيَ قَاعِدَةٌ وَضَعَهَا التَّابِعِيُّ الْكُوفِيُّ سُلَيْمَانُ بْنُ مِهْرَانَ الْأَعْمَشُ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(أَعْظَمُ الْخِيَانَةِ: أَدَاءُ الْأَمَانَةِ إِلَى الْخَائِنِينَ)."
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُشَارَكَةُ فِي الْعَمَلِ شَرَفٌ وَأَمَانَةٌ لَا تَنْبَغِي لِغَيْرِ مُلْتَزِمٍ، فَضْلاً عَنْ أَنْ يَكُونَ رَأْساً وَوَجْهاً، وَمَنْعُهُ هَا هُنَا بَابٌ آخَرُ مِنْ أَبْوَابِ التَّقْوَى دَلَّنَا عَلَيْهِ الزَّاهِدُ عُمَرُ بْنُ ذَرٍّ رَحِمَهُ اللَّهُ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّا لَا نُكَافِئُ مَنْ عَصَى اللَّهَ فِينَا بِأَكْثَرَ مِنْ أَنْ نُطِيعَ اللَّهَ فِيهِ)."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ عَصَى اللَّهَ فِينَا، بِنَقْضِ عَهْدِهِ مَعَنَا، وَإِطْلَاقِ لِسَانِهِ فِينَا، نُكَافِئُهُ بِأَنْ نُطِيعَ اللَّهَ فِيهِ وَنُصَنِّفَهُ فِي الْخَالِفِينَ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا الَّذِينَ يَصْدُقُونَ الْوَعْدَ، وَيَخْطُونَ خَطْوَ الصُّعُودِ، فَيَحْتَلُّونَ الْقَلْبَ احْتِلَالاً."
+            },
+            {
+              "type": "poetry",
+              "text": "أُولَئِكَ إِخْوَانِي الَّذِينَ أُحِبُّهُمْ *** وَأُوثِرُهُمْ بِالْوُدِّ مِنْ بَيْنِ إِخْوَانِي\nوَمَا مِنْهُمُ إِلَّا كَرِيمٌ مُهَذَّبٌ *** حَبِيبٌ إِلَى إِخْوَانِهِ غَيْرُ خَوَّانِ"
+            },
+            {
+              "type": "text",
+              "text": "وَمُكَافَأَتُهُمْ أَنْ نَأْخُذَ بِأَيْدِيهِمْ، لِنَمْضِيَ سَوِيَّةً وَمَعاً فِي طَرِيقِ الْأَنْوَارِ اللَّاحِبِ، وَنَمُرَّ بِهِمْ عَلَى:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c18_s4",
@@ -4324,6 +10621,63 @@ const ALAWAIQ_DATA = {
               "number": 165,
               "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhib al-Tahdhib*, jld. 9, hlm. 215."
             }
+          ],
+          "title_ar": "النُّورُ الثَّامِنَ عَشَرَ: خَطَأُ الِاحْتِجَاجِ بِزَلَّاتِ السَّلَفِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّامِنَ عَشَرَ، لِيُنَبِّهَهُمْ إِلَى: خَطَأِ الِاحْتِجَاجِ بِزَلَّاتِ السَّلَفِ"
+            },
+            {
+              "type": "text",
+              "text": "بَلْ نُهْدِرُهَا هَدْراً، فَإِنَّ الْعِصْمَةَ لَمْ تُكْتَبْ لَهُمْ وَإِنْ كَانُوا نُجَبَاءَ، فَإِنَّ مِمَّا أَدْخَلَ الْفَسَادَ عَلَى الْخَلْقِ فِي مُشَاهَدَاتِ ذِي النُّونِ الْمِصْرِيِّ الزَّاهِدِ أَنَّهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(جَعَلُوا قَلِيلَ زَلَّاتِ السَّلَفِ حُجَّةَ أَنْفُسِهِمْ، وَدَفَنُوا كَثِيرَ مَنَاقِبِهِمْ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَصَدَقَ وَاللَّهِ، إِذْ رَأَيْنَا مَا رَأَى، كَأَنَّ سَمْتَ النَّاكِثِينَ عَلَى مَدَارِ التَّارِيخِ وَاحِدٌ مُتَشَابِهٌ، وَرَاقَبْنَا فِتْنَةً جَادَلَ الْمُفْتَتِنُ فِيهَا أَمِيرَهُ، وَرَدَّ عَتْبَهُ، فَقَالَ: أَنْتَ لَسْتَ أَفْضَلَ مِنْ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ حَتَّى تَحْرُمَ الْخُرُوجَ عَلَيْكَ، وَلَا أَنَا وَصَحْبِي أَفْضَلَ مِنْ فُلَانٍ وَفُلَانٍ مِمَّنْ خَرَجَ عَلَى عُثْمَانَ حَتَّى نَتَنَزَّهَ عَنْ فِعْلٍ فَعَلُوهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا لَعَمْرُو اللَّهِ هُوَ الْفِقْهُ الْأَعْوَجُ الْأَعْرَجُ، فَإِنَّ تِلْكَ أُمَّةٌ قَدْ خَلَتْ لَهَا مَا كَسَبَتْ، وَلَنَا مَا نَكْسِبُ، وَلَا نُسْأَلُ عَمَّا كَانُوا يَعْمَلُونَ، وَهَذَا الْمُجَادِلُ لَمْ يَفْطِنْ إِلَى أَنَّ الْخَطَأَ لَا يَصْلُحُ أَنْ يُقْتَدَى بِهِ، وَأَنَّ الشَّرَّ لَا يُقَلَّدُ، وَأَنَّ جُمْهُورَ الْمُهَاجِرِينَ وَالْأَنْصَارِ لَبِثُوا فِي سَاعَةِ الْعُسْرَةِ عَلَى الطَّاعَةِ وَالْوَلَاءِ لِعُثْمَانَ، لَكِنَّهُ مَنَعَهُمْ مِنَ الدِّفَاعِ عَنْهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِمِثْلِ هَذَا اشْتَرَطُوا الْوَرَعَ لِلْفَقِيهِ، كَيْ يُرِيَهُ نُورُ وَرَعِهِ عَوَارَ الْحُجَّةِ الْكَاذِبَةِ السَّاتِرَةِ لِخَطَلِهَا، وَشَبَّهُوا نَمُوذَجَ الْفَقِيهِ الْفَطِنِ بِالتَّابِعِيِّ مُحَمَّدِ بْنِ سِيرِينَ، وَذَلِكَ حِينَ جَزَمَ مُوَرِّقٌ الْعِجْلِيُّ أَنَّهُ لَمْ يَرَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(رَجُلاً أَفْقَهَ فِي وَرَعِهِ، وَلَا أَوْرَعَ فِي فِقْهِهِ، مِنْ مُحَمَّدِ ابْنِ سِيرِينَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَالْوَرَعُ لَا بُدَّ لَهُ مِنْ فِقْهٍ يَعْصِمُ صَاحِبَهُ مِنَ الِابْتِدَاعِ وَمُجَانَبَةِ السُّنَّةِ، كَمَا أَنَّ الْفِقْهَ لَا بُدَّ لَهُ مِنْ وَرَعٍ يُبْعِدُ الْمُتَفَقِّهَ عَنِ الْهَوَى فِي الِاجْتِهَادِ أَوِ الْوُقُوعِ فِي تَغْرِيرِ الزَّلَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَأَفْعَالُ الرِّجَالِ مَعْرُوفَةٌ، مِنْهَا الْمُنْتَصِبَةُ انْتِصَابَ الْمَنَارِ، تَدْعُو الْمُشَمِّرِينَ لِاقْتِدَاءٍ، فَيَعْرِفُونَهَا، وَمِنْهَا الْمَائِلَةُ الْعَوْجَاءُ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَذُو الصِّدْقِ لَا يَرْتَابُ، وَالْعَدْلُ قَائِمٌ *** عَلَى طُرُقَاتِ الْحَقِّ، وَالشَّرُّ أَعْوَجُ"
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ، إِنْ كَانَ ثَمَّةَ تَوَسُّعٌ فِي التَّأْوِيلِ، وَإِكْثَارٌ مِنَ الْغَرَائِبِ، فَإِنَّ الْفِقْهَ يُوشِكُ أَنْ يُولَدَ كَسِيحاً. وَإِنْ كَانَ هُنَاكَ الَّذِي تَعْلَمُهُ مِنْ صَحِيحَيْكَ، وَفِكْرَةٌ تَرَاهَا تَرْتَقِي مَدَارِجَكَ، وَتَتَفَيَّأُ ظِلَالَكَ، فَإِنَّهُ فَجْرٌ جَدِيدٌ يُبَشِّرُ بِزُوغِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْغُنْيَةُ لِعَبْدِ الْقَادِرِ الْكِيلَانِيِّ ١٨٤/٢."
+            },
+            {
+              "number": 2,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٢١٥/٩."
+            }
           ]
         },
         {
@@ -4332,11 +10686,11 @@ const ALAWAIQ_DATA = {
           "summary": "* **Keabsahan Bay‘ah Harakiah Menurut Syarak:**\n\n  Bay‘ah dalam gerakan dakwah bukanlah bay‘ah khilafah kubra (kenegaraan mutlak), sebaliknya ia merupakan kontrak janji setia dan kerjasama atas dasar kebajikan dan takwa (*'aqd 'a‘lā al-ta'awun 'a‘lā al-birr wa al-taqwa*).\n\n* **Kewajipan Memenuhi Syarat-Syarat Perjanjian:**\n\n  Orang beriman terikat dengan syarat-syarat yang telah mereka meterai. Bay‘ah mewajibkan ketaatan dalam perkara makruf, kerahsiaan tanzim, dan kesediaan mengorbankan masa serta harta.\n\n* **Larangan Membatalkan Janji (*Naqdh al-‘Ahd*):**\n\n  Mengkhianati bay‘ah dakwah semata-mata kerana dorongan kesenangan peribadi adalah dosa besar yang membawa kepada kerugian jiwa dan kehinaan dunia akhirat.",
           "paragraphs": [
             "Maka menjadi pengajaran dan peringatan buat kita melalui apa yang diriwayatkan oleh al-Bukhārī dalam kitab Sahihnya daripada tābi‘īn Yazid bin Abi 'Ubaid, bahawa Salamah bin al-Akwa' RA masuk ke dalam Masjid Kufah setelah datang dari tempat kediamannya di pedalaman padang pasir. Lalu al-Hajjaj bin Yusuf al-Thaqafi berkata kepadanya:",
-            "> **«يَا ابْنَ الأَكْوَعِ : ارْتَدَدْتَ عَلَى عَقِبَيْكَ ؟ تَعَرَّبْتَ ؟ قَالَ : لَا، وَلَكِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لِي فِي البَدْوِ»**  <span class=\"fn-ref\" data-fn-id=\"166\" title=\"Sahih al-Bukhari, jld. 9, hlm. 66 (Kitab al-Fitan, Bab al-Ta'arrub fi al-Fitnah, hadis no. 7087).\">[166]</span>   \n> *(Wahai Ibn al-Akwa': Adakah engkau berpatah balik ke belakang? Adakah engkau kembali menjadi Badwi? Beliau menjawab: \"Tidak, sebaliknya Rasulullah SAW telah mengizinkan bagiku untuk tinggal di pedalaman\").*",
+            "> **«يَا ابْنَ الأَكْوَعِ : ارْتَدَدْتَ عَلَى عَقِبَيْكَ ؟ تَعَرَّبْتَ ؟ قَالَ : لَا، وَلَكِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لِي فِي البَدْوِ»**  <span class=\"fn-ref\" data-fn-id=\"166\" title=\"Sahih al-Bukhari, jld. 9, hlm. 66 (Kitab al-Fitan, Bab al-Ta'arrub fi al-Fitnah, hadis no. 7087).\">[166]</span>   \n> *(Wahai Ibnu al-Akwa': Adakah engkau berpatah balik ke belakang? Adakah engkau kembali menjadi Badwi? Beliau menjawab: \"Tidak, sebaliknya Rasulullah SAW telah mengizinkan bagiku untuk tinggal di pedalaman\").*",
             "Al-Hajjaj di sini mengisyaratkan suatu hukum syarak yang benar padanya; kerana Rasulullah SAW melarang orang yang telah berhijrah daripada kembali ke pedalaman dan padang pasir serta menjalani kehidupan seperti orang Badwi. Oleh sebab itulah Salamah bin al-Akwa' RA tidak mengingkari ucapan al-Hajjaj ini, sebaliknya beliau menjelaskan kepadanya bahawa beliau telah memohon izin kepada Rasulullah SAW untuk mendapat pengecualian—",
             "—daripada larangan tersebut dan diberikan kelonggaran (*rukhsah*), lalu Baginda mengizinkannya.",
             "Al-Hafiz Ibnu Hajar *raḥimahullāh* berkata:\n*(Sesungguhnya Rasulullah SAW mengira orang yang kembali menjadi Badwi selepas hijrahnya sebagai sebahagian daripada pelaku dosa-dosa besar).*",
-            "Kemudian beliau berkata:\n*(Dan Ibn al-Athir berkata dalam kitab al-Nihayah: Setiap orang yang kembali menjadi Badwi ke tempat asalnya selepas hijrahnya tanpa sebarang keuzuran, mereka menganggapnya sama seperti orang yang murtad).*  <span class=\"fn-ref\" data-fn-id=\"167\" title=\"Ibnu Hajar al-'Asqalani, Fath al-Bari, cetakan Bulaq, jld. 13, hlm. 34.\">[167]</span>",
+            "Kemudian beliau berkata:\n*(Dan Ibnu al-Athir berkata dalam kitab al-Nihayah: Setiap orang yang kembali menjadi Badwi ke tempat asalnya selepas hijrahnya tanpa sebarang keuzuran, mereka menganggapnya sama seperti orang yang murtad).*  <span class=\"fn-ref\" data-fn-id=\"167\" title=\"Ibnu Hajar al-'Asqalani, Fath al-Bari, cetakan Bulaq, jld. 13, hlm. 34.\">[167]</span>",
             "Menyokong hukum ini juga apa yang diriwayatkan oleh Abdullah bin al-Mubārak dalam *Kitab al-Zuhd* daripada Abu Salamah bin Abdurrahman bin Auf—salah seorang fukaha tābi‘īn—bahawa Ali bin Abi Talib RA pernah berkata:",
             "> **«رَجْعَةُ المُهَاجِرِ عَلَى عَقِبَيْهِ مِنَ الكَبَائِرِ»**  <span class=\"fn-ref\" data-fn-id=\"168\" title=\"Abdullah bin al-Mubarak, Kitab al-Zuhd wa al-Raqa'iq, hlm. 251, riwayat no. 726.\">[168]</span>   \n> *(Kepulangan orang yang telah berhijrah ke belakang kehidupannya yang asal adalah termasuk dosa besar).*",
             "Menyokongnya juga apa yang diriwayatkan oleh al-Bukhārī dalam *al-Adab al-Mufrad* dengan sanad mengikut syarat Sahihnya melainkan seorang perawi thiqah yang disyaratkan untuk mensahihkan hadisnya kewujudan saksi perawi lain, dan telah disaksikan oleh riwayat yang telah kita sebutkan; bahawa Abu Hurairah RA ketika menyenaraikan dosa-dosa besar, beliau menyebutkan antaranya:",
@@ -4393,6 +10747,131 @@ const ALAWAIQ_DATA = {
               "id": 172,
               "number": 172,
               "text": "*Musnad Ahmad*, hadis no. 117 (daripada Umar bin al-Khaṭṭāb RA) dengan sanad yang sahih; dinilai sahih oleh Ahmad Syakir dan al-Albani."
+            }
+          ],
+          "title_ar": "النُّورُ التَّاسِعَ عَشَرَ: الِاعْتِبَارُ بِاسْتِكْبَارِ الشَّرْعِ لِتَعَرُّبِ الْمُهَاجِرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ التَّاسِعَ عَشَرَ، الْحَاثُّ عَلَى: الِاعْتِبَارِ بِاسْتِكْبَارِ الشَّرْعِ لِتَعَرُّبِ الْمُهَاجِرِ"
+            },
+            {
+              "type": "text",
+              "text": "فَتَكُونُ لَنَا عِبْرَةً وَمَوْعِظَةً بِمَا أَخْرَجَهُ الْبُخَارِيُّ فِي صَحِيحِهِ عَنِ التَّابِعِيِّ يَزِيدَ بْنِ أَبِي عُبَيْدٍ أَنَّ سَلَمَةَ بْنَ الْأَكْوَعِ رَضِيَ اللَّهُ عَنْهُ دَخَلَ مَسْجِدَ الْكُوفَةِ آتِياً مِنْ مَسْكَنِهِ فِي الْبَادِيَةِ، فَقَالَ لَهُ الْحَجَّاجُ بْنُ يُوسُفَ الثَّقَفِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا ابْنَ الْكُوعِ: ارْتَدَدْتَ عَلَى عَقِبَيْكَ؟ تَعَرَّبْتَ؟\nقَالَ: لَا، وَلَكِنَّ رَسُولَ اللَّهِ ﷺ أَذِنَ لِي فِي الْبَدْوِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَالْحَجَّاجُ يُشِيرُ هُنَا إِلَى حُكْمٍ شَرْعِيٍّ صَادِقٍ فِيهِ، فَإِنَّ رَسُولَ اللَّهِ ﷺ نَهَى عَنْ رُجُوعِ الْمُهَاجِرِ إِلَى الْبَادِيَةِ وَالصَّحْرَاءِ وَعَيْشِهِ عِيشَةَ الْأَعْرَابِ، وَلِذَلِكَ لَمْ يُنْكِرْ عَلَيْهِ سَلَمَةُ بْنُ الْأَكْوَعِ قَوْلَهُ هَذَا، وَإِنَّمَا بَيَّنَ لَهُ أَنَّهُ اسْتَأْذَنَ رَسُولَ اللَّهِ ﷺ بِاسْتِثْنَائِهِ مِنْ ذَلِكَ وَالتَّرْخِيصِ لَهُ، فَأَذِنَ لَهُ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الْحَافِظُ ابْنُ حَجَرٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ رَسُولَ اللَّهِ ﷺ عَدَّ مِنْ جُمْلَةِ أَصْحَابِ الْكَبَائِرِ مَنْ رَجَعَ بَعْدَ هِجْرَتِهِ أَعْرَابِيّاً)."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَقَالَ ابْنُ الْأَثِيرِ فِي النِّهَايَةِ: كُلُّ مَنْ رَجَعَ بَعْدَ هِجْرَتِهِ أَعْرَابِيّاً إِلَى مَوْضِعِهِ مِنْ غَيْرِ عُذْرٍ يَعُدُّونَهُ كَالْمُرْتَدِّ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَشْهَدُ لِهَذَا الْحُكْمِ أَيْضاً مَا أَخْرَجَهُ عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ فِي كِتَابِ الزُّهْدِ عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، وَهُوَ أَحَدُ فُقَهَاءِ التَّابِعِينَ، أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ كَانَ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(رَجْعَةُ الْمُهَاجِرِ عَلَى عَقِبَيْهِ مِنَ الْكَبَائِرِ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَيَشْهَدُ لَهُ أَيْضاً مَا أَخْرَجَهُ الْبُخَارِيُّ فِي الْأَدَبِ الْمُفْرَدِ بِسَنَدٍ عَلَى شَرْطِ صَحِيحِهِ سِوَى رَجُلٍ ثِقَةٍ اشْتَرَطُوا لِتَصْحِيحِ حَدِيثِهِ وُجُودَ شَاهِدٍ مُتَابِعٍ لَهُ، وَقَدْ شَهِدَ لَهُ مَنْ ذَكَرْنَا، أَنَّ أَبَا هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ عَدَّدَ الْكَبَائِرَ فَذَكَرَ مِنْهُنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْأَعْرَابِيَّةُ بَعْدَ الْهِجْرَةِ) (٣)."
+            },
+            {
+              "type": "text",
+              "text": "وَصَرَّحَ الْفَقِيهُ الْعَلَائِيُّ مِنَ الشَّافِعِيَّةِ بِأَنَّهَا كَبِيرَةٌ (٤)."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي سُنَنِ سَعِيدِ بْنِ مَنْصُورٍ، بِسَنَدٍ صَحِيحٍ لَكِنَّهُ مُرْسَلٌ، أَنَّ النَّبِيَّ ﷺ نَهَى: (أَنْ يَتَزَوَّجَ الْأَعْرَابِيُّ الْمُهَاجِرَةَ يُخْرِجُهَا إِلَى الْأَعْرَابِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَهَذِهِ الرِّوَايَاتُ تَتَظَافَرُ عَلَى تَصْحِيحِ حُكْمِ النَّهْيِ عَنْ تَعَرُّبِ الْمُهَاجِرِ وَسُكْنَاهُ الْبَادِيَةَ، مُنْعَزِلاً عَنْ مُجْتَمَعِ الْجِهَادِ وَالْعَمَلِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّ حُكْمَ الرِّدَّةِ أَوِ اعْتِبَارَ التَّعَرُّبِ كَبِيرَةً حُكْمٌ خَاصٌّ بِجِيلِ الْمُهَاجِرِينَ ذَاكَ، وَلَكِنَّ الْقَلْبَ يُدْرِكُ أَنَّ النَّهْيَ مَا كَانَ إِلَّا لِيَسْتَمِرَّ الْمُهَاجِرُونَ، مِنْ قُرَيْشٍ وَغَيْرِهَا، فِي الْعَمَلِ الْجَمَاعِيِّ وَالْفُتُوحِ وَتَعْلِيمِ التَّابِعِينَ وَإِدَارَةِ الدَّوْلَةِ الْمُتَوَسِّعَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَنْ لَهُ تَأَمُّلٌ فِي حَالِ الْأُمَّةِ الْيَوْمَ يَرَى تَجَمُّعَ الدُّعَاةِ الْحَالِيَّ، وَهِجْرَتَهُمْ مِنَ التَّسَيُّبِ وَالتَّفَرُّدِ وَالضَّيَاعِ فِي خِضَمِّ الْحَيَاةِ الْجَاهِلِيَّةِ الْحَاضِرَةِ إِلَى دَارِ الدَّعْوَةِ وَالْعَمَلِ وَالِانْتِظَامِ، أَشْبَهَ مَا يَكُونُ بِتِلْكَ الْهِجْرَةِ الْأُولَى."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ خَرَجَ عَنِ الْجَمَاعَةِ، وَرَضِيَ بِأَنْ يَكُونَ سَائِباً، فَقَدْ أَتَى إِلَى رُكْنٍ بِلَا قَوَاعِدَ، فَإِنَّ رَسُولَ اللَّهِ ﷺ يَقُولُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَنْ أَرَادَ مِنْكُمْ بُحْبُوحَةَ الْجَنَّةِ فَلْيَلْزَمِ الْجَمَاعَةَ، فَإِنَّ الشَّيْطَانَ مَعَ الْوَاحِدِ، وَهُوَ مِنَ الِاثْنَيْنِ أَبْعَدُ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "وَإِذَا كَانَ رَسُولُ اللَّهِ ﷺ قَدْ أَذِنَ لِسَلَمَةَ رَضِيَ اللَّهُ عَنْهُ بِالتَّعَرُّبِ وَالرُّجُوعِ إِلَى الْبَدَاوَةِ فَمَنْ ذَا الَّذِي يَأْذَنُ الْيَوْمَ لِهَؤُلَاءِ الَّذِينَ يَخْلَعُونَ الطَّاعَةَ وَيَعَافُونَ الْجَمَاعَةَ؟"
+            },
+            {
+              "type": "text",
+              "text": "لَا أَحَدَ وَاللَّهِ، وَلَعَلَّهَا كَبِيرَةٌ كَتِلْكَ الْكَبِيرَةِ.\nفَوَاقِعُ الْإِسْلَامِ لَا يَأْذَنُ.\nوَاحْتِدَامُ الْخَطَرِ لَا يَأْذَنُ.\nوَالْفِقْهُ لَا يَأْذَنُ.\nوَالْقَلْبُ الْحَيُّ لَا يَأْذَنُ.\nوَالْمُرُوءَةُ لَا تَأْذَنُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ هَاجَرْتُمْ أَيُّهَا الدُّعَاةُ إِلَى مَدِينَةِ الدَّعْوَةِ، فَاحْذَرُوا أَنْ يُفْسِدَ مَا أَنْتُمْ فِيهِ غَضَبٌ أَوْ هَوىً أَوْ حُبُّ رِيَاسَةٍ، أَوْ طَاعَةُ زَوْجَةٍ، أَوْ حِرْصٌ عَلَى مَالٍ."
+            },
+            {
+              "type": "text",
+              "text": "إِلَّا أَنَّهَا هِجْرَتُكُمْ فَاحْفَظُوهَا.\nزَادَكُمُ اللَّهُ ثَبَاتاً.\nوَإِنَّمَا عَهْدُنَا بِكُمْ أَنَّكُمْ مُهَاجِرُونَ تَأْبَوْنَ الْبَدَاوَةَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٦٦/٩."
+            },
+            {
+              "number": 2,
+              "text": "فَتْحُ الْبَارِي طَبْعَةُ بُولَاقَ ٣٤/١٣."
+            },
+            {
+              "number": 3,
+              "text": "كِتَابُ الزُّهْدِ لِابْنِ الْمُبَارَكِ / ٢٥١."
+            },
+            {
+              "number": 4,
+              "text": "فَضْلُ اللَّهِ الصَّمَدِ شَرْحُ الْأَدَبِ الْمُفْرَدِ ٣٧/٢."
+            },
+            {
+              "number": 5,
+              "text": "الْأَشْبَاهُ وَالنَّظَائِرُ لِلسُّيُوطِيِّ ٤١٥."
+            },
+            {
+              "number": 6,
+              "text": "سُنَنُ سَعِيدِ بْنِ مَنْصُورٍ ج٣/ق١٢٦/١."
+            },
+            {
+              "number": 7,
+              "text": "حَدِيثٌ رَقْمُ ١١٧ فِي مُسْنَدِ أَحْمَدَ بِسَنَدٍ صَحِيحٍ."
             }
           ]
         }
@@ -4468,7 +10947,7 @@ const ALAWAIQ_DATA = {
         {
           "id": "c19_s0",
           "title": "Pengenalan & Permulaan: BAB 18: ORANG YANG JUJUR PENIPU",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "الصَّادِقُ الكَذُوبُ",
@@ -4476,12 +10955,28 @@ const ALAWAIQ_DATA = {
             "Generasi perintis itu menyedari keupayaan organisasi yang sedang mereka usahakan pembinaannya untuk menggembleng segala tenaga, serta memindahkan kerja dakwah daripada fasa-fasa spontan yang terikat dengan tindak balas spontan yang naif menuju ke arah perancangan tersusun yang memperjelaskan keutamaan pelbagai keperluan, di samping menyingkap maslahat yang tersembunyi dalam melepaskan perkara yang kurang utama (*al-mafdhul*) demi mempercepatkan pencapaian matlamat yang lebih utama dan penting. Rentetan ujian dan tribulasi (*mihan*) yang datang bertali arus—sekalipun menyebabkan kelewatan untuk sampai ke matlamat akhir—sama sekali tidak mencacatkan pelbagai gambaran kejayaan yang telah dicapai oleh dakwah dalam merealisasikan sasaran-sasaran berfasa yang menonjol.",
             "Walau bagaimanapun, peralihan ke arah disiplin organisasi gerakan ini—sama seperti setiap perkara kebaikan yang lain—turut membawa bersama faedah-faedah berharga lain yang barangkali tidak pernah terlintas di dalam fikiran sebahagian perintis yang memulakannya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "الصَّادِقُ الْكَذُوبُ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "مَا بَرِحَتِ الْأَيَّامُ تُؤَكِّدُ أَنَّ ضَخَامَةَ حَجْمِ مُعْطَيَاتِ التَّنْظِيمِ الْحَرَكِيِّ الَّتِي جَنَتْهَا الدَّعْوَةُ الْإِسْلَامِيَّةُ الْحَدِيثَةُ هِيَ أَكْبَرُ مِمَّا صَوَّرَتْهُ تَخْمِينَاتُ رَعِيلِ الدُّعَاةِ الْأَوَّلِ."
+            },
+            {
+              "type": "text",
+              "text": "عَرَفَ ذَاكَ الرَّعِيلُ قَابِلِيَّةَ التَّنْظِيمِ الَّذِي هُمْ بِصَدَدِ إِنْشَائِهِ عَلَى تَجْمِيعِ الْجُهُودِ وَنَقْلِ الْعَمَلِ مِنْ أَطْوَارِهِ الْعَفْوِيَّةِ وَارْتِبَاطِهِ بِرُدُودِ الْفِعْلِ السَّاذَجَةِ إِلَى تَخْطِيطٍ يُوَضِّحُ تَفَاضُلَ الْحَاجَاتِ وَيَكْشِفُ الْمَصْلَحَةَ الْكَامِنَةَ فِي تَجَاوُزِ الْمَفْضُولِ مِنْهَا فِي سَبِيلِ إِسْرَاعٍ فِي الْوُصُولِ إِلَى هَدَفٍ أَهَمَّ. وَلَمْ يَكُنْ مَا سَبَّبَتْهُ الْمِحَنُ الْمُتَلَاحِقَةُ مِنْ تَأَخُّرٍ فِي الْوُصُولِ إِلَى الْغَايَةِ النِّهَائِيَّةِ لِيَثْلِمَ صُوَراً مُتَعَدِّدَةً لِأَكْثَرَ مِنْ نَجَاحٍ حَقَّقَتْهُ الدَّعْوَةُ فِي الْوُصُولِ إِلَى أَهْدَافٍ مَرْحَلِيَّةٍ بَارِزَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ ذَلِكَ، فَإِنَّ هَذَا الِانْتِقَالَ إِلَى الِانْتِظَامِ الْحَرَكِيِّ، شَأْنُهُ شَأْنُ كُلِّ خَيْرٍ، قَدْ جَاءَ بِفَوَائِدَ أُخْرَى ثَمِينَةٍ لَعَلَّهَا لَمْ تَخْطُرْ عَلَى بَالِ بَعْضِ الرُّوَّادِ الَّذِينَ بَدَأُوهُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c19_s1",
           "title": "Penapis Para Tokoh",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "Faedah yang paling jelas terpancar pada masa kini—yang dahulunya tidak dijangkakan pada peringkat awal—ialah peranan yang dimainkan oleh organisasi gerakan dalam menapis dan menyaring golongan yang soleh semata-mata daripada kalangan khalayak ramai yang tampil ke hadapan dalam pelbagai aktiviti Islam.",
             "Orang yang tampil ke hadapan itu terlalu ramai bilangannya; namun darjat niat, keazaman cita-cita (*himmah*), dan tahap kesedaran mereka adalah berbeza-beza. Sehinggakan sebahagian daripada mereka jatuh ke tahap yang rendah yang melahirkan kemudaratan; ada yang niatnya dicemari oleh dorongan mencari keuntungan peribadi yang sentiasa dihulurkannya, ada yang dingin keazamannya tetapi ingin menduduki saf hadapan ketika suasana sedang memuncak lalu dia terlena dan menangguh-nangguhkan tugas (*sawwafa*), dan ada yang cetek kecerdasannya hingga tidak mampu melihat realiti di sekelilingnya serta tiada bahagian baginya dalam memahami keadaan semasa.",
@@ -4496,12 +10991,68 @@ const ALAWAIQ_DATA = {
             "Cahaya-cahaya kebijaksanaan (*anwar al-fathanah*) yang telah lalu tidak dibawakan melainkan dalam landasan tarbiah ini, yang membekalkan benih kehidupan dengan daya kesuburan dan pertumbuhan yang mekar.",
             "Dalam landasan yang sama, berkibarlah di atas tiang tarbiah peringatan:"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "مِصْفَاةُ الرِّجَالِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مِصْفَاةُ الرِّجَالِ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَجْلَى اتِّضَاحٍ حَاضِرٍ لِلْفَوَائِدِ الَّتِي لَمْ تَكُنْ مُرْتَقَبَةً أَوَّلَ مَرَّةٍ: يَظْهَرُ فِي مَا قَامَ بِهِ الْعَمَلُ الْحَرَكِيُّ مِنِ اسْتِخْلَاصِ الصَّالِحِينَ فَحَسْبُ مِنْ بَيْنِ جَمْهَرَةِ الْمُتَصَدِّينَ لِلنَّشَاطَاتِ الْإِسْلَامِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُتَصَدُّونَ كَثْرَةٌ كَثِيرَةٌ، وَلَكِنَّ مَرَاتِبَ نِيَّاتِهِمْ وَهِمَمِهِمْ وَوَعْيِهِمْ مُتَعَدِّدَةٌ، حَتَّى إِنَّ بَعْضَهُمْ لَيَنْزِلُ إِلَى مُسْتَوًى هَابِطٍ يُوَلِّدُ الضَّرَرَ، مِنْ بَيْنِ مَدْخُولٍ فِي نِيَّتِهِ لَهُ إِلَى الْمَنْفَعَةِ الشَّخْصِيَّةِ قَدَمٌ مَمْدُودَةٌ، وَبَارِدٍ فِي هِمَّتِهِ يَتَصَدَّرُ فِي وَقْتِ احْتِدَامٍ فَيَغْفُو وَيُسَوِّفُ، أَوْ قَلِيلِ ذَكَاءٍ لَا يَنْظُرُ مَا حَوْلَهُ وَلَا لَهُ فِي مَعْرِفَةِ الْوَاقِعِ نَصِيبٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَحَالَةُ التَّسَيُّبِ وَالتَّفَرُّدِ وَاسْتِقْلَالُ شَخْصِيَّاتِ هَؤُلَاءِ الْمُتَصَدِّينَ لَا يُمْكِنُهَا أَنْ تُقَدِّمَ أَبَداً وَسِيلَةً لِلتَّمْيِيزِ الضَّرُورِيِّ بَيْنَ هَذِهِ الْمُسْتَوَيَاتِ الْمُخْتَلِفَةِ، إِذِ التَّمْيِيزُ لَيْسَ هُوَ إِلَّا نَتِيجَةً لِمُمَارَسَةِ وَزْنِ الْأَشْخَاصِ وَأَعْمَالِهِمْ بِمِيزَانٍ مُعَيَّنٍ وَنَمُوذَجٍ مُحَدَّدٍ مَوْصُوفٍ، وَهَذَا التَّعْيِينُ وَالتَّحْدِيدُ لَا يُتَصَوَّرُ حُصُولُهُ إِلَّا مِنْ جَمَاعَةٍ تَتَوَاطَأُ عَلَيْهِ مُوَاطَأَةً اقْتِنَاعِيَّةً مِنْ لَدُنْ بَعْضِ أَفْرَادِهَا، تَكْتَمِلُ بِمُوَاطَأَةٍ أُخْرَى تَفْوِيضِيَّةٍ يَتَنَازَلُ فِيهَا الْبَعْضُ الْآخَرُ عَنِ اجْتِهَادِهِمُ الْمُخَالِفِ وَيَتَعَهَّدُونَ بِالْعَمَلِ وَفْقَ اجْتِهَادِ الْفِئَةِ الْأُولَى، لِكَثْرَتِهَا وَقِلَّتِهِمْ، أَوْ لِكَوْنِ رَأْيِ الْقَائِدِ مَعَ الْفِئَةِ الْأُولَى وَإِنْ قَلَّتْ، حَسْبَمَا يَكُونُ عَلَيْهِ النِّظَامُ الَّذِي ارْتَضَوْهُ لِتَحْدِيدِ الْعَلَاقَاتِ بَيْنَهُمْ. وَتُمَثِّلُ كُلُّ خُطَّةٍ جَمَاعِيَّةٍ فِي حَقِيقَتِهَا مَجْمُوعَةَ هَذِهِ الْمُوَاطَآتِ."
+            },
+            {
+              "type": "text",
+              "text": "وَبِذَلِكَ تُصْبِحُ هَذِهِ الْمَوَازِينُ الْمُتَّفَقُ عَلَيْهَا، الْمُسَمَّاةُ بِالْخُطَّةِ: أَدَاةَ تَمْيِيزٍ بَيْنَ الْمُتَصَدِّينَ لِلْعَمَلِ. مَنْ وَافَقَهَا وَكَانَتْ لَهُ الْقُدْرَةُ عَلَى تَنْفِيذِ جُزْءٍ مِنْهَا: حَظِيَ بِوَصْفِ الصَّلَاحِ. وَمَنْ خَالَفَهَا، أَوْ لَمْ يَسْتَطِعِ الْمُشَارَكَةَ فِي تَنْفِيذِ شَيْءٍ مِنْهَا: نُحِّيَ إِلَى جَانِبٍ إِنْ لَمْ يَسْتَقِمْ أَمْرُهُ بَعْدَ مُحَاوَلَةٍ تَرْبَوِيَّةٍ وَتَدْرِيبِيَّةٍ مَعَهُ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَوْلَا الِانْتِظَامُ الْحَرَكِيُّ لَمَا كَانَتْ هَذِهِ الْخُطَّةُ، وَلَوْلَا الْخُطَّةُ لَمَا كَانَتْ تَنْقِيَةُ الْمُتَصَدِّينَ، وَلَظَلَّتْ جَمْهَرَتُهُمْ مُتَنَاقِضَةً دَوْماً، وَفِي هَذَا مَا يُشِيرُ إِلَى أَنَّ ظَاهِرَةَ الِافْتِتَانِ إِنَّمَا هِيَ ظَاهِرَةٌ طَبِيعِيَّةٌ فِي الْحَرَكَاتِ، بَلْ مَا يُشِيرُ إِلَى أَنَّهَا ضَرُورَةٌ لَازِمَةٌ، لِمَا فِيهَا مِنْ تَنْقِيَةِ مَزِيجِ الرِّجَالِ الْمُتَبَايِنِ النِّيَّاتِ وَالْقَابِلِيَّاتِ وَالِاجْتِهَادَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَادَ الشَّاعِرُ الْقَدِيمُ أَنْ يَقْتَرِبَ مِنْ هَذِهِ الْحَقِيقَةِ لَمَّا مَدَحَ صَاحِبَهُ فَوَصَفَهُ بِأَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "مَحْضٌ إِذَا مُزِجَ الرِّجَالُ، مُهَذَّبٌ"
+            },
+            {
+              "type": "text",
+              "text": "إِذْ لَيْسَ مِنَ الْمُمْكِنِ اسْتِمْرَارُ التَّبَايُنِ إِذَا مُزِجَ الرِّجَالُ، بَلْ لَا بُدَّ مِنْ تَمَحُّضِ الْمُهَذَّبِ الصَّالِحِ مَعَ أَمْثَالِهِ وَظُهُورِهِمْ دُونَ مَا هُنَالِكَ فِي الْمَزِيجِ مِنْ كَدَرٍ وَشَوَائِبَ وَغُثَاءٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَفَرَأَيْتَ فِي الْفِيزْيَاءِ كَيْفَ تَعْمَلُ الْقُوَّةُ الْمَرْكَزِيَّةُ عِنْدَ حَرَكَةِ الدَّوَرَانِ بِمَزِيجٍ مَا عَلَى فَصْلِ مُكَوِّنَاتِهِ حَسَبَ كَثَافَاتِهَا؟ فَكَذَلِكَ قُوَّةُ الْخُطَّةِ الصَّادِرَةِ مِنْ مَرْكَزِ التَّجَمُّعِ، تَفْصِلُ مِنْ خِلَالِ دَوَرَانِ دُولَابِ الْعَمَلِ وَمِنْ خِلَالِ التَّحَرُّكِ الْيَوْمِيِّ الْهَادِفِ مَزِيجَ الرِّجَالِ حَسَبَ كَثَافَاتِهِمُ النَّوْعِيَّةِ، فَمِنْهُمُ الثَّقِيلُ الرَّاسِخُ، وَمِنْهُمُ الْخَفِيفُ الطَّافِي، فِطْرَةَ اللَّهِ تَعَالَى الَّتِي خَلَقَ النَّاسَ عَلَيْهَا، كَانَ ذَلِكَ قَدَراً مَقْدُوراً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ الْقَدَرَ يُصَارَعُ بِالْقَدَرِ، وَالْأَسْبَابُ قَرِيبَةٌ مَيْسُورَةٌ. وَلِذَلِكَ كَانَتِ التَّرْبِيَةُ الرَّفِيقَةُ، وَالنَّذَارَةُ مِنَ الْوَاجِبَاتِ الْمَفْرُوضَةِ، لِيَهْلِكَ مَنْ هَلَكَ عَنْ بَيِّنَةٍ، وَيَحْيَى مَنْ حَيَّ عَنْ بَيِّنَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَنْوَارُ الْفِطْنَةِ الْمَاضِيَةُ لَمْ تَأْتِ إِلَّا فِي هَذَا الْمَسَاقِ التَّرْبَوِيِّ، الَّذِي يَمُدُّ صَاحِبَ بَذْرَةِ الْحَيَاةِ بِحَيَوِيَّةِ نَمَاءٍ وَرَبَاءٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي نَفْسِ الْمَسَاقِ يَرْتَفِعُ عَلَى سَارِيَةِ التَّرْبِيَةِ التَّحْذِيرِيَّةِ:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c19_s2",
           "title": "Cahaya Ke-20: Menggantungkan Pengorbanan pada Perintah Pimpinan",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "Sesungguhnya inisiatif seorang pendakwah untuk mengorbankan nyawanya tanpa meminta izin daripada ketuanya adalah perbuatan yang terbatal nilainya di sisi fukaha serta lucut daripada sebarang nilai keutamaan; bahkan barangkali ia menjadi suatu dosa sekiranya ia mengakibatkan jemaah dakwah terjerumus ke dalam bahaya yang tidak diperhitungkan, lalu ketika itu ia berubah menjadi fitnah sama seperti fitnah-fitnah yang lain.",
             "Kelemahan kefahaman sebahagian pendakwah yang ghairah meluap-luap terhadap prinsip-prinsip amal dakwah, serta kejahilan mereka terhadap realiti yang mengepung mereka, adakalanya membawa mereka menganggap sikap berhati-hati, tarbiah berfasa, atau kewaspadaan dalam penapisan sebagai suatu kelambatan kepimpinan, rasa takut, dan keengganan untuk mara ke hadapan. Lantas mereka melompat keluar melakukan tindakan-tindakan melulu dan nekad membabi buta yang dipastikan kegagalannya sejak awal lagi oleh pandangan analisis yang waras; di samping mereka menafikan bahawa diri mereka telah terfitnah, hanya semata-mata kerana mereka sedang mendedahkan diri mereka kepada bahaya yang boleh meragut nyawa mereka.",
@@ -4512,17 +11063,17 @@ const ALAWAIQ_DATA = {
             "Kefahaman fiqh inilah yang terus mengawal segala bentuk pengorbanan dan menyusun pengurusannya sepanjang berkurun-kurun lamanya...",
             "*(Bersambung ke Muka Surat 236...)*",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
-            "...yang panjang, sehinggalah perkara ini dipegang oleh Ibnu Qudamah al-Hambali raḥimahullāh—salah seorang tokoh terkemuka dalam bidang fiqh perbandingan (*al-fiqh al-muqaran*)—lalu beliau menegaskan:",
-            "*(“Mereka tidak boleh keluar berperang melainkan dengan keizinan pemimpin; kerana urusan peperangan diserahkan kepadanya. Pemimpinlah yang lebih mengetahui tentang jumlah musuh sama ada ramai atau sedikit, tempat persembunyian musuh, serta tipu daya mereka. Maka sewajarnya dirujuk kepada pandangannya, kerana hal itu lebih memelihara keselamatan kaum muslimin.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Hambali, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
+            "...yang panjang, sehinggalah perkara ini dipegang oleh Ibnu Qudamah al-Ḥanbalī raḥimahullāh—salah seorang tokoh terkemuka dalam bidang fiqh perbandingan (*al-fiqh al-muqaran*)—lalu beliau menegaskan:",
+            "*(“Mereka tidak boleh keluar berperang melainkan dengan keizinan pemimpin; kerana urusan peperangan diserahkan kepadanya. Pemimpinlah yang lebih mengetahui tentang jumlah musuh sama ada ramai atau sedikit, tempat persembunyian musuh, serta tipu daya mereka. Maka sewajarnya dirujuk kepada pandangannya, kerana hal itu lebih memelihara keselamatan kaum muslimin.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Ḥanbalī, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
             "Sekiranya ini merupakan hukum asal, maka lebih-lebih lagilah wajib tercegah orang yang pernah tergelincir pada kali pertama akibat tergesa-gesa dan tersilap, lalu dikeluarkan arahan kepadanya agar tidak menyertai ekspedisi. Orang tersebut kekal berada dalam status pengecualian, sehinggakan arahan seruan umum menyahut panggilan jihad (*al-nafir*) yang dikeluarkan kepada seluruh khalayak ramai selepas itu pun tidak merangkumi dirinya, melainkan sekiranya komander pimpinan memberikan keizinan khas kepadanya yang membatalkan larangan awalnya itu. Sesungguhnya:",
             "*(Imam Ahmad raḥimahullāh pernah ditanya tentang seorang pemimpin yang murka terhadap seseorang lalu berkata: “Keluarlah engkau, jangan sekali-kali engkau menyertaiku!” Kemudian dilaungkan seruan perang kepada khalayak ramai, adakah itu dianggap sebagai keizinan buat dirinya?*",
-            "*Imam Ahmad menjawab: “Tidak! Sesungguhnya pemimpin itu hanya memaksudkan larangan tersebut khusus untuk dirinya seorang, maka dia tidak boleh menyertai pemimpin itu sehinggalah diberikan keizinan kepadanya.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Hambali, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
+            "*Imam Ahmad menjawab: “Tidak! Sesungguhnya pemimpin itu hanya memaksudkan larangan tersebut khusus untuk dirinya seorang, maka dia tidak boleh menyertai pemimpin itu sehinggalah diberikan keizinan kepadanya.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Ḥanbalī, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
             "Oleh itu, tidak dihalalkan bagi orang yang telah disingkirkan daripada saf jemaah—mahupun bagi sekalian para pendakwah secara umum—untuk bergerak menurut ijtihad peribadi mereka sama sekali. Hal ini kerana bahaya yang timbul daripada kemungkinan kesilapan mereka bersifat menyeluruh dan kesannya melangkaui kepada seluruh kaum muslimin. Betapa banyak masalah dan malapetaka yang berpunca daripada orang yang menurut hawa nafsu; dia tersesat jalan lalu disingkirkan, kemudian dia berhasrat menebus kegagalannya melalui jalan pintas yang disangkanya dekat, tetapi akhirnya menemui kegagalan lalu menyusahkan orang ramai selepasnya.",
             "Sesungguhnya bay‘ah mewajibkan ketaatan kepada pemimpin dalam setiap langkah perjalanan.",
             "*(“Kecuali sekiranya sukar untuk meminta izinnya, disebabkan musuh melancarkan serangan mengejut terhadap mereka. Dalam keadaan sedemikian, tidak wajib meminta izinnya; kerana maslahat jelas tertumpu pada memerangi musuh dan keluar menghadapi mereka, memandangkan kerosakan sudah pasti berlaku sekiranya mereka dibiarkan.*",
             "*Oleh sebab itulah, ketika orang kafir menyerang unta-unta perahan Nabi SAW, lalu Salamah bin al-Akwa' RA terserempak dengan mereka sewaktu beliau keluar dari Madinah, beliau terus mengejar mereka dan memerangi mereka tanpa meminta izin terlebih dahulu. Maka Nabi SAW memuji tindakan beliau seraya bersabda:*",
             "**«خَيْرُ رِجَالَتِنَا: سَلَمَةُ بْنُ الْأَكْوَعِ»**",
-            "*‘Sebaik-baik tentera pejalan kaki kita ialah Salamah bin al-Akwa'’.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Hambali, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
+            "*‘Sebaik-baik tentera pejalan kaki kita ialah Salamah bin al-Akwa’.”)*  <span class=\"fn-ref\" data-fn-id=\"174\" title=\"Ibnu Qudamah al-Ḥanbalī, Al-Mughni, jld. 8, hlm. 364.\">[174]</span>",
             "Fahamilah hakikat ini wahai insan yang bersemangat, dan bersabarlah menunggu giliran. Sesungguhnya pahala yang engkau peroleh daripada berjaga-jaga di kubu pertahanan (*al-ribat*) adalah sama seperti pahala mara menggempur musuh (*al-zahf*) yang engkau sangkakan. Lihatlah betapa banyak perangkap yang dipasang untuk memperdayakan orang-orang yang naif; mereka dipujuk dan diumpan dengan angan-angan jawatan kepimpinan dalam medan tempur yang penuh ilusi. Bantulah mereka untuk melihat tipu daya ini berpandukan suluhan daripada:"
           ],
           "menu_title": "Cahaya Ke-20",
@@ -4535,19 +11086,96 @@ const ALAWAIQ_DATA = {
             {
               "id": 174,
               "number": 174,
-              "text": "Ibnu Qudamah al-Hambali, *Al-Mughni*, jld. 8, hlm. 364."
+              "text": "Ibnu Qudamah al-Ḥanbalī, *Al-Mughni*, jld. 8, hlm. 364."
+            }
+          ],
+          "title_ar": "النُّورُ الْعِشْرُونَ: تَعْلِيقُ التَّضْحِيَةِ عَلَى أَمْرِ الْقَادَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْعِشْرُونَ، وَاصِفاً جَمَالَ: تَعْلِيقِ التَّضْحِيَةِ عَلَى أَمْرِ الْقَادَةِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ مُبَادَرَةَ الدَّاعِيَةِ إِلَى التَّضْحِيَةِ بِرُوحِهِ، بِلَا اسْتِئْذَانِ الْأَمِيرِ، مَهْدُورَةُ الْقِيمَةِ عِنْدَ الْفُقَهَاءِ مُجَرَّدَةٌ مِنَ الْفَضَائِلِ، وَرُبَّمَا كَانَتْ إِثْماً إِذَا نَتَجَ عَنْهَا تَوْرِيطُ الدَّعْوَةِ بِمَا لَمْ تَحْسِبْ لَهُ حِسَاباً، وَتَكُونُ عِنْدَئِذٍ فِتْنَةً كَبَقِيَّةِ الْفِتَنِ."
+            },
+            {
+              "type": "text",
+              "text": "فَقِلَّةُ إِدْرَاكِ بَعْضِ مُتَحَمِّسَةِ الدُّعَاةِ لِأُصُولِ الْعَمَلِ، وَجَهْلُهُمْ بِالْوَاقِعِ الَّذِي يُحِيطُ بِهِمْ، يُؤَدِّي بِهِمْ أَحْيَاناً إِلَى فَهْمِ التَّأَنِّي وَالتَّرْبِيَةِ الْمَرْحَلِيَّةِ أَوِ الْحَذَرِ فِي الِانْتِقَاءِ عَلَى أَنَّهُمَا بُطْءٌ قِيَادِيٌّ وَخَوْفٌ وَإِحْجَامٌ عَنِ الْإِقْدَامِ، فَيَخْرُجُونَ إِلَى تَهَوُّرَاتٍ وَمُجَازَفَاتٍ يُؤَكِّدُ النَّظَرُ التَّحْلِيلِيُّ فَشَلَهَا ابْتِدَاءً، وَيَنْفُونَ مَعْنَى الِافْتِتَانِ عَنْهُمْ، لِمَا هُمْ فِيهِ مِنْ تَعْرِيضِ أَنْفُسِهِمْ إِلَى مَخَاطِرَ قَدْ تَصِلُ إِلَى بَذْلِ الرُّوحِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا هُوَ ظَنٌّ بَعِيدٌ تَوَهَّمُوهُ، وَلَوْ أَنَّهُمْ أَرَادُوا مَصْلَحَةَ الدَّعْوَةِ خَالِصَةً مِنْ دُونِ مُوَافَقَةِ الْخَفِيِّ مِنْ شَهَوَاتِ أَنْفُسِهِمْ لَأَعَدُّوا لِعَمَلِهِمْ عُدَّتَهُ الِاسْتِشَارِيَّةَ، وَلَحَرَصُوا عَلَى انْتِمَاءَاتِهِ الْخُطَطِيَّةِ، وَلَكِنَّهُمْ قَوْمٌ يَسْتَعْجِلُونَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ سُئِلَ الْفَقِيهُ التَّابِعِيُّ الْجَلِيلُ نَافِعٌ الْمَدَنِيُّ رَحِمَهُ اللَّهُ، مَوْلَى عَبْدِ اللَّهِ بْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا وَوَارِثُ عِلْمِهِ، عَنْ تَضْحِيَةٍ لَا يُحَرِّكُهَا أَمْرُ قَائِدٍ وَلَا تُوجِبُهَا خُطَّةٌ، فَقِيلَ لَهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(هَلْ يَحْمِلُ الرَّجُلُ إِذَا كَانَ فِي الْكَتِيبَةِ بِغَيْرِ إِذْنِ إِمَامِهِ؟\nفَقَالَ: لَا يَحْمِلُ عَلَى الْكَتِيبَةِ إِلَّا بِإِذْنِ إِمَامِهِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا جَوَابٌ صَرِيحٌ: أَنَّ الْمُسْلِمَ الْمُنْتَمِيَ إِلَى كَتِيبَةٍ إِسْلَامِيَّةٍ لَا يَهْجُمُ عَلَى كَتِيبَةِ الْعَدُوِّ إِلَّا بِإِذْنِ قَائِدِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَظَلَّ هَذَا الْفِقْهُ يَحْكُمُ التَّضْحِيَاتِ وَيُنَظِّمُ صَرْفَهَا قُرُوناً طَوِيلَةً، حَتَّى أَخَذَهُ ابْنُ قُدَامَةَ الْحَنْبَلِيُّ، أَحَدُ أَعْلَامِ الْفِقْهِ الْمُقَارَنِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَخْرُجُونَ إِلَّا بِإِذْنِ الْأَمِيرِ، لِأَنَّ أَمْرَ الْحَرْبِ مَوْكُولٌ إِلَيْهِ، وَهُوَ أَعْلَمُ بِكَثْرَةِ الْعَدُوِّ وَقِلَّتِهِمْ وَمَكَامِنِ الْعَدُوِّ وَكَيْدِهِمْ، فَيَنْبَغِي أَنْ يَرْجِعَ إِلَى رَأْيِهِ، لِأَنَّهُ أَحْوَطُ لِلْمُسْلِمِينَ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا كَانَ هَذَا هُوَ الْأَصْلَ، فَمِنْ بَابٍ أَوْلَى أَنْ يَمْتَنِعَ الَّذِي هَفَا أَوَّلَ مَرَّةٍ وَاسْتَعْجَلَ وَأَخْطَأَ فَصَدَرَ لَهُ الْأَمْرُ بِالِامْتِنَاعِ، فَإِنَّهُ يَظَلُّ فِي اسْتِثْنَاءٍ، حَتَّى إِنَّ الْأَمْرَ اللَّاحِقَ الَّذِي يَسْتَنْفِرُ الْجَمِيعَ لَا يَشْمَلُهُ، إِلَّا أَنْ يَأْذَنَ لَهُ الْقَائِدُ إِذْناً خَاصّاً يُلْغِي مَنْعَهُ الْأَوَّلَ، فَقَدْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(سُئِلَ الْإِمَامُ أَحْمَدُ عَنِ الْإِمَامِ إِذَا غَضِبَ عَلَى الرَّجُلِ فَقَالَ: أَخْرِجْ، عَلَيْكَ أَلَّا تَصْحَبَنِي. فَنَادَى بِالنَّفِيرِ، هَلْ يَكُونُ إِذْناً لَهُ؟\nقَالَ: لَا، إِنَّمَا قَصَدَ لَهُ وَحْدَهُ، فَلَا يَصْحَبُهُ حَتَّى يَأْذَنَ لَهُ) (٢)."
+            },
+            {
+              "type": "text",
+              "text": "فَلَا يُبَاحُ لِلْمَطْرُودِ مِنْ صَفِّ الْجَمَاعَةِ، وَلَا لِعُمُومِ الدُّعَاةِ، أَنْ يَتَحَرَّكُوا وَفْقَ اجْتِهَادِهِمْ أَبَداً، لِشُمُولِ الْخَطَرِ النَّاجِمِ عَنْ أَخْطَائِهِمُ الْمُحْتَمَلَةِ وَتَعَدِّيهِ إِلَى كُلِّ الْمُسْلِمِينَ، وَكَمْ مِنْ مَشَاكِلَ أَتَتْ مِنْ قِبَلِ صَاحِبِ هَوىً، غَوَى، فَطُرِدَ، فَأَرَادَ التَّعْوِيضَ مِنْ طَرِيقٍ يَظُنُّهُ قَصِيراً، فَفَشِلَ، فَأَتْعَبَ النَّاسَ مَنْ بَعْدِهِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الْبَيْعَةَ تُوجِبُ طَاعَةَ الْأَمِيرِ فِي كُلِّ خُطْوَةٍ."
+            },
+            {
+              "type": "quote",
+              "text": "(إِلَّا أَنْ يَتَعَذَّرَ اسْتِئْذَانُهُ، لِمُفَاجَأَةِ عَدُوِّهِمْ لَهُمْ، فَلَا يَجِبُ اسْتِئْذَانُهُ، لِأَنَّ الْمَصْلَحَةَ تَتَعَيَّنُ فِي قِتَالِهِمْ وَالْخُرُوجِ إِلَيْهِمْ لِتَعَيُّنِ الْفَسَادِ فِي تَرْكِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ لَمَّا أَغَارَ الْكُفَّارُ عَلَى لِقَاحِ النَّبِيِّ ﷺ فَصَادَفَهُمْ سَلَمَةُ بْنُ الْأَكْوَعِ خَارِجاً مِنَ الْمَدِينَةِ تَبِعَهُمْ، فَقَاتَلَهُمْ مِنْ غَيْرِ إِذْنٍ، فَمَدَحَهُ النَّبِيُّ ﷺ وَقَالَ: خَيْرُ رَجَّالَتِنَا: سَلَمَةُ بْنُ الْأَكْوَعِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَافْهَمْ أَيُّهَا الْمُتَحَمِّسُ، وَانْتَظِرْ، فَإِنَّمَا لَكَ مِنْ أَجْرِ الرِّبَاطِ مِثْلُ الَّذِي تَظُنُّهُ مِنْ أَجْرِ الزَّحْفِ، وَانْظُرْ كَمِيناً نَصَبُوهُ لِلسُّذَّجِ، يُغْرِيهِمْ وَيُمَنِّيهِمْ بِرِئَاسَةٍ فِي زَحْفٍ مَوْهُومٍ، وَأَعِنْهُمْ عَلَى رُؤْيَتِهِ بِقَبَسٍ مِنْ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مُسْنَدُ الْإِمَامِ أَحْمَدَ، حَدِيثٌ رَقْمُ ٤٨٧٣."
+            },
+            {
+              "number": 2,
+              "text": "الْمُغْنِي ٣٦٤/٨."
             }
           ]
         },
         {
           "id": "c19_s3",
           "title": "Cahaya Ke-21",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "Yang menyingkap bahawa:\n* **Memimpin kebatilan adalah suatu keaiban, sebagaimana menjadi perajurit kebenaran adalah suatu kemuliaan.**",
             "Hakikatnya kepimpinan kebatilan sama sekali bukan sesuatu yang bernilai, malah tiada sebarang harga dalam neraca pertimbangan Islam. Kepimpinan kebatilan sunyi daripada sebarang nilai keutamaan, sehinggakan jiwa insan yang memiliki maruah (*muru'ah*) secara fitrahnya pasti berasa jijik terhadapnya, dan menganggap tindakan menjadikannya sebagai bahan tawar-menawar serta pertukaran harga sokongan sebagai penghinaan yang paling besar.",
             "Cahaya ini pernah dinyalakan oleh Qadhi Basrah, seorang tokoh ahli hadis yang thiqah, iaitu 'Ubaidullah bin al-Ḥasan al-'Anbari raḥimahullāh (meninggal dunia pada tahun 168 H). Seolah-olah beliau pernah diajak untuk keluar daripada ketaatan dengan godaan angan-angan manis kepimpinan yang mempersonakan, namun beliau menolaknya dengan tegas seraya berkata:",
-            "*(“Sekiranya aku menjadi ekor (pengikut biasa) dalam kebenaran, sesungguhnya itu lebih aku sukai daripada aku menjadi kepala (pemimpin agung) dalam kebatilan.”)*  <span class=\"fn-ref\" data-fn-id=\"175\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 7, hlm. 7.\">[175]</span>",
+            "*(“Sekiranya aku menjadi ekor (pengikut biasa) dalam kebenaran, sesungguhnya itu lebih aku sukai daripada aku menjadi kepala (pemimpin agung) dalam kebatilan.”)*  <span class=\"fn-ref\" data-fn-id=\"175\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 7, hlm. 7.\">[175]</span>",
             "Bay‘ah sentiasa berfungsi membezakan antara dua kedudukan ini; ia meletakkan orang yang taat dan orang yang dibaiahkan berada dalam saf kebenaran, manakala meletakkan orang yang mengkhianati bay‘ah ke dalam saf para pendokong kebatilan.",
             "Kebiasaan orang muslim hanyalah mendambakan pahala daripada Tuhan sekalian alam. Ganjaran pahala itu pula tidak akan datang kepadamu melainkan apabila engkau berusaha mendekatkan diri kepada-Nya dengan amalan fardu, sunat, perkara yang dianjurkan, serta akhlak yang mulia. Sifat setia menepati janji mempunyai pertalian yang erat dengan setiap tingkatan amalan ini; keindahan sifat setia itu ibarat cermin yang memantulkan seluruh sinar kebaikan tersebut, lalu himpunan pantulan itu bertumpu pada satu titik fokus untuk melahirkan:"
           ],
@@ -4556,14 +11184,47 @@ const ALAWAIQ_DATA = {
             {
               "id": 175,
               "number": 175,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 7."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 7."
+            }
+          ],
+          "title_ar": "النُّورُ الْحَادِي وَالْعِشْرُونَ: قِيَادَةُ الْبَاطِلِ مَثْلَبَةٌ، كَمَا أَنَّ جُنْدِيَّةَ الْحَقِّ مَنْقَبَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْحَادِي وَالْعِشْرُونَ، الَّذِي يَكْشِفُ أَنَّ: قِيَادَةَ الْبَاطِلِ مَثْلَبَةٌ، كَمَا أَنَّ جُنْدِيَّةَ الْحَقِّ مَنْقَبَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "فَقِيَادَةُ الْبَاطِلِ لَيْسَتْ بِشَيْءٍ، وَلَا لَهَا فِي الْعُرْفِ الْإِسْلَامِيِّ قِيمَةٌ، وَإِنَّمَا هِيَ مُجَرَّدَةٌ عَنِ الْفَضَائِلِ، حَتَّى إِنَّ نَفْسَ صَاحِبِ الْمُرُوءَةِ لَتَعَافُهَا فِطْرَةً، وَتَعْتَبِرُ إِيرَادَهَا مَوْضُوعَ مُسَاوَمَةٍ وَثَمَنَ تَأْيِيدٍ مِنْ أَكْبَرِ الْإِهَانَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا النُّورُ أَوْقَدَهُ قَاضِي الْبَصْرَةِ الْمُحَدِّثُ الثِّقَةُ عُبَيْدُ اللَّهِ ابْنُ الْحَسَنِ الْعَنْبَرِيُّ الْمُتَوَفَّى سَنَةَ ١٦٨ ه، فَكَأَنَّهُ قَدْ دُعِيَ إِلَى خُرُوجٍ عَنِ الطَّاعَةِ بِتَمْنِيَةٍ مِنْ خَلَابَاتِ الرِّئَاسَةِ، فَأَبَى وَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَأَنْ أَكُونَ ذَنَباً فِي الْحَقِّ: أَحَبُّ إِلَيَّ مِنْ أَنْ أَكُونَ رَأْساً فِي الْبَاطِلِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَمَا زَالَتِ الْبَيْعَةُ تُمَيِّزُ بَيْنَ الِاثْنَيْنِ هُنَا، تَصُفُّ الْمُطِيعَ وَمَنْ بُويِعَ بِالْحَقِّ، وَتَضَعُ نَاكِثَهَا فِي صَفِّ الْمُبْطِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا دَيْدَنُ الْمُسْلِمِ، الْأَجْرُ مِنْ رَبِّ الْعَالَمِينَ، وَالْأَجْرُ لَا يَأْتِيكَ إِلَّا أَنْ تَتَمَلَّقَ لَهُ بِفَرْضٍ وَمَنْدُوبٍ وَمُسْتَحَبٍّ وَمَكَارِمِ أَخْلَاقٍ، وَلِلْوَفَاءِ نَسَبٌ مَعَ كُلِّ هَذِهِ الدَّرَجَاتِ، وَلِمَحَاسِنِهِ مَرَايَا تَعْكِسُ إِشْعَاعَاتِهِنَّ جَمِيعاً، فَتَجْتَمِعُ الِانْعِكَاسَاتُ فِي بُؤْرَةٍ لِتُوَلِّدَ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٧/٧."
             }
           ]
         },
         {
           "id": "c19_s4",
           "title": "Cahaya Ke-22",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "Berdasarkan suluhan cahayanya, kita menyedari bahawa:\n* **Ucapan kebenaran yang jujur tidak memadai untuk mentazkiah penuturnya secara mutlak.**",
             "Kadangkala orang yang batil turut menuturkan kata-kata kebenaran yang bertujuan mencapai kebatilan, sama seperti yang ditegaskan oleh Amirul Mukminin Ali bin Abi Talib RA. Barangkali si pendusta adakalanya berkata benar, namun perkara yang menjadi ukuran sandaran sebenar ialah tingkah laku penutur dan tindak-tanduk perbuatannya.",
@@ -4610,12 +11271,57 @@ const ALAWAIQ_DATA = {
               "number": 177,
               "text": "Ibnu Hajar al-‘Asqalānī, *Fatḥ al-Bārī*, jld. 5, hlm. 392 (Cetakan al-Babi al-Halabi)."
             }
+          ],
+          "title_ar": "النُّورُ الثَّانِي بَعْدَ الْعِشْرِينَ: أَقْوَالُ الْحَقِّ الصَّادِقَةُ لَا تَكْفِي لِتَزْكِيَةِ قَائِلِهَا تَزْكِيَةً مُطْلَقَةً",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّانِي بَعْدَ الْعِشْرِينَ، وَعَلَى ضَوْئِهِ نَعْرِفُ أَنَّ: أَقْوَالَ الْحَقِّ الصَّادِقَةَ لَا تَكْفِي لِتَزْكِيَةِ قَائِلِهَا تَزْكِيَةً مُطْلَقَةً"
+            },
+            {
+              "type": "text",
+              "text": "فَقَدْ يَتَكَلَّمُ الْمُبْطِلُ بِكَلَامٍ مِنَ الْحَقِّ يُرِيدُ بِهِ بَاطِلاً كَمَا قَالَ أَمِيرُ الْمُؤْمِنِينَ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ. وَرُبَّمَا يَصْدُقُ الْكَاذِبُ، وَلَكِنَّ الْمُعَوَّلَ عَلَيْهِ: سُلُوكُ الْقَائِلِ وَتَصَرُّفُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَمْ مِنْ كَلِمَةٍ هِيَ مِنَ الْحَقِّ الَّذِي لَا شَكَّ فِيهِ يُوجِبُ الْوَرَعُ السُّكُوتَ عَنْهَا فِي وَقْتٍ مُعَيَّنٍ أَوْ تُجَاهَ سَامِعٍ مُعَيَّنٍ، سَدّاً لِلذَّرِيعَةِ، أَوْ تَرْجِيحاً لِمَصْلَحَةٍ أُخْرَى تُزَاحِمُهَا، مِنْ تَأْلِيفِ قُلُوبٍ، وَمُرَاعَاةٍ لِمُسْتَوَى الْفَهْمِ، وَغَيْرِ ذَلِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي قِصَّةِ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ مَعَ الشَّيْطَانِ السَّارِقِ تَأْكِيدٌ لِهَذَا الْمَعْنَى الَّذِي نَقُولُهُ، مِنِ اعْتِبَارِ سُلُوكِ الْقَائِلِ فِي الْحُكْمِ عَلَيْهِ، فَقَدْ أَخْرَجَ الْبُخَارِيُّ فِي مَوَاضِعَ مِنْ صَحِيحِهِ بِلَفْظِ الْمُتَابَعَةِ غَيْرِ الْمَوْصُولَةِ عَنْ شَيْخِهِ عُثْمَانَ بْنِ الْهَيْثَمِ بِسَنَدٍ صَحِيحٍ إِلَى أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ ﷺ وَكَّلَهُ بِحِفْظِ الطَّعَامِ الْمُجْتَمِعِ مِنْ زَكَاةِ الْفِطْرِ فِي رَمَضَانَ، فَأَتَاهُ سَارِقٌ فَجَعَلَ يَحْثُو مِنَ الطَّعَامِ، فَأَمْسَكَ بِهِ أَبُو هُرَيْرَةَ، فَاسْتَدَرَّ عَطْفَهُ، فَأَطْلَقَهُ، ثُمَّ جَاءَهُ ثَانِيَةً فَأَطْلَقَهُ أَيْضاً، فَلَمَّا جَاءَهُ فِي اللَّيْلَةِ الثَّالِثَةِ قَالَ أَبُو هُرَيْرَةَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَأَرْفَعَنَّكَ إِلَى رَسُولِ اللَّهِ ﷺ، وَهَذَا آخِرُ ثَلَاثِ مَرَّاتٍ إِنَّكَ تَزْعُمُ لَا تَعُودُ ثُمَّ تَعُودُ.\nقَالَ: دَعْنِي أُعَلِّمْكَ كَلِمَاتٍ يَنْفَعُكَ اللَّهُ بِهَا.\nقَالَ أَبُو هُرَيْرَةَ: قُلْتُ: مَا هُوَ؟\nقَالَ: إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ: اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ، حَتَّى تَخْتِمَ الْآيَةَ، فَإِنَّكَ لَنْ يَزَالَ عَلَيْكَ مِنَ اللَّهِ حَافِظٌ، وَلَا يَقْرَبَنَّكَ شَيْطَانٌ حَتَّى تُصْبِحَ.\nقَالَ أَبُو هُرَيْرَةَ: فَخَلَّيْتُ سَبِيلَهُ، فَأَصْبَحْتُ، فَقَالَ لِي رَسُولُ اللَّهِ ﷺ: مَا فَعَلَ أَسِيرُكَ الْبَارِحَةَ؟\nقُلْتُ: يَا رَسُولَ اللَّهِ، زَعَمَ أَنَّهُ يُعَلِّمُنِي كَلِمَاتٍ يَنْفَعُنِي اللَّهُ بِهَا فَخَلَّيْتُ سَبِيلَهُ.\nقَالَ: مَا هِيَ؟\nقُلْتُ: قَالَ لِي: إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ مِنْ أَوَّلِهَا حَتَّى تَخْتِمَ: اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ. وَقَالَ لِي لَنْ يَزَالَ عَلَيْكَ مِنَ اللَّهِ حَافِظٌ وَلَا يَقْرَبَكَ شَيْطَانٌ حَتَّى تُصْبِحَ.\nوَكَانُوا أَحْرَصَ شَيْءٍ عَلَى الْخَيْرِ.\nفَقَالَ النَّبِيُّ ﷺ:\nأَمَا إِنَّهُ قَدْ صَدَقَكَ وَهُوَ كَذُوبٌ. تَعْلَمُ مَنْ تُخَاطِبُ مُنْذُ ثَلَاثِ لَيَالٍ يَا أَبَا هُرَيْرَةَ؟\nقَالَ: لَا.\nقَالَ: ذَاكَ شَيْطَانٌ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ ابْنُ حَجَرٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَقَدْ وَصَلَهُ النَّسَائِيُّ وَالْإِسْمَاعِيلِيُّ وَأَبُو نُعَيْمٍ مِنْ طُرُقٍ إِلَى عُثْمَانَ الْمَذْكُورِ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "فَفِي هَذِهِ الْقِصَّةِ مَعَ طَرَافَتِهَا دَلِيلٌ وَاضِحٌ عَلَى أَنَّ صَاحِبَ الشَّرِّ الْمُبْطِلَ قَدْ يَتَكَلَّمُ بِبَعْضِ مَا هُوَ حَقٌّ وَيَتَسَتَّرُ بِهِ لِيَصِلَ إِلَى مُرَادِهِ. فَيَجِبُ عَلَى الدَّاعِيَةِ الْمُسْلِمِ الْمُرْتَقِي لِمَدَارِجِ الْفَضْلِ أَنْ لَا يَنْخَدِعَ إِذَا أَتَتْهُ شَيَاطِينُ الْإِنْسِ تُرِيدُ أَنْ تَسْرِقَ مَا مَعَهُ مِنْ عَمَلٍ صَالِحٍ وَتَحْثُوَ مِنْهُ فِي جَعْبَتِهَا الْفَارِغَةِ لِقَاءَ ثَمَنٍ مِنَ الْكَلِمَاتِ الَّتِي تُدَلِّلُ فِيهَا تِلْكَ الشَّيَاطِينُ عَلَى أَنَّ لَهَا بَعْضَ الْحَقِّ، بَلْ يَكُونُ مُتَيَقِّظاً نَاظِراً لِمَا تُخْفِيهِ مِنْ أَحْوَالِهَا الْبَاطِلَةِ، وَشَاعِراً بِمَا تَبْنِيهِ عَلَى ذَلِكَ الْحَقِّ الْجُزْئِيِّ مِنْ نَتَائِجَ بَاطِلَةٍ، فَيُمْسِكُ الدَّاعِيَةُ بِهَا مِنْ مَعَاصِمِهَا بِقُوَّةٍ، وَيُسَلِّمُهَا إِلَى وَلِيِّ الْأَمْرِ، لِيَمْنَعَ شَرَّهَا عَنْ قَافِلَةِ الْخَيْرِ، فَتَسْتَمِرَّ فِي السَّيْرِ عَلَى تَوَهُّجَاتِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٢٦/٣ طَبْعَةُ صُبَيْحٍ."
+            },
+            {
+              "number": 2,
+              "text": "فَتْحُ الْبَارِي ٣٩٢/٥ طَبْعَةُ الْبَابِيِّ."
+            }
           ]
         },
         {
           "id": "c19_s5",
           "title": "Cahaya Ke-23",
-          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
+          "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya.",
           "paragraphs": [
             "Yang mengingatkan kita bahawa:\n* **Keburukan para pemimpin merupakan bukti kemudaratan kelompoknya.**",
             "Cahaya ini merupakan suluhan hikmah Quraisy yang tulen, yang telah dinyalakan oleh Sa‘d bin Abi Waqqas RA apabila pada suatu hari beliau keluar ke jalanan kota Madinah, lalu melihat Malik al-Asytar...",
@@ -4635,6 +11341,43 @@ const ALAWAIQ_DATA = {
               "number": 178,
               "text": "Ibnu Sa‘d, *Al-Tabaqat al-Kubra*, jld. 3, hlm. 72."
             }
+          ],
+          "title_ar": "النُّورُ الثَّالِثُ بَعْدَ الْعِشْرِينَ: سُوءُ الرُّؤَسَاءِ دَلِيلُ ضَرَرِ الْمَجْمُوعَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّالِثُ بَعْدَ الْعِشْرِينَ الَّذِي يُنَبِّهُنَا إِلَى أَنَّ: سُوءَ الرُّؤَسَاءِ دَلِيلُ ضَرَرِ الْمَجْمُوعَةِ"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ نُورٌ قُرَشِيٌّ أَصِيلٌ، أَوْقَدَهُ سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللَّهُ عَنْهُ لَمَّا خَرَجَ يَوْماً إِلَى طُرُقَاتِ الْمَدِينَةِ، فَرَأَى مَالِكاً الْأَشْتَرَ وَصَحْبَهُ يُحَاصِرُونَ عُثْمَانَ بْنَ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ يُرِيدُونَ قَتْلَهُ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَاللَّهِ، إِنَّ أَمْراً هَؤُلَاءِ رُؤَسَاؤُهُ لَأَمْرُ سَوْءٍ) (١)."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مِيزَانٌ مُهِمٌّ غَالِباً مَا يَنْسَاهُ الَّذِينَ يَتَعَامَلُونَ مَعَ الْجَمَاعَاتِ، وَلَوْ فَطِنَ لَهُ الْمُخْلِصُونَ لَمَا انْخَدَعَ أَحَدٌ مِنْهُمْ بِفِتْنَةِ مُفْتَتِنٍ يَرْفَعُ عَقِيرَتَهُ بِبَعْضِ الْحَقِّ الَّذِي يُرِيدُ مِنْ وَرَائِهِ الْبَاطِلَ، فَإِنَّ كُلَّ حِزْبٍ أَوْ جَمَاعَةٍ أَوْ كُتْلَةٍ سِيَاسِيَّةٍ أَوْ فِكْرِيَّةٍ تَصْطَبِغُ فِي كَثِيرٍ مِنْ سِيَاسَاتِهَا الِاجْتِهَادِيَّةِ بِآرَاءِ قَادَتِهَا حَتَّى وَلَوْ وُجِدَ نِظَامٌ مُعَيَّنٌ وَمَفْهُومٌ مُدَوَّنٌ لِتِلْكَ الْجَمَاعَةِ، إِذْ لَا يَحْصُرُ الْأَسَالِيبَ جَمِيعاً نِظَامٌ، وَلَا يُحِيطُ بِالْمَعَانِي كُلِّهَا تَدْوِينٌ، وَلَا بُدَّ أَنْ يَبْقَى لِلِاجْتِهَادِ الدَّوْرُ الرَّئِيسِيُّ الْأَوَّلُ."
+            },
+            {
+              "type": "text",
+              "text": "كَمَا أَنَّ رُوحَ التَّقْلِيدِ عِنْدَ الْأَتْبَاعِ، الْمُؤَدِّيَةَ لِاسْتِيعَابِ الْإِمْلَاءِ الَّذِي يُمْلَى عَلَيْهِمْ، تَضَعُهُمْ فِي حَالَةِ انْشِدَادٍ لِلرُّؤَسَاءِ، تَتَضَاعَفُ قُوَّتُهَا طَرْدِيّاً مَعَ قَابِلِيَّاتِ الرُّؤَسَاءِ الْفِطْرِيَّةِ، مِنْ ذَكَاءٍ وَشَجَاعَةٍ وَقُوَّةِ صَبْرٍ عَلَى كَثْرَةِ التَّحَرُّكِ، وَمَعَ الْعَوَامِلِ الْمُسَاعِدَةِ لَهَا، مِنْ تَقَدُّمٍ فِي السِّنِّ، أَوْ قِصَّةِ بُطُولَةٍ سَابِقَةٍ، أَوْ نَسَبٍ عَرِيقٍ، أَوْ بَلَاغَةِ لِسَانٍ وَقَلَمٍ، إِنْ لَمْ يَكُنْ هُنَاكَ شَيْءٌ مِنَ التَّدْلِيسِ وَتَسْخِيرِ مَنْ يَبُثُّ الْمَدْحَ لَهُمْ. وَمِنْ أَجْلِ هَذَا قَالَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ مَقَالَتَهُ الْمَشْهُورَةَ (أَخْوَفُ مَا أَخَافُ عَلَى أُمَّتِي مِنْ عَالِمٍ بِاللِّسَانِ جَاهِلٍ بِالْقَلْبِ)."
+            },
+            {
+              "type": "text",
+              "text": "لِكُلِّ ذَلِكَ لَمْ يَكُنِ الْفَصْلُ بَيْنَ شَخْصِيَّاتِ قَادَةِ تَجَمُّعٍ مَا وَبَيْنَ تَجَمُّعِهِمْ كُلِّهِ سَهْلاً مَيْسُوراً وَإِنْ عَدَّدَ لَهُ فِي الْفِكْرِ بُنُوداً وَدَوَّنَ لِعَمَلِهِ دُسْتُوراً، بَلِ الصَّوَابُ الَّذِي يَنْبَغِي عَلَى الْمَدْعُوِّ لِمُنَاصَرَةِ جَمَاعَةٍ مَا أَوْ دُخُولِهَا أَنْ يَنْظُرَ الرُّؤَسَاءَ، فَإِنْ وَجَدَ ثَمَّةَ أَسْوَاءً وَمَثَالِبَ ظَاهِرَةً أَوْ يَرْوِيهَا الثِّقَاتُ عَنْهُمْ: تَوَقَّفَ وَتَهَيَّبَ وَأَخَذَ حَذَرَهُ، وَأَعْرَضَ عَنْ كَلَامٍ جَمِيلٍ يَدُورُ عَلَى أَلْسِنَتِهِمْ لَعَلَّ الْخُدْعَةَ تَقْتَضِيهِ، كَمَا اقْتَضَتْ خُدْعَةُ الصَّيَّادِ أَنْ يُقَلِّدَ أَصْوَاتَ الطُّيُورِ وَيَصْفِرَ بِمِثْلِ صَفِيرِهَا لِتَنْزِلَ وَتَحُطَّ عَلَى شِبَاكِهِ الْمَنْصُوبَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ يَرِدُ الْعَكْسُ عَلَى جَمَاعَةِ خَيْرٍ تَنَادَتْ لِصَلَاحٍ تَحْتَ قِيَادَةِ ثِقَاتٍ، مَعَ أَنَّ انْفِرَادَهَا دُونَ جَمَاعَةِ خَيْرٍ سَبَقَتْهَا يُعَدُّ أَمْراً مَفْضُولاً وَلَيْسَ فَاضِلاً إِنْ لَمْ يَكُنْ لَهَا مُبَرِّرٌ قَوِيٌّ يُجِيزُ تَفَرُّدَهَا، وَلَكِنَّ هَذَا الْعَكْسَ لَا يَرِدُ أَبَداً عَلَى جَمَاعَةِ فِتْنَةٍ، تَنَاجَتْ وَنَكَثَتْ بَيْعَةً وَانْحَازَتْ إِلَى جَانِبٍ وَقَدَّمَتْ بَعْضَ أَهْلِ الْفَضْلِ لَهَا صُدُوراً، إِذِ الْمِقْيَاسُ يَخْتَلِفُ هُنَا، وَلَا تَمْحُو فَضَائِلُ مُتَعَدِّدَةٌ هَفْوَةَ النَّكْثِ الْوَاحِدَةَ، وَغَايَةُ أَمْرِ الصُّدُورِ: أَنْ نَحْكُمَ عَلَيْهِمْ بِأَنَّهُمْ بُسَطَاءُ سُذَّجٌ وَقَعُوا فِي الْخِلَابَةِ فَصَارُوا لَا يَصْلُحُونَ كَقُدُرَاتٍ وَإِنْ لَمْ يَتَعَمَّدُوا الْإِسَاءَةَ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "طَبَقَاتُ ابْنِ سَعْدٍ ٧٢/٣."
+            }
           ]
         }
       ],
@@ -4647,12 +11390,12 @@ const ALAWAIQ_DATA = {
         {
           "id": 174,
           "number": 174,
-          "text": "Ibnu Qudamah al-Hambali, *Al-Mughni*, jld. 8, hlm. 364."
+          "text": "Ibnu Qudamah al-Ḥanbalī, *Al-Mughni*, jld. 8, hlm. 364."
         },
         {
           "id": 175,
           "number": 175,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 7."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 7."
         },
         {
           "id": 176,
@@ -4670,7 +11413,7 @@ const ALAWAIQ_DATA = {
           "text": "Ibnu Sa‘d, *Al-Tabaqat al-Kubra*, jld. 3, hlm. 72."
         }
       ],
-      "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Shadiq al-Kadzub':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya."
+      "summary": "* **Analisis Watak 'Orang yang Jujur Penipu':**\n\n  Diambil daripada hadis Abu Hurairah RA mengenai syaitan yang mengajar Ayat Kursi: *«Dia telah bercakap benar kepadamu, padahal dia seorang penipu tegar»*.\n\n* **Fenomena Musuh yang Menuturkan Sebahagian Kebenaran:**\n\n  Pengkritik yang berniat jahat atau musuh dakwah kadangkala melontarkan kritikan yang mengandungi secebis kebenaran (mengenai kesilapan kecil jemaah), tetapi tujuan akhirnya adalah untuk meruntuhkan binaan dakwah secara total.\n\n* **Sikap Bijaksana Menghadapi 'Al-Ṣādiq al-Kadhūb':**\n\n  Mengambil iktibar daripada kebenaran yang diucapkannya untuk membaiki diri, tetapi berwaspada daripada racun penipuan dan agenda tersembunyi yang dibawanya."
     },
     {
       "id": 20,
@@ -4684,7 +11427,7 @@ const ALAWAIQ_DATA = {
         {
           "id": "c20_s0",
           "title": "Pengenalan & Permulaan: BAB 19: RUNTUHNYA PROJEK KEMUDARATAN",
-          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdzil*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
+          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdhīl*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
           "paragraphs": [
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "انْهِيَارُ الضِّرَارِ",
@@ -4723,12 +11466,121 @@ const ALAWAIQ_DATA = {
               "number": 179,
               "text": "Majalah *Al-Mabahith*, bil. 31."
             }
+          ],
+          "title_ar": "انْهِيَارُ الضِّرَارِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "يُرْوَى أَنَّ عَبْداً مَهْدِيّاً دَاعِياً إِلَى اللَّهِ تَعَالَى نَظَرَ يَوْماً إِلَى أَصْحَابِهِ مِنْ حَوْلِهِ، فَأَعْجَبَهُ الَّذِي هُمْ فِيهِ مِنْ جَمَالِ التَّعَبُّدِ وَالْإِخَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ نَظَرَ أُخْرَى، مُتَأَمِّلاً تَقَلُّبَ الْقَلْبِ، فَأَطْرَقَ. وَبِشُعُورٍ مَزِيجٍ مِنَ السُّرُورِ وَالتَّخَوُّفِ قَالَ لَهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَا مِلْحَ الْأَرْضِ لَا تَفْسُدُوا، فَإِنَّ الشَّيْءَ إِذَا فَسَدَ لَا يُصْلِحُهُ إِلَّا الْمِلْحُ.)"
+            },
+            {
+              "type": "text",
+              "text": "فَكَانَتْ مِنْهُ حِكْمَةٌ صَادِقَةٌ، تَشْهَدُ حُرُوفُهَا أَنَّهَا مِنْ كَلَامِ أَهْلِ التَّرْبِيَةِ وَمُمَارِسِيهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَكَأَنَّهُ مَا مِنْ مُصْلِحٍ مُرَبٍّ إِلَّا وَصَّى بِهَا أَصْحَابَهُ مِرَاراً وَحِينَ مَوْتِهِ."
+            },
+            {
+              "type": "text",
+              "text": "فَجَرَاثِيمُ التَّسَمُّمِ، وَبَكْتِرْيَا الْعُفُونَةِ، لَا تَنْمُو فِي بِيئَةٍ مَالِحَةٍ. وَكَذَلِكَ أَهْلُ الْفَسَادِ، لَا يَسْتَطِيعُونَ رَفْعَ رُؤُوسِهِمْ فِي بِيئَةٍ يَتَوَاجَدُ فِيهَا النَّاهُونَ عَنِ الْمُنْكَرِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّهُ تَصْوِيرٌ لِوَاقِعِ الْقِلَّةِ الْمُؤْمِنَةِ مِنْ دُعَاةِ الْإِسْلَامِ بَيْنَ الْكَثْرَةِ اللَّاهِيَةِ الْمُسْتَرْسِلَةِ مَعَ أُمُورِ دُنْيَاهَا."
+            },
+            {
+              "type": "text",
+              "text": "بِهِمْ يُصْلِحُ اللَّهُ كُلَّ فَسَادٍ اجْتِمَاعِيٍّ، فَيُقَوِّمُونَهُ مِنْ بَعْدِ الِاعْوِجَاجِ. وَهُمُ الذَّخِيرَةُ لِلْأُمَّةِ يَحْفَظُونَ لَهَا مَصَالِحَهَا كُلَّمَا ضَيَّعَهَا شَهْوَانِيٌّ ظَلُومٌ، فَيُرْجِعُونَهَا إِلَى مَكَانَةِ الْعِزِّ الَّتِي تَنْبَغِي لَهَا."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا اعْوَجَّ الدُّعَاةُ أَنْفُسُهُمْ، وَضَيَّعُوا رَابِطَةَ إِخَائِهِمْ، وَأَلِفُوا بَعْضَ الْمُنْكَرِ، فَمَنْ لِلْأُمَّةِ يُصْلِحُهَا؟ وَمَنْ لِلْمُجْتَمَعِ يُزَكِّيهِ؟"
+            },
+            {
+              "type": "text",
+              "text": "لِذَلِكَ بَاتَ النِّدَاءُ إِلَى التَّحَابِّ وَإِيطَاءِ الْأَكْنَافِ، ثُمَّ التَّوَاصِي بِإِنْكَارِ الْمُنْكَرِ، رُكْنَيْنِ مُهِمَّيْنِ فِي التَّرْبِيَةِ الْجَمَاعِيَّةِ الْإِسْلَامِيَّةِ، يَكْفُلَانِ تَمَكُّنَ الدُّعَاةِ مِنْ أَدَاءِ دَوْرِهِمُ الْوَاجِبِ فِي مُصَادَمَةِ الْفَسَادِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْإِخَاءُ يَحْفَظُ الْمَجْمُوعَةَ، وَيَمْنَعُ التَّسَيُّبَ، وَيُكْسِبُ الْإِنْكَارَ فَاعِلِيَّةً تَأْثِيرِيَّةً."
+            },
+            {
+              "type": "text",
+              "text": "وَالتَّوَاصِي. بِمَا يَتَضَمَّنُهُ مِنْ تَجَرُّئٍ عَلَى التَّضْحِيَةِ الْمُحْتَمَلَةِ يَنْقُلُ الْمَجْمُوعَةَ إِلَى الشَّجَاعَةِ فِي الْمُوَاجَهَةِ وَالصَّبْرِ عَلَيْهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَبِهَذَيْنِ الرُّكْنَيْنِ التَّرْبَوِيَّيْنِ تَمَكَّنَتْ دَعْوَةُ الْإِسْلَامِ الْحَدِيثَةُ مِنْ إِنْتَاجِ (جَمَاعَةِ إِنْكَارٍ مُتَآلِفَةٍ) أَحْيَتْ سَمْتَ إِخَاءٍ إِيمَانِيٍّ انْقَطَعَ لِقُرُونٍ طَوِيلَةٍ، وَطَفِقَتْ تَضْرِبُ فِي النَّهْيِ عَنِ الْفَسَادِ الْأَمْثَالَ، فَشَدَّتْ قَلْبَ يُوسُفَ الْقَرَضَاوِيِّ إِلَيْهَا، فَرَاحَ يَصِفُ فِي سَنَةِ ١٣٧٠ ه حُسْنَ نَمَاذِجِهَا:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَعْطَوْا ضَرِيبَتَهُمْ لِلدِّينِ مِنْ دَمِهِمْ *** وَالنَّاسُ تَزْعُمُ نَصْرَ الدِّينِ مَجَّانَا\nعَاشُوا عَلَى الْحُبِّ أَفْوَاهَاً وَأَفْئِدَةً *** بَاتُوا عَلَى الْبُؤْسِ وَالنَّعْمَاءِ إِخْوَانَا\nاللَّهُ يَعْرِفُهُمْ أَنْصَارَ دَعْوَتِهِ *** وَالنَّاسُ تَعْرِفُهُمْ لِلْخَيْرِ أَعْوَانَا (١)"
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا، لَيْسَ غَيْرُ."
+            },
+            {
+              "type": "text",
+              "text": "أَعْوَانُ خَيْرٍ، يُقَدِّمُونَ ضَرِيبَةَ نَصْرِ الدِّينِ، عَلَى دَرْبٍ مِنَ الْحُبِّ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَا عَجَبَ أَنْ يَكُونُوا الْخَطَّ الْبَارِزَ فِي صُورَةِ الْإِسْلَامِ الْحَدِيثَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا عَجَبَ أَنْ يَحْرِصَ كُلُّ ذِي حِرْصٍ عَلَى مَنْعِ مَنْ يُرِيدُ لَهُمُ انْفِرَاطاً يَحْرِمُهُمُ الْقُدْرَةَ عَلَى مُمَارَسَةِ الْإِنْكَارِ، وَيَضَعُ فِي دَرْبِهِمْ أَحْجَارَ الْعَثَرَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "فَذَاكَ سَبَبُ إِيقَادِنَا لِلْأَنْوَارِ."
+            },
+            {
+              "type": "text",
+              "text": "غَيْرَةٌ عَلَى بَهَاءِ الْمَنْظَرِ وَنَقَاءِ الصُّورَةِ مِنْ جَانِبٍ. وَكَشْفاً لِلْمُتَصَدِّي الْجَرِيحِ الضَّعِيفِ الْمُتَكَلِّفِ لِحَشْرِ نَفْسِهِ فِي فَجَوَاتِ صُفُوفِ الصُّورَةِ مِنْ جَانِبٍ آخَرَ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْأَعْمَشُ تَكْثُرُ فِي عَيْنَيْهِ أَشِعَّةُ أَنْوَارِ الْفِطْنَةِ، فَتُبْهِرُهُ، فَيَضَعُ كَفَّهُ عَلَى وَجْهِهِ، وَيَطْلُبُ التَّوَارِيَ. وَالْأَجْهَرُ يَكُونُ قَرِيباً مِنَ النُّورِ وَهُوَ لَا يُبْصِرُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ سَلِيمَ الْعَيْنِ يَلْتَذُّ، وَرُبَّمَا كَانَ كَمَنْ يَنْظُرُ مِنْ خِلَالِ عَدَسَةِ تَكْبِيرٍ."
+            },
+            {
+              "type": "poetry",
+              "text": "أَعْمَى وَأَعْشَى ثُمَّ ذُو بَصَرٍ وَزَرْقَاءُ الْيَمَامَهْ *** سُبْحَانَ مَنْ قَسَمَ الْحُظُوظَ فَلَا عِتَابَ وَلَا مَلَامَهْ"
+            },
+            {
+              "type": "text",
+              "text": "قَدَرٌ وَحَظٌّ لَمْ يُقْسَمَا لِلْأَعْمَشِ وَالْأَجْهَرِ أَنْ يَتَمَتَّعَا بِمَا سَبَقَ أَنْ أَوْقَدَهُ فِقْهُ الدَّعْوَةِ مِنْ أَنْوَارٍ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا الْمُوَفَّقُ فَأَهْلٌ لِأَنْ يَزْدَادَ لَذَّةً، وَأَنْ نَرْتَقِيَ لِأَجْلِهِ سَارِيَةً أُخْرَى، لِنُعَلِّقَ عَلَيْهَا مِصْبَاحَ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مَجَلَّةُ الْمَبَاحِثِ عَدَدُ ٣١."
+            }
           ]
         },
         {
           "id": "c20_s1",
           "title": "Cahaya Ke-24",
-          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdzil*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
+          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdhīl*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
           "paragraphs": [
             "Ia memancarkan sinaran kilauannya yang menerangi:\n* **Keinginan kuat untuk menyelamatkan diri sendiri.**",
             "Sesungguhnya jawatan kepimpinan (*al-imarah*) merupakan amanah yang sangat berat; sesiapa yang tidak mampu memenuhi tuntutan tanggungjawabnya, sesungguhnya dia mendedahkan dirinya kepada hisab yang sangat teliti pada hari kiamat kelak. Setiap insan sepatutnya benar-benar arif tentang dirinya sendiri; dia dituntut untuk menilai secara tepat dan jujur akan kemampuan fitrahnya dalam memimpin kaumnya, sejauh mana pengaruh keadaan sekelilingnya, serta sejauh mana bebanan keadaan keluarga, nafkah sara hidup, dan kesihatan...",
@@ -4754,7 +11606,7 @@ const ALAWAIQ_DATA = {
             "*(“Sesungguhnya sebahagian daripada ganjaran amalan kebaikan ialah kebaikan selepasnya; dan sesungguhnya sebahagian daripada balasan kejahatan ialah kejahatan selepasnya.”)*  <span class=\"fn-ref\" data-fn-id=\"181\" title=\"Ibnu Taimiyah, Majmu' Fatawa, jld. 11, hlm. 10.\">[181]</span>",
             "Penyelewengan itu sentiasa beranak-pinak melahirkan keburukan lain, sama seperti perbuatan ihsan yang turut subur membiakkan kecintaan dan kebaikan.",
             "Hal ini merupakan suatu kepastian yang tidak dapat dielakkan, sehinggakan tokoh fukaha Madinah, 'Urwah bin al-Zubair bin al-'Awwam raḥimahullāh menegaskan:",
-            "*(“Sekiranya engkau melihat seseorang melakukan satu kejahatan, maka ketahuilah bahawa dia memiliki kejahatan-kejahatan lain yang seumpamanya. Dan sekiranya engkau melihat seseorang melakukan satu kebaikan, maka ketahuilah bahawa dia memiliki kebaikan-kebaikan lain yang seumpamanya.”)*  <span class=\"fn-ref\" data-fn-id=\"182\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 7, hlm. 183.\">[182]</span>",
+            "*(“Sekiranya engkau melihat seseorang melakukan satu kejahatan, maka ketahuilah bahawa dia memiliki kejahatan-kejahatan lain yang seumpamanya. Dan sekiranya engkau melihat seseorang melakukan satu kebaikan, maka ketahuilah bahawa dia memiliki kebaikan-kebaikan lain yang seumpamanya.”)*  <span class=\"fn-ref\" data-fn-id=\"182\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 7, hlm. 183.\">[182]</span>",
             "Rentetan ketergelinciran ini akan bertali arus menimpa orang yang mendengar bisikan individu yang mengkhianati dirinya sendiri. Sehingga kita pernah menyaksikan dengan mata kepala kita sendiri di sebahagian negeri; ada orang yang menuntut puncak kepimpinan ke atas kelompok para pendakwah, tetapi apabila tuntutannya tidak kesampaian, dia mula berundur ke belakang secara beransur-ansur. Pada peringkat awal dia meninggalkan kewajipan amar makruf, kemudian meninggalkan solat berjemaah di masjid, kemudian meninggalkan solat fardu itu sendiri dan sekadar mencukupi dengan solat Jumaat, kemudian meninggalkan solat Jumaat, kemudian berani berbuka puasa pada bulan Ramadan secara terang-terangan, sehinggalah akhirnya dia sampai ke tahap menyakitkan hati orang-orang yang berpuasa yang lalu di hadapannya pada siang hari Ramadan dengan menghembuskan asap rokok berhampiran wajah mereka!",
             "Tidakkah itu jelas membuktikan bahawa hukuman Ilahi telah mengepung dan membinasakan dirinya?",
             "Hakikat ini menuntutmu agar memahami permulaan fitnah yang bakal menjelang dengan meneliti kesudahan fitnah-fitnah yang telah berlalu; kerana sesungguhnya amat sedikit orang yang terselamat daripada kejatuhan apabila dia telah mula terjerumus ke dalam fitnah.",
@@ -4775,14 +11627,131 @@ const ALAWAIQ_DATA = {
             {
               "id": 182,
               "number": 182,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 183."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 183."
+            }
+          ],
+          "title_ar": "النُّورُ الرَّابِعُ بَعْدَ الْعِشْرِينَ: الْحِرْصُ عَلَى نَجَاةِ النَّفْسِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الرَّابِعُ بَعْدَ الْعِشْرِينَ فَيَتَأَلَّقُ بِوَمِيضِ: الْحِرْصِ عَلَى نَجَاةِ النَّفْسِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ الْإِمَارَةَ أَمْرٌ شَدِيدٌ، مَنْ لَمْ يَسْتَطِعِ الْوَفَاءَ بِلَوَازِمِهَا فَقَدْ تَعَرَّضَ يَوْمَ الْحِسَابِ لِنِقَاشٍ دَقِيقٍ، وَكُلُّ إِنْسَانٍ خَبِيرٌ نَفْسَهُ، وَيُفْتَرَضُ فِيهِ أَنْ يُقَدِّرَ تَقْدِيراً صَحِيحاً قُدْرَتَهُ الْفِطْرِيَّةَ عَلَى قِيَادَةِ قَوْمِهِ وَمَدَى دَخْلِ الظُّرُوفِ الْمُحِيطَةِ بِهِ وَظُرُوفِهِ الْعَائِلِيَّةِ وَالْمَعَاشِيَّةِ وَالصِّحِّيَّةِ فِي أَدَائِهِ لِدَوْرِهِ، فَمَنْ سَاقَ نَفْسَهُ إِلَى رِئَاسَةٍ وَهُوَ يَعْلَمُ أَنَّ فِي الْجَمَاعَةِ أَفْضَلَ مِنْهُ وَأَمْهَرَ، وَأَنَّهُ سَيُسَبِّبُ ضَيَاعَ فَوَائِدَ، وَيَعْجِزُ عَنْ سَدِّ ثَغَرَاتٍ مُحْتَمَلَةٍ: فَقَدْ ظَلَمَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِهَذَا خَاطَبَكَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ، يَسْأَلُكَ الرِّفْقَ بِنَفْسِكَ مِنْ غَدٍ لَا تَدْرِي عَظِيمَ غَضَبِ اللَّهِ عَلَيْكَ فِيهِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(نَفْسٌ تُنْجِيهَا: خَيْرٌ مِنْ إِمَارَةٍ لَا تُحْصِيهَا) (١)"
+            },
+            {
+              "type": "text",
+              "text": "إِذِ الْإِمَارَةُ تَحْتَاجُ إِلَى إِحْصَاءٍ مِنْ أَطْرَافِهَا، وَرِعَايَةٍ وَحُسْنِ أَدَاءٍ، وَإِنَّهَا خِزْيٌ وَنَدَامَةٌ يَوْمَ الْقِيَامَةِ إِلَّا مَنْ أَخَذَهَا بِحَقِّهَا وَأَدَّى الَّذِي عَلَيْهِ فِيهَا، وَلَا يَصْلُحُ لَهَا مَنْ كَانَ عَلَى مِثْلِ ضَعْفِ أَبِي ذَرٍّ رَضِيَ اللَّهُ عَنْهُ وَلَوْ كَانَ عَلَى مِثْلِ مَا كَانَ عَلَيْهِ مِنْ صِدْقِ اللِّسَانِ وَجَمَالِ الْعِبَادَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الْمِقْدَارُ هُوَ مِنَ الْعِلْمِ الَّذِي لَمْ نَرَ لَهُ فِي طُلَّابِ الرِّئَاسَةِ جَاهِلاً، لَكِنَّهُمْ يُؤْخَذُونَ وَيُفْتَقُ عَلَيْهِمْ مِنْ بَابِ التَّقْلِيدِ وَالْمُحَاكَاةِ وَقَوْلِ: لَيْسَ فُلَانٌ أَفْضَلَ مِنِّي. فَإِنَّ أَحَدَهُمْ يَرَى التَّنَافُسَ فِي الرِّئَاسَةِ يَشْغَلُ أَقْرَانَهُ، وَيَظَلُّ يَرْقُبُ مَا يَشْجُرُ بَيْنَهُمْ، حَتَّى يَنْسَى مَعَانِيَ عِلْمِهِ، وَيَتَأَثَّرَ بِمَنْظَرِ التَّنَازُعِ دُونَ قَوْلِ فِقْهِ الدَّعْوَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا كَانَ خَبِيرُ الْفِتَنِ حُذَيْفَةُ بْنُ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ يَتَخَوَّفُ مِنْ مِثْلِ هَذَا، وَيَعُدُّهُ بَابَ مَا بَعْدَهُ مِنَ الِارْتِكَاسَاتِ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ أَخْوَفَ مَا أَخَافُ عَلَى هَذِهِ الْأُمَّةِ أَنْ يُؤْثِرُوا مَا يَرَوْنَ عَلَى مَا يَعْلَمُونَ)."
+            },
+            {
+              "type": "text",
+              "text": "هَذَا مِنْ مُجَرَّدِ الرُّؤْيَةِ وَالْمُرَاقَبَةِ، فَكَيْفَ إِنِ اجْتَمَعَ مَعَهَا تَرْغِيبٌ وَتَشْجِيعٌ وَوَصْفُ لَذَّاتٍ وَجَدُوهَا؟"
+            },
+            {
+              "type": "text",
+              "text": "لَا شَكَّ أَنَّ مُخَالَفَةَ الْعِلْمِ سَتَكُونُ أَسْرَعَ، وَالِاسْتِجَابَةَ أَكْثَرَ احْتِمَالاً. وَلِذَلِكَ دَعَاكَ الزَّاهِدُ يَحْيَى بْنُ مُعَاذٍ إِلَى الِاعْتِصَامِ بِمِيزَانٍ ثَالِثٍ فِي هَذَا الْمَوْطِنِ تُمَيِّزُ بِهِ صِدْقَ الْخَطِيبِ الَّذِي يَدْعُوكَ فَجَزَمَ لَكَ بِأَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَنْصَحُكَ مَنْ خَانَ نَفْسَهُ)"
+            },
+            {
+              "type": "text",
+              "text": "فَالْمُنَازِعُ فِي الرِّئَاسَةِ، الْمِلْحَاحُ فِي نِزَاعِهِ، قَدْ رَوَّطَ نَفْسَهُ، وَأَضْعَفَ احْتِمَالَاتِ نَجَاتِهَا، وَتِلْكَ خِيَانَتُهُ لَهَا، فَكَيْفَ يَرْتَادُ لَكَ الْخَيْرَ مِنْ بَعْدُ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ نَاصِحَكَ، وَسَائِلْ قَلْبَكَ: هَلْ خَانَ نَفْسَهُ ثُمَّ أَتَاكَ، أَمْ لَا زَالَ يَكْتَالُ الْحَسَنَاتِ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ كَانَ نَاصِحاً لِنَفْسِهِ: عَرَضْتَ مُفَادَ نَصِيحَتِهِ عَلَى أَنْوَارِ الْفِطْنَةِ لِتُؤَيِّدَهَا أَوْ تَكْشِفَ سَذَاجَتَهَا. وَإِنْ كَانَتِ الْأُخْرَى أَعْرَضْتَ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِلَّا فَإِنَّ الزَّيْغَةَ الْأُولَى مِنْكَ تَجْلِبُ ثَانِيَةً رَغْماً عَنْكَ، فَإِنَّهَا الْعُقُوبَةُ الرَّبَّانِيَّةُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَلَمَّا زَاغُوا: أَزَاغَ اللَّهُ قُلُوبَهُمْ)"
+            },
+            {
+              "type": "text",
+              "text": "وَسَعِيدُ بْنُ جُبَيْرٍ إِمَامُ التَّابِعِينَ يُنْذِرُكَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ مِنْ ثَوَابِ الْحَسَنَةِ: الْحَسَنَةَ بَعْدَهَا. وَإِنَّ مِنْ عُقُوبَةِ السَّيِّئَةِ: السَّيِّئَةَ بَعْدَهَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَالزَّيْغُ وَلُودٌ، كَمَا أَنَّ الْإِحْسَانَ وَلُودٌ وَدُودٌ."
+            },
+            {
+              "type": "text",
+              "text": "لَا بُدَّ مِنْ ذَلِكَ، حَتَّى قَالَ فَقِيهُ الْمَدِينَةِ عُرْوَةُ بْنُ الزُّبَيْرِ بْنِ الْعَوَّامِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا رَأَيْتَ الرَّجُلَ يَعْمَلُ السَّيِّئَةَ فَاعْلَمْ أَنَّ لَهَا عِنْدَهُ أَخَوَاتٍ. وَإِذَا رَأَيْتَهُ يَعْمَلُ الْحَسَنَةَ فَاعْلَمْ أَنَّ لَهَا عِنْدَهُ أَخَوَاتٍ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَتَتَوَالَى عَثَرَاتُ الْمُصْغِي لِخَائِنِ نَفْسِهِ، حَتَّى لَقَدْ رَأَيْنَا فِي بَعْضِ الْبِلَادِ رَأْيَ الْعَيْنِ مَنْ طَلَبَ ذُرْوَةَ الرِّئَاسَةِ عَلَى قَوْمٍ دُعَاةٍ قَدْ تَرَاجَعَ إِلَى الْخَلْفِ بِتَدْرِيجٍ لَمَّا لَمْ يَحْصُلْ لَهُ مُرَادُهُ، فَتَرَكَ الْأَمْرَ بِالْمَعْرُوفِ أَوَّلَ مَرَّةٍ، ثُمَّ تَرَكَ الْمَسْجِدَ، ثُمَّ تَرَكَ نَفْسَ الصَّلَاةِ وَاكْتَفَى بِالْجُمُعَةِ، ثُمَّ تَرَكَ الْجُمُعَةَ، ثُمَّ أَفْطَرَ رَمَضَانَ، ثُمَّ أَصْبَحَ يَغِيظُ فِي نَهَارِ رَمَضَانَ مَنْ يَمُرُّ أَمَامَهُ مِنَ الصَّائِمِينَ بِنَفْثِ الدُّخَانِ قُرْبَ وَجْهِهِ."
+            },
+            {
+              "type": "text",
+              "text": "أَفَغَيْرُ الْعُقُوبَةِ أَحَاطَتْ بِهِ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يَدْعُوكَ إِلَى أَنْ تَفْقَهَ بِدَايَاتِ الْفِتَنِ الْمُقْبِلَةِ مِنَ النَّظَرِ إِلَى نِهَايَاتِ الْفِتَنِ السَّابِقَةِ، فَإِنَّهُ قَلَّ مَنْ نَجَا مِنْ تَرَاجُعٍ بَعْدَ الِافْتِتَانِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ فَإِنَّنَا لَا نَجِدُ أَجْمَلَ مِنْ حِرْصِ الدَّاعِيَةِ عَلَى نَجَاةِ نَفْسِهِ، وَإِلْحَاحِهِ فِي طَلَبِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْفَوَائِدُ لِابْنِ الْقَيِّمِ / ١٤٥."
+            },
+            {
+              "number": 2,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ١١/١٠."
+            },
+            {
+              "number": 3,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ١٨٣/٧."
             }
           ]
         },
         {
           "id": "c20_s2",
           "title": "Cahaya Ke-25",
-          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdzil*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
+          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdhīl*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
           "paragraphs": [
             "Yang membantu dalam:\n* **Membezakan matlamat konfrontasi di dalam masjid-masjid kemudaratan (*masajid al-dhirar*).**",
             "Cahaya ini telah diperjelaskan oleh generasi terdahulu yang mendahului kita menyertai kafilah dakwah yang diberkati ini. Mereka telah hidup sezaman dengan kemuncak kebangkitan dakwah sebelum ia diuji dengan tribulasi; mereka melihat sendiri bagaimana musuh-musuh Islam sentiasa mengintai berita orang-orang yang menyalahi jemaah, lalu musuh menyusupkan jarum hasutan untuk membakar kemarahan mereka secara melampau. Musuh mencela sikap mereka yang kononnya berdiam diri daripada membalas dendam, lalu mendorong mereka menghimpunkan setiap individu yang berhati dengki ke dalam satu entiti pesaing yang menumpukan usahanya untuk melancarkan pergeseran serta melemahkan semangat ahli-ahli baharu. Kemudian dipilih pula nama yang gah dan hebat bagi entiti mereka itu, dengan harapan dapat mengalihkan perhatian orang ramai kepada mereka.",
@@ -4796,15 +11765,15 @@ const ALAWAIQ_DATA = {
             "...menghitung kesilapan-kesilapan kecil mereka, lalu memakaikannya dengan pakaian dosa-dosa besar?",
             "Sekiranya tabiat kelompok tersebut semata-mata berasaskan konfrontasi: hendaklah dia berhenti, menahan diri, dan memelihara maruah dirinya daripada terlibat memperdaya dan menyibukkan orang-orang yang sedang melangkah di jalan perjuangan. Namun sekiranya dia mendapati wujud kebaikan pada kelompok itu: hendaklah dia meneliti perkara tersebut sekali lagi berpandukan suluhan cahaya-cahaya kepintaran yang lain; barangkali kebaikan itu hanyalah perkara yang kurang utama (*mafdhul*), ataupun dikelilingi oleh bahaya keburukan para pemimpinnya.",
             "Sesungguhnya kita menegaskannya secara terus terang: Amat penting bagi setiap orang yang ingin menyumbang dalam aktiviti Islam untuk menyedari bahawa Masjid al-Dhirar yang dibangunkan oleh kaum munafik pada zaman awal dahulu:",
-            "*(“Sentiasa menjelma dalam pelbagai rupa bentuk baharu yang selaras dengan perkembangan sarana-sarana jahat yang digunakan oleh musuh-musuh agama ini. Kadangkala ia menjelma dalam bentuk aktiviti yang zahirnya menyokong Islam, tetapi batinnya bertujuan menghancurkan Islam, merosakkannya, mengelirukannya, dan melunturkan ketulenannya! Ia juga menjelma dalam bentuk institusi-institusi yang menjulang sepanduk agama untuk berlindung di sebaliknya, sedangkan pada hakikatnya ia sedang membidik panah ke arah agama ini! Ia turut muncul dalam bentuk pertubuhan-pertubuhan, organisasi-organisasi, buku-buku, serta kajian-kajian yang membicarakan tentang Islam semata-mata untuk membius orang-orang yang resah melihat Islam disembelih dan dihapuskan; pertubuhan dan buku-buku ini membius mereka kononnya Islam berada dalam keadaan baik, tiada ketakutan dan tiada apa yang perlu dibimbangkan. Ia berterusan menjelma dalam pelbagai wajah yang sangat banyak.”)*  <span class=\"fn-ref\" data-fn-id=\"183\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 11, juzuk 35, hlm. 37.\">[183]</span>",
+            "*(“Sentiasa menjelma dalam pelbagai rupa bentuk baharu yang selaras dengan perkembangan sarana-sarana jahat yang digunakan oleh musuh-musuh agama ini. Kadangkala ia menjelma dalam bentuk aktiviti yang zahirnya menyokong Islam, tetapi batinnya bertujuan menghancurkan Islam, merosakkannya, mengelirukannya, dan melunturkan ketulenannya! Ia juga menjelma dalam bentuk institusi-institusi yang menjulang sepanduk agama untuk berlindung di sebaliknya, sedangkan pada hakikatnya ia sedang membidik panah ke arah agama ini! Ia turut muncul dalam bentuk pertubuhan-pertubuhan, organisasi-organisasi, buku-buku, serta kajian-kajian yang membicarakan tentang Islam semata-mata untuk membius orang-orang yang resah melihat Islam disembelih dan dihapuskan; pertubuhan dan buku-buku ini membius mereka kononnya Islam berada dalam keadaan baik, tiada ketakutan dan tiada apa yang perlu dibimbangkan. Ia berterusan menjelma dalam pelbagai wajah yang sangat banyak.”)*  <span class=\"fn-ref\" data-fn-id=\"183\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 11, juzuk 35, hlm. 37.\">[183]</span>",
             "Selain itu, amat berbahaya sekali bagi seorang mukmin yang ikhlas untuk memasang telinga dan mendengar kata-kata orang yang pernah berada di dalam masjid kemudaratan (*masjid dhirar*) sekiranya belum terbukti taubatnya secara nyata; sekalipun ikatan kumpulannya telah terlerai, bangunannya telah runtuh, dan orang yang ikhlas itu menyangka bahawa dia kini hanya berurusan dengan individu perseorangan...",
             "...yang tidak lagi berupaya mendatangkan sebarang kemudaratan. Hakikatnya jiwa orang tersebut tetap menyimpan dendam, kebencian, dan kemarahan yang membara.",
             "Dahulu, apabila Allah SWT meruntuhkan Masjid al-Dhirar yang pertama melalui tangan-tangan orang yang beriman, keraguan dan dendam itu tetap bersarang di dalam dada para pembinanya, sebagaimana firman Allah Taala menceritakan keadaan selepas keruntuhan masjid tersebut:",
             "**﴿لَا يَزَالُ بُنْيَانُهُمُ الَّذِي بَنَوْا رِيبَةً فِي قُلُوبِهِمْ إِلَّا أَنْ تَقَطَّعَ قُلُوبُهُمْ وَاللَّهُ عَلِيمٌ حَكِيمٌ﴾**",
             "*(“Bangunan yang mereka bina itu sentiasa menjadi punca keraguan (dan syak wasangka) yang bersarang di dalam hati mereka, sehinggalah hati mereka hancur berkecai. Dan Allah Maha Mengetahui, lagi Maha Bijaksana.”)* [Surah al-Tawbah: 110]",
-            "Ayat ini merupakan isyarat jelas terhadap tabiat semula jadi para pengasas setiap projek kemudaratan (*ashab kull dhirar*) pada setiap zaman, setelah Allah menghancurkan bangunan mereka.",
+            "Ayat ini merupakan isyarat jelas terhadap tabiat semula jadi para pengasas setiap projek kemudaratan (*aṣḥāb kull dhirar*) pada setiap zaman, setelah Allah menghancurkan bangunan mereka.",
             "Tebing runtuh itu sememangnya telah roboh, *(“namun runtuhan binaan itu tetap bersisa di dalam hati para pembinanya. Ia kekal bersarang di dalamnya sebagai keraguan, syak wasangka, keresahan, dan kebingungan. Keadaan itu akan terus berlanjutan sedemikian rupa, tidak membiarkan hati-hati tersebut berasa tenang, teguh, mahupun tenteram; melainkan setelah hati-hati itu hancur berkecai dan gugur daripada dada-dada mereka.*",
-            "*Sesungguhnya gambaran bangunan yang runtuh itu merupakan tamsilan bagi hakikat keraguan, kegelisahan, dan ketiadaan ketenteraman. Binaan yang runtuh itu adalah gambaran material yang nyata, manakala keraguan itu adalah gambaran perasaan jiwa; kedua-duanya saling berpadanan dalam realiti kehidupan manusia yang berulang pada setiap zaman. Orang yang memiliki tipu daya khianat akan sentiasa bergoncang akidahnya, bingung jiwanya, tidak pernah tenang dan tidak tenteram; dia sentiasa hidup dalam kegelisahan yang berpanjangan kerana takut tembelangnya terbongkar, serta dibelenggu keraguan yang sunyi daripada sebarang ketenangan dan kedamaian.”)*  <span class=\"fn-ref\" data-fn-id=\"183\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 11, juzuk 35, hlm. 37.\">[183]</span>",
+            "*Sesungguhnya gambaran bangunan yang runtuh itu merupakan tamsilan bagi hakikat keraguan, kegelisahan, dan ketiadaan ketenteraman. Binaan yang runtuh itu adalah gambaran material yang nyata, manakala keraguan itu adalah gambaran perasaan jiwa; kedua-duanya saling berpadanan dalam realiti kehidupan manusia yang berulang pada setiap zaman. Orang yang memiliki tipu daya khianat akan sentiasa bergoncang akidahnya, bingung jiwanya, tidak pernah tenang dan tidak tenteram; dia sentiasa hidup dalam kegelisahan yang berpanjangan kerana takut tembelangnya terbongkar, serta dibelenggu keraguan yang sunyi daripada sebarang ketenangan dan kedamaian.”)*  <span class=\"fn-ref\" data-fn-id=\"183\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 11, juzuk 35, hlm. 37.\">[183]</span>",
             "Unsur yang sentiasa diselubungi keresahan seperti ini sama sekali tidak layak untuk kita jadikan rujukan...",
             "...yang adil sehingga kita sudi meminjamkan telinga untuk mendengarnya. Sebaliknya, kita wajib melepasi mereka dan mencari petunjuk kebaikan berpandukan pancaran:"
           ],
@@ -4815,12 +11784,89 @@ const ALAWAIQ_DATA = {
               "number": 183,
               "text": "Sayyid Quṭb, *Fi Zilal al-Quran*, jld. 11, juzuk 35, hlm. 37."
             }
+          ],
+          "title_ar": "النُّورُ الْخَامِسُ بَعْدَ الْعِشْرِينَ: تَمْيِيزُ الْغَايَاتِ الصِّدَامِيَّةِ فِي مَسَاجِدِ الضِّرَارِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الْخَامِسُ بَعْدَ الْعِشْرِينَ الْمُعِينُ عَلَى: تَمْيِيزِ الْغَايَاتِ الصِّدَامِيَّةِ فِي مَسَاجِدِ الضِّرَارِ"
+            },
+            {
+              "type": "text",
+              "text": "كَمَا مَيَّزَهَا الَّذِينَ سَبَقُونَا فِي الِانْتِمَاءِ إِلَى هَذِهِ الدَّعْوَةِ الْمُبَارَكَةِ وَعَاصَرُوا ذُرْوَةَ نَشَاطِهَا قَبْلَ أَنْ تُمْتَحَنَ وَرَأَوْا كَيْفَ يَعْمَلُ أَعْدَاءُ الْإِسْلَامِ عَلَى تَسَقُّطِ أَخْبَارِ الْمُخَالِفِينَ، فَيَدُسُّوا إِلَيْهِمْ مَنْ يَؤُزُّهُمْ أَزّاً زَائِداً، وَيَعِيبُ عَلَيْهِمُ الْقُعُودَ عَنِ الِانْتِقَامِ، وَيَحْمِلُهُمْ عَلَى تَجْمِيعِ كُلِّ حَانِقٍ فِي كِيَانٍ مُنَافِسٍ يَرْصُدُ نَفْسَهُ لِلْمُنَاوَشَةِ وَتَثْبِيطِ الْجُدُدِ، ثُمَّ يَتِمُّ اخْتِيَارُ اسْمٍ كَبِيرٍ ضَخْمٍ لِكِيَانِهِمْ يُحَاوِلُونَ مِنْ وَرَائِهِ تَحْوِيلَ الِانْتِبَاهِ إِلَيْهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا هِيَ مَسَاجِدُ الضِّرَارِ يُعَادُ بِنَاؤُهَا، بِهَنْدَسَةٍ جَدِيدَةٍ وَلَوْنٍ مُبْتَكَرٍ، لَهَا إِلَى مَسْجِدِ الضِّرَارِ الْأَوَّلِ نَسَبٌ، وَمَعَ تَارِيخِهِ ارْتِبَاطٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَسْأَلُونَ: كَيْفَ تَكُونُ لَنَا جُرْأَةٌ عَلَى هَذَا الِاتِّهَامِ وَدَعْوَةُ الْإِسْلَامِ لَيْسَتْ حِكْراً عَلَى أَحَدٍ، بَلْ لِكُلِّ مُسْلِمٍ أَنْ يَتَجَمَّعَ وَيَعْمَلَ كَيْفَ يَشَاءُ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَلَسْنَا بِحَمْدِ اللَّهِ لِلْعَمَلِ حَاكِرِينَ، وَلَكِنْ يُبْطِلُ عَجَبَ الْمُتَسَائِلِينَ فَحْصُهُمْ لِأَطْوَارِ عَمَلٍ مَنْ نَنْسِبُهُمْ إِلَى الضِّرَارِ، إِنْ كَانَ تَأَمُّلُهُمْ لِوَاقِعِ الْمُسْلِمِينَ يَحْمِلُهُمْ عَلَى مُصَاوَلَةِ حَرَكَاتِ الْإِلْحَادِ وَأَحْزَابِ الْعَمَالَةِ وَتَبْلِيغِ مَعَانِي الْإِسْلَامِ إِلَى السَّائِبِينَ اللَّاهِينَ، أَمْ هُمْ قَدْ عَافُوا أُولَئِكَ وَحَامُوا حَوْلَ دُعَاةِ الْإِسْلَامِ وَمُنَاصِرِيهِمْ يُصَادِمُونَهُمْ وَيُثَبِّطُونَ، وَيُجَادِلُونَهُمْ فَيُلْهُونَ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ جَمَاعَةً تَدَّعِي الْإِسْلَامَ، ثُمَّ تَتْرُكُ الْمُجْتَمَعَ الْمَاجِنَ وَالْمُنْكَرَ الْمُسْتَشْرِيَ، وَالشَّبَابَ الضَّائِعَ، وَتَتَّجِهُ إِلَى الْمُصَلِّينَ وَالْمُلْتَفِّينَ حَوْلَ دُعَاةِ الْإِسْلَامِ تُزَيِّنُ لَهُمُ الِانْتِسَابَ إِلَيْهَا، وَتُلِحُّ فِي تَهْوِينِ أَمْرِ الدُّعَاةِ الْآخَرِينَ، وَرَمْيِهِمْ بِالِاسْتِبْدَادِ وَالِافْتِقَارِ إِلَى الْوَعْيِ، لَهِيَ أَحْرَى الْجَمَاعَاتِ بِاسْمِ مَسْجِدِ الضِّرَارِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَنْ ذَا الَّذِي فِي قَلْبِهِ ذَرَّةُ إِيمَانٍ وَأَلَمٍ عَلَى الْمَصِيرِ الَّذِي آلَ إِلَيْهِ أَمْرُ الْمُسْلِمِينَ ثُمَّ لَا يَفْرَحُ وَيَهَشُّ وَيَبَشُّ لِأَقْوَامٍ يُعَالِجُونَ الْمَرَضَ وَيَسْتَدْرِكُونَ الِانْفِرَاطَ، وَإِنْ خَالَفُوهُ فِي الِاسْمِ وَالْأُسْلُوبِ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّنَا نَعِيبُ الصِّدَامَ وَإِلْهَاءَ الْعَامِلِينَ، وَنَدْعُو الَّذِي لَمْ يُعْجِبْهُ أُسْلُوبُنَا وَاجْتِهَادُنَا وَيُحَاوِلُ الْعَمَلَ فِي جَمَاعَةٍ أُخْرَى إِلَى أَنْ يَنْظُرَ: أَهِيَ فِي تَبْشِيرٍ وَإِنْذَارٍ بِمَعَانِي الْإِسْلَامِ فِي الْأَوْسَاطِ الْعَامَّةِ وَعَلَى اتِّصَالٍ بِأَفْرَادٍ أَهْمَلَهُمُ الْغَيْرُ، أَمْ تَرَكَتْ أُولَئِكَ وَأَوْسَاطَهُمْ وَالْتَافَتْ نَحْوَ مُسْلِمِينَ يَعْمَلُونَ فِي مُقَاوَمَةِ الْفَسَادِ، تُمَارِيهِمْ، وَتُحْصِي لَمَمَهُمْ وَتُلْبِسُهُ لِبَاسَ الْكَبَائِرِ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ كَانَ دَيْدَنُهَا الصِّدَامَ: تَوَقَّفَ وَأَحْجَمَ وَرَبَأَ بِنَفْسِهِ عَنْ أَنْ يُشَارِكَ فِي إِشْغَالِ السَّائِرِينَ. وَإِنْ وَجَدَ خَيْراً: نَظَرَ الْأَمْرَ ثَانِيَةً عَلَى أَضْوَاءِ أَنْوَارِ الْفِطْنَةِ الْأُخْرَى، عَسَى أَنْ يَكُونَ هَذَا الْخَيْرُ مَفْضُولاً أَوْ مَحْفُوفاً بِخَطَرِ سُوءِ الرُّؤَسَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّنَا نَقُولُهَا صَرِيحَةً: إِنَّ مِنَ الْأَهَمِّيَّةِ بِمَكَانٍ أَنْ يَعْرِفَ كُلُّ مَنْ يُرِيدُ الْمُسَاهَمَةَ فِي النَّشَاطِ الْإِسْلَامِيِّ أَنَّ الْمَسْجِدَ الضِّرَارَ النِّفَاقِيَّ الْأَوَّلَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا يَزَالُ يَتَّخِذُ فِي صُوَرٍ شَتَّى تُلَائِمُ ارْتِقَاءَ الْوَسَائِلِ الْخَبِيثَةِ الَّتِي يَتَّخِذُهَا أَعْدَاءُ هَذَا الدِّينِ. تَتَّخِذُ فِي صُورَةِ نَشَاطٍ ظَاهِرُهُ لِلْإِسْلَامِ وَبَاطِنُهُ لِسَحْقِ الْإِسْلَامِ، أَوْ تَشْوِيهِهِ وَتَمْوِيهِهِ وَتَمْيِيعِهِ! وَتَتَّخِذُ فِي صُورَةِ أَوْضَاعٍ تَرْفَعُ لَافِتَةَ الدِّينِ عَلَيْهَا لِتَتَتَرَّسَ وَرَاءَهَا وَهِيَ تَرْمِي هَذَا الدِّينَ! وَتَتَّخِذُ فِي صُورَةِ تَشْكِيلَاتٍ وَتَنْظِيمَاتٍ وَكُتُبٍ وَبُحُوثٍ تَتَحَدَّثُ عَنِ الْإِسْلَامِ لِتُخَدِّرَ الْقَلِقِينَ الَّذِينَ يَرَوْنَ الْإِسْلَامَ يُذْبَحُ وَيُمْحَقُ، فَتُخَدِّرُهُمْ هَذِهِ التَّشْكِيلَاتُ وَتِلْكَ الْكُتُبُ إِلَى أَنَّ الْإِسْلَامَ بِخَيْرٍ وَلَا خَوْفَ عَلَيْهِ وَلَا قَلَقَ. وَتَتَّخِذُ فِي صُوَرٍ شَتَّى كَثِيرَةٍ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "كَذَلِكَ فَإِنَّ مِنَ الْخُطُورَةِ بِمَكَانٍ أَنْ يُعْطِيَ الْمُخْلِصُ أُذُناً صَاغِيَةً مِنْهُ لِمَنْ كَانَ فِي مَسْجِدِ ضِرَارٍ وَلَمْ تَشْتَهِرْ لَهُ تَوْبَةٌ حَتَّى وَلَوِ انْفَرَطَ عِقْدُ أَصْحَابِهِ وَانْهَدَمَ بُنْيَانُهُ وَظَنَّ الْمُخْلِصُ أَنَّهُ سَيَتَعَامَلُ مَعَ فَرْدٍ لَا يَسْتَطِيعُ الْإِضْرَارَ، فَإِنَّ النَّفْسَ تَبْقَى مَوْتُورَةً حَانِقَةً غَاضِبَةً."
+            },
+            {
+              "type": "text",
+              "text": "فَيَوْمَهَا لَمَّا هَدَمَ اللَّهُ الضِّرَارَ الْأَوَّلَ بِأَيْدِي الْمُؤْمِنِينَ: بَقِيَتْ رِيبَتُهُ فِي صُدُورِهِمْ، فَقَالَ اللَّهُ تَعَالَى بَعْدَ انْهِيَارِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا يَزَالُ بُنْيَانُهُمُ الَّذِي بَنَوْا رِيبَةً فِي قُلُوبِهِمْ، إِلَّا أَنْ تَقَطَّعَ قُلُوبُهُمْ، وَاللَّهُ عَلِيمٌ حَكِيمٌ.)"
+            },
+            {
+              "type": "text",
+              "text": "وَهِيَ إِشَارَةٌ إِلَى طَبِيعَةِ أَصْحَابِ كُلِّ ضِرَارٍ، فِي كُلِّ زَمَانٍ، بَعْدَمَا يَهْدِمُ اللَّهُ بُنْيَانَهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَقَدِ انْهَارَ الْجُرُفُ الْمُنْهَارُ، (وَلَكِنَّ رُكَامَ الْبِنَاءِ بَقِيَ فِي قُلُوبِ بُنَاتِهِ. بَقِيَ فِيهَا رِيبَةً وَشَكّاً وَقَلَقاً وَحَيْرَةً. وَسَيَبْقَى كَذَلِكَ لَا يَدَعُ تِلْكَ الْقُلُوبَ تَطْمَئِنُّ أَوْ تَثْبُتُ أَوْ تَسْتَقِرُّ. إِلَّا أَنْ تَقَطَّعَ وَتَسْقُطَ هِيَ الْأُخْرَى مِنَ الصُّدُورِ.\nوَإِنَّ صُورَةَ الْبِنَاءِ الْمُنْهَارِ لَهِيَ صُورَةُ الرِّيبَةِ وَالْقَلَقِ وَعَدَمِ الِاسْتِقْرَارِ. تِلْكَ صُورَةٌ مَادِّيَّةٌ، وَهَذِهِ صُورَةٌ شُعُورِيَّةٌ. وَهُمَا تَتَقَابَلَانِ فِي الْوَاقِعِ الْبَشَرِيِّ الْمُتَكَرِّرِ فِي كُلِّ زَمَانٍ. فَمَا يَزَالُ صَاحِبُ الْكَيْدِ الْخَادِعِ مُزَعْزَعَ الْعَقِيدَةِ، حَائِرَ الْوِجْدَانِ، لَا يَطْمَئِنُّ وَلَا يَسْتَقِرُّ، وَهُوَ مِنِ انْكِشَافِ سَتْرِهِ فِي قَلَقٍ دَائِمٍ، وَرِيبَةٍ لَا طُمَأْنِينَةَ مَعَهَا وَلَا اسْتِقْرَارَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلُ هَذَا الْعُنْصُرِ الْقَلِقِ لَيْسَ أَهْلاً أَنْ نَلْتَمِسَ عِنْدَهُ النَّظَرَ الْعَادِلَ حَتَّى نَمْنَحَهُ السَّمْعَ الْمُصْغِيَ، بَلْ نَتَجَاوَزُهُ، وَنَطْلُبُ الْخَيْرَ عَلَى شُعَاعِ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ٣٧/٣٥/١١."
+            }
           ]
         },
         {
           "id": "c20_s3",
           "title": "Cahaya Ke-26",
-          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdzil*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
+          "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdhīl*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal.",
           "paragraphs": [
             "Yang berkilau menerangi makna:\n* **Menggandakan kewaspadaan terhadap fitnah-fitnah akhir zaman.**",
             "Kita pada hari ini berada jauh lebih hampir dengan hari kiamat berbanding kedudukan kaum muslimin empat belas kurun yang lalu ketika turunnya firman Allah Taala:",
@@ -4855,7 +11901,7 @@ const ALAWAIQ_DATA = {
             "*(“'Umar bin Syabbah bin 'Ubaidah al-Baṣrī, seorang ahli nahu dan sejarawan yang menetap di Baghdad.*",
             "*Ibnu Abi Hatim berkata: ‘Aku menulis hadis daripadanya bersama ayahku; beliau seorang yang sadiq, pakar dalam bahasa Arab dan sastera.’*",
             "*Imam al-Daraqutni menegaskan: ‘Beliau seorang yang thiqah.’*",
-            "*Dan Ibnu Hibban memasukkan beliau di dalam kitab al-Thuqat seraya berkata: ‘Hadisnya lurus dan terpelihara.’”)*  <span class=\"fn-ref\" data-fn-id=\"188\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 7, hlm. 460.\">[188]</span>",
+            "*Dan Ibnu Hibban memasukkan beliau di dalam kitab al-Thuqat seraya berkata: ‘Hadisnya lurus dan terpelihara.’”)*  <span class=\"fn-ref\" data-fn-id=\"188\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 7, hlm. 460.\">[188]</span>",
             "Tidakkah engkau melihat amaran ini?",
             "Adakah wujud fitnah yang lebih dahsyat dan lebih mengerikan daripada fitnah ini?",
             "Mimbar Rasulullah SAW yang mulia bakal didatangi oleh serigala lalu melolong...",
@@ -4889,7 +11935,136 @@ const ALAWAIQ_DATA = {
             {
               "id": 188,
               "number": 188,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 460."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 460."
+            }
+          ],
+          "title_ar": "النُّورُ السَّادِسُ بَعْدَ الْعِشْرِينَ: مُضَاعَفَةُ الْحَذَرِ مِنْ فِتَنِ آخِرِ الزَّمَانِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ السَّادِسُ بَعْدَ الْعِشْرِينَ اللَّامِعُ بِمَعَانِي: مُضَاعَفَةِ الْحَذَرِ مِنْ فِتَنِ آخِرِ الزَّمَانِ"
+            },
+            {
+              "type": "text",
+              "text": "فَنَحْنُ أَقْرَبُ إِلَى السَّاعَةِ مِمَّا كَانَ عَلَيْهِ الْمُسْلِمُونَ قَبْلَ أَرْبَعَةَ عَشَرَ قَرْناً حِينَ نَزَلَ قَوْلُ اللَّهِ تَعَالَى: (اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ) وَهَذِهِ عَلَامَاتُهَا تَتْرَى، وَلَيْسَ بِآخِرِهَا: تَطَاوُلُ الْحُفَاةِ الْعُرَاةِ فِي الْبُنْيَانِ، وَتَوْسِيدُ الْأَمْرِ إِلَى غَيْرِ أَهْلِهِ، وَلَفَائِفُ كَأَسْنِمَةِ الْبُخْتِ الْمَائِلَةِ فَوْقَ رُؤُوسِ الْكَاسِيَاتِ الْعَارِيَاتِ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي الْحَدِيثِ الصَّحِيحِ أَنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا تَقُومُ السَّاعَةُ حَتَّى تَخْرُجَ نَارٌ مِنْ أَرْضِ الْحِجَازِ تُضِيءُ أَعْنَاقَ الْإِبِلِ بِبُصْرَى.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَبُصْرَى قُرْبَ الْجَوْلَانِ جَنُوبَ دِمَشْقَ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ تَحَدَّثَ مُؤَرِّخُ الْمَدِينَةِ السَّمْهُودِيُّ عَنْ نَارٍ عَظِيمَةٍ الْتَهَبَتْ مِنْ بَاطِنِ الْأَرْضِ وَسَالَتْ أَيَّاماً قُرْبَ حَرَّةِ الْمَدِينَةِ الشَّرْقِيَّةِ سَنَةَ ٦٥٤ ه حَتَّى جَمَدَتْ حِجَارَةً سَوْدَاءَ، وَكَانَ نُورُهَا يُشَاهَدُ مِنْ أَطْرَافِ الْحِجَازِ، وَشَهِدَ رُعَاةُ الْإِبِلِ بِبُصْرَى أَنَّ إِبِلَهُمْ حَصَلَ لَهَا الْتِفَاتٌ غَرِيبٌ لَا يَدْرُونَهُ. (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنْ لَمْ تَكُنْ هَذِهِ النَّارُ هِيَ الْمَقْصُودَةَ فِي الْحَدِيثِ فَإِنَّ نَاراً وَشِيكَةَ الْخُرُوجِ بِالْحِجَازِ سَتُصَاحِبُ اكْتِشَافَ حُقُولِ النَّفْطِ فِيهَا بَعْدَ الْعَزْمِ عَلَى التَّنْقِيبِ وَازْدِيَادِ احْتِمَالَاتِ وُجُودِ النَّفْطِ حَالِيّاً قَدْ تَكُونُ هِيَ النَّارَ الَّتِي سَتَمُدُّ لَهَا أَعْنَاقَ الْإِبِلِ بِبُصْرَى، وَاللَّهُ أَعْلَمُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِلْمُحَدِّثِ الْهِنْدِيِّ صِدِّيقٍ حَسَنِ خَانٍ كِتَابُ (الْإِذَاعَةِ لِمَا كَانَ وَسَيَكُونُ بَيْنَ يَدَيِ السَّاعَةِ)، جَمَعَ فِيهِ عَلَامَاتِهَا. وَقَدْ أُعِيدَ طَبْعُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ لِلْمُؤْمِنِ إِلَّا أَنْ يُصَدِّقَ وَيُوقِنَ بِقُرْبِ السَّاعَةِ، وَإِنْ كَانَ ذَلِكَ لَا يُغْنِيهِ عَنِ الْأَخْذِ بِالْأَسْبَابِ وَالْعَمَلِ بِظَاهِرِ الشَّرْعِ، فَإِنَّهُ لَا يَدْرِي مَا بَيْنَ الْعَلَامَاتِ وَبَيْنَ قِيَامِ السَّاعَةِ مِنْ زَمَنٍ وَمُدَّةٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمُهِمُّ الَّذِي يَجِبُ أَنْ يَفْطِنَ لَهُ الدَّاعِيَةُ أَثْنَاءَ انْتِبَاهِهِ لِإِحْصَاءِ عَلَامَاتِ السَّاعَةِ مَا ذَكَرَهُ رَسُولُ اللَّهِ ﷺ مِنْ قِلَّةِ الْإِيمَانِ وَاضْمِحْلَالِهِ عِنْدَ اقْتِرَابِهَا، فَيَأْخُذَ حَذَراً مُضَاعَفاً إِزَاءَ كُلِّ سَبَبٍ تَوَاتَرَتْ عِنْدَ الْمُؤْمِنِينَ كَثْرَةُ تَأْدِيَتِهِ إِلَى ذَاكَ الِاضْمِحْلَالِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمُرَاقَبَةُ تَوَارِيخِ الْفِتَنِ وَمَصَائِرِ الْمُفْتَتِنِينَ يُرِينَا تَرَدِّياً كَثِيراً مَا سَارَ فِيهِ الْخَارِجُ عَنِ الْجَمَاعَةِ وَوَصَلَ بِهِ أَخِيراً إِلَى تَرْكِ الصَّلَاةِ وَالتَّنَصُّلِ مِنَ الِالْتِزَامَاتِ الْإِسْلَامِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ وَجَبَ أَنْ يَجْفِلَ الدَّاعِيَةُ مِنِ اسْمِ الْفِتْنَةِ، وَيَقْشَعِرَّ جِلْدُهُ مِنْ كُلِّ نِدَاءِ عِصْيَانٍ لِأَوَامِرِ الْجَمَاعَةِ وَخُطَّتِهَا، أَلَّا يَسِيرَ فِي طَرِيقِ ضُمُورِ الْإِيمَانِ فِي ظَرْفٍ مُسَاعِدٍ مِنْ طَبِيعَةِ آخِرِ الزَّمَانِ، حَيْثُ (تَكْثُرُ الْفِتَنُ) كَمَا قَالَ رَسُولُ اللَّهِ ﷺ."
+            },
+            {
+              "type": "text",
+              "text": "كَيْفَ لَا وَالنِّفَاقُ فِي آخِرِ الزَّمَانِ يَعُمُّ الْأَقْطَارَ حَتَّى يَغْزُوَ نَفْسَ الْمَدِينَةِ الْمُنَوَّرَةِ الَّتِي هِيَ مَعْقِلُ الْإِيمَانِ وَدَارُهُ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَفِي الْحَدِيثِ الصَّحِيحِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِنَّ الْإِيمَانَ لَيَأْرِزُ إِلَى الْمَدِينَةِ كَمَا تَأْرِزُ الْحَيَّةُ إِلَى جُحْرِهَا.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنْ مَعَ ذَلِكَ فَإِنَّ أَهْلَهَا لَا يَسْتَطِيعُونَ فِي آخِرِ الزَّمَانِ الثَّبَاتَ عَلَى إِيمَانِهِمْ، فَيَتْرُكُونَهَا اسْتِكْبَاراً وَنِفَاقاً وَهِيَ عَلَى أَحْسَنِ مَا تَكُونُ مِنْ وَفْرَةِ الثِّمَارِ وَالْعُمْرَانِ، وَيَأْبَوْنَ أَنْ يُجَاوِرُوا رَسُولَ اللَّهِ ﷺ أَوْ أَنْ يُوصَفُوا بِأَنَّهُمْ مِنْ سَكَنَةِ الْمَدِينَةِ، وَالْعِيَاذُ بِاللَّهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ وَرَدَ الْخَبَرُ الصَّحِيحُ بِذَلِكَ فِي قَوْلِ رَسُولِ اللَّهِ ﷺ:"
+            },
+            {
+              "type": "quote",
+              "text": "(يَتْرُكُونَ الْمَدِينَةَ عَلَى خَيْرِ مَا كَانَتْ، لَا يَغْشَاهَا إِلَّا الْعَوَافِي، يُرِيدُ: عَوَافِي السِّبَاعِ وَالطَّيْرِ.\nوَآخِرُ مَنْ يُحْشَرُ: رَاعِيَانِ مِنْ مُزَيْنَةَ يُرِيدَانِ الْمَدِينَةَ، يَنْعِقَانِ بِغَنَمِهِمَا، فَيَجِدَانِهَا وَحْشاً، حَتَّى إِذَا بَلَغَا ثَنِيَّةَ الْوَدَاعِ: خَرَّا عَلَى وُجُوهِهِمَا.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَ (رَوَى مَالِكٌ عَنِ ابْنِ حَمَّاسٍ عَنْ عَمِّهِ عَنْ أَبِي هُرَيْرَةَ رَفَعَهُ: لَتُتْرَكَنَّ الْمَدِينَةُ عَلَى أَحْسَنِ مَا كَانَتْ، حَتَّى يَدْخُلَ الذِّئْبُ فَيَعْوِي عَلَى بَعْضِ سَوَارِي الْمَسْجِدِ أَوْ عَلَى الْمِنْبَرِ. قَالُوا: فَلِمَنْ تَكُونُ ثِمَارُهَا؟ قَالَ: لِلْعَوَافِي: السِّبَاعِ وَالطَّيْرِ.\nأَخْرَجَهُ مَعْنُ بْنُ عِيسَى فِي الْمُوَطَّأِ عَنْ مَالِكٍ. وَرَوَاهُ جَمَاعَةٌ مِنَ الثِّقَاتِ خَارِجَ الْمُوَطَّأِ.) (١)"
+            },
+            {
+              "type": "quote",
+              "text": "(وَرَوَى عُمَرُ بْنُ شَبَّةَ بِإِسْنَادٍ صَحِيحٍ عَنْ عَوْفِ بْنِ مَالِكٍ قَالَ: دَخَلَ رَسُولُ اللَّهِ ﷺ الْمَسْجِدَ، ثُمَّ نَظَرَ إِلَيْنَا فَقَالَ: أَمَا وَاللَّهِ لَيَدَعَنَّهَا أَهْلُهَا مُذَلَّلَةً أَرْبَعِينَ عَاماً لِلْعَوَافِي.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَعُمَرُ هَذَا ثِقَةٌ، وَهُوَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(عُمَرُ بْنُ شَبَّةَ بْنِ عُبَيْدَةَ .. الْبَصْرِيُّ، النَّحْوِيُّ الْإِخْبَارِيُّ نَزِيلُ بَغْدَادَ.\n.. قَالَ ابْنُ أَبِي حَاتِمٍ: كَتَبْتُ عَنْهُ مَعَ أَبِي وَهُوَ صَدُوقٌ صَاحِبُ عَرَبِيَّةٍ وَأَدَبٍ.\nوَقَالَ الدَّارَقُطْنِيُّ: ثِقَةٌ.\nوَذَكَرَهُ ابْنُ حِبَّانَ فِي الثِّقَاتِ وَقَالَ: مُسْتَقِيمُ الْحَدِيثِ.) (٣)"
+            },
+            {
+              "type": "text",
+              "text": "أَفَرَأَيْتَ؟\nأَهُنَاكَ أَشْنَعُ مِنْ هَذِهِ الْفِتْنَةِ وَأَكْثَرُ مِنْهَا هَوْلاً؟\nمِنْبَرُ رَسُولِ اللَّهِ ﷺ يَأْتِي الذِّئْبُ فَيَعْوِي عَلَيْهِ! وَسَوَارِي مَسْجِدِ رَسُولِ اللَّهِ ﷺ الَّتِي صَلَّى عِنْدَهَا كِبَارُ الصَّحَابَةِ وَأَفْذَاذُ الْأَعْيَانِ يَعْوِي عِنْدَهَا الذِّئْبُ!"
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا كَانَتْ مِثْلُ هَذِهِ الْفِتْنَةِ الْعَارِمَةِ تَحْدُثُ فِي مَوْطِنِ الْإِيمَانِ وَلَا يَسْلَمُ مِنْهَا مُؤْمِنُو الْمَدِينَةِ، فَكَيْفَ بِمِقْدَارِ الْخَطَرِ الَّذِي تَفْتَحُهُ عَلَيْنَا الْفِتَنُ فِي غَيْرِهَا مِنَ الْبِلَادِ؟"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الدَّاعِيَةَ يَعْتَبِرُ، وَيَدَعُ الْكَثِيرَ مِمَّا يَرَاهُ بَعِيداً عَنِ الْبَأْسِ خَوْفاً أَنْ يَكُونَ بَاباً وَذَرِيعَةً تُوصِلُهُ إِلَى مَا بِهِ الْبَأْسُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِفُؤَادِ الْبَصِيرِ رَجْفَةٌ مُمَيَّزَةٌ عِنْدَ ذِكْرِ هَذِهِ الْأَخْبَارِ، تُلْجِئُهُ وَلَا بُدَّ إِلَى حَذَرٍ مُضَاعَفٍ يَحْفَظُ بِهِ ثَرْوَةَ الْأَعْمَالِ الصَّالِحَةِ الَّتِي حَازَهَا مِنْ خِلَالِ نَشَاطِهِ غَادِياً وَرَائِحاً فِي مَصَالِحِ الدَّعْوَةِ، أَلَّا يُبَدِّدَهَا فِي صَفْقَةٍ غَابِنَةٍ، مَعَ صَرْخَةٍ فَاتِنَةٍ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ مُسْلِمٍ ١٨٠/٨."
+            },
+            {
+              "number": 2,
+              "text": "رَسَائِلُ فِي تَارِيخِ الْمَدِينَةِ، نَشَرَهَا حَمَدُ الْجَاسِرُ."
+            },
+            {
+              "number": 3,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٢٦/٣."
+            },
+            {
+              "number": 4,
+              "text": "فَتْحُ الْبَارِي طَبْعَةُ بُولَاقَ ٧٧/٤."
+            },
+            {
+              "number": 5,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٤٦٠/٧."
             }
           ]
         }
@@ -4913,7 +12088,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 182,
           "number": 182,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 183."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 183."
         },
         {
           "id": 183,
@@ -4943,10 +12118,10 @@ const ALAWAIQ_DATA = {
         {
           "id": 188,
           "number": 188,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 7, hlm. 460."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 7, hlm. 460."
         }
       ],
-      "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdzil*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal."
+      "summary": "* **Topeng Nasihat Golongan yang Berpaling:**\n\n  Bekas aktivis yang kecewa atau orang luar yang hasad sering mendekati para pemuda dakwah dengan gaya seorang penasihat yang penuh simpati, tetapi setiap patah katanya disaluti racun pelemah semangat (*al-takhdhīl*).\n\n* **Ciri-Ciri Nasihat Beracun:**\n\n  1. Membesarkan kesilapan kecil pimpinan;\n\n  2. Menanam keraguan terhadap keikhlasan saf;\n\n  3. Membisikkan bahawa perjuangan ini sia-sia dan mengorbankan masa depan duniawi;\n\n  4. Mengajak beruzlah atau bertindak sendirian tanpa jemaah.\n\n* **Tindakan Menghadapinya:**\n\n  Menutup telinga daripada mendengar bisikan tersebut dan menguji latar belakang penasihat itu dengan suluhan kecerdikan akal."
     },
     {
       "id": 21,
@@ -4966,7 +12141,7 @@ const ALAWAIQ_DATA = {
             "دِمَاءٌ عَلَى الْمُصْحَفِ",
             "Pemerhatian terhadap realiti amal Islam serta sejarah terdekatnya di kebanyakan negara memperlihatkan kepada kita bahawa mana-mana kekuatan daripada gerakan Islam dan kelompok-kelompoknya—apabila mereka bergerak bertitik tolak daripada niat yang ikhlas semata-mata demi meraih keredaan Allah SWT—nescaya konsep *syumuliah* (kesyumulan Islam) akan mencorakkan kefahaman gerakan tersebut dengan ciri-cirinya yang tersendiri. Ia disusuli dengan pendekatan praktikal untuk menyelamatkan seramai mungkin golongan muda daripada cengkaman kebinasaan.",
             "Kesyumulan ini berserta keinginan mendalam untuk menyelamatkan umat terpapar dengan amat jelas dalam kefahaman jemaah dan syarat-syarat penyertaannya; sehingga engkau dapat menyaksikan keserasian yang indah di antara seluruh hukum-hakam Islam yang terserlah pada tindak-tanduk para pendakwahnya dan kelakuan mereka. Pandangan sesiapa sahaja yang berurusan dengan mereka tidak akan terlepas daripada melihat kejelasan serta ketinggian nilai aplikasi praktikal yang ada pada mereka. Engkau juga akan mendapati bahawa seruan dakwah mereka kepada masyarakat disampaikan secara ringkas, jauh daripada unsur kepura-puraan (*takalluf*) serta ijtihad yang ganjil, menjadikannya mudah difahami oleh segenap lapisan khalayak, diiringi syarat yang tegas dalam proses pengumpulan ahli (*al-tajmi'*) dan pelantikan pimpinan (*al-ta'mir*) demi membendung sebarang kemungkinan penyelewengan.",
-            "Jemaah yang mempunyai hala tuju yang betul tidak mengenali sikap pandangan sempit (*al-qushuriyah*), malah kata-kata dan dakwaan mereka tidak sesekali mengaibkan tahap tarbiah para ahlinya. Sebaliknya, mereka memberi nasihat dan menyampaikan khabar gembira dengan bijaksana (*hikmah*), serta membina tabir penghalang di antara diri mereka dengan perkara bidaah. Mereka juga menjauhkan diri daripada tindakan memecah-bahagikan Islam yang mengecilkan isu umat ini kepada perkara-perkara sekunder, yang mana tumpuan keterlaluan terhadapnya boleh menenggelamkan kepentingan usul akidah dan hukum-hakam yang menjadi musibah umum akibat diabaikan oleh umat. Seterusnya, mereka membersihkan diri daripada istilah-istilah yang kabur dan perdebatan dalam perkara furuk, kerana gerak kerja dakwah sama sekali bukanlah gelanggang perbahasan para ahli falsafah.",
+            "Jemaah yang mempunyai hala tuju yang betul tidak mengenali sikap pandangan sempit (*al-quṣūriyyah*), malah kata-kata dan dakwaan mereka tidak sesekali mengaibkan tahap tarbiah para ahlinya. Sebaliknya, mereka memberi nasihat dan menyampaikan khabar gembira dengan bijaksana (*hikmah*), serta membina tabir penghalang di antara diri mereka dengan perkara bidaah. Mereka juga menjauhkan diri daripada tindakan memecah-bahagikan Islam yang mengecilkan isu umat ini kepada perkara-perkara sekunder, yang mana tumpuan keterlaluan terhadapnya boleh menenggelamkan kepentingan usul akidah dan hukum-hakam yang menjadi musibah umum akibat diabaikan oleh umat. Seterusnya, mereka membersihkan diri daripada istilah-istilah yang kabur dan perdebatan dalam perkara furuk, kerana gerak kerja dakwah sama sekali bukanlah gelanggang perbahasan para ahli falsafah.",
             "Oleh sebab itu, jemaah seumpama ini—pada peringkat awal perancangannya—wajib menolak kemungkinan menerima sesiapa sahaja yang menyalahi ciri watak dakwah ini ke dalam barisannya, serta menghapuskan sama sekali keinginan untuk membanyakkan bilangan ahli semata-mata. Hal ini kerana matlamat utama kewujudan gerakan Islam adalah jauh lebih tinggi dan mulia daripada sekadar mengumpul kuantiti yang ramai; apatah lagi krisis umat Islam masa kini tidak mungkin dapat diselesaikan dengan ramainya orang yang suka berbalah dalam perkara-perkara juzuk yang kecil. Sesungguhnya manusia sedang diselubungi oleh kegelapan yang bertindih-tindih, sama ada daripada amalan bidaah, ataupun akibat sikap beriman dengan sebahagian kitab dan kufur terhadap sebahagian yang lain. Bahkan para pendakwah Islam itu sendiri adakalanya diselubungi oleh kegelapan riya', hawa nafsu, serta kegilaan terhadap jawatan kepimpinan. Maka wujud keperluan yang sangat mendesak untuk menyalakan pelita-pelita keimanan bagi menyerap kegelapan yang melanda.",
             "*Bukanlah rayapan semut di atas batu licin dalam kegelapan,*  \n*lebih tersembunyi daripada bahaya riya' dan syirik.*",
             "Kedua-duanya menyusup masuk ke dalam jiwa secara lebih halus daripada langkah semut di atas batu pejal yang licin pada malam yang gelap-gelita.",
@@ -4983,7 +12158,67 @@ const ALAWAIQ_DATA = {
             "Kita berkata demikian bukanlah kerana kita mahu memonopoli jalan dakwah ini atau menganggapnya sempit; bahkan ia merupakan jalan yang luas dan terbentang luas. Sifat mementingkan diri (*al-atharah*) sama sekali tidak menjumpai ruang untuk menyusup masuk lalu merosakkannya, dan sikap keras kepala juga tidak berdiri di belakang pintu-pintunya untuk menghalang kemasukan orang yang tersilap yang kini dikuasai oleh kerinduan kembali kepada kebenaran, yang mana hatinya telah dipenuhi oleh amaran terhadap transaksi yang merugikan, lalu lisannya mula melafazkan kemaafan dan bertekad untuk kembali mengecapi keindahan kecerdikan minda.",
             "Akan tetapi, kita bersuara sedemikian kerana syarak memberikan hak kepada kita untuk menyingkirkan punca-punca kemudaratan yang diletakkan melintangi jalan kita. Sesungguhnya kita adalah para pembina menara petunjuk hidayah; tiada hak bagi sesiapa yang berniat jahat untuk mendesak dan menghimpit kita di laluan profesion dakwah yang amat kita cintai dalam kehidupan ini. Tiada seorang pun mukmin yang ikhlas—ketika penderitaan umat memanggil-manggilnya—melainkan pasti terdorong untuk membantu kita dan menguatkan kedudukan kita, ataupun membiarkan kita menyalakan pelita-pelita ilmu serta meneruskan pembinaan asas-asas daripada:"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "دِمَاءٌ عَلَى الْمُصْحَفِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "يُرِينَا اسْتِقْرَاءُ وَاقِعِ الْعَمَلِ الْإِسْلَامِيِّ وَتَارِيخِهِ الْقَرِيبِ، فِي كَثِيرٍ مِنَ الْبِلَادِ، أَنَّ أَيَّ قُوَّةٍ مِنْ قُوَى الْحَرَكَةِ الْإِسْلَامِيَّةِ وَتَجَمُّعَاتِهَا، حِينَ تَنْطَلِقُ انْطِلَاقاً مَبْدَؤُهُ النِّيَّةُ الْخَالِصَةُ لِنَيْلِ رِضَا اللَّهِ سُبْحَانَهُ، فَإِنَّ (شُمُولِيَّةَ الْإِسْلَامِ) تَسِمُ مَفَاهِيمَ الْحَرَكَةِ بِسِمَاتِهَا، مَقْرُونَةً بِاتِّجَاهٍ عَمَلِيٍّ لِانْتِشَالِ أَكْبَرِ عَدَدٍ مُمْكِنٍ مِنَ الشَّبَابِ مِنْ بَرَاثِنِ الضَّيَاعِ. وَتَظْهَرُ هَذِهِ الشُّمُولِيَّةُ وَرَغْبَةُ الِانْتِشَالِ وَاضِحَةً فِي مَفَاهِيمِ الْجَمَاعَةِ وَشُرُوطِهَا، فَتَرَى جِنَاساً بَدِيعاً بَيْنَ أَحْكَامِ الْإِسْلَامِ كُلِّهَا بَارِزَةً فِي تَصَرُّفَاتِ دُعَاتِهَا وَسُلُوكِهِمْ، لَا تُخْطِئُ عَيْنُ الْمُعَامِلِ لَهُمْ رُؤْيَةَ مَا فِيهِ مِنْ بَيَانٍ وَبَلَاغَةٍ تَطْبِيقِيَّةٍ، كَمَا تَرَى خِطَابَهَا لِلنَّاسِ بَسِيطاً بَعِيداً عَنِ التَّكَلُّفِ وَالِاجْتِهَادِ الْغَرِيبِ يَجْعَلُهُ مَفْهُوماً لَدَى الْجَمِيعِ، مَعَ شَرْطٍ مُتَشَدِّدٍ فِي التَّجْمِيعِ وَالتَّأْمِيرِ يَمْنَعُ احْتِمَالَ الِانْحِرَافِ."
+            },
+            {
+              "type": "text",
+              "text": "فَالْجَمَاعَةُ الصَّحِيحَةُ الِاتِّجَاهِ لَا تَعْرِفُ (الْقُصُورِيَّةَ)، وَلَا يَفْضَحُ مُسْتَوَى أَعْضَائِهَا التَّرْبَوِيَّ قَوْلُهَا وَادِّعَاؤُهَا، بَلْ هُمْ يَعِظُونَ وَيُبَشِّرُونَ بِحِكْمَةٍ، وَيَجْعَلُونَ بَيْنَهُمْ وَبَيْنَ الْبِدْعَةِ سَتْراً، وَيَرْبَؤُونَ بِأَنْفُسِهِمْ عَنْ تَجْزِيءٍ يَحْصُرُ قَضِيَّةَ الْإِسْلَامِ فِي ثَانَوِيَّاتٍ يَطْغَى الِاهْتِمَامُ بِهَا عَلَى أُصُولِ الْعَقِيدَةِ وَعَلَى مَا تَعُمُّ بِإِهْمَالِهِ الْبَلْوَى عَلَى الْأُمَّةِ مِنَ الْأَحْكَامِ، مِثْلَمَا يَرْبَؤُونَ بِهَا عَنِ الِاصْطِلَاحِ الْمُبْهَمِ، وَالْجَدَلِ فِي الْفُرُوعِ، إِذْ لَيْسَ عَمَلُ الدَّعْوَةِ مُحَاوَرَاتِ فَلَاسِفَةٍ أَبَداً."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ كَانَ لَا بُدَّ أَنْ تَرْفَعَ مِثْلُ هَذِهِ الْجَمَاعَةِ أَثْنَاءَ مَرَاحِلِهَا الْأُولَى مِنْ خُطَطِهَا احْتِمَالَ قَبُولِ مَنْ يُخَالِفُ سَمْتَهَا هَذَا بَيْنَ صُفُوفِهَا، وَأَنْ تُلْغِيَ بَتَاتاً رَغْبَةَ التَّكَاثُرِ بِالْأَعْضَاءِ، إِذْ إِنَّ الْهَدَفَ الَّذِي مِنْ أَجْلِهِ وُجِدَتِ الْحَرَكَةُ الْإِسْلَامِيَّةُ أَرْفَعُ مِنْ مُجَرَّدِ التَّكَاثُرِ وَأَسْمَى، وَلَا تُحَلُّ أَزْمَةُ الْمُسْلِمِينَ الْحَاضِرَةُ بِكَثْرَةِ الْمُتَجَادِلِينَ فِي الْجُزْئِيَّاتِ، فَإِنَّ النَّاسَ تَلُفُّهُمْ ظُلُمَاتٌ مُتَرَاكِبَةٌ، مِنَ الْبِدَعِ، أَوِ الْإِيمَانِ بِبَعْضِ الْكِتَابِ وَالْكُفْرِ بِبَعْضٍ. كَمَا أَنَّ دُعَاةَ الْإِسْلَامِ أَنْفُسَهُمْ رُبَّمَا لَفَّتْهُمْ ظُلُمَاتُ الرِّيَاءِ وَالْهَوَى وَمَحَبَّةِ الرِّيَاسَةِ، وَالْحَاجَةُ مَاسَّةٌ إِلَى إِيقَادِ أَنْوَارٍ إِيمَانِيَّةٍ تَجْلِي الظَّلَامَ الَّذِي سَجَى."
+            },
+            {
+              "type": "poetry",
+              "text": "فَلَيْسَ دَبِيبُ الذَّرِّ فَوْقَ الصَّفَاةِ فِي *** الظَّلَامِ بِأَخْفَى مِنْ رِيَاءٍ وَلَا شِرْكِ"
+            },
+            {
+              "type": "text",
+              "text": "فَهُمَا يَتَسَرَّبَانِ بِأَخْفَى مِنْ مِشْيَةِ النَّمْلِ فَوْقَ صَخْرَةٍ مَلْسَاءَ فِي لَيْلَةٍ ظَلْمَاءَ."
+            },
+            {
+              "type": "text",
+              "text": "فَأَمَّا الشِّرْكُ فَهُوَ مَا يَقَعُ فِيهِ النَّاسُ الْيَوْمَ مِنَ الِاحْتِكَامِ إِلَى غَيْرِ مَا أَنْزَلَ اللَّهُ تَعَالَى جُحُوداً وَتَكَبُّراً."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا الرِّيَاءُ فَهُوَ مَا يَقَعُ بِسَبَبِهِ الْخِلَافُ بَيْنَ دُعَاةِ الْإِسْلَامِ أَحْيَاناً، فَتَرْتَفِعُ مَعَهُ الْأُخُوَّةُ، وَلَا يَنْتَهِي حَتَّى يَقُومَ شَاعِرُهُمْ يُعَاتِبُ وَيُوَبِّخُ:"
+            },
+            {
+              "type": "poetry",
+              "text": "أَبَعْدَ الصَّفَاءِ وَمَحْضِ الْإِخَاءِ *** يُقِيمُ الْجَفَاءُ بِنَا يَخْطُبُ؟\nوَقَدْ كَانَ مَشْرَبُنَا صَافِياً *** زَمَاناً، فَهَلْ كُدِرَ الْمَشْرَبُ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَكُلُّ أَحَدٍ يَعْلَمُ أَنَّهُ زُلَالٌ لَمْ يُكَدَّرْ، وَلَمْ تُغَيِّرْهُ الشَّوَائِبُ.\nفَإِسْلَامُنَا هُوَ إِسْلَامُنَا.\nوَدَعْوَتُنَا هِيَ دَعْوَتُنَا.\nوَأَسَالِيبُنَا تَزِيدُهَا تَجَارِبُ الْأَيَّامِ صَفَاءً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ النُّفُوسَ هِيَ الَّتِي تَتَكَدَّرُ، فَيَتَغَيَّرُ الْمَذَاقُ، وَيُصْبِحُ الْحُلْوُ مُرّاً."
+            },
+            {
+              "type": "text",
+              "text": "وَالظَّلَامُ يَلُفُّ هَذَا الشَّارِبَ الْمُتَكَدِّرَ، مِثْلَمَا يَلُفُّ ذَاكَ الْكَافِرَ الْمُتَعَثِّرَ، وَإِنِ اخْتَلَفَ اسْوِدَادُهُ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ أَحْسَنَ قَوْلاً، وَأَوْقَدَ نُوراً، فَهُوَ لِلصَّوَابِ قَدْ فَعَلَ. وَمَنْ خَالَفَ، وَسَارَ عَكْسَ الِاتِّجَاهِ: نَادَيْنَاهُ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "خَلِّ الطَّرِيقَ لِمَنْ يَبْنِي الْمَنَارَ بِهِ."
+            },
+            {
+              "type": "text",
+              "text": "لَا لِأَنَّنَا نَحْتَكِرُهُ، أَوْ نَرَى ضِيقَهُ، بَلْ هُوَ طَرِيقٌ فَسِيحٌ عَرِيضٌ، وَلَمْ تَجِدِ الْأَثَرَةُ لَهَا فِيهِ ثُغْرَةً لِتَدْلُفَ مِنْهَا فَتَسُدَّهُ، وَلَا يَقِفُ التَّعَنُّتُ خَلْفَ أَبْوَابِهِ لِيَمْنَعَ وُلُوجَ مُخْطِئٍ قَدِ اسْتَبَدَّ بِهِ الْحَنِينُ، وَمَلَكَ عَلَيْهِ التَّحْذِيرُ مِنَ الصَّفْقَةِ الْغَابِنَةِ جَوَانِبَ قَلْبِهِ، فَأَطْلَقَ مِنْهُ لِسَانَ الِاعْتِذَارِ، وَعَزَمَ عَلَى الْأَوْبَةِ إِلَى مَبَاهِجِ الْفِطْنَةِ، وَلَكِنْ لِأَنَّ الشَّرْعَ أَعْطَانَا حَقَّ إِزَالَةِ أَسْبَابِ الضَّرَرِ الَّتِي تُوضَعُ عَبْرَ طَرِيقِنَا، وَإِنَّمَا نَحْنُ بُنَاةُ مَنَارَاتِ هُدىً، لَيْسَ لِذِي مُعَاكَسَةٍ أَنْ يُزَاحِمَنَا فِي طَرِيقِ مِهْنَتِنَا الَّتِي شُغِفْنَاهَا حُبّاً فِي هَذِهِ الْحَيَاةِ، وَمَا مِنْ مُخْلِصٍ إِلَّا وَمَتَاعِبُ الْأُمَّةِ تُخَاطِبُهُ أَنْ يُسَاعِدَنَا وَيَشُدَّ أَزْرَنَا، أَوْ يَدَعَنَا نُوقِدُ الْأَنْوَارَ، وَنُوَاصِلُ رَفْعَ الْقَوَاعِدِ مِنْ:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c21_s1",
@@ -4993,7 +12228,7 @@ const ALAWAIQ_DATA = {
             "Iaitu seruan untuk:\n* **Mengambil iktibar daripada sejarah (*Al-I'tibhar bi al-Tarikh*).**",
             "Sesungguhnya sejarah menyingkap kepada kita peranan licik golongan Yahudi dalam mencela dan menjatuhkan maruah para pemimpin muslim setiap kali mereka melihat kejayaan kepimpinan tersebut dan kegagalan muslihat mereka yang lain dalam memerangi Islam. Bahkan tindakan memburukkan para pemimpin dan usaha meruntuhkan kedudukan moral mereka di dalam jiwa kaum muslimin telah menjadi kaedah kegemaran pihak musuh.",
             "Sesungguhnya *(“kekuatan perpaduan yang kukuh di sekeliling akidah yang lurus dan kepimpinan yang amanah inilah yang paling memenatkan orang Yahudi dan sekalian musuh jemaah Islam—pada setiap zaman—)*—",
-            "*(—dan ia jugalah yang menuntut tenaga serta kepayahan yang besar daripada mereka; oleh sebab itu, usaha musuh pada peringkat awal pasti diarahkan untuk menghancurkannya.”)*  <span class=\"fn-ref\" data-fn-id=\"189\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 4, hlm. 222.\">[189]</span>",
+            "*(—dan ia jugalah yang menuntut tenaga serta kepayahan yang besar daripada mereka; oleh sebab itu, usaha musuh pada peringkat awal pasti diarahkan untuk menghancurkannya.”)*  <span class=\"fn-ref\" data-fn-id=\"189\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 4, hlm. 222.\">[189]</span>",
             "Fitnah besar yang meletus pada zaman Khalifah Uthman bin 'Affan RA memperjelaskan peranan dan perancangan licik Yahudi ini secara nyata; yang mana seluruh muslihat mereka berputar di atas satu paksi utama, iaitu: merosakkan ketaatan para tentera terhadap para pemimpin mereka.",
             "Khalifah Uthman RA hakikatnya mempunyai ijtihad dalam beberapa urusan kecil yang kemudiannya dimanipulasikan oleh golongan yang berniat jahat untuk memburuk-burukkan beliau dan memakaikannya dengan pakaian kononnya melakukan perkara bidaah dalam agama; seperti tindakan beliau menyempurnakan solat empat rakaat (*tamam*) di Mina pada musim haji, membakar mushaf-mushaf lain yang menyalahi Mushaf Uthmani yang telah diselaraskan oleh pembesar qari sahabat di bawah pengawasan beliau, serta penamatan hukuman buang negeri ke atas al-Hakam bin Abi al-'Ash dan membawanya pulang ke Madinah setelah Baginda SAW menjauhkannya. Khalifah Uthman RA memiliki satu khutbah terkenal yang dirakamkan oleh Imam Abu Bakar Ibnu al-'Arabi raḥimahullāh di dalam kitabnya, *Al-'Awasim min al-Qawasim*, yang menjelaskan kebenaran ijtihad beliau dalam urusan-urusan tersebut.",
             "Akan tetapi, golongan Yahudi sentiasa mengintai peluang daripada perselisihan kecil yang berlaku di dalam saf kaum muslimin ini, lalu mereka menyusupkan seorang lelaki daripada kalangan mereka yang berpura-pura memeluk Islam, bernama Abdullah bin Saba', demi mengembangkan perselisihan kecil tersebut menjadi satu fitnah yang membakar dan membinasakan.",
@@ -5045,7 +12280,7 @@ const ALAWAIQ_DATA = {
             {
               "id": 191,
               "number": 191,
-              "text": "*Ibid, *op.cit.*.*, jld. 6, hlm. 3021."
+              "text": "*Ibid.*, jld. 6, hlm. 3021."
             },
             {
               "id": 192,
@@ -5056,6 +12291,159 @@ const ALAWAIQ_DATA = {
               "id": 193,
               "number": 193,
               "text": "Al-Tabari, *Tarikh al-Ṭabarī*, jld. 6, hlm. 3046."
+            }
+          ],
+          "title_ar": "الْمَنَارُ السَّابِعُ بَعْدَ الْعِشْرِينَ: الِاتِّعَاظُ بِالتَّارِيخِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْمَنَارُ السَّابِعُ بَعْدَ الْعِشْرِينَ النَّاشِرُ لِإِشْعَاعِ: الِاتِّعَاظِ بِالتَّارِيخِ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ التَّارِيخَ يَكْشِفُ لَنَا عَنْ دَوْرِ الْيَهُودِ فِي تَجْرِيحِ الْقِيَادَاتِ الْمُسْلِمَةِ كُلَّمَا رَأَوْا نَجَاحَهَا وَفَشَلَ أَسَالِيبِهِمُ الْأُخْرَى فِي مُحَارَبَةِ الْإِسْلَامِ، بَلْ أَصْبَحَ النَّيْلُ مِنَ الْقَادَةِ، وَمُحَاوَلَةُ تَحْطِيمِ مَكَانَتِهِمُ الْمَعْنَوِيَّةِ فِي نُفُوسِ الْمُسْلِمِينَ، هُوَ الْأُسْلُوبَ الْمُفَضَّلَ عِنْدَهُمْ."
+            },
+            {
+              "type": "quote",
+              "text": "إِنَّهُ (التَّمَاسُكُ حَوْلَ الْعَقِيدَةِ الْقَوِيمَةِ وَالْقِيَادَةِ الْأَمِينَةِ هُوَ الَّذِي يُتْعِبُ الْيَهُودَ وَأَعْدَاءَ الْجَمَاعَةِ الْمُسْلِمَةِ — فِي كُلِّ زَمَانٍ — وَهُوَ الَّذِي يُكَلِّفُهُمُ الْجَهْدَ وَالْمَشَقَّةَ، وَمِنْ ثَمَّ تَتَّجِهُ جُهُودُهُمْ أَوَّلاً لِتَحْطِيمِهِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَتُوَضِّحُ الْفِتْنَةُ الَّتِي حَدَثَتْ زَمَنَ عُثْمَانَ بْنِ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ هَذَا الدَّوْرَ وَالتَّخْطِيطَ الْيَهُودِيَّ جَلِيّاً، وَدَوَرَانَهُ حَوْلَ مِحْوَرٍ وَاحِدٍ هُوَ: إِفْسَادُ طَاعَةِ الْجُنُودِ لِأُمَرَائِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "فَقَدْ كَانَتْ لِعُثْمَانَ رَضِيَ اللَّهُ عَنْهُ اجْتِهَادَاتٌ فِي أُمُورٍ بَسِيطَةٍ اسْتَغَلَّهَا الْمُغْرِضُونَ فِي التَّشْنِيعِ عَلَيْهِ وَإِلْبَاسِهَا لَبُوسَ الْإِحْدَاثِ فِي الدِّينِ، مِثْلَ إِتْمَامِهِ الصَّلَاةَ فِي مِنىً أَيَّامَ مَوْسِمِ الْحَجِّ، وَحَرْقِ الْمَصَاحِفِ الَّتِي تُخَالِفُ مُصْحَفَهُ الَّذِي دَوَّنَهُ كِبَارُ قُرَّاءِ الصَّحَابَةِ بِإِشْرَافِهِ، وَإِنْهَائِهِ نَفْيَ الْحَكَمِ بْنِ أَبِي الْعَاصِ وَرَدِّهِ إِلَى الْمَدِينَةِ بَعْدَ أَنْ أَبْعَدَهُ النَّبِيُّ ﷺ عَنْهَا. وَلَهُ خُطْبَةٌ أَثْبَتَهَا ابْنُ الْعَرَبِيِّ فِي كِتَابِهِ (الْعَوَاصِمُ مِنَ الْقَوَاصِمِ) بَيَّنَ فِيهَا صَوَابَ اجْتِهَادَاتِهِ هَذِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ الْيَهُودَ رَصَدُوا هَذَا الِاخْتِلَافَ الْبَسِيطَ فِي الصَّفِّ الْمُسْلِمِ، فَدَسُّوا رَجُلاً مِنْهُمْ تَظَاهَرَ بِالْإِسْلَامِ، اسْمُهُ عَبْدُ اللَّهِ ابْنُ سَبَأٍ، لِيُطَوِّرَ الْخِلَافَ إِلَى فِتْنَةٍ عَارِمَةٍ."
+            },
+            {
+              "type": "text",
+              "text": "يَقُولُ الطَّبَرِيُّ فِي تَارِيخِهِ:"
+            },
+            {
+              "type": "quote",
+              "text": "(كَانَ عَبْدُ اللَّهِ بْنُ سَبَأٍ يَهُودِيّاً مِنْ أَصْلِ صَنْعَاءَ، أُمُّهُ سَوْدَاءُ، فَأَسْلَمَ زَمَانَ عُثْمَانَ، ثُمَّ تَنَقَّلَ فِي بُلْدَانِ الْمُسْلِمِينَ يُحَاوِلُ ضَلَالَتَهُمْ، فَبَدَأَ بِالْحِجَازِ، ثُمَّ الْبَصْرَةِ، ثُمَّ الْكُوفَةِ، ثُمَّ الشَّامِ، فَلَمْ يَقْدِرْ عَلَى مَا يُرِيدُ عِنْدَ أَحَدٍ مِنْ أَهْلِ الشَّامِ فَأَخْرَجُوهُ حَتَّى أَتَى مِصْرَ.)"
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّهُ كَانَ يَتَسَقَّطُ خِلَالَ رِحْلَتِهِ هَذِهِ كُلَّ سَارِقٍ وَقَاطِعِ طَرِيقٍ وَمُفْسِدٍ نَالَتْهُ عُقُوبَةٌ مِنْ أَحَدِ الْوُلَاةِ فَتَوَتَّرَتْ نَفْسُهُ، وَيُوَاعِدُهُمْ أَنْ يَكُونُوا بِالْمَدِينَةِ أَيَّامَ يَكُونُ النَّاسُ حُجَّاجاً بِمَكَّةَ، لِيَنْقَلِبُوا عَلَى عُثْمَانَ وَالنَّاسُ غَافِلُونَ."
+            },
+            {
+              "type": "text",
+              "text": "وَوَضَعَ لَهُمْ خُطَّةً أَوْجَزَهَا بِقَوْلِهِ لَهُمْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(انْهَضُوا فِي هَذَا الْأَمْرِ، فَحَرِّكُوهُ، وَابْدَؤُوا بِالطَّعْنِ عَلَى أُمَرَائِكُمْ، وَأَظْهِرُوا الْأَمْرَ بِالْمَعْرُوفِ وَالنَّهْيَ عَنِ الْمُنْكَرِ، تَسْتَمِيلُوا النَّاسَ، وَادْعُوهُمْ إِلَى هَذَا الْأَمْرِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "هَكَذَا، بِاسْمِ الْأَمْرِ بِالْمَعْرُوفِ يَكُونُ الْهَدْمُ.\nإِنَّهَا الْخُطَّةُ الدَّائِمَةُ لِكُلِّ ذِي هَوىً.\nوَبِاسْمِ مَصْلَحَةِ الدَّعْوَةِ تَتَطَوَّرُ الْخِلَافَاتُ الْيَوْمَ إِلَى فِتَنٍ."
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ كَانَ مِنِ ابْنِ سَبَأٍ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَثَّ دُعَاتَهُ، وَكَاتَبَ مَنْ كَانَ اسْتَفْسَدَ فِي الْأَمْصَارِ وَكَاتَبُوهُ وَدَعَوْا فِي السِّرِّ إِلَى مَا عَلَيْهِ رَأْيُهُمْ، وَأَظْهَرُوا الْأَمْرَ بِالْمَعْرُوفِ وَالنَّهْيَ عَنِ الْمُنْكَرِ، وَجَعَلُوا يَكْتُبُونَ إِلَى الْأَمْصَارِ بِكُتُبٍ يَضَعُونَهَا فِي عُيُوبِ وُلَاتِهِمْ، وَيُكَاتِبُهُمْ إِخْوَانُهُمْ بِمِثْلِ ذَلِكَ، وَيَكْتُبُ أَهْلُ كُلِّ مِصْرٍ مِنْهُمْ إِلَى مِصْرٍ آخَرَ بِمَا يَصْنَعُونَ، فَيَقْرَؤُهُ أُولَئِكَ فِي أَمْصَارِهِمْ وَهَؤُلَاءِ فِي أَمْصَارِهِمْ، حَتَّى تَنَاوَلُوا بِذَلِكَ الْمَدِينَةَ، وَأَوْسَعُوا الْأَرْضَ إِذَاعَةً، وَهُمْ يُرِيدُونَ غَيْرَ مَا يُظْهِرُونَ، وَيُسِرُّونَ غَيْرَ مَا يُبْدُونَ، فَيَقُولُ أَهْلُ كُلِّ مِصْرٍ: إِنَّا لَفِي عَافِيَةٍ مِمَّا ابْتُلِيَ بِهِ هَؤُلَاءِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَبِهَذَا فَسَدَتِ النُّفُوسُ، وَحَانَ يَوْمُ انْقِلَابِهِمْ، فَإِذَا بِهِمْ حَوْلَ دَارِ عُثْمَانَ يُحَاصِرُونَهَا، ثُمَّ دَخَلُوا عَلَيْهِ وَانْفَرَدُوا بِهِ لِيَأْتُوا بِالْعَجَائِبِ!!"
+            },
+            {
+              "type": "quote",
+              "text": "(فَضَرَبَهُ الْغَافِقِيُّ بِحَدِيدَةٍ مَعَهُ، وَضَرَبَ الْمُصْحَفَ بِرِجْلِهِ، فَاسْتَدَارَ الْمُصْحَفُ وَاسْتَقَرَّ بَيْنَ يَدَيْهِ، وَسَالَتْ عَلَيْهِ الدِّمَاءُ.) (٢)"
+            },
+            {
+              "type": "quote",
+              "text": "(فَسَالَ الدَّمُ عَلَى الْمُصْحَفِ وَهُمْ فِي ذَلِكَ يَهَابُونَ فِي قَتْلِهِ، وَكَانَ كَبِيراً، وَغُشِيَ عَلَيْهِ، وَدَخَلَ آخَرُونَ، فَلَمَّا رَأَوْهُ مَغْشِيّاً عَلَيْهِ جَرُّوا بِرِجْلِهِ، فَصَاحَتْ نَائِلَةُ وَبَنَاتُهُ، وَجَاءَ التُّجِيبِيُّ مُخْتَرِطاً سَيْفَهُ لِيَضَعَهُ فِي بَطْنِهِ، فَوَقَتْهُ نَائِلَةُ، فَقَطَعَ يَدَهَا، وَاتَّكَأَ بِالسَّيْفِ عَلَيْهِ فِي صَدْرِهِ، وَقَتَلَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ.) (٣)"
+            },
+            {
+              "type": "quote",
+              "text": "(وَأَمَّا عَمْرُو بْنُ الْحَمِقِ فَوَثَبَ عَلَى صَدْرِهِ وَبِهِ رَمَقٌ، فَطَعَنَهُ تِسْعَ طَعَنَاتٍ قَالَ: فَأَمَّا ثَلَاثٌ مِنْهَا فَإِنِّي طَعَنْتُهُنَّ إِيَّاهُ لِلَّهِ تَعَالَى، وَأَمَّا سِتٌّ فَلِمَا كَانَ فِي صَدْرِي عَلَيْهِ.\nوَأَرَادُوا قَطْعَ رَأْسِهِ، فَوَقَعَتْ نَائِلَةُ عَلَيْهِ وَأُمُّ الْبَنِينَ، فَصَاحَتَا وَضَرَبَتَا الْوُجُوهَ، فَقَالَ ابْنُ عُدَيْسٍ: اتْرُكُوهُ. وَأَقْبَلَ عُمَيْرُ بْنُ ضَابِئٍ فَوَثَبَ عَلَيْهِ، فَكَسَرَ ضِلْعاً مِنْ أَضْلَاعِهِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَبِرَبِّكَ: أَهَذَا خِلَافٌ بَيْنَ مُسْلِمِينَ أَمْ مَجْزَرَةٌ شُيُوعِيَّةٌ كَمَجْزَرَةِ الْمَوْصِلِ؟ هَكَذَا أَعْدَاءُ هَذَا الْإِسْلَامِ دَوْماً."
+            },
+            {
+              "type": "text",
+              "text": "يُرِيدُونَ قَطْعَ رَأْسِ الْجَمَاعَةِ، وَكَسْرَ أَضْلَاعِ تَنْظِيمَاتِهَا، وَالْمُبَرِّرُ: (لِلَّهِ)، كَمَا قَالَهَا ابْنُ الْحَمِقِ!!"
+            },
+            {
+              "type": "text",
+              "text": "وَبِصَيْحَةِ (لِلَّهِ) هَذِهِ ضَاعَ أُلُوفٌ مِنْ شَبَابِ الدَّعْوَةِ بِالْأَمْسِ الْقَرِيبِ، وَثُبِّطَتْ جُمُوعٌ، وَكُشِفَتْ أَسْرَارٌ، وَمُلِئَتْ سُجُونٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ صَدَقُوا لَقَالُوا مِثْلَ مَا قَالَ ابْنُ الْحَمِقِ مُسْتَدْرِكاً:"
+            },
+            {
+              "type": "quote",
+              "text": "(سِتٌّ لِمَا فِي الصَّدْرِ)!!"
+            },
+            {
+              "type": "text",
+              "text": "وَأَرَادَ أَهْلُ عُثْمَانَ دَفْنَهُ."
+            },
+            {
+              "type": "quote",
+              "text": "(فَلَمَّا سُمِعَ بِذَلِكَ قَعَدُوا لَهُ فِي الطَّرِيقِ بِالْحِجَارَةِ، وَخَرَجَ بِهِ نَاسٌ يَسِيرٌ مِنْ أَهْلِهِ وَهُمْ يُرِيدُونَ بِهِ حَائِطاً بِالْمَدِينَةِ يُقَالُ لَهُ: حَشُّ كَوْكَبٍ، كَانَتِ الْيَهُودُ تَدْفِنُ فِيهِ مَوْتَاهُمْ، فَلَمَّا خَرَجَ بِهِ عَلَى النَّاسِ رَجَمُوا سَرِيرَهُ، وَهَمُّوا بِطَرْحِهِ.)"
+            },
+            {
+              "type": "text",
+              "text": "ذَلِكَ أَنَّهُمْ مَنَعُوا دَفْنَهُ بِالْبَقِيعِ وَقَالُوا:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَاللَّهِ لَا يُدْفَنُ فِي مَقَابِرِ الْمُسْلِمِينَ أَبَداً.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَقُتِلَ مَعَ عُثْمَانَ عَبْدَانِ دَافَعَا عَنْهُ، (فَجُرَّ بِأَرْجُلِهِمَا، فَرُمِيَ بِهِمَا عَلَى الْبَلَاطِ، فَأَكَلَتْهُمَا الْكِلَابُ.) (٣)"
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ كَيْفَ تَطَوَّرَ الِاعْتِرَاضُ عَلَى الِاجْتِهَادَاتِ إِلَى قَتْلٍ، وَكَسْرِ ضُلُوعٍ، وَتَمْثِيلٍ، وَطَعَنَاتٍ، وَدَفْنٍ فِي مَقَابِرِ الْيَهُودِ، وَتَقْدِيمِ جُثَثٍ أَعَزَّهَا اللَّهُ وَكَرَّمَهَا طَعَاماً لِلْكِلَابِ!!"
+            },
+            {
+              "type": "text",
+              "text": "فَهَلْ يَأْمَنُ الْمُخْلِصُونَ إِذَا لَمْ يَسْلُكُوا سَبِيلَ الِاعْتِرَاضِ الصَّحِيحِ الْيَوْمَ وَمَالُوا إِلَى تَشْهِيرٍ وَافْتِتَانٍ أَنْ تَنْتَهِيَ اعْتِرَاضَاتُهُمْ إِلَى أَضْرَارٍ كَبِيرَةٍ؟"
+            },
+            {
+              "type": "text",
+              "text": "لَا وَاللَّهِ، فَإِنَّ مِنْ شَأْنِ الْفِتَنِ دَوْماً أَنَّهَا تَتَطَوَّرُ وَتَفْلِتُ السَّيْطَرَةُ عَلَيْهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَالْفَطِنُ مَنْ وَعَظَهُ التَّارِيخُ، وَسَارَعَ إِلَى تَنَاوُشِ قَبَسٍ مِنْ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ٢٢٢/٤."
+            },
+            {
+              "number": 2,
+              "text": "تَارِيخُ الطَّبَرِيِّ، الطَّبْعَةُ الْأُولَى، الْقِسْمُ الْأَوَّلُ ٢٩٤٢/٦، ٣٠١٨، ٣٠٢٠."
+            },
+            {
+              "number": 3,
+              "text": "تَارِيخُ الطَّبَرِيِّ (الْمَصْدَرُ السَّابِقُ)."
+            },
+            {
+              "number": 4,
+              "text": "الْكَامِلُ لِابْنِ الْأَثِيرِ ١٧٩/٣."
+            },
+            {
+              "number": 5,
+              "text": "تَارِيخُ الطَّبَرِيِّ ٣٠٤٦/٦، ٣٠٤٩."
             }
           ]
         },
@@ -5079,7 +12467,39 @@ const ALAWAIQ_DATA = {
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**"
           ],
           "menu_title": "Cahaya Ke-28",
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "النُّورُ الثَّامِنُ بَعْدَ الْعِشْرِينَ: الْإِعْرَاضُ عَنِ الْجَاهِلِينَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّامِنُ بَعْدَ الْعِشْرِينَ الْمُتَوَقِّدُ بِجَمَالِ: الْإِعْرَاضِ عَنِ الْجَاهِلِينَ"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّ الْخَارِجِينَ يُدِيمُونَ الِاحْتِكَاكَ بِأَفْرَادِ الْجَمَاعَةِ كَيْ يُبْقُوا مَادَّةً لِتَمَاسُكِهِمْ، وَلَا بُدَّ مِنْ تَفْوِيتِ مَقْصِدِهِمْ بِالسُّكُوتِ وَعَدَمِ الِالْتِفَاتِ إِلَى تَحَرُّشِهِمْ، مَعَ نَظْرَةِ رَأْفَةٍ وَرَحْمَةٍ لَهُمْ تَقُودُ لِسَانَ أَحَدِنَا إِلَى أَنْ يَقُولَ: اللَّهُمَّ اغْفِرْ لِقَوْمِي فَإِنَّهُمْ لَا يَعْلَمُونَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمِنْ أَخْلَاقِهِ ﷺ أَنَّهُ كَانَ لَا يَغْضَبُ لِنَفْسِهِ قَطُّ، وَهَذَا يُوجِبُ عَلَى الدَّاعِيَةِ إِنْ سَمِعَ كَلِمَةَ تَعْرِيضٍ بِهِ أَنْ لَا يَنْفَعِلَ، فَإِنَّ الْمَكْرَ السَّيِّئَ لَا يَحِيقُ إِلَّا بِأَهْلِهِ، وَقَدْ قَالَ اللَّهُ تَعَالَى عَنْ نَفْسِهِ (وَهُوَ يَتَوَلَّى الصَّالِحِينَ)، وَالْإِعْرَاضُ عَنِ الْجَاهِلِينَ مَعْنىً مِنْ مَعَانِي الصَّلَاحِ قَطْعاً."
+            },
+            {
+              "type": "text",
+              "text": "وَلْيَعْلَمِ الدَّاعِيَةُ أَنَّ مُدَافَعَةَ الْخُصُومِ لَا تَكُونُ أَشَدَّ مِنْ مُدَافَعَةِ الْأَعْدَاءِ فِي سَاحَاتِ الْقِتَالِ، وَالْمُدَافَعَةُ فِي سَاحَةِ الْقِتَالِ لَا تَكُونُ بِالِالْتِحَامِ دَائِماً، وَإِنَّمَا هُنَاكَ الِاخْتِفَاءُ وَالسُّكُوتُ أَيْضاً. وَلَمَّا نَادَى أَبُو سُفْيَانَ الْمُسْلِمِينَ فِي مَعْرَكَةِ أُحُدٍ بِأَعْلَى صَوْتِهِ: هَلْ فِيكُمْ مُحَمَّدٌ؟ هَلْ فِيكُمْ أَبُو بَكْرٍ؟ هَلْ فِيكُمْ عُمَرُ؟ لَمْ يُجِبْهُ أَحَدٌ، مَعَ أَنَّ الْجَوَابَ كَانَ أَبْعَثَ لِلْغَيْظِ فِي قَلْبِ أَبِي سُفْيَانَ مِنَ السُّكُوتِ وَلَكِنَّ الْمَوْقِفَ كَانَ يَسْتَلْزِمُ السُّكُوتَ."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا حَصَلَ مِثْلُ هَذَا فِي سُوحِ الْقِتَالِ فَحُصُولُهُ فِي الْحَيَاةِ الْيَوْمِيَّةِ أَوْلَى."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّنَا أَصْحَابُ دَعْوَةٍ أَيُّهَا الْإِخْوَةُ، وَلَا يَجُوزُ أَنْ نَنْزِلَ عَنْ مُسْتَوَى دَعْوَتِنَا الرَّفِيعِ إِلَى حَضِيضِ التَّرَاشُقِ بِرَدِيءِ الْكَلَامِ، وَلَا يَعْذِرُنَا اللَّهُ إِذَا تَرَكْنَا هَذَا الْمُسْتَوَى الْعَالِيَ الَّذِي أَكْرَمَنَا اللَّهُ بِهِ بِحُجَّةِ أَنَّ غَيْرَنَا جَرَّنَا إِلَيْهِ، إِذِ الْمُؤْمِنُ لَا يَتْرُكُ دَرَجَةً مِنْ دَرَجَاتِ إِيمَانِهِ بِاسْتِغْوَاءٍ مِنْ شَيْطَانٍ أَوْ بِجَهَالَةٍ مِنْ جَاهِلٍ، بَلْ مِنَ الْوَاجِبِ أَنْ نَقُولَ: اللَّهُمَّ اغْفِرْ لَنَا وَلَهُ، وَاهْدِنَا وَإِيَّاهُ، وَلَا تَجْعَلْ غَضَبَنَا لِأَنْفُسِنَا، وَلَا فِي عَمَلِنَا شَيْئاً مِنْ أَهْوَائِنَا."
+            },
+            {
+              "type": "text",
+              "text": "فَإِذَا قُلْنَا ذَلِكَ فَإِنَّ سَكِينَةً غَامِرَةً سَتَتَنَزَّلُ عَلَى قُلُوبِنَا تَزِيدُ مُتْعَتَنَا بِأَضْوَاءِ:"
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c21_s3",
@@ -5089,8 +12509,8 @@ const ALAWAIQ_DATA = {
             "Ketika ia menyingkap kepada kita jalan untuk:\n* **Menyekat khabar angin (*Kabt al-Isya'ah*).**",
             "Setelah Allah SWT mencela perbuatan menyebarkan khabar angin melalui firman-Nya:",
             "**﴿وَإِذَا جَاءَهُمْ أَمْرٌ مِنَ الْأَمْنِ أَوِ الْخَوْفِ أَذَاعُوا بِهِ وَلَوْ رَدُّوهُ إِلَى الرَّسُولِ وَإِلَى أُولِي الْأَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِينَ يَسْتَنْبِطُونَهُ مِنْهُمْ وَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَاتَّبَعْتُمُ الشَّيْطَانَ إِلَّا قَلِيلًا﴾**",
-            "*(“Dan apabila datang kepada mereka sesuatu berita mengenai keamanan atau ketakutan, mereka terus menyebarkannya. Padahal sekiranya mereka menyerahkannya kembali kepada Rasul dan kepada para pemimpin (ulil amri) dalam kalangan mereka, tentulah orang-orang yang mampu menyelidik dan mengambil kesimpulan daripada berita itu akan dapat mengetahuinya. Dan kalaulah tidak kerana limpah kurnia Allah dan rahmat-Nya kepadamu, tentulah kamu telah menurut syaitan melainkan sebahagian kecil sahaja.”)* [Surah an-Nisa': 83]",
-            "As-Syahid Sayyid Quṭb raḥimahullāh menghuraikan:",
+            "*(“Dan apabila datang kepada mereka sesuatu berita mengenai keamanan atau ketakutan, mereka terus menyebarkannya. Padahal sekiranya mereka menyerahkannya kembali kepada Rasul dan kepada para pemimpin (ulil amri) dalam kalangan mereka, tentulah orang-orang yang mampu menyelidik dan mengambil kesimpulan daripada berita itu akan dapat mengetahuinya. Dan kalaulah tidak kerana limpah kurnia Allah dan rahmat-Nya kepadamu, tentulah kamu telah menurut syaitan melainkan sebahagian kecil sahaja.”)* [Surah al-Nisā’: 83]",
+            "Al-Syahīd Sayyid Quṭb raḥimahullāh menghuraikan:",
             "*(“Gambaran yang dirakamkan oleh nas ayat ini ialah gambaran sekumpulan individu di dalam kem tentera Islam yang jiwa mereka belum terbiasa dengan disiplin kepatuhan sistem, serta belum menyedari betapa besarnya bahaya khabar angin dalam merapuhkan kestabilan kem berkenaan, di samping tidak menginsafi akibat buruk yang bakal tercetus daripadanya—yang kadangkala boleh membawa kehancuran mutlak.*",
             "*Hal ini kerana mereka belum meningkat ke tahap kematangan menghadapi peristiwa-peristiwa penting, dan tidak menyedari betapa gentingnya situasi semasa; bahawa sepatah perkataan yang diucapkan secara sambil lewa atau keterlanjuran lidah boleh mengheret akibat buruk ke atas diri penuturnya sendiri serta ke atas seluruh jemaahnya, iaitu akibat yang tidak pernah terlintas di dalam fikirannya dan sama sekali tidak dapat diperbetulkan lagi setelah ia berlaku.*",
             "*Ataupun barangkali hal ini berpunca daripada ketiadaan rasa kesetiaan (*al-wala'*) yang sejati dan sempurna terhadap kem tentera ini. Justeru, mereka tidak mempedulikan apa yang bakal berlaku kepada jemaah akibat tindakan mereka menyambut setiap khabar angin lalu membawanya ke sana sini dan menyebarkannya daripada lisan ke lisan; sama ada berita itu mengenai keamanan ataupun berita ketakutan. Kedua-dua jenis berita ini boleh mengandungi bahaya kemusnahan sekiranya disebarkan secara melulu.*",
@@ -5102,7 +12522,7 @@ const ALAWAIQ_DATA = {
             "**﴿وَلَوْ رَدُّوهُ إِلَى الرَّسُولِ وَإِلَى أُولِي الْأَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِينَ يَسْتَنْبِطُونَهُ مِنْهُمْ﴾**",
             "*(‘Padahal sekiranya mereka menyerahkannya kembali kepada Rasul dan kepada para pemimpin (ulil amri) dalam kalangan mereka, tentulah orang-orang yang mampu menyelidik dan mengambil kesimpulan daripada berita itu akan dapat mengetahuinya.’)*",
             "*Maka tugas seorang perajurit yang baik di dalam tentera Islam yang dipimpin oleh seorang pemimpin mukmin—dengan syarat keimanan itu semata-mata—apabila sampai sesuatu berita ke telinganya, ialah bersegera memaklumkannya kepada Nabinya atau pemimpinnya; bukannya memindahkan dan menyebarkannya dalam kalangan rakan-rakannya, ataupun dalam kalangan orang-orang yang tiada kaitan dengannya. Hal ini kerana kepimpinannya yang beriman...”)*",
-            "*(“...itulah pihak yang berwibawa untuk menyelidik hakikat kebenaran berita tersebut, sebagaimana kepimpinan itu juga memiliki hak untuk menilai maslahat sama ada berita itu wajar disebarkan—sekalipun selepas terbukti kesahihannya—ataupun tidak wajar disebarkan.”)*  <span class=\"fn-ref\" data-fn-id=\"194\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 5, hlm. 171.\">[194]</span>",
+            "*(“...itulah pihak yang berwibawa untuk menyelidik hakikat kebenaran berita tersebut, sebagaimana kepimpinan itu juga memiliki hak untuk menilai maslahat sama ada berita itu wajar disebarkan—sekalipun selepas terbukti kesahihannya—ataupun tidak wajar disebarkan.”)*  <span class=\"fn-ref\" data-fn-id=\"194\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 5, hlm. 171.\">[194]</span>",
             "Sesiapa yang telah disuluh jalannya oleh cahaya-cahaya ini, sesungguhnya dialah orang yang beroleh taufik. Namun sekiranya belum memadai, kita nyalakan untuknya:"
           ],
           "menu_title": "Cahaya Ke-29",
@@ -5111,6 +12531,35 @@ const ALAWAIQ_DATA = {
               "id": 194,
               "number": 194,
               "text": "Sayyid Quṭb, *Fi Zilal al-Quran*, jld. 5, hlm. 171."
+            }
+          ],
+          "title_ar": "النُّورُ التَّاسِعُ بَعْدَ الْعِشْرِينَ: كَبْتُ الْإِشَاعَةِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ التَّاسِعُ بَعْدَ الْعِشْرِينَ حِينَ يَكْشِفُ لَنَا سَبِيلَ: كَبْتِ الْإِشَاعَةِ"
+            },
+            {
+              "type": "text",
+              "text": "بَعْدَمَا عَابَ اللَّهُ إِذَاعَتَهَا فِي قَوْلِهِ:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿وَإِذَا جَاءَهُمْ أَمْرٌ مِنَ الْأَمْنِ أَوِ الْخَوْفِ أَذَاعُوا بِهِ، وَلَوْ رَدُّوهُ إِلَى الرَّسُولِ وَإِلَى أُولِي الْأَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِينَ يَسْتَنْبِطُونَهُ مِنْهُمْ، وَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَاتَّبَعْتُمُ الشَّيْطَانَ إِلَّا قَلِيلاً.﴾"
+            },
+            {
+              "type": "quote",
+              "text": "(وَالصُّورَةُ الَّتِي يَرْسُمُهَا هَذَا النَّصُّ، هِيَ صُورَةُ جَمَاعَةٍ فِي الْمُعَسْكَرِ الْإِسْلَامِيِّ، لَمْ تَأْلَفْ نُفُوسُهُمُ النِّظَامَ، وَلَمْ يُدْرِكُوا قِيمَةَ الْإِشَاعَةِ فِي خَلْخَلَةِ الْمُعَسْكَرِ، وَفِي النَّتَائِجِ الَّتِي تَتَرَتَّبُ عَلَيْهَا، وَقَدْ تَكُونُ قَاصِمَةً، لِأَنَّهُمْ لَمْ يَرْتَفِعُوا إِلَى مُسْتَوَى الْأَحْدَاثِ، وَلَمْ يُدْرِكُوا جِدِّيَّةَ الْمَوْقِفِ، وَأَنَّ كَلِمَةً عَابِرَةً وَفَلْتَةَ لِسَانٍ، قَدْ تَجُرُّ مِنَ الْعَوَاقِبِ عَلَى الشَّخْصِ ذَاتِهِ، وَعَلَى جَمَاعَتِهِ كُلِّهَا مَا لَا يَخْطُرُ لَهُ بِبَالٍ، وَمَا لَا يُتَدَارَكُ بَعْدَ وُقُوعِهِ بِحَالٍ؟ أَوْ رُبَّمَا لِأَنَّهُمْ لَا يَشْعُرُونَ بِالْوَلَاءِ الْحَقِيقِيِّ الْكَامِلِ لِهَذَا الْمُعَسْكَرِ. وَهَكَذَا لَا يَعْنِيهِمْ مَا يَقَعُ لَهُ مِنْ جَرَّاءِ أَخْذِ كُلِّ شَائِعَةٍ وَالْجَرْيِ بِهَا هُنَا وَهُنَاكَ، وَإِذَاعَتِهَا، حِينَ يَتَلَقَّاهَا لِسَانٌ عَنْ لِسَانٍ، سَوَاءٌ كَانَتْ إِشَاعَةَ أَمْنٍ أَوْ إِشَاعَةَ خَوْفٍ، فَكِلْتَاهُمَا قَدْ يَكُونُ لِإِشَاعَتِهَا خُطُورَةٌ مُدَمِّرَةٌ، فَإِنَّ إِشَاعَةَ أَمْرِ الْأَمْنِ مَثَلاً فِي مُعَسْكَرٍ مُتَأَهِّبٍ مُسْتَيْقِظٍ مُتَوَقِّعٍ لِحَرَكَةٍ مِنَ الْعَدُوِّ .. إِشَاعَةُ أَمْرِ الْأَمْنِ فِي مِثْلِ هَذَا الْمُعَسْكَرِ تُحْدِثُ نَوْعاً مِنَ التَّرَاخِي مَهْمَا تَكُنِ الْأَوَامِرُ بِالْيَقَظَةِ لِأَنَّ الْيَقَظَةَ النَّابِعَةَ مِنَ التَّحَفُّزِ لِلْخَطَرِ غَيْرُ الْيَقَظَةِ النَّابِعَةِ مِنْ مُجَرَّدِ الْأَوَامِرِ، وَفِي ذَلِكَ التَّرَاخِي قَدْ تَكُونُ الْقَاضِيَةُ.\nكَذَلِكَ إِشَاعَةُ أَمْرِ الْخَوْفِ فِي مُعَسْكَرٍ مُطْمَئِنٍّ لِقُوَّتِهِ، ثَابِتِ الْأَقْدَامِ بِسَبَبِ هَذِهِ الطُّمَأْنِينَةِ، قَدْ تُحْدِثُ إِشَاعَةُ أَمْرِ الْخَوْفِ فِيهِ خَلْخَلَةً وَارْتِبَاكاً، وَحَرَكَاتٍ لَا ضَرُورَةَ لَهَا لِاتِّقَاءِ مَظَانِّ الْخَوْفِ، وَقَدْ تَكُونُ كَذَلِكَ الْقَاضِيَةَ.\nوَعَلَى أَيَّةِ حَالٍ فَهِيَ سِمَةُ الْمُعَسْكَرِ الَّذِي لَمْ يَكْتَمِلْ نِظَامُهُ، أَوْ لَمْ يَكْتَمِلْ وَلَاؤُهُ لِقِيَادَتِهِ، أَوْ هُمَا مَعاً. وَيَبْدُو أَنَّ هَذِهِ السِّمَةَ وَتِلْكَ كَانَتَا وَاقِعَتَيْنِ فِي الْمُجْتَمَعِ الْمُسْلِمِ حِينَذَاكَ، بِاحْتِوَائِهِ عَلَى طَوَائِفَ مُخْتَلِفَةِ الْمُسْتَوَيَاتِ فِي الْإِيمَانِ، وَمُخْتَلِفَةِ الْمُسْتَوَيَاتِ فِي الْإِدْرَاكِ، وَمُخْتَلِفَةِ الْمُسْتَوَيَاتِ فِي الْوَلَاءِ. وَهَذِهِ الْخَلْخَلَةُ هِيَ الَّتِي كَانَ يُعَالِجُهَا الْقُرْآنُ بِمَنْهَجِهِ الرَّبَّانِيِّ.\nوَالْقُرْآنُ يَدُلُّ الْجَمَاعَةَ الْمُسْلِمَةَ عَلَى الطَّرِيقِ الصَّحِيحِ:\n(وَلَوْ رَدُّوهُ إِلَى الرَّسُولِ وَإِلَى أُولِي الْأَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِينَ يَسْتَنْبِطُونَهُ مِنْهُمْ.)\nفَمُهِمَّةُ الْجُنْدِيِّ الطَّيِّبِ فِي الْجَيْشِ الْمُسْلِمِ، الَّذِي يَقُودُهُ أَمِيرٌ مُؤْمِنٌ — بِشَرْطِ الْإِيمَانِ ذَاكَ وَحْدَهُ — حِينَ يَبْلُغُ إِلَى أُذُنَيْهِ خَبَرٌ، أَنْ يُسَارِعَ فَيُخْبِرَ بِهِ نَبِيَّهُ أَوْ أَمِيرَهُ، لَا أَنْ يَنْقُلَهُ وَيُذِيعَهُ بَيْنَ زُمَلَائِهِ، أَوْ بَيْنَ مَنْ لَا شَأْنَ لَهُمْ بِهِ، لِأَنَّ قِيَادَتَهُ الْمُؤْمِنَةَ هِيَ الَّتِي تَمْلِكُ اسْتِنْبَاطَ الْحَقِيقَةِ، كَمَا تَمْلِكُ تَقْدِيرَ الْمَصْلَحَةِ فِي إِذَاعَةِ الْخَبَرِ — حَتَّى بَعْدَ ثُبُوتِهِ — أَوْ عَدَمِ إِذَاعَتِهِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ أَرَتْهُ هَذِهِ الْأَنْوَارُ طَرِيقَهُ فَهُوَ الْمُوَفَّقُ، وَإِلَّا أَوْقَدْنَا لَهُ:"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ١٧١/٥."
             }
           ]
         },
@@ -5127,7 +12576,7 @@ const ALAWAIQ_DATA = {
             "*(“Jiwa orang tersebut akan berasa asing terhadap dirinya sendiri seolah-olah dia bukan dirinya lagi, dan seolah-olah ahli keluarganya, sahabat-sahabatnya, serta orang-orang yang mengasihinya bukan lagi orang-orang yang pernah dikenalinya. Ini merupakan rahsia Ilahi yang tidak tersembunyi melainkan kepada orang yang telah mati hatinya.”)*  <span class=\"fn-ref\" data-fn-id=\"195\" title=\"Ibnu al-Qayyim, Zad al-Ma'ad, jld. 3, hlm. 20.\">[195]</span>",
             "*(“Rasa takut dan dukacita sentiasa bergandingan bersama keraguan; manakala keamanan dan kegembiraan sentiasa bergandingan bersama kebebasan daripada dosa.*",
             "*Maka tiada sesiapa pun di atas muka bumi ini yang lebih berani daripada orang yang bersih daripada dosa, dan tiada sesiapa pun di atas muka bumi ini yang lebih penakut daripada orang yang diselubungi keraguan.*",
-            "*Kadar pengajaran ini kadangkala memberi manfaat kepada seorang mukmin yang celik hatinya sekiranya dia diuji dengan keterlanjuran ini, lalu dia segera bertaubat dan kembali.”)*  <span class=\"fn-ref\" data-fn-id=\"194\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 5, hlm. 171.\">[194]</span>",
+            "*Kadar pengajaran ini kadangkala memberi manfaat kepada seorang mukmin yang celik hatinya sekiranya dia diuji dengan keterlanjuran ini, lalu dia segera bertaubat dan kembali.”)*  <span class=\"fn-ref\" data-fn-id=\"194\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 5, hlm. 171.\">[194]</span>",
             "Sesungguhnya antara perkara yang paling dituntut ke atas seorang mukmin yang berakal ialah memperbanyakkan bilangan orang-orang beriman yang mengasihinya, serta mengekalkan kasih sayang mereka kepadanya sehinggalah saat kematiannya; agar mereka hadir mendirikan solat jenazah ke atasnya seraya berdoa: *“Ya Allah! Ampunkanlah orang yang masih hidup dan orang yang telah mati dalam kalangan kami. Ya Allah! Ampunkanlah kami dan ampunkanlah dia!”*",
             "Inilah perkara yang amat dibimbangkan oleh sahabat yang mulia, Ka‘b bin Malik RA yang bertaubat; ketika menggambarkan keadaan jiwanya pada hari-hari pemulauan, beliau menegaskan:",
             "*(“Tiada sesuatu pun yang lebih membimbangkan diriku selain sekiranya aku mati lalu Nabi SAW tidak mendirikan solat jenazah ke atasku, ataupun Rasulullah SAW wafat sedangkan aku berada dalam kedudukan sedemikian di sisi manusia; lalu tiada seorang pun dalam kalangan mereka yang mahu bercakap denganku dan tiada sesiapa yang sudi mendirikan solat jenazah ke atasku!”)*  <span class=\"fn-ref\" data-fn-id=\"196\" title=\"Sahih al-Bukhari, jld. 6, hlm. 88 (Kitab al-Maghazi, hadis no. 4418).\">[196]</span>",
@@ -5149,9 +12598,9 @@ const ALAWAIQ_DATA = {
             "*(Bersambung ke Muka Surat 276...)*",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "Bahkan para ulama salaf dahulu pernah memulaukan saudara kandung mereka sendiri; sama seperti yang berlaku kepada seorang tokoh ahli hadis yang sadiq lagi thiqah, Ahmad bin Harb al-Mausili raḥimahullāh:",
-            "*(“Saudara kandungnya, Ali, telah memulaukan beliau disebabkan isu lafaz al-Quran.”)*  <span class=\"fn-ref\" data-fn-id=\"199\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 1, hlm. 23/167.\">[199]</span>",
+            "*(“Saudara kandungnya, Ali, telah memulaukan beliau disebabkan isu lafaz al-Quran.”)*  <span class=\"fn-ref\" data-fn-id=\"199\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 1, hlm. 23/167.\">[199]</span>",
             "Iaitu ucapan beliau: *“Lafazku dengan al-Quran adalah makhluk”*, sekalipun ucapan ini mengandungi kemungkinan tafsiran yang boleh diterima oleh mazhab Ahli Sunnah; namun apabila beliau menzahirkannya secara terbuka pada zaman tersebar luasnya bidaah *khalq al-Quran*, saudaranya berasa bimbang lalu mengingkari ucapannya serta memulaukan dirinya.",
-            "Ibrahim bin al-Munzir al-Hizami al-Madani raḥimahullāh pula merupakan salah seorang ulama yang thiqah, bahkan merupakan sebahagian daripada guru Imam al-Bukhārī dan selainnya; namun ketika berlakunya mihnah *khalq al-Quran*, beliau bersikap lembut dan mencampuradukkan pendirian, lalu Imam Ahmad mencela tindakannya dan enggan menjawab salamnya.  <span class=\"fn-ref\" data-fn-id=\"199\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 1, hlm. 23/167.\">[199]</span>",
+            "Ibrahim bin al-Munzir al-Hizami al-Madani raḥimahullāh pula merupakan salah seorang ulama yang thiqah, bahkan merupakan sebahagian daripada guru Imam al-Bukhārī dan selainnya; namun ketika berlakunya mihnah *khalq al-Quran*, beliau bersikap lembut dan mencampuradukkan pendirian, lalu Imam Ahmad mencela tindakannya dan enggan menjawab salamnya.  <span class=\"fn-ref\" data-fn-id=\"199\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 1, hlm. 23/167.\">[199]</span>",
             "Berdasarkan contoh-contoh sebeginilah Syeikhul Islam Ibnu Taimiyah raḥimahullāh menyimpulkan keharusan tindakan pemulauan terhadap orang yang bersalah, sekalipun dia merupakan seorang yang mempunyai kelebihan dalam sudut-sudut yang lain.  <span class=\"fn-ref\" data-fn-id=\"200\" title=\"Ibnu Taimiyah, Majmu' Fatawa, jld. 10, hlm. 277.\">[200]</span>",
             "Semua perkara ini telah diperincikan oleh al-Hafiz Ibnu Hajar al-‘Asqalānī raḥimahullāh dengan huraian yang amat baik, lalu beliau menegaskan:",
             "*(“Jumhur ulama berpendapat bahawa tidak wajar diberi salam kepada orang fasik dan pelaku bidaah.”)*",
@@ -5199,7 +12648,7 @@ const ALAWAIQ_DATA = {
             {
               "id": 199,
               "number": 199,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 1, hlm. 23/167."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 23/167."
             },
             {
               "id": 200,
@@ -5210,6 +12659,207 @@ const ALAWAIQ_DATA = {
               "id": 201,
               "number": 201,
               "text": "Ibnu Hajar al-‘Asqalānī, *Fatḥ al-Bārī*, jld. 13, hlm. 278 (Cetakan al-Halabi)."
+            }
+          ],
+          "title_ar": "النُّورُ الثَّلَاثُونَ: خَوْفُ تَنَكُّرِ الْأَرْضِ وَالْمُؤْمِنِينَ لِلْخَوَالِفِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "النُّورُ الثَّلَاثُونَ كَمُحَاوَلَةٍ أَخِيرَةٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ نُورٌ تَحْذِيرِيٌّ أَحْمَرُ اللَّوْنِ يُنْذِرُ بِالْخَطَرِ الْبَالِغِ، وَيُشِيرُ إِلَى وُجُوبِ: خَوْفِ تَنَكُّرِ الْأَرْضِ وَالْمُؤْمِنِينَ لِلْخَوَالِفِ."
+            },
+            {
+              "type": "text",
+              "text": "فَكُلُّ امْرِئٍ لَاقٍ الَّذِي كَانَ قَدَّمَا، وَكُلُّ امْرِئٍ يُجْزَى بِمَا كَانَ سَاعِياً، وَجُلُّ حَصَادِ الْمَرْءِ مِنْ حَيْثُ يَزْرَعُ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ خَالَفَ الْجَمَاعَةَ فَإِنَّهُ لَنْ يَجِدَ إِلَّا وَحْشَةً، حَتَّى قَالَ كَعْبٌ التَّائِبُ رَضِيَ اللَّهُ عَنْهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(تَنَكَّرَتْ لِيَ الْأَرْضُ فَمَا هِيَ بِالَّتِي أَعْرِفُ)."
+            },
+            {
+              "type": "quote",
+              "text": "(فَتَتَنَكَّرُ لَهُ نَفْسُهُ حَتَّى مَا كَأَنَّهُ هُوَ، وَلَا كَأَنَّ أَهْلَهُ وَأَصْحَابَهُ وَمَنْ يُشْفِقُ عَلَيْهِ بِالَّذِينَ يَعْرِفُهُمْ، وَهَذَا سِرٌّ مِنَ اللَّهِ لَا يَخْفَى إِلَّا عَلَى مَنْ هُوَ مَيِّتُ الْقَلْبِ.) (٢)"
+            },
+            {
+              "type": "quote",
+              "text": "(وَالْخَوْفُ وَالْهَمُّ مَعَ الرِّيبَةِ، وَالْأَمْنُ وَالسُّرُورُ مَعَ الْبَرَاءَةِ مِنَ الذَّنْبِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَمَا فِي الْأَرْضِ أَشْجَعُ مِنْ بَرِيٍّ *** وَلَا فِي الْأَرْضِ أَخْوَفُ مِنْ مُرِيبِ"
+            },
+            {
+              "type": "quote",
+              "text": "وَهَذَا الْقَدَرُ قَدْ يَنْتَفِعُ بِهِ الْمُؤْمِنُ الْبَصِيرُ إِذَا ابْتُلِيَ بِهِ ثُمَّ رَاجَعَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّهُ لَمِمَّا يَحْرِصُ عَلَيْهِ الْمُؤْمِنُ الْعَاقِلُ أَنْ يُكْثِرَ مَنْ يُحِبُّهُ مِنَ الْمُؤْمِنِينَ وَيُدِيمَ مَحَبَّتَهُمْ لَهُ حَتَّى سَاعَةِ مَوْتِهِ، لِيُصَلُّوا عَلَى جِنَازَتِهِ فَيَقُولُوا: اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، اللَّهُمَّ اغْفِرْ لَنَا وَلَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يَحْرِصُ عَلَيْهِ كَعْبُ بْنُ مَالِكٍ التَّائِبُ رَضِيَ اللَّهُ عَنْهُ، فَإِنَّهُ وَصَفَ نَفْسِيَّتَهُ أَيَّامَ الْمُقَاطَعَةِ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(مَا مِنْ شَيْءٍ أَهَمُّ إِلَيَّ مِنْ أَنْ أَمُوتَ فَلَا يُصَلِّي عَلَيَّ النَّبِيُّ ﷺ، أَوْ يَمُوتَ رَسُولُ اللَّهِ ﷺ فَأَكُونَ مِنَ النَّاسِ بِتِلْكَ الْمَنْزِلَةِ، فَلَا يُكَلِّمُنِي أَحَدٌ مِنْهُمْ، وَلَا يُصَلِّي عَلَيَّ.) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "فَالَّذِي لَمْ تُعْجِبْهُ قَوَاعِدُنَا وَمَوَازِينُنَا وَأَنْوَارُنَا السَّابِقَةُ، وَيَتَأَوَّلُ لِخِلَافِهِ مَعَ ذَلِكَ بَعْضَ التَّأْوِيلِ، مَدْعُوٌّ إِلَى أَنْ يَرْهَبَ مُقَاطَعَتَنَا لَهُ، أَلَّا يَمُوتَ مِنْ غَيْرِ مُسْتَغْفِرٍ لَهُ مِنَ الدُّعَاةِ."
+            },
+            {
+              "type": "text",
+              "text": "ذَلِكَ أَنَّ الْفُقَهَاءَ أَجَازُوا لَنَا تَرْكَ السَّلَامِ عَلَى مُقَارِفِ الذَّنْبِ، وَتَرْكَ رَدِّ السَّلَامِ عَلَيْهِ، تَأْدِيباً لَهُ. وَخَلْعُ الْبَيْعَةِ، وَنَكْثُ الْعَهْدِ، مِنْ أَكْبَرِ الذُّنُوبِ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، يَجِبُ أَنْ نُوقِعَ هَذِهِ الْعُقُوبَةَ بِحَذَرٍ بَالِغٍ، وَبِأَمْرِ الْأَمِيرِ لَا بِمُبَادَرَةِ مِنَ الْأَتْبَاعِ، وَلَكِنَّ الْفِقْهَ أَجَازَهَا اسْتِثْنَاءً مِنَ الْأَمْرِ بِإِفْشَاءِ السَّلَامِ، لِتَعَلُّقِهَا بِمَعْنَى الرَّدْعِ وَالتَّأْدِيبِ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ أَبُو دَاوُدَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا كَانَتِ الْهِجْرَةُ لِلَّهِ فَلَيْسَ مِنْ هَذَا شَيْءٌ، وَإِنَّ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ غَطَّى وَجْهَهُ عَنْ رَجُلٍ.)"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَابْنُ عُمَرَ هَجَرَ ابْناً لَهُ إِلَى أَنْ مَاتَ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ خَصَّصَ الْبُخَارِيُّ أَكْثَرَ مِنْ بَابٍ فِي صَحِيحِهِ لِبَيَانِ جَوَازِ ذَلِكَ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَابُ: هَلْ لِلْإِمَامِ أَنْ يَمْنَعَ الْمُجْرِمِينَ وَأَهْلَ الْمَعْصِيَةِ مِنَ الْكَلَامِ مَعَهُ وَالزِّيَارَةِ وَنَحْوِهِ؟) (٢)"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ أَوْرَدَ حَدِيثَ الثَّلَاثَةِ الَّذِينَ خُلِّفُوا كَجَوَابٍ عَلَى سُؤَالِهِ، تَدْلِيلاً عَلَى الْجَوَازِ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَالَ أَيْضاً:"
+            },
+            {
+              "type": "quote",
+              "text": "(بَابُ مَا يَجُوزُ مِنَ الْهِجْرَانِ لِمَنْ عَصَى.) (٣)"
+            },
+            {
+              "type": "text",
+              "text": "وَأَوْرَدَ حَدِيثَ الثَّلَاثَةِ أَيْضاً."
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَى ذَلِكَ مَضَى فِعْلُ الْعُلَمَاءِ، وَعَلَى الْأَخَصِّ هَجْرُهُمْ لِمَنْ يَبْتَدِعُ."
+            },
+            {
+              "type": "text",
+              "text": "بَلْ كَانُوا يَهْجُرُونَ أَشِقَّاءَهُمْ، كَمَا حَدَثَ لِلْمُحَدِّثِ الصَّدُوقِ الثِّقَةِ أَحْمَدَ بْنِ حَرْبٍ الْمَوْصِلِيِّ، إِذْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(هَجَرَهُ أَخُوهُ عَلِيٌّ لِمَسْأَلَةِ اللَّفْظِ) (١)"
+            },
+            {
+              "type": "text",
+              "text": "أَيْ لِقَوْلِهِ: لَفْظِي بِالْقُرْآنِ مَخْلُوقٌ، مَعَ أَنَّ قَوْلَهُ هَذَا تَحْتَمِلُهُ مَذَاهِبُ أَهْلِ السُّنَّةِ، وَلَكِنَّ جَهْرَهُ بِهِ فِي وَقْتٍ شَاعَتْ فِيهِ بِدْعَةُ خَلْقِ الْقُرْآنِ أَجْفَلَ أَخَاهُ فَأَنْكَرَ عَلَيْهِ وَهَجَرَهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَانَ إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ الْمَدَنِيُّ مِنْ ثِقَاتِ الْعُلَمَاءِ، وَمِنْ شُيُوخِ الْبُخَارِيِّ وَغَيْرِهِ، وَلَكِنَّهُ أَثْنَاءَ مِحْنَةِ خَلْقِ الْقُرْآنِ لَانَ وَخَلَطَ، فَذَمَّهُ أَحْمَدُ، وَلَمْ يَرُدَّ عَلَيْهِ السَّلَامَ. (٢)"
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ مِثْلِ هَذَا اسْتَلَّ ابْنُ تَيْمِيَّةَ مَشْرُوعِيَّةَ الْهَجْرِ لِلْمُخْطِئِ وَإِنْ كَانَ مِنْ أَهْلِ الْفَضْلِ فِي جَوَانِبَ أُخْرَى. (٣)"
+            },
+            {
+              "type": "text",
+              "text": "وَكُلُّ هَذَا مِمَّا فَصَّلَهُ الْحَافِظُ ابْنُ حَجَرٍ بِتَفْصِيلٍ جَيِّدٍ، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(ذَهَبَ الْجُمْهُورُ إِلَى أَنَّهُ لَا يُسَلَّمُ عَلَى الْفَاسِقِ وَلَا الْمُبْتَدِعِ.)"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَقَالَ الْمُهَلَّبُ — أَحَدُ شُرَّاحِ الْبُخَارِيِّ —: تَرْكُ السَّلَامِ عَلَى أَهْلِ الْمَعَاصِي سُنَّةٌ مَاضِيَةٌ، وَبِهِ قَالَ كَثِيرٌ مِنْ أَهْلِ الْعِلْمِ فِي أَهْلِ الْبِدَعِ، وَخَالَفَ فِي ذَلِكَ جَمَاعَةٌ.)\n(وَأُلْحِقَ بَعْضُ الْحَنَفِيَّةِ بِأَهْلِ الْمَعَاصِي مَنْ يَتَعَاطَى خَوَارِمَ الْمُرُوءَةِ، كَكَثْرَةِ الْمِزَاحِ وَاللَّهْوِ وَفُحْشِ الْقَوْلِ وَالْجُلُوسِ فِي الْأَسْوَاقِ لِرُؤْيَةِ مَنْ يَمُرُّ مِنَ النِّسَاءِ، وَنَحْوِ ذَلِكَ. وَحَكَى ابْنُ رُشْدٍ قَالَ: قَالَ مَالِكٌ: لَا يُسَلَّمُ عَلَى أَهْلِ الْأَهْوَاءِ. قَالَ ابْنُ دَقِيقِ الْعِيدِ: وَيَكُونُ ذَلِكَ عَلَى سَبِيلِ التَّأْدِيبِ لَهُمْ، وَالتَّبَرِّي مِنْهُمْ.)"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ قَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَقَالَ النَّوَوِيُّ: وَأَمَّا الْمُبْتَدِعُ وَمَنِ اقْتَرَفَ ذَنْباً عَظِيماً وَلَمْ يَتُبْ مِنْهُ فَلَا يُسَلَّمُ عَلَيْهِمْ وَلَا يُرَدُّ عَلَيْهِمُ السَّلَامُ، كَمَا قَالَ جَمَاعَةٌ مِنْ أَهْلِ الْعِلْمِ. وَاحْتَجَّ الْبُخَارِيُّ لِذَلِكَ بِقِصَّةِ كَعْبِ بْنِ مَالِكٍ.)"
+            },
+            {
+              "type": "text",
+              "text": "قَالَ (وَهُوَ مِمَّا يَخُصُّ بِهِ عُمُومُ الْأَمْرِ بِإِفْشَاءِ السَّلَامِ عِنْدَ الْجُمْهُورِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ تَرْكُ الْجَمَاعَةِ وَالنِّزَاعُ مَعَهَا وَعِصْيَانُ أَوَامِرِهَا بِأَقَلَّ مِنْ هَذِهِ الذُّنُوبِ الَّتِي ذَكَرَهَا جُمْهُورُ الْفُقَهَاءِ. وَالتَّحَلُّلُ مِنَ الْوَفَاءِ بِبَيْعَةٍ وَاجِبَةٍ مِنْ أَكْبَرِ خَوَارِمِ الْمُرُوءَةِ فَوْقَ كَوْنِهِ حَرَاماً."
+            },
+            {
+              "type": "text",
+              "text": "فَانْظُرْ لِنَفْسِكَ أَيُّهَا الْمُخَالِفُ."
+            },
+            {
+              "type": "text",
+              "text": "إِنْ كُنْتَ تَتَأَوَّلُ لِنَفْسِكَ وَتَأْبَى التَّغَافُرَ وَالِالْتِفَاتَ إِلَى عَيْبِ النَّفْسِ، وَتَلْزَمُ النَّجْوَى، وَالْجَدَلَ، وَلَا تَقِيسُ حَالَكَ عَلَى التَّعَرُّبِ بَعْدَ الْهِجْرَةِ، وَلَا تُرِيدُ الِاتِّعَاظَ بِالتَّارِيخِ، وَلَا تَتَّقِي طَبَائِعَ آخِرِ الزَّمَانِ، فَهَلَّا تَرْفُقُ بِحَالِكَ إِزَاءَ مُؤْمِنِينَ سَوْفَ لَا يُسَلِّمُونَ عَلَيْكَ وَلَا يَسْتَغْفِرُونَ عَلَى جِنَازَتِكَ يَوْمَ مَوْتِكَ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَاحْفَظْ مَصْلَحَتَكَ، وَتَوَاضَعْ، وَامْشِ مَعَ الْقَافِلَةِ، نَحْفَظْ لَكَ حَقَّكَ مَا دُمْتَ حَيّاً، وَنُوصِلْكَ إِلَى قَبْرِكَ بِاسْتِغْفَارٍ، وَلَا نَدَعِ النَّائِحَةَ الْمُسْتَأْجَرَةَ تَنْفَرِدُ بِنَعْيِكَ!"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "زَادُ الْمَعَادِ ٢٠/٣."
+            },
+            {
+              "number": 2,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٨٨/٦."
+            },
+            {
+              "number": 3,
+              "text": "سُنَنُ أَبِي دَاوُدَ ٥٧٧/٢."
+            },
+            {
+              "number": 4,
+              "text": "صَحِيحُ الْبُخَارِيِّ ١٠٢/٩، ٢٦/٨."
+            },
+            {
+              "number": 5,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ٢٣/١، ١٦٧."
+            },
+            {
+              "number": 6,
+              "text": "مَجْمُوعُ فَتَاوَى ابْنِ تَيْمِيَّةَ ٢٧٧/١٠."
+            },
+            {
+              "number": 7,
+              "text": "فَتْحُ الْبَارِي طَبْعَةُ الْحَلَبِيِّ ٢٧٨/١٣."
             }
           ]
         }
@@ -5228,7 +12878,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 191,
           "number": 191,
-          "text": "*Ibid, *op.cit.*.*, jld. 6, hlm. 3021."
+          "text": "*Ibid.*, jld. 6, hlm. 3021."
         },
         {
           "id": 192,
@@ -5268,7 +12918,7 @@ const ALAWAIQ_DATA = {
         {
           "id": 199,
           "number": 199,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 1, hlm. 23/167."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 1, hlm. 23/167."
         },
         {
           "id": 200,
@@ -5295,7 +12945,7 @@ const ALAWAIQ_DATA = {
         {
           "id": "c22_s0",
           "title": "Pengenalan & Permulaan: BAB 21: KEBANGKITAN ORANG YANG TERSADUNG",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "Telah sampai khabar kepada kita bahawa seorang tokoh zahid sering menyampaikan wasiat dan nasihat kepada para sahabatnya. Setiap hari beliau menceritakan kepada mereka pelbagai cebisan pengalaman hidupnya serta renungannya terhadap watak jiwa manusia.",
             "Pada suatu hari, apabila beliau selesai menyampaikan bicaranya, seorang tokoh terkemuka dalam kalangan sahabatnya memohon: *“Alangkah baiknya sekiranya tuan meringkaskan maksud ajaran tuan dalam satu ungkapan padat yang dapat menjadi slogan panduan hidup bagi kami!”*",
@@ -5317,31 +12967,96 @@ const ALAWAIQ_DATA = {
             "Sebagai mematuhi wasiat syeikh yang mulia yang pernah memberi peringatan kepada Imam al-Banna sejak hari-hari terawal dakwah lagi, iaitu mengenai:",
             "*(“Orang soleh yang tidak menghormati disiplin peraturan dan tidak menghargai erti ketaatan; sesungguhnya orang sebegini memberi manfaat jika bersendirian dan berdaya cipta dalam kerja secara individu, namun dia merosakkan jiwa jemaah: dia memperdayakan jemaah dengan kesolehannya, dan memecah-belahkannya dengan perselisihannya.”)*",
             "Beliau berkata lagi:",
-            "*(“Jika engkau mampu memanfaatkan dirinya dalam keadaan dia berada jauh di luar saf, maka lakukanlah. Jika tidak, saf akan rosak dan kacau-bilau. Apabila orang ramai melihat seseorang berada di luar saf, mereka tidak akan berkata: ‘Seorang telah keluar.’ Sebaliknya mereka akan berkata: ‘Saf itu bengkok.’ Oleh itu, berwaspadalah terhadap perkara ini dengan sepenuh-penuh kewaspadaan.”)*  <span class=\"fn-ref\" data-fn-id=\"202\" title=\"Hasan al-Banna, Muzakkirat al-Da'wah wa al-Da'iyah, hlm. 88.\">[202]</span>",
+            "*(“Jika engkau mampu memanfaatkan dirinya dalam keadaan dia berada jauh di luar saf, maka lakukanlah. Jika tidak, saf akan rosak dan kacau-bilau. Apabila orang ramai melihat seseorang berada di luar saf, mereka tidak akan berkata: ‘Seorang telah keluar.’ Sebaliknya mereka akan berkata: ‘Saf itu bengkok.’ Oleh itu, berwaspadalah terhadap perkara ini dengan sepenuh-penuh kewaspadaan.”)*  <span class=\"fn-ref\" data-fn-id=\"202\" title=\"Hasan al-Banna, Mudhakkirāt al-Da'wah wa al-Da'iyah, hlm. 88.\">[202]</span>",
             "Maka ini bagi orang soleh yang tidak menghormati peraturan, lalu bagaimana pula keadaannya sekiranya dia didorong oleh runtunan hawa nafsu?"
           ],
           "footnotes": [
             {
               "id": 202,
               "number": 202,
-              "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 88."
+              "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 88."
+            }
+          ],
+          "title_ar": "نَهْضَةُ الْعَاثِرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "بَلَغَنَا أَنَّ زَاهِداً كَانَ كَثِيرَ الْوَصِيَّةِ وَالنُّصْحِ لِأَصْحَابِهِ، يَرْوِي لَهُمْ كُلَّ يَوْمٍ طَرَفاً مِنْ تَجَارِبِهِ فِي الْحَيَاةِ، وَتَأَمُّلَاتِهِ فِي طَبَائِعِ النُّفُوسِ، فَلَمَّا انْهَى حَدِيثَهُ ذَاتَ يَوْمٍ قَالَ لَهُ مُقَدَّمُ أَصْحَابِهِ: لَوْ أَوْجَزْتَ أَيُّهَا الشَّيْخُ مَعْنَاكَ فِي جُمْلَةٍ تَكُونُ لَنَا شِعَاراً!"
+            },
+            {
+              "type": "text",
+              "text": "فَقَالَ الشَّيْخُ: نَعَمْ، أَفْعَلُ."
+            },
+            {
+              "type": "text",
+              "text": "فَقَامَ، وَكَتَبَ عَلَى الْجِدَارِ الَّذِي يَجْلِسُونَ عِنْدَهُ، بِخَطٍّ كَبِيرٍ:"
+            },
+            {
+              "type": "quote",
+              "text": "(لَا تَمْضُوا فِي طَرِيقِ الْيَأْسِ، فَفِي الْكَوْنِ آمَالٌ.\nوَلَا تَتَّجِهُوا نَحْوَ الظُّلُمَاتِ، فَفِي الْكَوْنِ شُمُوسٌ.)"
+            },
+            {
+              "type": "text",
+              "text": "ثُمَّ انْصَرَفَ.\nفَكَانَتِ الشِّعَارَ."
+            },
+            {
+              "type": "text",
+              "text": "حِكْمَةٌ تَضَعُ نَفْسَهَا أَمَامَنَا مَعَ انْتِهَاءِ اسْتِعْرَاضِنَا لِلْأَنْوَارِ الثَّلَاثِينَ الْمُخْتَارَةِ، تُشِيرُ إِلَى الِاكْتِشَافِ الَّذِي لَا بُدَّ أَنْ يَصِلَ إِلَيْهِ كُلُّ مُشْتَغِلٍ بِتَرْبِيَةِ النُّفُوسِ وَمُعَامِلٍ لَهَا."
+            },
+            {
+              "type": "text",
+              "text": "حَقِيقَةٌ يَرَاهَا الْجَمِيعُ:"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ بَعْضَ النُّفُوسِ تَسْتَلِذُّ الْيَأْسَ، وَتَعْشَقُ الظَّلَامَ، لَكِنَّ الْأَمَلَ مِنْ حَوْلِهَا وَاسِعٌ، وَالنُّورَ غَامِرٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِذَلِكَ وَجَبَتْ هَذِهِ الرَّبْتَةُ الْخَفِيفَةُ عَلَى كَتِفِ الْمُطْرِقِ الْمُطَأْطِئِ الْمُلْتَفِتِ، تُنَبِّهُهُ إِلَى سَكِينَةٍ قَرِيبَةٍ مِنْهُ لَوْ تَنَاوَشَ، وَهَالَةٍ جَمِيلَةٍ فَوْقَهُ لَوْ رَفَعَ رَأْسَهُ وَنَظَرَ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَلْ أَسْطَعُ مِنْ هَالَةِ شَمْسِ هَذِهِ الدَّعْوَةِ الَّتِي هُوَ فِيهَا، وَأَنْصَعُ بَيَاضاً، وَأَشَدُّ لَأْلَأَةً؟\nبِدَايَةُ شَجَاعَةٍ مَلَأَتِ الْفَرَاغَ.\nوَفِكْرٌ اتِّبَاعِيٌّ لَمْ تُدَنِّسْهُ بِدْعَةٌ أَوْ فَلْسَفَةٌ.\nوَشَبَابٌ حَفِظَتْهُ مِنَ الضَّيَاعِ.\nوَجِهَادُ الْيَهُودِ وَالْإِنْكِلِيزِ.\nوَمِحَنٌ تَجَدَّدَتْ فِيهَا سُنَنُ الثَّبَاتِ.."
+            },
+            {
+              "type": "text",
+              "text": "وَنَصْرٌ مِنْ بَعْدِ كُلِّ ذَلِكَ يُنَادِي، مَا كَانَ يَوْماً مَا بَعِيداً، وَلَكِنِ اشْتَرَطَ أَنْ تُمَدَّ لَهُ يَدُ الْعَامِلِينَ وَتَسْعَى إِلَيْهِ صُفُوفُ الْمُنْتَظِمِينَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمَنْ لَمْ يَرَ كُلَّ هَذِهِ الشُّمُوسِ: تَرَكْنَاهُ إِلَى ظَلَامِهِ وَإِنْ كَانَ عَفِيفاً طَاهِرَ الْجَوَارِحِ، حِفْظاً لِسُمْعَةِ الصَّفِّ الْمُسْتَقِيمِ السَّائِرِ، وَاتِّبَاعاً لِوَصِيَّةِ ذَلِكَ الشَّيْخِ الْفَاضِلِ الَّذِي حَذَّرَ الْإِمَامَ الْبَنَّا، مُنْذُ أَوَّلِ أَيَّامِ الدَّعْوَةِ، مِنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الصَّالِحِ الَّذِي لَا يَحْتَرِمُ النِّظَامَ وَلَا يُقَدِّرُ مَعْنَى الطَّاعَةِ، فَإِنَّ هَذَا يَنْفَعُ مُنْفَرِداً، وَيُنْتِجُ فِي الْعَمَلِ وَحْدَهُ، وَلَكِنَّهُ يُفْسِدُ نُفُوسَ الْجَمَاعَةِ: يُغْرِيهَا بِصَلَاحِهِ، وَيُفَرِّقُهَا بِخِلَافِهِ.)\nقَالَ (فَإِنِ اسْتَطَعْتَ أَنْ تَسْتَفِيدَ مِنْهُ وَهُوَ بَعِيدٌ عَنِ الصُّفُوفِ فَافْعَلْ، وَإِلَّا فَسَدَ الصَّفُّ وَاضْطَرَبَ. وَالنَّاسُ إِذَا رَأَوْا وَاحِداً خَارِجَ الصَّفِّ لَا يَقُولُونَ: خَرَجَ وَاحِدٌ. وَلَكِنْ يَقُولُونَ: صَفٌّ أَعْوَجُ.\nفَاحْتَرِسْ مِنْ هَذَا كُلَّ الِاحْتِرَاسِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَهَذَا إِذَا كَانَ صَالِحاً لَا يَحْتَرِمُ النِّظَامَ، فَكَيْفَ بِهِ إِنْ كَانَتْ تُسَيِّرُهُ الشَّهَوَاتُ؟"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مُذَكِّرَاتُ الدَّعْوَةِ وَالدَّاعِيَةِ / ٨٨."
             }
           ]
         },
         {
           "id": "c22_s1",
           "title": "Akal yang Ditumbangkan oleh Hawa Nafsu!",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "### عَقْلٌ تَصْرَعُهُ الشَّهْوَةُ !",
             "Urusan ini menjadi jauh lebih gawat ketika itu, iaitu ketika hati-hati kehilangan kesedarannya dan akal-akal kehilangan timbangan pertimbangannya.",
             "Bagi memberi amaran terhadap bahaya keadaan sebegini, al-Wazir al-Faqih Ibnu Hubairah al-Dauri raḥimahullāh telah menarik perhatian kita seraya berpesan:",
-            "*(“Berwaspadalah kamu terhadap tempat-tempat tumbangnya akal fikiran ketika membara dan memuncaknya hawa nafsu.”)*  <span class=\"fn-ref\" data-fn-id=\"203\" title=\"Ibnu Rajab al-Hanbali, Zail Tabaqat al-Hanabilah, jld. 1, hlm. 275.\">[203]</span>",
+            "*(“Berwaspadalah kamu terhadap tempat-tempat tumbangnya akal fikiran ketika membara dan memuncaknya hawa nafsu.”)*  <span class=\"fn-ref\" data-fn-id=\"203\" title=\"Ibnu Rejab al-Hanbali, Dhayl Tabaqat al-Hanabilah, jld. 1, hlm. 275.\">[203]</span>",
             "Beliau menamakannya sebagai: *masra' al-'aql* (tempat tumbangnya akal), bagi menunjukkan bahawa maksud beliau melangkaui sekadar rebahnya jasad akibat perzinaan dan seumpamanya; bahkan beliau memaksudkan perkara yang wujud di sana berupa ketagihan kepimpinan (*hubb al-riyasah*), hawa nafsu, serta keinginan memenangkan diri sendiri (*al-intisar li al-nafs*), yang menyebabkan akal fikiran kehilangan fitrah asalnya yang sepatutnya mendorongnya untuk mencari kemaslahatan dan menolak kerosakan.",
             "Orang yang tewas rebah di tangan hawa nafsu tidak lagi memadai baginya sekadar tepukan lembut yang kita berikan ke atas bahu orang yang berputus asa; sebaliknya dia memerlukan satu goncangan kuat berupa teguran celaan yang dapat mengejutkannya daripada lena tidur yang panjang.",
             "فَمَنْ يَلْقَ خَيْرًا: يَحْمَدِ النَّاسُ أَمْرَهُ  \nوَمَنْ يَغْوَ: لَا يَعْدَمْ عَلَى الغَيِّ لَائِمَا",
             "*Sesiapa yang beroleh kebaikan, manusia akan memuji urusannya;*  \n*Dan sesiapa yang menyimpang, pasti tidak akan sunyi daripada orang yang mencelanya.*",
-            "Atau boleh dikatakan: dia memerlukan nasihat yang terus terang (*al-nashihah al-sharihah*), yang mana disebabkan ketegasan keterusterangannya, sebahagian orang melihatnya sebagai satu kekerasan.",
+            "Atau boleh dikatakan: dia memerlukan nasihat yang terus terang (*al-naṣīḥah al-ṣarīḥah*), yang mana disebabkan ketegasan keterusterangannya, sebahagian orang melihatnya sebagai satu kekerasan.",
             "Keterusterangan ini, di sisi insan yang memiliki akal dan keimanan, bukanlah sesuatu yang patut diingkari terhadap kita, dan bukanlah dianggap di sisinya sebagai satu bentuk permusuhan terhadap dirinya. Sebaliknya, ia lahir daripada kesempurnaan rasa kasih dan belas kasihan terhadapnya. Sesungguhnya syaitan mengalir di dalam tubuh anak Adam mengikut aliran darah. Kadangkala syaitan berjaya menguasai seorang da‘i dalam suasana kekaburan syubhat sehingga menghilangkan keseimbangannya; maka selepas itu dia amat memerlukan nasihat dan peringatan terhadap neraca pertimbangan yang benar.",
             "Oleh sebab itulah, sebaik-baik para da‘i ialah mereka yang paling bersedia mencurahkan nasihat, dan mereka yang paling...",
             "...banyak menyebarkannya. Setaraf dengan darjat mereka ini ialah: mereka yang paling mampu menanggung ketegasan nasihat, serta paling bersedia menerimanya dengan hati yang lapang."
@@ -5350,14 +13065,63 @@ const ALAWAIQ_DATA = {
             {
               "id": 203,
               "number": 203,
-              "text": "Ibnu Rajab al-Hanbali, *Zail Tabaqat al-Hanabilah*, jld. 1, hlm. 275."
+              "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 275."
+            }
+          ],
+          "title_ar": "عَقْلٌ تَصْرَعُهُ الشَّهْوَةُ!",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "عَقْلٌ تَصْرَعُهُ الشَّهْوَةُ!"
+            },
+            {
+              "type": "text",
+              "text": "الْخَطْبُ أَعْظَمُ حِينَ ذَاكَ، حَيْثُ تَتَعَطَّلُ الْقُلُوبُ عَنْ وَعْيِهَا، وَالْعُقُولُ عَنْ مَوَازِينِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَلِأَخْطَارِ مِثْلِ هَذِهِ الْحَالَةِ: لَفَتَ الْفَقِيهُ الْوَزِيرُ الْعَبَّاسِيُّ ابْنُ هُبَيْرَةَ الدُّورِيُّ أَنْظَارَنَا، فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(احْذَرُوا مَصَارِعَ الْعُقُولِ، عِنْدَ الْتِهَابِ الشَّهَوَاتِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَسَمَّاهُ: مَصْرَعَ الْعَقْلِ، لِلدَّلَالَةِ عَلَى أَنَّ مُرَادَهُ يَتَجَاوَزُ مُجَرَّدَ مَصْرَعِ الْبَدَنِ بِالزِّنَا وَأَمْثَالِهِ، وَأَنَّهُ يَعْنِي مَا هُنَالِكَ مِنْ حُبِّ رِيَاسَةٍ، وَهَوىً وَانْتِصَارٍ لِلنَّفْسِ، تَفْقِدُ الْعُقُولُ مَعَهَا فِطْرَتَهَا الَّتِي تَسُوقُهَا إِلَى تَحَرِّي الْمَصَالِحِ وَدَرْءِ الْمَفَاسِدِ."
+            },
+            {
+              "type": "text",
+              "text": "وَصَرِيعُ الشَّهْوَةِ لَا تَنْفَعُ مَعَهُ مُجَرَّدُ تِلْكَ الرَّبْتَةِ الَّتِي رَبَتْنَاهَا عَلَى كَتِفِ الْيَائِسِ، وَإِنَّمَا يَحْتَاجُ إِلَى هَزَّةٍ، فِي لَوْمٍ يُوقِظُهُ مِنْ سِنَةِ النَّوْمِ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَمَنْ يَلْقَ خَيْراً: يَحْمَدِ النَّاسُ أَمْرَهُ *** وَمَنْ يَغْوِ: لَا يَعْدَمْ عَلَى الْغَيِّ لَائِمَا"
+            },
+            {
+              "type": "text",
+              "text": "أَوْ قُلْ: يَحْتَاجُ إِلَى النَّصِيحَةِ الصَّرِيحَةِ، وَالَّتِي لِصَرَاحَتِهَا يَرَاهَا الْبَعْضُ غَلِيظَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَتْ هَذِهِ الصَّرَاحَةُ عِنْدَ ذِي اللُّبِّ وَالْإِيمَانِ مِمَّا يُنْكَرُ عَلَيْنَا، وَهِيَ عِنْدَهُ مِنَ الْعُدْوَانِ عَلَيْهِ، بَلْ هِيَ مِنْ تَمَامِ الْحُبِّ لَهُ وَالشَّفَقَةِ عَلَيْهِ، فَإِنَّ الشَّيْطَانَ يَجْرِي مِنِ ابْنِ آدَمَ مَجْرَى الدَّمِ، وَرُبَّمَا يَتَغَلَّبُ شَيْطَانٌ عَلَى دَاعِيَةٍ فِي ظَرْفِ شُبْهَةٍ فَيُفْقِدُهُ اتِّزَانَهُ، فَهُوَ بِحَاجَةٍ مِنْ بَعْدُ إِلَى نُصْحٍ وَتَذْكِيرٍ بِالْمَوَازِينِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ هُنَا كَانَ خَيْرُ الدُّعَاةِ: أَبْذَلَهُمْ لِلنَّصِيحَةِ، وَأَكْثَرَهُمْ إِذَاعَةً بِهَا. وَيُقَارِنُهُ فِي دَرَجَتِهِ: أَحْمَلَهُمْ لِغِلْظَةِ النَّصِيحَةِ، وَأَعْظَمَهُمْ قَبُولاً لَهَا."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "ذَيْلُ طَبَقَاتِ الْحَنَابِلَةِ ٢٧٥/١."
             }
           ]
         },
         {
           "id": "c22_s2",
           "title": "Dua Pucuk Surat",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "### رِسَالَتَانِ",
             "Pernah berlaku pada suatu ketika dahulu, satu kisah nasihat melalui sepucuk surat daripada seorang da‘i yang amat baik, yang disambut pula dengan kisah kesedaran dan permohonan maaf daripada seekor kuda tangkas yang pernah tersadung (*jawad kanat lahu kabwah*).",
@@ -5450,12 +13214,265 @@ const ALAWAIQ_DATA = {
               "number": 205,
               "text": "*Sahih al-Jami' al-Saghir* oleh al-Albani, jld. 1, hlm. 382 (hadis no. 1185)."
             }
+          ],
+          "title_ar": "رِسَالَتَانِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "رِسَالَتَانِ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ كَانَتْ يَوْماً مَا قِصَّةُ نُصْحٍ، عَبْرَ رِسَالَةٍ، مِنْ صَاحِبِ خَيْرٍ مِنْ هَؤُلَاءِ الدُّعَاةِ، قَابَلَتْهَا قِصَّةُ صَحْوَةٍ وَاعْتِذَارٍ، مِنْ جَوَادٍ كَانَتْ لَهُ كَبْوَةٌ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي الْقَصَصِ لِأُولِي الْقُلُوبِ الْحَيَّةِ مَوَاعِظُ وَعِبَرٌ، وَرُبَّمَا تُنَبِّهُ مُخْطِئاً إِذَا رُوِيَتْ لَهُ، فَيَكُونُ لَهُ فِيهَا بَعْضُ مُزْدَجَرٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَبْدَأُ الْقِصَّةُ بِهَفْوَةٍ مِنْ دَاعِيَةٍ، بَعْدَ دَهْرٍ مِنَ الْحُبِّ، يَتْرُكُ مَعَهَا الْجَمَاعَةَ، وَيَخْلَعُ الْبَيْعَةَ وَيَنْشُرُ قِيلاً وَقَالاً، فَيُعَاقِبُهُ أَمِيرُهُ، وَيُعَاتِبُهُ، وَيُذَكِّرُهُ بِتَفَاهَةِ الدُّنْيَا، وَيَكْتُبُ إِلَيْهِ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ."
+            },
+            {
+              "type": "quote",
+              "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى خَاتَمِ الْأَنْبِيَاءِ.\nأَمَّا بَعْدُ أَيُّهَا الْأَخُ هَدَانَا اللَّهُ وَإِيَّاكَ."
+            },
+            {
+              "type": "quote",
+              "text": "فَإِنَّهُ مِمَّا أَدْرَكْنَا مِنْ كَلَامِ السَّلَفِ الْأَوَّلِ أَنَّ اللَّهَ تَعَالَى إِذَا أَرَادَ بِعَبْدٍ مِنْ عِبَادِهِ خَيْراً: جَعَلَ فِيهِ ثَلَاثَ خِصَالٍ:\nالْفِقْهَ فِي الدِّينِ.\nوَالزَّهَادَةَ فِي الدُّنْيَا.\nوَالْبَصَرَ بِعُيُوبِهِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَأَوَدُّ أَنْ نَتَصَارَحَ الْيَوْمَ وَنَتَكَاشَفَ، لَعَلَّ اللَّهَ يَجْعَلُ لَكَ بَعْدَ ذَلِكَ مِنْ أَمْرِكَ رَشَداً وَيُسْراً، فَتَرْجِعَ إِلَى سِرْبِكَ، وَتَحْفَظَ ذَخِيرَةً أَسْلَفْتَهَا مِنْ ضَيَاعٍ يُهَدِّدُهَا."
+            },
+            {
+              "type": "quote",
+              "text": "أَدْعُوكَ إِلَى أَنْ تَرْجِعَ بِذَاكِرَتِكَ إِنِ اسْتَطَعْتَ إِلَى أَوَّلِ هَذَا الْخِلَافِ الَّذِي تُدَنْدِنُ فِيهِ، وَأَنْ تُخْبِرَ قَلْبَكَ بِصِدْقٍ عَمَّا سَتَرَى."
+            },
+            {
+              "type": "quote",
+              "text": "سَتَرَى أَنَّ بِدَايَةَ مَا تُلِحُّ فِيهِ كَانَتْ كَلِمَةَ هَمْسٍ، وَضَعَهَا وَاضِعٌ فِي أُذُنِكَ، فَغَلَى بِهَا صَدْرُكَ."
+            },
+            {
+              "type": "quote",
+              "text": "وَمَا إِخَالُكَ تَسْتَطِيعُ نِسْبَةَ شَيْءٍ مِنَ الِاجْتِهَادِ فِي أُمُورِ الدَّعْوَةِ مِمَّا تُخَالِفُنَا فِيهِ إِلَى نَفْسِكَ قَبْلَ تِلْكَ الْهَمْسَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "أَفَتَرْضَى أَنْ تَسْلُبَ ذَاتَكَ اسْتِقْلَالَهَا بِهَذِهِ الْبَسَاطَةِ، ثُمَّ يَضِيقَ صَدْرُكَ إِنْ ذَكَّرْنَاكَ وَعَاتَبْنَاكَ؟"
+            },
+            {
+              "type": "quote",
+              "text": "كَلَّا أَيُّهَا الْأَخُ، كَلَّا."
+            },
+            {
+              "type": "poetry",
+              "text": "فَمِنْ أَجْلِ وَاشٍ كَاشِحٍ بِنَمِيمَةٍ *** مَشَى بَيْنَنَا صَدَّقْتَهُ لَمْ تَكْذِبِ\nوَقَطَعْتَ حَبْلَ الْوَصْلِ مِنَّا، وَمَنْ يُطِعْ *** بِذِي وُدِّهِ قَوْلَ الْمُحَرِّشِ: يَعْتَبِ"
+            },
+            {
+              "type": "quote",
+              "text": "بَلْ لَا بُدَّ عِنْدَنَا مِنْ هَذَا الْعَتْبِ، وَلَا نُسَلِّمُكَ لِشَيْطَانِكَ بِسُرْعَةٍ."
+            },
+            {
+              "type": "quote",
+              "text": "وَأَخْبِرْنِي:"
+            },
+            {
+              "type": "poetry",
+              "text": "بِأَيِّ سِنَانٍ تَطْعَنُ الْقَوْمَ بَعْدَمَا *** نَزَعْتَ سِنَاناً مِنْ قَنَاتِكَ مَاضِياً؟"
+            },
+            {
+              "type": "quote",
+              "text": "فَأَنْتَ قَدْ نَزَعْتَ رَابِطَةَ الْعَمَلِ الْجَمَاعِيِّ مِنْ قَنَاتِكَ، وَهِيَ لَيْسَتْ سِنَاناً مَاضِياً فَحَسْبُ، بَلْ كُلَّ سِلَاحِكَ الَّذِي تَصُولُ بِهِ وَتَجُولُ."
+            },
+            {
+              "type": "quote",
+              "text": "أَفَتَخْدَعُ نَفْسَكَ؟"
+            },
+            {
+              "type": "poetry",
+              "text": "وَكَيْفَ تَرَى فِي عَيْنِ صَاحِبِكَ الْقَذَى *** وَيَخْفَى قَذَى عَيْنَيْكَ وَهُوَ عَظِيمُ؟"
+            },
+            {
+              "type": "quote",
+              "text": "فَتُحَاسِبُنَا عَنْ صَغَائِرَ لَا يَخْلُو مِنْهَا مُجْتَهِدٌ، وَلَوْ شِئْنَا أَنْ نُذَكِّرَكَ بِنَقْصٍ بَعْدَ نَقْصٍ بَدَرَ مِنْكَ لَأَسْكَتْنَاكَ!"
+            },
+            {
+              "type": "quote",
+              "text": "وَلَكِنَّا لَسْنَا بِحَاجَةٍ إِلَى أَنْ نَرْوِيَ سَوَابِقَ بُرُودِكَ."
+            },
+            {
+              "type": "quote",
+              "text": "وَإِنَّمَا نَقُولُ: أَنَّى اعْتَرَاكَ لَمَّا خَالَفْتَنَا هَذَا الدَّأْبُ الْوَاضِحُ؟"
+            },
+            {
+              "type": "poetry",
+              "text": "هَلَّا تَنَاهَيْتَ وَكُنْتَ امْرَأً *** يَزْجُرُكَ الْمُرْشِدُ وَالنَّاصِحُ!"
+            },
+            {
+              "type": "quote",
+              "text": "أَوَلَا تَرَى مَا أَنْتَ فِيهِ مِنَ الِافْتِتَانِ: إِنْقَاصاً لِعَدَدِ الْعَامِلِينَ، وَتَوْهِيَةً لِرُكْنِ كُلِّ دَاعِيَةٍ، وَفَتّاً فِي عَضُدِهِ، وَإِشْمَاتاً لِعَدُوِّهِ؟"
+            },
+            {
+              "type": "quote",
+              "text": "فَاتَّئِدْ، وَتَدَبَّرْ أَمْرَكَ.\nوَإِنِّي مُذَكِّرُكَ بِاللَّهِ تَعَالَى، فَارْجِعْ إِلَيْهِ، وَخَلِّ الْهَوَى.\nوَثِقْ أَنَّ الدُّنْيَا بَعْدَ الدَّعْوَةِ لَا تَكَادُ تَعْدِلُ جَنَاحَ بَعُوضَةٍ عِنْدَ اللَّبِيبِ الَّذِي ذَاقَ لَذَّةَ التَّعَبِ وَالْبَذْلِ لَهَا."
+            },
+            {
+              "type": "quote",
+              "text": "أَفَتَرَى فِي دُنْيَاكَ النَّعِيمَ، وَتَنْسَى أَنَّهُ عَدِيمٌ!\nأَمْ تَحْسَبُهَا الْغَنَاءَ، وَهِيَ عَنْ قَرِيبٍ إِلَى فَنَاءٍ!\nأَمْ تَظُنُّهَا سُلَّمَ الِارْتِفَاعِ، كَأَنَّكَ تَجْهَلُ مَا فِيهَا مِنْ قَصَصِ الِاتِّضَاعِ!\nأَمْ فِيهَا يَوْمٌ يُوثَقُ لَهُ بِغَدٍ!\nلَا وَاللَّهِ.\nوَإِنَّمَا نَحْنُ وَإِيَّاكَ لَكَمَا قَالَ الشَّاعِرُ\n* كِلَانَا عَالِمٌ بِالتُّرَّهَاتِ *"
+            },
+            {
+              "type": "quote",
+              "text": "فَإِنَّكَ تَعْلَمُ رُخْصَ ثَمَنِ مَا أَنْتَ مُقْدِمٌ عَلَيْهِ، وَأَنَّهُ تُرَّهَاتٌ، وَلَكِنَّ الِانْتِصَارَ لِلنَّفْسِ يُوهِمُكَ."
+            },
+            {
+              "type": "quote",
+              "text": "وَالْأَمْرُ أَهْوَنُ مِمَّا تَظُنُّ، وَمَنْ غَشَّكَ فَأَقْعَدَكَ فِي بَيْتِكَ قَدْ ظَهَرَ لَكَ تَدْلِيسُهُ، فَتُبْ، تَجِدْ بَابَ الدَّعْوَةِ مَفْتُوحاً، وَكُلُّ أَرْضِهَا مَدَارِجَ، لِمَنْ أَرَادَ الْمَعَارِجَ."
+            },
+            {
+              "type": "quote",
+              "text": "فَاسْتَعِذْ بِاللَّهِ أَيُّهَا الْأَخُ مِنَ الْفِتَنِ، وَاطْلُبْ نَصِيحَةَ الْخُبَرَاءِ، وَنَقِّ نِيَّتَكَ مِمَّا عَلِقَ بِهَا مِنْ شَوَائِبَ، وَاتَّقِ اللَّهَ عِنْدَ غَضَبِكَ، وَابْعِدْ بِنَفْسِكَ عَنْ تَأْوِيلٍ يَسْتَدْرِجُ."
+            },
+            {
+              "type": "quote",
+              "text": "وَلْيَسَعْكَ التَّغَافُرُ، وَسَارِرْ فِي نَصِيحَةِ الْقَادَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَاحْرِصْ عَلَى نَجَاةِ نَفْسِكَ، وَالْتَفِتْ إِلَى عَيْبِكَ، وَانْظُرْ صَوَابَ الدُّعَاةِ إِنْ نَبَّهَكَ أَحَدٌ إِلَى أَخْطَائِهِمْ، وَعَلِّقْ تَضْحِيَتَكَ عَلَى أَمْرِ قَادَتِكَ."
+            },
+            {
+              "type": "quote",
+              "text": "وَأَمْسِكْ عَنِ الْجَدَلِ، وَالنَّجْوَى، وَالْغَدْرِ، وَصُنْ أُذُنَكَ عَنِ اسْتِمَاعِ الْغَمْزِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَاتَّعِظْ بِالتَّارِيخِ، وَبِاسْتِكْبَارِ الشَّرْعِ لِتَعَرُّبِ الْمُهَاجِرِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَبَالِغْ فِي الصِّدْقِ، وَلَا تَحْتَجَّ بِزَلَّاتِ السَّلَفِ، وَاعْلَمْ بِأَنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ، وَأَنَّ الْجُنْدِيَّةَ هِيَ طَرِيقُ الْقِيَادَةِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَاحْذَرْ طَبَائِعَ آخِرِ الزَّمَانِ، وَخَفْ تَنَكُّرَ الْأَرْضِ وَالْمُؤْمِنِينَ لِلْخَوَالِفِ."
+            },
+            {
+              "type": "quote",
+              "text": "وَإِلَّا .... هَجَرْنَاكَ.\nوَأَنْتَ، أَنْتَ الْبَادِئُ."
+            },
+            {
+              "type": "poetry",
+              "text": "وَلَا تَجْزَعَنْ مِنْ سُنَّةٍ أَنْتَ سِرْتَهَا *** فَأَوَّلُ رَاضٍ سُنَّةً مَنْ يَسِيرُهَا"
+            },
+            {
+              "type": "quote",
+              "text": "وَلَعَلَّكَ سَتُجَرِّبُ الْعَمَلَ مَعَ مَنْ سَبَقَكَ بِالْخُرُوجِ، فَلَا تَجِدُ ثَمَّ إِلَّا غَلِيظاً، أَوْ مُتَهَوِّراً، وَمُبْتَدِعاً."
+            },
+            {
+              "type": "quote",
+              "text": "كَلَامُ خَبِيرٍ نَاصِحٍ أَمِينٍ أَقُولُهُ لَكَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "لَسْتُ أَرَى وَاجِداً بِنَا عِوَضاً *** فَاطْلُبْ وَجَرِّبْ وَاسْتَقْصِ وَاجْتَهِدِ"
+            },
+            {
+              "type": "quote",
+              "text": "وَلَقَدْ كَانَ يَكْفِيكَ مَا أَنْتَ فِيهِ مِنْ سَيْرٍ فِي الطَّرِيقِ السَّهْلِ الْمُشْرِقِ، لَكِنَّكَ حَمَّلْتَ نَفْسَكَ مَرْكَباً مِنَ الْعِبْءِ بَاهِضاً، وَسُقْتَهَا لِشَغَبٍ أَنْتَ فِي غِنىً عَنْهُ أَبَداً."
+            },
+            {
+              "type": "quote",
+              "text": "وَإِنَّهَا كَلِمَةُ نُصْحٍ أَخِيرَةٌ أَقُولُهَا لَكَ:"
+            },
+            {
+              "type": "poetry",
+              "text": "السَّهْلَ أَهْوَنُ مَسْلَكاً *** فَدَعِ الطَّرِيقَ الْأَوْعَرَا\nوَاحْفَظْ لِسَانَكَ تَسْتَرِحْ *** فَلَقَدْ كَفَى مَا قَدْ جَرَى\nوَلَقَدْ نَصَحْتُكَ وَاجْتَهَدْ *** تُ، وَأَنْتَ بَعْدُ تَخَيَّرَا.)"
+            },
+            {
+              "type": "text",
+              "text": "فَلَمَّا قَرَأَ الْمُخْطِئُ رِسَالَةَ أَمِيرِهِ هَذِهِ، وَتَدَبَّرَ مَا فِيهَا: اسْتَيْقَظَتْ فِطْرَتُهُ، وَرَجَعَ إِلَى طَرَفِ لِسَانِهِ طَعْمُ حَلِيبٍ طَاهِرٍ رَضِعَهُ، فَأَمْسَكَ بِقَلَمِهِ يَكْتُبُ أَنْ:"
+            },
+            {
+              "type": "quote",
+              "text": "(بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ."
+            },
+            {
+              "type": "quote",
+              "text": "قَدْ بَلَغَتْنِي الرِّسَالَةُ، فَمَا وَجَدْتُ فِيهَا إِلَّا حَقّاً."
+            },
+            {
+              "type": "quote",
+              "text": "وَلَا أَدْرِي مَا أَقُولُ أَيُّهَا الْقَائِدُ الْمُطَاعُ، فَإِنِّي قَدْ أَدْرَكْتُ هَفْوَتِي مُنْذُ أَيَّامٍ، وَلَكِنَّ الْحَيَاءَ مَنَعَنِي أَنْ أَتَوَجَّهَ إِلَيْكُمْ بِاعْتِذَارٍ."
+            },
+            {
+              "type": "quote",
+              "text": "وَلَقَدْ أَصْبَحْتُ فَجْأَةً لِأَجِدَ نَفْسِي وَحِيداً أَتَلَفَّتُ، فَإِذَا مَظَاهِرُ الْجَاهِلِيَّةِ مِنْ حَوْلِي تُرْهِبُنِي بَعْدَ إِذْ كُنْتُ عَزِيزاً بِانْتِسَابِي إِلَى هَذِهِ الدَّعْوَةِ الْمُبَارَكَةِ، شُجَاعاً مُسْتَصْغِراً لِكُلِّ جَبَّارٍ عَنِيدٍ."
+            },
+            {
+              "type": "quote",
+              "text": "فَإِذْ إِخْوَتِي حَوْلِي، وَإِذْ أَنَا شَامِخٌ بِصَافِيَةِ الْأَفْكَارِ، وَالنَّفْسُ فِي شَمَمٍ: أَتَانِي الْوَاشِي بَعْدَ الْوَاشِي، فَصَدَّقْتُهُمْ، فَكَانَتْ تِلْكَ الْعَثْرَةُ مِنِّي."
+            },
+            {
+              "type": "poetry",
+              "text": "تَكَنَّفَنِي الْوُشَاةُ فَأَزْعَجُونِي *** فَيَا لِلَّهِ لِلْوَاشِي الْمُطَاعِ\nفَأَصْبَحْتُ الْغَدَاةَ أَلُومُ نَفْسِي *** عَلَى شَيْءٍ وَلَيْسَ بِمُسْتَطَاعِ\nكَمَغْبُونٍ يَعَضُّ عَلَى يَدَيْهِ *** تَبَيَّنَ غَبْنُهُ بَعْدَ الْبِيَاعِ"
+            },
+            {
+              "type": "quote",
+              "text": "وَكَيْفَ أَصِفُ لَكَ شُعُورِي يَوْمَهَا وَقَدْ صِرْتُ كَمَا صَارَ كَعْبُ بْنُ مَالِكٍ رَضِيَ اللَّهُ عَنْهُ حِينَ تَخَلَّفَ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(إِذَا خَرَجْتُ فِي النَّاسِ بَعْدَ خُرُوجِ رَسُولِ اللَّهِ ﷺ فَطُفْتُ فِيهِمْ: أَحْزَنَنِي أَنِّي لَا أَرَى إِلَّا رَجُلاً مَغْمُوصاً عَلَيْهِ النِّفَاقُ.) (١)"
+            },
+            {
+              "type": "quote",
+              "text": "فَمَا مِنْ خَارِجٍ عَنِ الْجَمَاعَةِ مِنْ قَبْلُ، كُنْتُ أَعْلَمُ ضَعْفَهُ يَوْمَ كَانَتْ قَدَمِي ثَابِتَةً، إِلَّا وَأَصْبَحَ يَحْتَفِلُ بِي إِذَا رَآنِي، وَيَهَشُّ بِوَجْهِي، وَيَبْتَسِمُ ابْتِسَامَةً تَلْذَعُ قَلْبِي."
+            },
+            {
+              "type": "quote",
+              "text": "وَإِنَّهُ لَدَرْسٌ لِي، كَانَ، وَعَفَا اللَّهُ عَمَّا سَلَفَ، وَأَحْمَدُ اللَّهَ تَعَالَى عَلَى مَا هَدَانِي إِلَيْهِ أَوَّلاً، حِينَ كُنْتُ نَاشِئاً فِي هَذِهِ الدَّعْوَةِ، وَأَخِيراً حِينَ زَلَّتْ قَدَمِي بِالْأَمْسِ فَبَصَّرَنِي عَيْبِي وَيَسَّرَ لِيَ التَّوْبَةَ الْيَوْمَ، ثُمَّ أَحْمَدُهُ لِمَا كَانَ بَيْنَ ذَلِكَ مِنْ حِفْظٍ وَتَرْبِيَةٍ وَتَأْدِيبٍ."
+            },
+            {
+              "type": "quote",
+              "text": "أَيُّهَا الْقَائِدُ الْمُطَاعُ:\nأَمَلِي أَنْ تَقْبَلُوا عُذْرِي، مُؤَكِّداً أَنِّي الْآنَ قَدْ:"
+            },
+            {
+              "type": "poetry",
+              "text": "صَحَا قَلْبِي، وَعَادَ إِلَيَّ عَقْلِي *** وَأَقْصَرَ بَاطِلِي، وَنَسِيتُ جَهْلِي"
+            },
+            {
+              "type": "quote",
+              "text": "رَاجِياً نِسْيَانَ مَا حَدَثَ، إِذْ لَعَلَّهَا كَبْوَةُ جَوَادٍ. وَالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ.)"
+            },
+            {
+              "type": "text",
+              "text": "تِلْكَ قِصَّةُ عِتَابٍ وَاعْتِذَارٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَلْ لِهَذَا الْقَائِدِ غَيْرُ أَنْ يَقْبَلَ عُذْرَ الْمُعْتَذِرِ بَعْدَ إِذْ بَلَغَهُ قَوْلُ النَّبِيِّ ﷺ: أَقِيلُوا ذَوِي الْهَيْئَاتِ عَثَرَاتِهِمْ! (١)"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "صَحِيحُ الْبُخَارِيِّ ٥/٦."
+            },
+            {
+              "number": 2,
+              "text": "صَحِيحُ الْجَامِعِ الصَّغِيرِ لِلْأَلْبَانِيِّ ٣٨٢/١."
+            }
           ]
         },
         {
           "id": "c22_s3",
           "title": "Pakatan Golongan Pemburu Kesenangan",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "### صُلْحُ ذَوِي الرَّاحَاتِ",
             "Namun orang yang menolak nasihat: dia akan terus kekal tertiarap ditumbangkan oleh hawa nafsunya. Keaibannya akan mendedahkan pekungnya, lalu jari-jemari mula menuding kepadanya. Maka dia mula mencari orang yang serupa dengan keadaannya, lalu terbentuklah satu kelompok serpihan yang ganjil (*jamharah nasyizah*), yang kelihatan daripada pandangan luar seolah-olah bersatu padu, padahal faktor-faktor percanggahan saling bergolak hebat di dalam diri mereka.",
@@ -5476,7 +13493,7 @@ const ALAWAIQ_DATA = {
             "*(“Orang-orang yang ditinggalkan itu bergembira dengan tinggalnya mereka di belakang Rasulullah, dan mereka benci untuk berjihad dengan harta dan jiwa mereka di jalan Allah, serta mereka berkata: ‘Janganlah kamu keluar berperang pada musim panas ini.’ Katakanlah: ‘Api neraka Jahanam itu jauh lebih panas, sekiranya mereka memahaminya.’)”* [Al-Tawbah: 81]",
             "Al-Syahīd Sayyid Quṭb raḥimahullāh menghuraikan ayat ini:",
             "*(“Sesungguhnya mereka ini merupakan satu contoh bagi kelemahan cita-cita dan kerapuhan keazaman; dan teramat ramai orang yang berasa gerun terhadap kepenatan, lari daripada pengerahan tenaga, mengutamakan kerehatan yang murah berbanding kerja keras yang mulia, serta memilih keselamatan yang hina berbanding bahaya yang memuliakan. Mereka rebah keletihan di belakang...*",
-            "*...saf-saf perjuangan yang bersungguh-sungguh mara ke hadapan, yang menginsafi tuntutan bebanan dakwah. Namun saf-saf ini tetap terus melangkah di atas jalannya yang dipenuhi rintangan dan onak duri; kerana saf tersebut menyedari melalui fitrahnya bahawa perjuangan meredah rintangan dan onak duri merupakan fitrah kemanusiaan, dan ia jauh lebih lazat serta lebih indah berbanding duduk berpangku tangan, ketinggalan di belakang, dan kerehatan bebal yang tidak layak bagi kaum lelaki sejati.”)*  <span class=\"fn-ref\" data-fn-id=\"206\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 10, hlm. 264.\">[206]</span>",
+            "*...saf-saf perjuangan yang bersungguh-sungguh mara ke hadapan, yang menginsafi tuntutan bebanan dakwah. Namun saf-saf ini tetap terus melangkah di atas jalannya yang dipenuhi rintangan dan onak duri; kerana saf tersebut menyedari melalui fitrahnya bahawa perjuangan meredah rintangan dan onak duri merupakan fitrah kemanusiaan, dan ia jauh lebih lazat serta lebih indah berbanding duduk berpangku tangan, ketinggalan di belakang, dan kerehatan bebal yang tidak layak bagi kaum lelaki sejati.”)*  <span class=\"fn-ref\" data-fn-id=\"206\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 10, hlm. 264.\">[206]</span>",
             "Beliau menyambung lagi:",
             "*(“Mereka inilah golongan yang mengutamakan kerehatan berbanding pengerahan tenaga—pada saat kesempitan (sa'ah al-'usrah)—lalu mereka ketinggalan daripada kafilah perjuangan pada kali yang pertama. Orang sebegini sama sekali tidak layak untuk memikul kancah perjuangan, tidak boleh diharapkan untuk menyertai jihad, tidak harus dilayan dengan sikap berlembut mahupun pejam mata, dan tidak wajar dibuka peluang bagi mereka untuk mengecapi kemuliaan jihad yang telah mereka tinggalkan dengan rela hati:*",
             "فَإِنْ رَجَعَكَ اللَّهُ إِلَى طَائِفَةٍ مِنْهُمْ فَاسْتَأْذَنُوكَ لِلْخُرُوجِ فَقُلْ لَنْ تَخْرُجُوا مَعِيَ أَبَدًا وَلَنْ تُقَاتِلُوا مَعِيَ عَدُوًّا إِنَّكُمْ رَضِيتُمْ بِالْقُعُودِ أَوَّلَ مَرَّةٍ فَاقْعُدُوا مَعَ الْخَالِفِينَ",
@@ -5489,7 +13506,7 @@ const ALAWAIQ_DATA = {
             "*Maka kamu telah kehilangan hak untuk mengecapi kemuliaan keluar berjuang, dan kehilangan kehormatan berada dalam batalion pejuang; sedangkan jihad merupakan suatu amanah berat yang tidak mampu dipikul melainkan oleh mereka yang benar-benar layak. Maka tiada ruang untuk sikap berlembut dalam hal ini, dan tiada kompromi:*",
             "*(‘Maka tinggallah kamu bersama orang-orang yang tidak turut serta.’)*",
             "*Iaitu mereka yang seiras wataknya dengan kamu dalam hal keciciran dan keengganan berjuang.*",
-            "*Inilah dia jalan ketetapan yang digariskan oleh Allah Taala kepada Nabi-Nya yang mulia; dan ia merupakan jalan panduan bagi dakwah ini dan para pejuangnya selama-lamanya.”)*  <span class=\"fn-ref\" data-fn-id=\"206\" title=\"Sayid Qutb, Fi Zilal al-Quran, jld. 10, hlm. 264.\">[206]</span>"
+            "*Inilah dia jalan ketetapan yang digariskan oleh Allah Taala kepada Nabi-Nya yang mulia; dan ia merupakan jalan panduan bagi dakwah ini dan para pejuangnya selama-lamanya.”)*  <span class=\"fn-ref\" data-fn-id=\"206\" title=\"Sayyid Quṭb, Fi Zilal al-Quran, jld. 10, hlm. 264.\">[206]</span>"
           ],
           "footnotes": [
             {
@@ -5497,15 +13514,77 @@ const ALAWAIQ_DATA = {
               "number": 206,
               "text": "Sayyid Quṭb, *Fi Zilal al-Quran*, jld. 10, hlm. 264."
             }
-          ]
+          ],
+          "title_ar": "صُلْحُ ذَوِي الرَّاحَاتِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "صُلْحُ ذَوِي الرَّاحَاتِ"
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّ الَّذِي يَرْفُضُ النَّصِيحَةَ: يَبْقَى صَرِيعَ شَهْوَتِهِ، فَيَفْضَحُهُ عَيْبُهُ، فَتُشِيرُ إِلَيْهِ الْأَصَابِعُ، فَيُفَتِّشُ عَنْ مَثِيلٍ، فَتَتَكَوَّنُ جَمْهَرَةٌ نَاشِزَةٌ، تَبْدُو مِنْ خَارِجٍ كَأَنَّهَا مُتَآلِفَةٌ، وَعَوَامِلُ التَّنَاقُضِ تَتَصَارَعُ دَاخِلَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا هُوَ صُلْحُ الِافْتِضَاحِ الَّذِي اكْتَشَفَهُ الْفُضَيْلُ بْنُ عِيَاضٍ لَمَّا وَصَفَ أَنْفَاراً مِنَ الْأَضْدَادِ تَحَالَفُوا فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(افْتَضَحُوا فَاصْطَلَحُوا)"
+            },
+            {
+              "type": "text",
+              "text": "فَلِكُلٍّ مِنْهُمْ عُيُوبٌ، فَهُمْ مُصْطَلِحُونَ عَلَى تَرْكِ التَّنَاصُحِ بَيْنَهُمْ، مُتَّفِقُونَ عَلَى تَدْلِيسِ عُيُوبِهِمْ وَتَغْطِيَتِهَا بِلَبُوسِ الصِّفَةِ الْجَمَاعِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الظَّاهِرَةُ تَكْشِفُ لِمَنْ يَعْرِفُهَا خَلْفِيَّاتِ كَثِيرٍ مِنَ الْفِتَنِ الَّتِي أَلْهَتِ الدَّعْوَةَ، وَتُبَيِّنُ أُصُولَ انْطِلَاقِهَا وَتَطَوُّرِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَغَالِباً مَا يَكُونُ فُقْدَانُ الْقُدْرَةِ عَلَى الْعَمَلِ التَّجْمِيعِيِّ وَالتَّرْبَوِيِّ هُوَ الْعَيْبَ الْمُشْتَرَكَ الْمُؤَدِّيَ إِلَى ظَاهِرَةِ صُلْحِ الِافْتِضَاحِ هَذِهِ، فَإِنَّ الضَّعِيفَ يَهْوَى أَنْ تَرْتَفِعَ مَنْزِلَتُهُ فِي الدَّعْوَةِ بِتَنَاسُبٍ طَرْدِيٍّ مَعَ قِدَمِ انْتِسَابِهِ وَارْتِفَاعِ مَنْزِلَتِهِ الْوَظِيفِيَّةِ أَوِ الدِّرَاسِيَّةِ أَوِ الِاجْتِمَاعِيَّةِ، وَلِلدَّعْوَةِ أَنْظِمَةٌ وَأَعْرَافٌ وَشُرُوطٌ تَمْنَعُ تَوْلِيَةَ مَنْ لَا يَبْرَعُ فِي أَعْمَالِهَا وَتَنْفِيذِ خُطَطِهَا، أَوْ مَنْ يَتَوَارَى وَيُؤْثِرُ الرَّاحَةَ أَيَّامَ التَّضْحِيَةِ، فَتَصْطَدِمُ رَغْبَةُ الضَّعِيفِ بِالْأَسْبَابِ الَّتِي تَحُولُ دُونَ تَحْقِيقِهَا، فَيَكُونُ الِافْتِتَانُ عِنْدَ ضَعْفِ التَّقْوَى."
+            },
+            {
+              "type": "text",
+              "text": "وَخِطَابُ الشَّاعِرِ الْقَدِيمِ لِبَعْضِ الْمُفْتَتِنِينَ يَبْعَثُهُ اسْتِشْعَارُهُ لِهَذِهِ الْحَقِيقَةِ لَمَّا يَقُولُ لَهُمْ:"
+            },
+            {
+              "type": "poetry",
+              "text": "فَانْتَهُوا إِنَّ لِلشَّدَائِدِ أَهْلاً *** وَذَرُوا مَا تُزَيِّنُ الْأَهْوَاءُ"
+            },
+            {
+              "type": "text",
+              "text": "فَهُوَ يَطْلُبُ مِنْهُمُ الِانْتِهَاءَ عَنِ الْغَيِّ، وَيَدْعُوهُمْ إِلَى الْإِفْصَاحِ عَمَّا سَتَرُوهُ مِنْ دَافِعِ حُبِّ الرَّاحَةِ وَتَجَنُّبِ الْمَشَقَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ نَفْسُهُ الدَّافِعُ الَّذِي حَكَاهُ الْقُرْآنُ عَنِ الْمُخَلَّفِينَ فِي سُورَةِ التَّوْبَةِ إِذْ يَقُولُ اللَّهُ تَعَالَى:"
+            },
+            {
+              "type": "quran",
+              "text": "﴿فَرِحَ الْمُخَلَّفُونَ بِمَقْعَدِهِمْ خِلَافَ رَسُولِ اللَّهِ، وَكَرِهُوا أَنْ يُجَاهِدُوا بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ فِي سَبِيلِ اللَّهِ، وَقَالُوا: لَا تَنْفِرُوا فِي الْحَرِّ. قُلْ: نَارُ جَهَنَّمَ أَشَدُّ حَرّاً لَوْ كَانُوا يَفْقَهُونَ.﴾"
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ٢٦٤/١٠."
+            },
+            {
+              "number": 2,
+              "text": "فِي ظِلَالِ الْقُرْآنِ ٢٦٥/١٠."
+            }
+          ],
+          "arabic_missing_note": "تَنْبِيهُ التَّحْقِيقِ: بَقِيَّةُ النَّقْلِ الطَّوِيلِ عَنْ «فِي ظِلَالِ الْقُرْآنِ» (٢٦٤/١٠–٢٦٥) فِي الصَّفَحَاتِ ٢٩١–٢٩٣ بَعْدَ آيَةِ سُورَةِ التَّوْبَةِ لَمْ يُدْرَجْ نَصُّهُ الْحَرْفِيُّ آلِيًّا تَقَيُّدًا بِسِيَاسَةِ حُقُوقِ النَّشْرِ، وَيُمْكِنُ مُرَاجَعَتُهُ مُبَاشَرَةً فِي النُّسْخَةِ الْمَطْبُوعَةِ (ص ٢٩١–٢٩٣) أَوْ إِضَافَتُهُ يَدَوِيًّا عِنْدَ التَّدْقِيقِ."
         },
         {
           "id": "c22_s4",
           "title": "Fatwa Para Fukaha dalam Membersihkan Barisan Saf",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "### فَتَاوَى الفُقَهَاءِ فِي تَنْقِيَةِ الصُّفُوفِ",
-            "Jalan inilah yang difahami oleh para tokoh fukaha Islam sejak zaman awal Islam dan merentasi abad demi abad; lalu mereka membimbing para pemimpin umat Islam agar membersihkan saf daripada golongan pelemah semangat (*al-mukhadzdhil*), penghalang pengerahan (*al-muthabbit*), dan penyebar khabar angin panik (*al-murjif*), di samping bersikap tegas dalam menapis pemilihan anggota tentera.",
+            "Jalan inilah yang difahami oleh para tokoh fukaha Islam sejak zaman awal Islam dan merentasi abad demi abad; lalu mereka membimbing para pemimpin umat Islam agar membersihkan saf daripada golongan pelemah semangat (*al-mukhadhdhil*), penghalang pengerahan (*al-muthabbit*), dan penyebar khabar angin panik (*al-murjif*), di samping bersikap tegas dalam menapis pemilihan anggota tentera.",
             "Antara contoh penegasan ulama salaf terawal dalam perkara ini ialah huraian Imam al-Syāfi‘ī raḥimahullāh di dalam kitab *al-Umm* ketika menyorot rentetan peristiwa keciciran kaum munafik daripada...",
             "...penyertaan dalam siri peperangan Nabi SAW yang mulia. Beliau turut mengingatkan bahawa sesiapa sahaja dalam kalangan generasi umat Islam selepas itu yang terkenal dengan ciri-ciri yang sama persis dengan sifat kaum munafik tersebut: maka urusannya dikiaskan kepada mereka dan dia dikenakan tindakan yang setara dengan apa yang dikenakan ke atas mereka.",
             "Imam al-Syāfi‘ī raḥimahullāh menegaskan:",
@@ -5518,7 +13597,7 @@ const ALAWAIQ_DATA = {
             "Imam al-Syāfi‘ī menegaskan lagi:",
             "*(“Maka sesiapa yang masyhur dengan sifat-sifat yang disifatkan oleh Allah Taala mengenai kaum munafik: tidak halal bagi seseorang pemimpin membiarkannya keluar berperang bersamanya; kerana dia bertujuan menyalakan fitnah di kalangan mereka dan melemahkan semangat mereka, sedangkan di dalam saf tentera terdapat mereka yang mudah terpengaruh mendengarnya disebabkan kealpaan, hubungan kerabat, mahupun persahabatan; dan sesungguhnya kehadiran orang ini kadangkala jauh lebih berbahaya ke atas saf berbanding kebanyakan musuh mereka.”)*  <span class=\"fn-ref\" data-fn-id=\"207\" title=\"Al-Imam al-Syafi'i, Al-Umm, jld. 4, hlm. 89.\">[207]</span>",
             "Kefahaman fiqh ini terus berkesinambungan sehinggalah panjinya disambut oleh al-Imam Ibnu Qudamah al-Maqdisi raḥimahullāh, lalu beliau menegaskan:",
-            "*(“Dan seseorang panglima tidak boleh sama sekali membawa bersama-samanya seorang mukhadzdhil (pelemah semangat); iaitu orang yang mematahkan keazaman manusia daripada berperang, memudarkan minat mereka untuk keluar berjuang, menghadapi pertempuran, dan menanggung kepenatan; seperti ucapannya: ‘Musim panas atau musim sejuk teramat mencengkam, kepenatan teramat berat, dan tentera ini tidak terjamin daripada tewas,’ serta ungkapan-ungkapan yang seumpamanya.*",
+            "*(“Dan seseorang panglima tidak boleh sama sekali membawa bersama-samanya seorang mukhadhdhil (pelemah semangat); iaitu orang yang mematahkan keazaman manusia daripada berperang, memudarkan minat mereka untuk keluar berjuang, menghadapi pertempuran, dan menanggung kepenatan; seperti ucapannya: ‘Musim panas atau musim sejuk teramat mencengkam, kepenatan teramat berat, dan tentera ini tidak terjamin daripada tewas,’ serta ungkapan-ungkapan yang seumpamanya.*",
             "*Dan tidak boleh membawa seorang murjif (penyebar berita panik); iaitu orang yang berkata: ‘Batalion tentera Islam telah binasa dan mereka tiada bantuan, mereka tiada daya kekuatan menentang orang kafir; sedangkan orang kafir memiliki kekuatan, bantuan bala tentera, serta ketabahan yang tidak mampu digugat oleh sesiapa pun,’ dan seumpamanya.*",
             "*Serta tidak boleh membawa orang yang membantu musuh ke atas orang Islam dengan cara mengintip untuk orang kafir dan mendedahkan kepada mereka...”)*",
             "*(Bersambung ke Muka Surat 296...)*",
@@ -5542,12 +13621,69 @@ const ALAWAIQ_DATA = {
               "number": 208,
               "text": "Ibnu Qudamah al-Maqdisi, *Al-Mughni*, jld. 8, hlm. 351."
             }
+          ],
+          "title_ar": "فَتَاوَى الْفُقَهَاءِ فِي تَنْقِيَةِ الصُّفُوفِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "فَتَاوَى الْفُقَهَاءِ فِي تَنْقِيَةِ الصُّفُوفِ"
+            },
+            {
+              "type": "text",
+              "text": "وَهُوَ الطَّرِيقُ الَّذِي فَهِمَهُ أَعْيَانُ فُقَهَاءِ الْإِسْلَامِ مُنْذُ صَدْرِ الْإِسْلَامِ وَعَلَى تَعَاقُبِ الْقُرُونِ فَأَرْشَدُوا قَادَةَ الْمُسْلِمِينَ إِلَى تَطْهِيرِ الصَّفِّ مِنَ الْمُخَذِّلِ وَالْمُثَبِّطِ وَالْمُرْجِفِ، وَالتَّشَدُّدِ فِي انْتِقَاءِ الْجُنُودِ."
+            },
+            {
+              "type": "text",
+              "text": "فَمِثَالُ كَلَامِ السَّلَفِ الْأَوَّلِ فِي ذَلِكَ اسْتِعْرَاضُ الْإِمَامِ الشَّافِعِيِّ فِي كِتَابِ الْأُمِّ لِحَوَادِثِ تَخَلُّفِ الْمُنَافِقِينَ الْمُتَتَالِيَةِ عَنِ الْمُشَارَكَةِ فِي الْغَزَوَاتِ النَّبَوِيَّةِ الْكَرِيمَةِ، وَتَنْبِيهُهُ إِلَى أَنَّ مَنْ يَشْتَهِرُ فِي أَجْيَالِ الْمُسْلِمِينَ بَعْدَ ذَلِكَ بِمِثْلِ مَا وُصِفَ بِهِ أُولَئِكَ الْمُنَافِقُونَ فَإِنَّ أَمْرَهُ يُقَاسُ عَلَيْهِمْ وَيُعَاقَبُ بِمِثْلِ مَا عُوقِبُوا بِهِ."
+            },
+            {
+              "type": "text",
+              "text": "يَقُولُ الشَّافِعِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(غَزَا رَسُولُ اللَّهِ ﷺ، فَغَزَا مَعَهُ مَنْ يُعْرَفُ نِفَاقُهُ، فَانْخَزَلَ يَوْمَ أُحُدٍ عَنْهُ بِثَلَاثِمِائَةٍ، ثُمَّ شَهِدُوا مَعَهُ يَوْمَ الْخَنْدَقِ فَتَكَلَّمُوا بِمَا حَكَى اللَّهُ عَزَّ وَجَلَّ مِنْ قَوْلِهِمْ: مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ إِلَّا غُرُوراً. ثُمَّ غَزَا النَّبِيُّ ﷺ بَنِي الْمُصْطَلِقِ فَشَهِدَهَا مَعَهُ عَدَدٌ، فَتَكَلَّمُوا بِمَا حَكَى اللَّهُ مِنْ قَوْلِهِمْ: لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ. وَغَيْرَ ذَلِكَ مِمَّا حَكَى اللَّهُ عَزَّ وَجَلَّ مِنْ نِفَاقِهِمْ. ثُمَّ غَزَا غَزْوَةَ تَبُوكَ فَشَهِدَهَا مَعَهُ قَوْمٌ مِنْهُمْ نَفَرُوا لَيْلَةَ الْعَقَبَةِ لِيَقْتُلُوهُ، فَوَقَاهُ اللَّهُ عَزَّ وَجَلَّ شَرَّهُمْ وَتَخَلَّفَ آخَرُونَ مِنْهُمْ فِيمَنْ بِحَضْرَتِهِ، ثُمَّ أَنْزَلَ اللَّهُ عَزَّ وَجَلَّ فِي غَزْوَةِ تَبُوكَ أَوْ مُنْصَرَفِهِ عَنْهَا — وَلَمْ يَكُنْ فِي تَبُوكَ قِتَالٌ — مِنْ أَخْبَارِهِمْ فَقَالَ: وَلَوْ أَرَادُوا الْخُرُوجَ لَأَعَدُّوا لَهُ عُدَّةً، وَلَكِنْ كَرِهَ اللَّهُ انْبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ اقْعُدُوا مَعَ الْقَاعِدِينَ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الشَّافِعِيُّ: فَأَظْهَرَ اللَّهُ عَزَّ وَجَلَّ لِرَسُولِهِ ﷺ أَسْرَارَهُمْ وَخَبَرَ السَّمَّاعِينَ لَهُمْ وَابْتِغَاءَهُمْ أَنْ يَفْتِنُوا مَنْ مَعَهُ بِالْكَذِبِ وَالْإِرْجَافِ وَالتَّخْذِيلِ لَهُمْ، فَأَخْبَرَهُ أَنَّهُ كَرِهَ انْبِعَاثَهُمْ فَثَبَّطَهُمْ، إِذْ كَانُوا عَلَى هَذِهِ النِّيَّةِ، وَكَانَ فِيهِمْ مَا دَلَّ عَلَى أَنَّ اللَّهَ عَزَّ وَجَلَّ أَمَرَ أَنْ يُمْنَعَ مَنْ عُرِفَ بِمَا عُرِفُوا بِهِ مِنْ أَنْ يَغْزُوَ مَعَ الْمُسْلِمِينَ، لِأَنَّهُ ضَرَرٌ عَلَيْهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الشَّافِعِيُّ:"
+            },
+            {
+              "type": "quote",
+              "text": "فَمَنْ شُهِرَ بِمِثْلِ مَا وَصَفَ اللَّهُ تَعَالَى الْمُنَافِقِينَ: لَمْ يَحِلَّ لِلْإِمَامِ أَنْ يَدَعَهُ يَغْزُوَ مَعَهُ، لِطَلَبِهِ فِتْنَتَهُمْ وَتَخْذِيلِهِ إِيَّاهُمْ وَإِنَّ فِيهِمْ مَنْ يَسْتَمِعُ لَهُ بِالْغَفْلَةِ وَالْقَرَابَةِ وَالصَّدَاقَةِ، وَإِنَّ هَذَا قَدْ يَكُونُ أَضَرَّ عَلَيْهِمْ مِنْ كَثِيرٍ مِنْ عَدُوِّهِمْ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَاسْتَمَرَّ الْفِقْهُ عَلَى هَذَا حَتَّى اسْتَلَمَ رَايَتَهُ ابْنُ قُدَامَةَ الْمَقْدِسِيُّ فَقَالَ:"
+            },
+            {
+              "type": "quote",
+              "text": "(وَلَا يَسْتَصْحِبُ الْأَمِيرُ مَعَهُ مُخَذِّلاً، وَهُوَ الَّذِي يُثَبِّطُ النَّاسَ عَنِ الْغَزْوِ وَيُزَهِّدُهُمْ فِي الْخُرُوجِ إِلَيْهِ وَالْقِتَالِ وَالْمَشَقَّةِ، مِثْلَ أَنْ يَقُولَ: الْحَرُّ أَوِ الْبَرْدُ شَدِيدٌ، وَالْمَشَقَّةُ شَدِيدَةٌ، وَلَا تُؤْمَنُ هَزِيمَةُ هَذَا الْجَيْشِ، وَأَشْبَاهَ هَذَا.\nوَلَا مُرْجِفاً، وَهُوَ الَّذِي يَقُولُ: قَدْ هَلَكَتْ سَرِيَّةُ الْمُسْلِمِينَ وَمَا لَهُمْ مَدَدٌ، وَلَا طَاقَةَ لَهُمْ بِالْكُفَّارِ، وَالْكُفَّارُ لَهُمْ قُوَّةٌ وَمَدَدٌ وَصَبْرٌ وَلَا يَثْبُتُ لَهُمْ أَحَدٌ، وَنَحْوَ هَذَا.\nوَلَا مَنْ يُعِينُ عَلَى الْمُسْلِمِينَ بِالتَّجَسُّسِ لِلْكُفَّارِ وَإِطْلَاعِهِمْ عَلَى عَوْرَاتِ الْمُسْلِمِينَ وَمُكَاتَبَتِهِمْ بِأَخْبَارِهِمْ وَدَلَالَتِهِمْ عَلَى عَوْرَاتِهِمْ أَوْ إِيوَاءِ جَوَاسِيسِهِمْ.\nوَلَا مَنْ يُوقِعُ الْعَدَاوَةَ بَيْنَ الْمُسْلِمِينَ وَيَسْعَى بِالْفَسَادِ، لِقَوْلِهِ تَعَالَى: وَلَكِنْ كَرِهَ اللَّهُ انْبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ اقْعُدُوا مَعَ الْقَاعِدِينَ. لَوْ خَرَجُوا فِيكُمْ مَا زَادُوكُمْ إِلَّا خَبَالاً وَلَأَوْضَعُوا خِلَالَكُمْ يَبْغُونَكُمُ الْفِتْنَةَ.\nوَلِأَنَّ هَؤُلَاءِ مَضَرَّةٌ عَلَى الْمُسْلِمِينَ فَيَلْزَمُهُ مَنْعُهُمْ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مِنَ الْكَلَامِ الْحَقِّ الَّذِي لَا يَسْتَغْرِبُهُ الْمُعَالِجُ لِسِيَاسَةِ الْجَمَاعَاتِ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "الْأُمُّ لِلشَّافِعِيِّ ٨٩/٤."
+            },
+            {
+              "number": 2,
+              "text": "الْمُغْنِي لِابْنِ قُدَامَةَ ٣٥١/٨."
+            }
           ]
         },
         {
           "id": "c22_s5",
           "title": "Ego Ketinggian Diri Si Fakih Menghalang Perlantikannya Sebagai Pemimpin",
-          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
+          "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka.",
           "paragraphs": [
             "### غُرُورُ الفَقِيهِ يَمْنَعُ تَأْمِيرَهُ",
             "Adapun sesiapa yang berasa janggal terhadap ketegasan kata-kata sebegini, serta menganggap sukar untuk mengkiaskan keadaan orang-orang yang terfitnah pada hari ini dengan keadaan kaum munafik yang ingkar kepada Rasulullah SAW: maka sesungguhnya kita bersedia untuk membawanya melangkah ke satu tahap fiqh yang lain yang tiada sebarang pertikaian padanya.",
@@ -5556,7 +13692,7 @@ const ALAWAIQ_DATA = {
             "Telah diriwayatkan bahawa Khalifah Rasyid yang kelima ini, apabila beliau memegang tampuk khilafah, beliau telah memanggil Abu Ubaid al-Mazhaji raḥimahullāh—seorang fakih yang thiqah dalam periwayatan hadis, merupakan salah seorang guru kepada al-Auza'i dan Imam Malik, serta tokoh yang dahulunya kerap diminta bantuan oleh Khalifah Sulaiman bin Abdul Malik—lalu Umar berkata kepadanya:",
             "*(“Ini jalan menuju ke Palestin, dan engkau berasal daripada penduduknya; maka pergilah menyusul ke sana.”*",
             "*Lalu dikatakan kepada Umar: “Wahai Amirul Mukminin, alangkah baiknya jika engkau melihat Abu Ubaid dan kesungguhannya dalam melakukan kebaikan!”*",
-            "*Maka Umar menjawab: “Kerana itulah dia lebih berhak untuk tidak kita fitnahkan! Sesungguhnya pada dirinya terdapat sikap bermegah-megah di hadapan orang ramai.”)*  <span class=\"fn-ref\" data-fn-id=\"209\" title=\"Ibnu Hajar al-'Asqalani, Tahzib al-Tahzib, jld. 12, hlm. 158.\">[209]</span>",
+            "*Maka Umar menjawab: “Kerana itulah dia lebih berhak untuk tidak kita fitnahkan! Sesungguhnya pada dirinya terdapat sikap bermegah-megah di hadapan orang ramai.”)*  <span class=\"fn-ref\" data-fn-id=\"209\" title=\"Ibnu Hajar al-'Asqalani, Tahdhīb al-Tahdhīb, jld. 12, hlm. 158.\">[209]</span>",
             "Kalimah ini diucapkan oleh Umar, dan ia dijustifikasikan oleh ketelitian tindakan Umar.",
             "Para pemimpin dakwah pada hari ini berhak berkata kepada setiap da‘i yang dahagakan kemasyhuran, pangkat, serta kedudukan sosial yang terkemuka persis dengan apa yang diungkapkan oleh Umar kepada Abu Ubaid, serta memahamkannya bahawa:",
             "*“Engkau sebenarnya telah tersilap sejak permulaan jalan lagi dalam menuju matlamatmu; engkau telah tersinggah di perkampungan dakwah yang berasaskan tawaduk, pengorbanan, dan iltizam perancangan yang rapi; sedangkan jalan ini adalah jalan menuju ke perkampungan orang-orang yang serupa dengan jiwamu, maka pergilah menyusul mereka!”*",
@@ -5567,7 +13703,48 @@ const ALAWAIQ_DATA = {
             {
               "id": 209,
               "number": 209,
-              "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 12, hlm. 158."
+              "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 12, hlm. 158."
+            }
+          ],
+          "title_ar": "غُرُورُ الْفَقِيهِ يَمْنَعُ تَأْمِيرَهُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "غُرُورُ الْفَقِيهِ يَمْنَعُ تَأْمِيرَهُ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا مَنْ يَسْتَغْرِبُ مِثْلَ هَذَا الْكَلَامِ، وَيَسْتَصْعِبُ قِيَاسَ أَحْوَالِ مُفْتَتِنَةِ الْيَوْمِ عَلَى أَحْوَالِ الْمُنَافِقِينَ الَّذِينَ تَخَلَّفُوا عَنْ رَسُولِ اللَّهِ ﷺ، فَإِنَّنَا عَلَى اسْتِعْدَادٍ لِكَيْ نَسِيرَ مَعَهُ مَرْحَلَةً فِقْهِيَّةً أُخْرَى لَا خِلَافَ فِيهَا."
+            },
+            {
+              "type": "text",
+              "text": "فَلَوْ تَجَاوَزْنَا وَصِيَّةَ الَّذِي حَذَّرَ الْإِمَامَ الْبَنَّا مِنَ الرَّجُلِ الصَّالِحِ الَّذِي لَا يَحْتَرِمُ النِّظَامَ، مِمَّا ذَكَرْنَاهُ آنِفاً، وَنَصَحَهُ لَهُ بِإِبْعَادِهِ عَنِ الصَّفِّ، فَإِنَّنَا نَجِدُ فِي فِقْهِ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ رَحِمَهُ اللَّهُ مَا يُسَوِّغُ إِبْعَادَ الصَّادِقِ صَاحِبِ الْخَيْرِ عَنِ الْمَسْؤُولِيَّةِ إِذَا كَانَ فِيهِ نَوْعٌ مِنْ حُبِّ الظُّهُورِ وَالْخُيَلَاءِ، سَدّاً لِلذَّرِيعَةِ، وَصِيَانَةً لَهُ مِنِ احْتِمَالَاتِ الِافْتِتَانِ وَالْجِنَايَةِ عَلَى نَفْسِهِ وَعَلَى الدَّعْوَةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَقَدْ رُوِيَ أَنَّ الرَّاشِدَ الْخَامِسَ لَمَّا وَلِيَ الْخِلَافَةَ أَرْسَلَ إِلَى أَبِي عُبَيْدٍ الْمَذْحِجِيِّ، وَكَانَ فَقِيهاً ثِقَةً فِي الْحَدِيثِ، مِنْ شُيُوخِ الْأَوْزَاعِيِّ وَمَالِكٍ، وَمِمَّنْ يَسْتَعِينُ بِهِمُ الْخَلِيفَةُ سُلَيْمَانُ بْنُ عَبْدِ الْمَلِكِ فَقَالَ لَهُ عُمَرُ:"
+            },
+            {
+              "type": "quote",
+              "text": "(هَذِهِ الطَّرِيقُ إِلَى فِلَسْطِينَ، وَأَنْتَ مِنْ أَهْلِهَا، فَالْحَقْ بِهَا.\nفَقِيلَ لَهُ: يَا أَمِيرَ الْمُؤْمِنِينَ: لَوْ رَأَيْتَ أَبَا عُبَيْدٍ، وَتَشْمِيرَهُ لِلْخَيْرِ!!\nفَقَالَ: ذَاكَ أَحَقُّ أَنْ لَا نَفْتِنَهُ. كَانَتْ فِيهِ أُبَّهَةٌ لِلْعَامَّةِ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "فَهِيَ كَلِمَةٌ قَالَهَا عُمَرُ، وَبَرَّرَهَا فِعْلُ عُمَرَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلِقَادَةِ الدَّعْوَةِ هَذَا الْيَوْمَ أَنْ يَقُولُوا لِكُلِّ دَاعِيَةٍ يَتَطَلَّعُ لِلسُّمْعَةِ وَالْجَاهِ وَالْمَكَانَةِ الِاجْتِمَاعِيَّةِ الْمَرْمُوقَةِ مِثْلَ الَّذِي قَالَهُ عُمَرُ لِأَبِي عُبَيْدٍ، وَيُفْهِمُوهُ أَنَّ:"
+            },
+            {
+              "type": "text",
+              "text": "قَدْ أَخْطَأْتَ بِدَايَةَ الطَّرِيقِ إِلَى مُرَادِكَ، فَمَرَرْتَ بِدِيَارِ دَعْوَةِ التَّوَاضُعِ وَالْبَذْلِ وَالِالْتِزَامِ الْخُطَطِيِّ وَهَذِهِ الطَّرِيقُ إِلَى دِيَارِ أَشْكَالِكَ، فَالْحَقْ بِهِمْ."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "تَهْذِيبُ التَّهْذِيبِ ١٥٨/١٢."
             }
           ]
         }
@@ -5576,12 +13753,12 @@ const ALAWAIQ_DATA = {
         {
           "id": 202,
           "number": 202,
-          "text": "Ḥasan al-Bannā, *Muzakkirat al-Da‘wah wa al-Dā‘iyah*, hlm. 88."
+          "text": "Ḥasan al-Bannā, *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, hlm. 88."
         },
         {
           "id": 203,
           "number": 203,
-          "text": "Ibnu Rajab al-Hanbali, *Zail Tabaqat al-Hanabilah*, jld. 1, hlm. 275."
+          "text": "Ibnu Rejab al-Hanbali, *Dhayl Tabaqat al-Hanabilah*, jld. 1, hlm. 275."
         },
         {
           "id": 204,
@@ -5611,10 +13788,10 @@ const ALAWAIQ_DATA = {
         {
           "id": 209,
           "number": 209,
-          "text": "Ibnu Hajar al-‘Asqalānī, *Tahzib al-Tahdhīb*, jld. 12, hlm. 158."
+          "text": "Ibnu Hajar al-‘Asqalānī, *Tahdhīb al-Tahdhīb*, jld. 12, hlm. 158."
         }
       ],
-      "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadzdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka."
+      "summary": "* **Harapan Terbuka Buat Da‘i yang Tersilap:**\n\n  Manusia tidak maksum; seorang da‘i hebat boleh tersadung kakinya ke dalam dosa atau kesilapan haraki. Bab ini meniupkan sinar harapan bahawa pintu taubat sentiasa terbuka dan saf dakwah sedia menyambut kepulangannya.\n\n* **Warkah Pemimpin Kepada yang Tersadung:**\n\n  Sentuhan kasih sayang pimpinan dan murabbi dalam mengutuskan surat nasihat yang penuh kelembutan bagi memulihkan maruah dan semangat anggota yang tersungkur.\n\n* **Bahaya Pakatan Golongan Pemburu Kesenangan (*Sulh al-Iftidhah*):**\n\n  Amaran al-Fuḍayl bin 'Iyadh raḥimahullāh mengenai golongan yang tersadung lalu berpakat sesama mereka untuk menghalalkan keaiban dan menyerang jemaah.\n\n* **Ketegasan Fiqh Fatwa Imam al-Syāfi‘ī & Ibnu Qudamah:**\n\n  Larangan membawa golongan pelemah semangat (*mukhadhdhil*) dan penyebar panik (*murjif*) ke medan pertempuran kerana kemudaratan mereka jauh melebihi manfaat mereka."
     },
     {
       "id": 23,
@@ -5638,7 +13815,35 @@ const ALAWAIQ_DATA = {
             "Akan tetapi, keindahan fenomena ini tidak akan sempurna melainkan dengan perbincangan dan penilaian seimbang daripada tokoh-tokoh yang berpengalaman luas terhadap persoalan serta keraguan yang timbul dalam bab ini. Hal inilah yang mendorong kita untuk mengajak para da‘i menemani kita menelusuri perenggan-perenggan ini dalam satu proses menimbang tara kedudukan isu ini, di mana kita cuba bertindak sebagai penilai yang adil yang membongkar hakikat pencapaian sebenar yang telah diraih, serta mengenal pasti sifat-sifat kekurangan yang wajib ditampung dan diperbaiki.",
             "Perkara utama yang ingin kita serukan sejak awal lagi ialah agar da‘i yang menilai dirinya menyedari perbezaan-perbezaan yang jelas antara generasi kita dengan generasi para salaf terdahulu, di samping keadaan persekitaran yang telah banyak berubah; dan semua faktor ini wajib diambil kira ketika membahaskan isu ini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "أَخْيَارٌ... وَلَا فَخْرَ!",
+          "arabic_paragraphs": [
+            {
+              "type": "text",
+              "text": "وَمِنَ الْعَوَائِقِ: الْهَزِيمَةُ النَّفْسِيَّةُ أَمَامَ كَثَافَةِ نَقْدِ الْمُتَهَجِّمِينَ، حَتَّى إِنَّ الدَّاعِيَةَ لَيَظُنُّ بِنَفْسِهِ السُّوءَ."
+            },
+            {
+              "type": "text",
+              "text": "ذَلِكَ أَنَّنَا مَا زِلْنَا نَسْمَعُ بَيْنَ الْفَيْنَةِ وَالْفَيْنَةِ نَقْداً مِنَ الدُّعَاةِ لِأَنْفُسِهِمْ، يَتَّخِذُ أَحْيَاناً عِنْدَ بَعْضِ مُتَحَمِّسِيهِمْ شَكْلَ تَقْرِيعٍ، يَتَّهِمُونَ خِلَالَهُ أَنْفُسَهُمْ بِأَنَّهُمْ قَصَّرُوا عَنِ الْوُصُولِ إِلَى مَنَازِلِ السَّلَفِ، وَأَنَّ بَيْنَهُمْ وَبَيْنَ الصِّفَاتِ الَّتِي يَحْكِيهَا التَّارِيخُ لِنَمَاذِجِ السَّلَفِ الصَّالِحِ الْأَوَّلِ مِنَ الصَّحَابَةِ رَضِيَ اللَّهُ عَنْهُمْ أَجْمَعِينَ وَالتَّابِعِينَ وَتَابِعِيهِمْ بِإِحْسَانٍ رَحِمَهُمُ اللَّهُ، بَوْناً شَاسِعاً، وَأَنَّ الْفَاحِصَ يَتَلَفَّتُ فَلَا يَرَى أَحَداً سَمَا وَعَلَا فِي أَخْلَاقِهِ وَعِبَادَتِهِ وَجِهَادِهِ إِلَى دَرَجَةٍ يُمَاثِلُ بِهَا أُولَئِكَ النُّبَلَاءَ النُّجَبَاءَ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ يَتَّخِذُ هَذَا التَّقْرِيعُ بُعْداً آخَرَ يَتَفَرَّعُ مِنْهُ، يَضَعُ الدُّعَاةَ فِي مَوْقِفِ الْمُتَّهِمِ لِمَنَاهِجِ التَّرْبِيَةِ الْإِسْلَامِيَّةِ الْحَرَكِيَّةِ، وَيُحَمِّلُهَا مَسْؤُولِيَّةَ هَذَا الْقُصُورِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَسْنَا نَشُكُّ فِي أَنَّ هَذِهِ الظَّاهِرَةَ ظَاهِرَةٌ صِحِّيَّةٌ فِي مُجْتَمَعَاتِ الدُّعَاةِ، وَأَنَّ فَحْصَ النَّتَائِجِ وَمُعَاوَدَةَ الْحِسَابِ فَضِيلَةٌ رَاجِحَةٌ عَلَى السَّيْرِ الْجُزَافِ الَّذِي لَا يَعْطِفُ الْمَرْءَ فِيهِ إِلَى مُنَاقَشَةِ الْعَمَلِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَكِنَّ جَمَالَ هَذِهِ الظَّاهِرَةِ لَا يَكْتَمِلُ إِلَّا بِمُنَاقَشَةٍ وَتَقْوِيمٍ مِنْ قِبَلِ الْمُجَرِّبِينَ لِمَا يُطْرَحُ مِنْ تَسَاؤُلَاتٍ وَشُكُوكٍ فِي هَذَا الْبَابِ، وَهَذَا مَا يَحْدُونَا إِلَى أَنْ نَطْلُبَ مِنَ الدُّعَاةِ مُصَاحَبَتَنَا خِلَالَ هَذِهِ الْفَقَرَاتِ فِي عَمَلِيَّةِ وَزْنٍ لِلْقَضِيَّةِ، نُحَاوِلُ أَنْ نَكُونَ حَكَماً فِيهَا، يَكْشِفُ حَقِيقَةَ الرَّصِيدِ الْحَاصِلِ، وَطَبَائِعَ النَّقْصِ الْوَاجِبِ اسْتِدْرَاكُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَالَّذِي نَدْعُو لَهُ ابْتِدَاءً أَنْ يَرَى الدَّاعِيَةُ النَّاقِدُ لِنَفْسِهِ فُرُوقاً وَاضِحَةً بَيْنَ جِيلِنَا وَأَجْيَالِ السَّلَفِ، وَظُرُوفاً قَدْ تَغَيَّرَتْ، وَلَا بُدَّ مِنْ أَخْذِ ذَلِكَ بِعَيْنِ الِاعْتِبَارِ حِينَ الْبَحْثِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s1",
@@ -5646,7 +13851,7 @@ const ALAWAIQ_DATA = {
           "summary": "* **Keyakinan Diri Tanpa Sikap Angkuh (*I‘tidād bila Ghurur*):**\n\n  Para aktivis dakwah adalah orang-orang pilihan yang dimuliakan Allah untuk memikul panji Islam, namun kemuliaan ini wajib diiringi ketundukan tawaduk tanpa rasa takbur atau memperlekehkan orang lain.\n\n* **Perbezaan Generasi Salaf vs Generasi Semasa:**\n\n  Murabbi zaman moden berhadapan dengan jiwa yang telah tercemar oleh racun jahiliah moden, media massa yang merosakkan, dan kejatuhan khilafah. Oleh itu, pendekatan tarbiah menuntut kesabaran yang berlipat ganda.\n\n* **Menentang Takdir dengan Takdir (Abdul Qadir al-Kailānī raḥimahullāh):**\n\n  Fiqh haraki agung: kita tidak menyerah kalah kepada takdir kelemahan dan perpecahan umat, sebaliknya kita menentang takdir kejatuhan dengan takdir jihad, amal, dan persaudaraan.\n\n* **Keseimbangan Menangani Dosa Kecil & Isu Khilafiah:**\n\n  Membuka pintu toleransi terhadap orang baharu dan anak muda yang masih ketagih merokok atau belum sempurna amalan sunatnya, agar mereka tidak lari daripada dakwah (*jaflah al-judud*).\n\n* **Siasah Dakwah Berpaksikan Muwazanah Maslahah & Mafsadah (Ibnu Taimiyah raḥimahullāh):**\n\n  Langkah politik gerakan Islam diasaskan kepada kaedah mengambil maslahah yang lebih besar dan menolak mafsadah yang lebih dahsyat. Da‘i dilarang hanyut melayan kritikan patah demi patah (*la tatlub al-radd harfan bi harf*) yang hanya menjadi labirin penghalang dakwah (*‘awa’iq*).",
           "paragraphs": [
             "### طَمَعٌ مُحَرِّكٌ، وَرَحْمَةٌ مُغْرِيَةٌ",
-            "Perkara pertama yang kelihatan jelas di sini ialah: sesungguhnya sosok pendidik (*al-murabbi*) pada zaman semalam tidak sama dengan sosok pendidik pada hari ini. Pada zaman dahulu, Nabi SAW, Khulafa' ar-Rasyidin yang beroleh petunjuk, serta tokoh-tokoh terawal Muhajirin dan Naqib-naqib Ansar merupakan para pendidik kepada generasi terdahulu yang dengannya Allah Taala telah membuka pembukaan-pembukaan agung. Itu merupakan suatu keberkatan khusus daripada kurniaan Allah SWT Yang Maha Pemurah, Maha Lembut, lagi Maha Memberi Nikmat, yang tidak wajar dinafikan...",
+            "Perkara pertama yang kelihatan jelas di sini ialah: sesungguhnya sosok pendidik (*al-murabbi*) pada zaman semalam tidak sama dengan sosok pendidik pada hari ini. Pada zaman dahulu, Nabi SAW, Khulafa' al-Rāsyidīn yang beroleh petunjuk, serta tokoh-tokoh terawal Muhajirin dan Naqib-naqib Ansar merupakan para pendidik kepada generasi terdahulu yang dengannya Allah Taala telah membuka pembukaan-pembukaan agung. Itu merupakan suatu keberkatan khusus daripada kurniaan Allah SWT Yang Maha Pemurah, Maha Lembut, lagi Maha Memberi Nikmat, yang tidak wajar dinafikan...",
             "*(Bersambung ke Muka Surat 301...)*",
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan perbandingan antara murabbi dahulu dan murabbi hari ini...)*",
@@ -5656,7 +13861,27 @@ const ALAWAIQ_DATA = {
             "*(“Beramallah kamu, kerana setiap orang dipermudahkan bagi apa yang diciptakan untuknya”)*",
             "nescaya cita-cita akan menjadi lesu dan keazaman akan menjadi lemah. Akan tetapi rahmat Allah SWT teramat luas; ia menyuburkan harapan insan yang mendambakan kebaikan dan menarik hatinya untuk meneladani orang-orang yang mulia, moga-moga beroleh sedikit tempias keberkatan."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "طَمَعٌ مُحَرِّكٌ، وَرَحْمَةٌ مُغْرِيَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "طَمَعٌ مُحَرِّكٌ، وَرَحْمَةٌ مُغْرِيَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "فَأَوَّلُ مَا يَبْدُو هُنَا مِنْ ذَلِكَ أَنَّ الْمُرَبِّيَ بِالْأَمْسِ غَيْرُ الْمُرَبِّي هَذَا الْيَوْمَ، فَلَقَدْ كَانَ النَّبِيُّ ﷺ، وَالْخُلَفَاءُ الرَّاشِدُونَ الْمَهْدِيُّونَ، وَمَنْ وَازَاهُمْ مِنْ قُدَمَاءِ الْمُهَاجِرِينَ وَنُقَبَاءِ الْأَنْصَارِ، هُمُ الْمُرَبُّونَ لِذَلِكَ الْجِيلِ السَّالِفِ الَّذِي فَتَحَ اللَّهُ تَعَالَى عَلَى يَدَيْهِ الْفُتُوحَ الْعَظِيمَةَ. وَتِلْكَ بَرَكَةٌ أُنِيلَ لَهَا فِي خُصُوصِيَّةٍ وَاضِحَةٍ، مِنْ لَدُنْ مُتَفَضِّلٍ لَطِيفٍ مُنْعِمٍ سُبْحَانَهُ لَا يَنْبَغِي لِأَحَدٍ مِمَّنْ بَعْدَ جِيلِهِمْ أَنْ يَسْمَحَ لِنَفْسِهِ فِي أَنْ يَأْمَلَ عُشْرَهَا فَضْلاً عَنْ مِثْلِهَا .. بَلْ لَقَدْ قَالَ النَّبِيُّ ﷺ لِبَعْضِ الْجِيلِ الْأَوْسَطِ مِنَ الصَّحَابَةِ رَضِيَ اللَّهُ عَنْهُمْ أَنَّهُمْ لَنْ يَبْلُغُوا نَصِيفَ مُدِّ أَحَدٍ مِنْ رَعِيلِهِمُ الْأَوَّلِ كَمَا رَوَى مُسْلِمٌ فِي صَحِيحِهِ، فَكَيْفَ بِمُسْلِمَةِ الْفَتْحِ وَمَنْ تَلَاهُمْ؟"
+            },
+            {
+              "type": "text",
+              "text": "فَكُلُّ مُتَصَدٍّ لِلتَّرْبِيَةِ بَعْدَهُمْ نَاقِصٌ وَلَا بُدَّ عَنْهُمْ، وَإِنَّمَا فَرَضَتْنَا الْحَاجَةُ التَّرْبَوِيَّةُ فَوَضَعَتْنَا فِي مَقَامِ الْأُسْتَاذِيَّةِ بَعْضُنَا لِبَعْضٍ، طَمَعاً فِي أَنْ نَنَالَ بِالتَّوَاصِي الْجَمَاعِيِّ بِالْحَقِّ وَبِالصَّبْرِ مَا يُمْكِنُ أَنْ يُنَالَ مِنْ جَمِيلِ الْخِصَالِ الْإِيمَانِيَّةِ، وَمَحَاسِنِ الصِّفَاتِ الْإِسْلَامِيَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "فَنَحْنُ بِهَذَا الطَّمَعِ نَتَحَرَّكُ، مِنْ دُونِ تَطَلُّعٍ لِمُنَافَسَةِ السَّلَفِ الصَّالِحِ، فَإِنَّهُمْ قَدِ اسْتَبَدُّوا بِالْحَظِّ الْأَوْفَرِ مِنَ الْفَضْلِ، وَبِالنَّصِيبِ الْأَوْفَى مِنَ الْمَحَاسِنِ، وَمُتَجَرِّدٌ عَنِ الْأَدَبِ ذَاكَ الْخَلَفُ الَّذِي يُطِيلُ عُنُقَهُ تَكَلُّفاً لِيَصِلَ بِرَأْسِهِ إِلَى مُسْتَوَى رِفْعَتِهِمْ، وَلَوْلَا حَدِيثُ (اعْمَلُوا فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ) لَفَتَرَتِ الْهِمَمُ، وَرَكَّتِ الْعَزَائِمُ، وَلَكِنَّهَا رَحْمَةُ اللَّهِ وَاسِعَةٌ، تُطْمِعُ الطَّامِعَ وَتُغْرِيهِ، فَيَتَشَبَّهُ بِالْكِرَامِ عَسَى وَلَعَلَّ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s2",
@@ -5678,7 +13903,51 @@ const ALAWAIQ_DATA = {
             "Kita turut mendapati gema fenomena ini terpapar jelas apabila berleluasanya penterjemahan buku-buku Aristotle dan Plato pada zaman Khalifah al-Ma’mūn, yang mengakibatkan keazaman umat menjadi lemah dan contoh-contoh kebaikan menjadi berkurangan. Sehinggakan pengkaji sejarah mendapati wujudnya penolakan yang pelik terhadap buku-buku Socrates yang sukar difahami pada mulanya; namun kehairanan itu hilang apabila diketahui bahawa Socrates lebih dekat kepada fahaman tauhid berbanding ahli falsafah yang lain, lalu mereka mengetepikannya. Kalaulah tidak kerana ketegasan Imam Ahli Sunnah, Ahmad bin Hanbal raḥimahullāh, nescaya negara Islam akan menjadi lemah; akan tetapi Allah SWT telah merapatkan kembali rekahan dan menampal keretakan tersebut melalui ketabahan beliau.",
             "Maksud utama kita daripada semua huraian ini ialah: memberi peringatan bahawa sebahagian daripada usaha tarbiah kita pada hari ini terbazir bukan disebabkan kelemahan diri kita, dan bukan kerana kecuaian para murabbi; sebaliknya ia merupakan jenayah sistem jahiliah moden yang meracuni generasi masa kini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "الْهَدْمُ الصَّعْبُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْهَدْمُ الصَّعْبُ"
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ عَكَسْنَا رُؤْيَتَنَا لَجَابَهَتْنَا حَقِيقَةٌ مُقَابِلَةٌ لِهَذِهِ، تُفْصِحُ عَنْ أَنَّ الْمُتَرَبِّيَ هَذَا الْيَوْمَ هُوَ غَيْرُ سَلَفِهِ الْمُتَرَبِّي، وَلَيْسَ الْمُرَبِّي فَقَطْ، فَالْيَوْمَ يَشْهَدُ الْمُجْتَمَعُ تَصَارُعاً بَيْنَ مَنَاهِجَ تَرْبَوِيَّةٍ مُخْتَلِفَةٍ، يَقِفُ الْمَنْهَجُ التَّرْبَوِيُّ الْإِسْلَامِيُّ فِي خِضَمِّ تَصَارُعِهَا، وَنَجِدُ الْفَرْدَ الشَّابَّ الَّذِي نُحَاوِلُ تَرْبِيَتَهُ مُخْتَلِطَ الْفِكْرِ، مُوَزَّعَ الْقَلْبِ، مُضْطَرِبَ النَّفْسِ، مِنْ جَرَّاءِ مَا خَضَعَ لِهَذَا الزَّخَمِ الشَّدِيدِ الْمُتَنَاقِضِ مِنْ مَوَادِّ التَّرْبِيَةِ الَّتِي تَصُبُّهَا عَلَيْهِ مَنَاهِجُ الْمَدَارِسِ وَالْجَامِعَاتِ، وَبَرَامِجُ الْإِذَاعَةِ وَالتِّلْفِزْيُونِ، وَلَغْوُ الصُّحُفِ وَالْمَجَلَّاتِ، وَلِكُلِّهَا تَأْثِيرَاتٌ تُصَادِمُ كَلَامَ الْمُرَبِّي الْمُسْلِمِ، وَتُؤَثِّرُ سَلْباً عَلَى تِلْمِيذِهِ."
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا جِيلُ السَّلَفِ فَكَانَ جِيلاً بَسِيطاً فِطْرِيّاً، وَكَانَ الْعَرَبُ خَاصَّةً فِي عُزْلَةٍ عَنِ الْأُمَمِ، وَمَا ثَمَّ إِلَّا شِرْكُهُمْ بِاللَّهِ تَعَالَى شِرْكاً بُدَائِيّاً غَيْرَ مُعَقَّدٍ، يَعْبُدُونَ خِلَالَهُ الْأَصْنَامَ لِتُقَرِّبَهُمْ إِلَى اللَّهِ زُلْفَى، وَهُمْ أَهْلُ صِدْقٍ فِي الْمَقَالِ، وَعَفَافٍ فِي الْجَوَارِحِ، قَدْ غَمَرَتْهُمْ خَلْوَتُهُمُ الصَّحْرَاوِيَّةُ بِسَكِينَةٍ افْتَقَدَتْهَا الْأُمَمُ، وَلَمْ تَكُنْ لَهُمْ فَلْسَفَةٌ جَاهِلِيَّةٌ تُنَاقِضُ الْإِسْلَامَ الْجَدِيدَ، وَلَا يَعْرِفُونَ الْجَدَلَ فِي ذَلِكَ، بَلْ فِيهِمْ بَقِيَّةٌ مِنَ الْحَنِيفِيَّةِ الْإِبْرَاهِيمِيَّةِ، حَتَّى لَقَدْ كَانَ زَيْدُ بْنُ عَمْرِو بْنِ نُفَيْلٍ رَحِمَهُ اللَّهُ يَجْهَرُ بِالتَّوْحِيدِ عِنْدَ الْكَعْبَةِ، وَيَدْعُو الْعَرَبَ إِلَى مِلَّةِ إِبْرَاهِيمَ، قَبْلَ أَرْبَعِ سَنَوَاتٍ فَقَطْ مِنْ نُزُولِ الْقُرْآنِ، فَكَانَ صَنِيعُهُ وَصَنِيعُ أَمْثَالِهِ مِنْ آخِرِ الْحَنِيفِيِّينَ الْمَهْدِيِّينَ، إِرْهَاصاً بَيْنَ يَدَيْ دَعْوَةِ النَّبِيِّ ﷺ، بِمَثَابَةِ التَّمْهِيدِ وَإِثَارَةِ تَطَلُّعِ الْعَرَبِ إِلَى الدِّينِ الْقَدِيمِ الْجَدِيدِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنْ هَا هُنَا، فَإِنَّ جُهُودَ النَّبِيِّ ﷺ، وَجُهُودَ أَصْحَابِهِ رَضِيَ اللَّهُ عَنْهُمْ، فِي التَّرْبِيَةِ مِنْ بَعْدِهِ، قَدْ أَثْمَرَتْ كُلُّهَا وَلَمْ يَتَبَدَّدْ شَيْءٌ مِنْ جُهْدِهِمْ سُدىً، لِجَوْدَةِ مَعْدِنِ الْمُتَلَقِّي الْمُتَرَبِّي، وَخُلُوِّ فِكْرِهِ عَمَّا يُنَاقِضُ مَا يُقَالُ."
+            },
+            {
+              "type": "text",
+              "text": "بَيْنَمَا نَبْذُلُ الْيَوْمَ جُهْداً كَبِيراً لِإِصْلَاحِ مَا أَفْسَدَتْهُ التَّرْبِيَاتُ الْمُخْتَلِفَةُ فِي نُفُوسِ تَلَامِيذِنَا، وَنَسْلُكُ مَعَهُمْ طَرِيقاً طَوِيلَةً لِإِيصَالِهِمْ إِلَى مَنْزِلَةِ الْحِيَادِ، إِنْ صَحَّ هَذَا التَّعْبِيرُ، لِنَبْدَأَ مِنْ بَعْدِ ذَلِكَ بِإِعْطَائِهِمْ مُفْرَدَاتِ الْإِسْلَامِ وَهِيَ عَمَلِيَّةٌ شَاقَّةٌ، عَمَلِيَّةُ اسْتِلَالِ بَقَايَا الْجَاهِلِيَّةِ مِنْ نُفُوسِ الْمُتَرَبِّينَ التَّلَامِذَةِ فَبَعْضُهُمْ يَحِنُّ حَنِيناً إِلَى شَيْءٍ مِنْ طِبَاعِهِ الْمَاضِيَةِ وَقَدْ كُنْتَ تَظُنُّ أَنَّهُ قَدِ اسْتَكْمَلَ الْإِيمَانَ أَوْ قَارَبَ، وَكَمْ مِنْ حَيْصَةٍ يَحِيصُهَا الْمُتَرَبِّي قُرْبَ النِّهَايَةِ تُعَلِّمُ الْمُرَبِّيَ ضَرُورَةَ إِطَالَةِ النَّفَسِ فِي هَدْمِ تَأْثِيرَاتِ وَرَذَائِلِ التَّرْبِيَاتِ الْمُعَاكِسَةِ فِي نَفْسِ التِّلْمِيذِ الثَّانِي اللَّاحِقِ لَهُ قَبْلَ بِنَاءِ قَوَاعِدِ الْإِسْلَامِ فِيهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا شَكَّ أَنَّ عَمَلِيَّةَ الْهَدْمِ وَالْبِنَاءِ عَمَلِيَّةٌ مُزْدَوِجَةٌ تَتِمُّ فِي آنٍ وَاحِدٍ، وَلَا نُرِيدُ أَنْ يَعْتَرِضَ مُعْتَرِضٌ عَلَى أَلْفَاظِنَا هَذِهِ، وَلَكِنَّهَا أَلْفَاظٌ لَا بُدَّ مِنْهَا لِتَوْضِيحِ الْمَعْنَى."
+            },
+            {
+              "type": "text",
+              "text": "وَمِمَّا يُمْكِنُ أَنْ نَحْتَجَّ بِهِ وَنَتَّخِذَهُ دَلِيلاً فِي هَذَا الصَّدَدِ، أَنَّ الْفُرْسَ وَأُمَمَ الْهِنْدِ، كَانَتْ لَهُمْ فَلْسَفَاتٌ جَاهِلِيَّةٌ وَكُتُبٌ مُدَوَّنَةٌ، سَبَّبَتِ اخْتِلَاطَ إِسْلَامِ كَثِيرٍ مِنْهُمْ بِالْبِدَعِ حِينَ أَسْلَمُوا وَعَانَدَ كَثِيرٌ مِنْهُمْ، وَلَمْ تَظْهَرْ فِيهِمْ نَمَاذِجُ عَالِيَةٌ فِي حِيَازَةِ صِفَاتِ الْإِسْلَامِ بِمِثْلِ كَثَافَةِ ظُهُورِهَا فِي الْعَرَبِ أَوَّلَ مَا افْتُتِحَتِ الْفُتُوحُ، مَعَ أَنَّ الْمُرَبِّيَ وَاحِدٌ، وَإِنَّمَا شَاعَ فِيهِمُ الْخَيْرُ مِنْ بَعْدِ دَهْرٍ طَوِيلٍ نَسُوا فِيهِ جَاهِلِيَّتَهُمْ تِلْكَ، وَانْدَثَرَتْ مَعَالِمُ فَلْسَفَاتِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَكَرَّرَتْ هَذِهِ الظَّاهِرَةُ مَرَّةً أُخْرَى فِي عَصْرِ الْإِسْلَامِ الْأَوْسَطِ حِينَ دَخَلَتْ شُعُوبٌ جَدِيدَةٌ فِي الْإِسْلَامِ كَانَتْ مُتَأَثِّرَةً بِفَلْسَفَاتِ الْإِغْرِيقِ وَالرُّومَانِ، فَلَمْ يَكْثُرْ فِيهِمُ النُّبَلَاءُ إِلَّا مِنْ بَعْدِ دَهْرٍ."
+            },
+            {
+              "type": "text",
+              "text": "كَذَلِكَ نَجِدُ صَدَى هَذِهِ الظَّاهِرَةِ جَلِيّاً لَمَّا شَاعَتْ فِي زَمَنِ الْمَأْمُونِ تَرْجَمَاتُ كُتُبِ أَرِسْطُوَ وَأَفْلَاطُونَ، فَضَعُفَتِ الْهِمَمُ، وَنَدَرَتْ نَمَاذِجُ الْخَيْرِ، حَتَّى إِنَّ الْمُتَفَحِّصَ لِلتَّارِيخِ لَيَجِدُ صُدُوداً غَرِيباً عَنْ كُتُبِ سُقْرَاطَ لَا يَفْهَمُهُ لِأَوَّلِ وَهْلَةٍ، وَلَكِنَّ عَجَبَهُ يَزُولُ حِينَ يَعْلَمُ أَنَّ سُقْرَاطَ كَانَ أَقْرَبَ إِلَى التَّوْحِيدِ مِنْ أُولَئِكَ، فَرَكَنُوهُ جَانِباً، وَلَوْلَا وَقْفَةُ إِمَامِ السُّنَّةِ أَحْمَدَ بْنِ حَنْبَلٍ لَضَعُفَتْ دَوْلَةُ الْإِسْلَامِ، لَكِنَّ اللَّهَ رَفَأَ بِهِ الْفَتْقَ وَسَدَّ الْخَرْقَ."
+            },
+            {
+              "type": "text",
+              "text": "وَمُرَادُنَا مِنْ كُلِّ هَذَا: التَّنْبِيهُ عَلَى أَنَّ بَعْضَ جُهُودِنَا التَّرْبَوِيَّةِ الْيَوْمَ تُهْدَرُ بِلَا سَبَبٍ مِنَّا، وَلَا سَبَبٍ مِنَ الْمُتَرَبِّي، وَلَكِنَّهَا جِنَايَةُ الْجَاهِلِيَّاتِ الْمُعَاكِسَةِ عَلَى الْجِيلِ الْحَاضِرِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s3",
@@ -5695,7 +13964,23 @@ const ALAWAIQ_DATA = {
             "Kewajipan kita adalah **menentang takdir dengan takdir (*nusari'u al-qadar bi al-qadar*)**, sebagaimana yang dibimbing oleh **Syeikh Abdul Qadir al-Kailānī raḥimahullāh** ketika beliau menceritakan bahawa telah dibukakan baginya satu jendela (*rauzanah*)—iaitu lubang seperti tingkap—lalu beliau melihat bahteranya belayar meredah lautan takdir yang dipukul gelombang, maka beliau menentang takdir dengan takdir.",
             "Antara perkara yang telah ditakdirkan oleh Allah kepada kita ialah keberadaan kita pada generasi terkemudian yang memiliki kelebihan yang lebih rendah (*al-jil al-muta'akhkhir al-mafdhul*); maka kita menentang takdir ini dengan takdir kebaikan yang dijelmakan melalui usaha menggabungkan diri ke dalam kelompok pejuang kebenaran ini, serta beramal sedaya upaya yang termampu, sebagai langkah mempertahankan diri dan mengubah takdir keburukan yang dizahirkan oleh penyusutan kebaikan umat."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "الْخَيْرِيَّةُ الْمُتَنَاقِصَةُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "الْخَيْرِيَّةُ الْمُتَنَاقِصَةُ"
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ ذَلِكَ فَإِنَّ احْتِمَالَ ظُهُورِ نَمَاذِجَ تُقَابِلُ نَمَاذِجَ السَّلَفِ مُمْكِنٌ، لَكِنَّهُمْ لَنْ يَكُونُوا إِلَّا قَلَائِلَ، وَيَجِبُ أَنْ نُوقِنَ أَنَّ اللَّهَ تَعَالَى شَاءَ ذَلِكَ، وَأَرَادَهُ وَكَتَبَ عَلَيْنَا أَنْ نَكُونَ أَقَلَّ اسْتِمْتَاعاً بِجَمَالِ الْإِسْلَامِ عَمَّا كَانَ عَلَيْهِ السَّلَفُ، فَإِنَّ الْحَدِيثَ الصَّحِيحَ يَنْطِقُ بِأَنَّ خَيْرَ الْقُرُونِ قَرْنُهُ ﷺ ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ جَمَعْنَا هَذَا الْحَدِيثَ إِلَى حَدِيثِ «شِرَارُ النَّاسِ مَنْ تَقُومُ عَلَيْهِمُ السَّاعَةُ وَهُمْ أَحْيَاءٌ» الْمَرْوِيِّ فِي دَوَاوِينِ الصَّحِيحِ أَيْضاً، لَتَبَيَّنَ لَنَا أَنَّ خَيْرِيَّةَ الْأَجْيَالِ فِي تَنَاقُصٍ وَتَقَلُّصٍ مُسْتَمِرٍّ، وَأَنَّ الْقَدَرَ قَدْ جَعَلَ الْمُنَافَسَةَ مِنَ الْآخِرِ لِلْأَوَّلِ مُسْتَحِيلَةً، لَكِنَّهَا الْمُقَارَبَةُ وَالتَّسْدِيدُ، مِنْ غَيْرِ أَنْ يَدِبَّ إِلَى نُفُوسِنَا يَأْسٌ فِي حِيَازَةِ بَعْضِنَا لِمَا حَازَتْهُ أَجْيَالُ السَّلَفِ مِنَ الْمَكَارِمِ، فَإِنَّ عِصَابَةً مِنْ أُمَّةِ مُحَمَّدٍ ﷺ لَا تَزَالُ ظَاهِرَةً عَلَى الْحَقِّ حَتَّى تَقُومَ السَّاعَةُ، كَمَا نَطَقَ الْحَدِيثُ الصَّحِيحُ، وَلَا نَدْرِي أَيُّنَا الْمُوَفَّقُ لِأَنْ يَكُونَ فِيهَا، وَعَلَيْنَا أَنْ نُصَارِعَ الْقَدَرَ بِالْقَدَرِ، كَمَا أَرْشَدَنَا إِلَى ذَلِكَ عَبْدُ الْقَادِرِ الْجِيلَانِيُّ رَحِمَهُ اللَّهُ حِينَ ذَكَرَ أَنَّهُ قَدْ فُتِحَتْ لَهُ رَوْزَنَةٌ، أَيْ فَتْحَةٌ مِثْلُ الشُّبَّاكِ، فَرَأَى سَفِينَتَهُ تَجْرِي فِي بَحْرِ الْقَدَرِ تَلَاطِمُهَا أَمْوَاجُهُ، فَهُوَ يُصَارِعُ الْقَدَرَ بِالْقَدَرِ. وَمِمَّا قَدَّرَهُ اللَّهُ لَنَا أَنَّنَا فِي الْجِيلِ الْمُتَأَخِّرِ الْمَفْضُولِ، فَنُصَارِعُهُ بِقَدَرِ الْخَيْرِ الْمُتَمَثِّلِ بِالْعَمَلِ عَلَى الِانْتِسَابِ لِهَذِهِ الْعِصَابَةِ، وَنَعْمَلُ لِمَا يَتَيَسَّرُ لَنَا، مُدَافَعَةً وَتَحْوِيلاً لِقَدَرِ الشَّرِّ الْمُتَمَثِّلِ بِتَنَاقُصِ الْخَيْرِيَّةِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s4",
@@ -5719,7 +14004,35 @@ const ALAWAIQ_DATA = {
             "Tabiat para sejarawan ini berterusan sehingga kini kerana dituntut oleh seni tarbiah. Sehinggakan jika kita membaca sebahagian akhbar Islam pada hari ini yang meratapi pemergian sebahagian tokoh terpilih dalam kalangan muslimin—daripada kalangan da‘i, ulama, mujahidin, dan para dermawan—nescaya kita akan melihat gambaran sifat-sifat yang dipaparkan persis dengan gambaran para salaf. Sedangkan kita yang hidup bersama tokoh-tokoh yang diratapi ini mengetahui kelemahan dan keterlanjuran mereka yang sengaja tidak disebutkan oleh penulis ucapan bela sungkawa tersebut. Tindakan itu bukan berpunca daripada pemalsuan, penipuan, mahupun ampu bodek; sebaliknya ia lahir daripada pertimbangan tarbiah semata-mata, yang bertujuan membangkitkan keazaman generasi yang masih hidup untuk mencontohi kebaikan mereka.",
             "Maka kiaskanlah apa yang berlaku dalam kalangan salaf dahulu dengan apa yang berlaku dalam kalangan kita hari ini."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "جَمَالُ الْفَضَائِلِ سَبَبُ تَخْلِيدِهَا",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "جَمَالُ الْفَضَائِلِ سَبَبُ تَخْلِيدِهَا"
+            },
+            {
+              "type": "text",
+              "text": "وَلَا يَغِيبَنَّ عَنِ الْأَذْهَانِ أَنَّ الْكُتُبَ الَّتِي عَرَّفَتْنَا بِأَحْوَالِ السَّلَفِ قَدْ أَرَّخَتِ الْفَضَائِلَ بِأَكْثَرَ مِمَّا أَرَّخَتْ نَقْصَ النَّاقِصِينَ، وَمَا مِنْ شَكٍّ فِي أَنَّ أَسَاتِذَةَ التَّرْبِيَةِ يَمِيلُونَ إِلَى تَارِيخِ هَذَا النَّقْصِ، لِيَبْتَعِدَ عَنْهَا الْمُوَفَّقُونَ، مَيْلَهُمْ إِلَى تَارِيخِ الْفَضَائِلِ، لِيَقْتَدِيَ بِهَا الْمُشَمِّرُونَ، وَلَكِنَّ فِي النَّفْسِ الْإِنْسَانِيَّةِ مَيْلاً إِلَى حُبِّ الْجَمَالِ فِطْرِيّاً، مُقْتَبَسٌ مِنْ حُبِّهِ سُبْحَانَهُ وَتَعَالَى لِلْجَمَالِ، إِذْ هُوَ جَمِيلٌ يُحِبُّ الْجَمَالَ، كَمَا فِي الْحَدِيثِ الصَّحِيحِ عِنْدَ مُسْلِمٍ، كَمِثْلِ مَا اقْتَبَسَ اللَّهُ لِلْإِنْسَانِ وَالْحَيَوَانِ شُعْبَةً مِنْ فَيْضِ رَحْمَتِهِ الْوَاسِعَةِ هُوَ عَزَّ وَجَلَّ، فَكَانَتْ كُتُبُ التَّارِيخِ، لِذَلِكَ أَكْثَرَ إِظْهَاراً لِلْفَضَائِلِ لِجَمَالِهَا، مِنْ إِظْهَارِ الْعَوَرِ وَالنَّقْصِ وَالْحَيْصَاتِ، فَنَحْنُ نَرَى الصُّورَةَ الْفَاضِلَةَ لِمَجْمُوعِ أَجْيَالِ السَّلَفِ، وَغَابَتْ عَنَّا هَفَوَاتُهُمْ بِتَأْوِيلِ مَنْ تَأَوَّلَ تَغْيِيبَهَا، جَمْعاً لِلْقُلُوبِ، وَسَدّاً لِبَابِ التَّنَاحُرِ وَالْفِتَنِ وَالطَّعْنِ فِيهِمْ، وَهَكَذَا أَصْبَحْنَا نَظُنُّ أَنَّ السَّلَفَ أَصْحَابُ كَمَالٍ مُضَاعَفٍ عَمَّا هُوَ عَلَيْهِ أَمْرُهُمْ حَقِيقَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ هَذَا مِنَ الطَّعْنِ بِالسَّلَفِ بِحَالٍ مِنَ الْأَحْوَالِ، فَإِنَّا قَدْ قَدَّمْنَا مِنَ الْكَلَامِ مَا يَنْفِي هَذَا الْوَهْمَ، وَنَعْلَمُ أَنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى يَزِنُ الْمُسْلِمِينَ بِمِيزَانِ سُورَةِ الْأَحْقَافِ، فِي قَوْلِهِ «أُولَئِكَ الَّذِينَ نَتَقَبَّلُ عَنْهُمْ أَحْسَنَ مَا عَمِلُوا، وَنَتَجَاوَزُ عَنْ سَيِّئَاتِهِمْ، فِي أَصْحَابِ الْجَنَّةِ، وَعْدَ الصِّدْقِ الَّذِي كَانُوا يُوعَدُونَ،» وَنَعْلَمُ أَنَّ اللَّهَ قَدْ ذَكَرَ ذَلِكَ لَنَا إِرْشَاداً وَتَنْبِيهاً وَتَأْدِيباً وَتَعْلِيماً، وَأَنَّ مَنْ رَجَحَتْ حَسَنَاتُهُ هُوَ الرَّاجِحُ وَقَدْ عَظُمَ خَيْرُهُمْ. وَفِي التَّأَوُّلِ لِهَفَوَاتِهِمْ مَنْدُوحَةٌ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، إِنَّهُ لَيْسَ مِنَ الطَّعْنِ، وَلَكِنَّهَا دَعْوَةٌ إِلَى الْوَاقِعِيَّةِ فِي فَهْمِ تَارِيخِنَا لَا بُدَّ مِنْهَا لِتَوْضِيحِ الْجَوَابِ لِلَّذِينَ يَلُومُونَ أَنْفُسَهُمْ، وَدَلِيلُنَا: مَا ذَكَرُوهُ مِنْ أَشْيَاءَ عَلَى سَبِيلِ الْمَدْحِ عَنْ آحَادٍ مِنْهُمْ دُونَ سَائِرِهِمْ، مِنْ شِدَّةِ التَّعَبُّدِ، وَصَلَاحِ الْبَاطِنِ، وَالشَّجَاعَةِ الْفَائِقَةِ، وَنَحْوِ ذَلِكَ فَلَوْ لَمْ يَكُنِ الْمَجْمُوعُ قَاصِراً بَعْضَ الْقُصُورِ عَنِ الْمُسْتَوَى الْمِثَالِيِّ الَّذِي وَضَعْنَاهُ فِيهِ، لَمَا تَمَيَّزَ هَؤُلَاءِ بِالْفِعْلِ الْمَذْكُورِ عَنْهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذِهِ الطَّبِيعَةُ فِي الْمُؤَرِّخِينَ مُسْتَمِرَّةٌ تَقْتَضِيهَا صَنْعَةُ التَّرْبِيَةِ، حَتَّى أَنَّنَا لَوْ قَرَأْنَا بَعْضَ الصُّحُفِ الْإِسْلَامِيَّةِ تَرْثِي بَعْضَ خِيَارِ أَمْوَاتِ الْمُسْلِمِينَ الْيَوْمَ، مِنَ الدُّعَاةِ وَالْعُلَمَاءِ وَالْمُجَاهِدِينَ وَالْمُنْفِقِينَ، لَرَأَيْنَا أَوْصَافاً تُصَوِّرُ كَأَنَّهَا السَّلَفُ، بَيْنَمَا نَحْنُ نَعْرِفُ بِحُكْمِ مُعَايَشَتِنَا لِهَؤُلَاءِ الْمَرْثِيِّينَ هَفَوَاتٍ وَكَبَوَاتٍ أَغْفَلَ ذِكْرَهَا مَنْ كَتَبَ رِثَاءَهُمْ، لَا مِنْ بَابِ التَّدْلِيسِ وَالتَّمْوِيهِ وَالتَّزَلُّفِ بَلْ مِنْ بَابٍ تَرْبَوِيٍّ بَحْتٍ، غَايَتُهُ إِثَارَةُ الْهِمَّةِ فِي الْأَحْيَاءِ لِلِاقْتِدَاءِ بِمَحَاسِنِ فِعَالِهِمْ."
+            },
+            {
+              "type": "text",
+              "text": "فَقِسْ مَا كَانَ يَجْرِي بَيْنَ السَّلَفِ مِنْ ذَلِكَ عَلَى مَا يَجْرِي بَيْنَنَا مِنْ هَذَا."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s5",
@@ -5735,7 +14048,35 @@ const ALAWAIQ_DATA = {
             "Faktor inilah yang memberi satu bentuk keuzuran bagi generasi kita hari ini atas kegagalannya mencapai martabat yang tinggi dan ketidakmampuannya menyaingi kedudukan para salaf. Sesungguhnya telah berlalu beberapa era dalam sejarah Islam yang menyerupai keadaan kita hari ini; iaitu era kejatuhan daulah-daulah Islam di mana kejahilan berleluasa dan keazaman menjadi lesu, kemudian kebangkitan bermula semula dengan kemunculan daulah baharu yang diterajui oleh pemimpin muslim yang beroleh taufik dan bercita-cita tinggi.",
             "Di dalam hadis-hadis yang disahihkan oleh Syeikh al-Albani raḥimahullāh, terdapat khabar gembira mengenai tertegaknya Khilafah Rasyidah pada akhir zaman—seolah-olah kita kini sedang menanti kedatangannya—yang akan memperbaharui daya hidup umat Islam dan mengangkat kembali darjat generasi mereka."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "التَّرَاجُعُ يُضْعِفُ الْهِمَمَ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "التَّرَاجُعُ يُضْعِفُ الْهِمَمَ"
+            },
+            {
+              "type": "text",
+              "text": "يُضَافُ إِلَى هَذَا أَنَّنَا الْآنَ فِي فَتْرَةٍ اجْتِمَاعِيَّةٍ وَسِيَاسِيَّةٍ مِيزَتُهَا التَّرَاجُعُ وَالتَّدَهْوُرُ إِذَا قِسْنَاهَا وَفْقَ مَوَازِينِ التَّمَدُّنِ، وَقَدْ شَاهَدَ ابْنُ خَلْدُونَ فِي مُقَدِّمَتِهِ، وَغَيْرُهُ مِنْ عُلَمَاءِ الِاجْتِمَاعِ، أَنَّ أَعْمَارَ الدُّوَلِ كَأَعْمَارِ بَنِي آدَمَ، وَأَنَّهَا تَبْدَأُ بِقُوَّةٍ وَفُتُوَّةٍ، ثُمَّ يَسْتَوِي أَمْرُهَا عَلَى نَسَقٍ هَادِئٍ، ثُمَّ يَمِيلُ إِلَى التَّأَخُّرِ التَّدْرِيجِيِّ حَتَّى تَنْقَضِيَ تِلْكَ الدَّوْلَةُ، فَتَتَأَسَّسَ عَلَى أَنْقَاضِهَا دَوْلَةٌ جَدِيدَةٌ تَأْخُذُ الْأَمْرَ بِقُوَّةٍ وَتَسْتَأْنِفُ الِانْتِصَارَ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْإِسْلَامُ قَدْ مَثَّلَتْهُ خِلَالَ تَارِيخِهِ دُوَلٌ مُتَعَاقِبَةٌ انْطَبَقَ عَلَيْهَا هَذَا الْمِيزَانُ، وَكُلٌّ مِنْهَا قَدْ أَجَادَ وَأَفَادَ، وَحَمَى الْإِسْلَامَ، وَفَتَحَ الْفُتُوحَ، فَتَأَجَّجَ حَمَاسُ الْمُسْلِمِينَ أَبْنَاءِ تِلْكَ الدُّوَلِ فِي فَوَرَاتٍ مُتَعَاقِبَةٍ حَفِظَتْ لِلْإِسْلَامِ حَيَوِيَّتَهُ، كَمَا أَنَّهُ لَيْسَ مِنْ هَذِهِ الدُّوَلِ دَوْلَةٌ إِلَّا وَتَوَرَّطَتْ فِي هَفْوَةٍ أَوْ تَقْصِيرٍ يُقَابِلُ إِحْسَانَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَجِيلُ الْمُسْلِمِينَ الْحَاضِرُ يَعِيشُ فَتْرَةَ تَرَاجُعٍ شَدِيدٍ بِانْقِضَاءِ عُمْرِ الدَّوْلَةِ الْعُثْمَانِيَّةِ، تَوَلَّدَ عَنْهُ فَرَاغٌ، بِانْتِظَارِ قِيَامِ دَوْلَةٍ جَدِيدَةٍ تُمَثِّلُ الْإِسْلَامَ. لَا بُدَّ أَنَّهَا آتِيَةٌ إِنْ شَاءَ اللَّهُ. وَفِي مِثْلِ هَذَا الْفَرَاغِ يَضْمَحِلُّ الْحَمَاسُ، فَيَبْقَى حَمَاسُ الْأَفْرَادِ مُعْتَمِداً عَلَى ذَاتِيَّتِهِمُ الْمَحْضَةِ وَوَعْظِ الْوَاعِظِينَ، لَا يُظَاهِرُهُ أَوْ يُعِينُهُ الْحَمَاسُ الْعَامُّ السَّائِدُ فِي كُلِّ دَوْلَةٍ فَتِيَّةٍ، النَّاتِجُ عَنِ انْتِصَارَاتِهَا الْمُبْهِجَةِ لِنُفُوسِ أَبْنَائِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا مَا يُعْطِي مِنْ بَابٍ آخَرَ شِبْهَ عُذْرٍ نَعْتَذِرُ بِهِ لِجِيلِنَا الْحَاضِرِ فِي تَخَلُّفِهِ عَنْ بُلُوغِ الدَّرَجَاتِ الْعَالِيَةِ وَقُصُورِهِ عَنْ مَنَازِلِ السَّلَفِ. وَلَقَدْ مَرَّتْ فَتَرَاتٌ فِي التَّارِيخِ الْإِسْلَامِيِّ شَبِيهَةٌ بِهَذِهِ، هِيَ فَتَرَاتُ نِهَايَاتِ الدُّوَلِ الْإِسْلَامِيَّةِ، فَكَانَ الْجَهْلُ يَشِيعُ، وَتَبْرُدُ الْهِمَمُ، ثُمَّ تَبْدَأُ صُعُوداً آخَرَ بِمَجِيءِ دَوْلَةٍ أُخْرَى يَحْكُمُهَا مُسْلِمٌ مُوَفَّقٌ عَالِي الْهِمَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي الْأَحَادِيثِ الَّتِي صَحَّحَهَا الشَّيْخُ الْأَلْبَانِيُّ حَفِظَهُ اللَّهُ مَا يُنْبِي عَنْ قِيَامِ خِلَافَةٍ رَاشِدَةٍ فِي آخِرِ الزَّمَانِ، كَأَنَّنَا فِي انْتِظَارِهَا الْآنَ، تُجَدِّدُ حَيَوِيَّةَ الْمُسْلِمِينَ وَتَرْفَعُ مُسْتَوَى جِيلِهِمْ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s6",
@@ -5749,7 +14090,31 @@ const ALAWAIQ_DATA = {
             "Sikap ini bukanlah keangkuhan—semoga Allah melindungi kita daripadanya—dan bukan pula berasa bangga dengan amalan yang sedikit yang kita persembahkan untuk Islam; sebaliknya ia merupakan manhaj tarbiah yang wajar dan wajib ke atas kita, sebagai langkah berwaspada agar kita tidak terjerumus ke dalam apa yang pernah menimpa sebahagian ulama zaman pertengahan daripada kalangan salaf, ketika mereka melampau dalam menakut-nakutkan manusia, serta memperluaskan perbincangan mengenai was-was dan pembatal amalan, sehinggakan...",
             "...menyelubungi jiwa manusia dengan rasa putus asa yang mencengkam, tanpa membuka bagi mereka pintu pengharapan (*al-raja'*) yang mengimbanginya."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "اعْتِدَادٌ بِلَا غُرُورٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "اعْتِدَادٌ بِلَا غُرُورٍ"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ هَذِهِ الْحَقَائِقَ تُوجِبُ سُلُوكَيْنِ:"
+            },
+            {
+              "type": "text",
+              "text": "السُّلُوكُ الْأَوَّلُ يَخُصُّنَا نَحْنُ أَبْنَاءَ الْحَرَكَةِ الْإِسْلَامِيَّةِ، خُلَاصَتُهُ أَنْ لَا نُسْرِفَ فِي اتِّهَامِ أَنْفُسِنَا بِأَنْوَاعِ الضَّعْفِ، وَأَنْ نُوقِنَ أَنَّنَا عَلَى خَيْرٍ وَفِيرٍ كَثِيرٍ إِنْ شَاءَ اللَّهُ، وَبِفَضْلٍ مِنْهُ وَمِنَّةٍ."
+            },
+            {
+              "type": "text",
+              "text": "نَعَمْ، مَا هُوَ بِالْخَيْرِ الْكَامِلِ، وَلَسْنَا كَمِثْلِ السَّلَفِ، لَكِنَّنَا أَهْلُ عُرْوَةٍ إِيمَانِيَّةٍ تَرْجِعُ بِنَا بَعْدَ كُلِّ هَفْوَةٍ إِلَى إِصْلَاحِ الْخَطَأِ، وَعَلَيْنَا أَنْ نَعْتَقِدَ أَنَّ سَبِيلَ إِنْمَاءِ فَضْلِنَا وَتَكْمِيلِهِ لَيْسَ هُوَ سَبِيلَ التَّقْرِيعِ الشَّدِيدِ لِلنَّفْسِ، الْقَاتِلِ لَهَا، بَلْ هُوَ سَبِيلُ التَّوْبَةِ الشَّرْعِيَّةِ مَرَّةً بَعْدَ مَرَّةٍ، بَعْدَ مَرَّةٍ، فِي أَوَّلِ مَسَارِنَا، وَفِي أَوَاسِطِهِ، وَفِي أَوَاخِرِهِ، فَبِالتَّوْبَةِ، وَبِالتَّنَاصُحِ، وَبِالتَّوَاصِي بِالْحَقِّ وَالصَّبْرِ، نَسُدُّ ثَغَرَاتِ جِدَارِنَا وَنُكْمِلُ بِنَاءَنَا."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ ذَلِكَ بِغُرُورٍ، أَعَاذَنَا اللَّهُ مِنْهُ، وَلَا هُوَ إِدْلَالٌ بِهَذَا الْقَلِيلِ مِنَ الْعَمَلِ الَّذِي نُؤَدِّيهِ لِلْإِسْلَامِ، لَكِنَّهُ الْمَنْهَجُ التَّرْبَوِيُّ الَّذِي يَنْبَغِي لَنَا وَيَجِبُ عَلَيْنَا، حَذَراً مِنْ أَنْ نَقَعَ فِي مَا وَقَعَ فِيهِ بَعْضُ عُلَمَاءِ الْعَصْرِ الْأَوْسَطِ مِنَ السَّلَفِ، حِينَ أَكْثَرُوا التَّخْوِيفَ، وَتَوَسَّعُوا فِي ذِكْرِ الْوَسَاوِسِ وَمُحْبِطَاتِ الْأَعْمَالِ، حَتَّى لَفَّ النَّاسَ يَأْسٌ شَدِيدٌ، وَلَمْ يَفْتَحُوا لَهُمْ بَاباً مِنَ الرَّجَاءِ يُقَابِلُهُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s7",
@@ -5775,7 +14140,47 @@ const ALAWAIQ_DATA = {
             "*(“Kami mengakui nikmat-Mu ke atas kami dan kami mengakui dosa-dosa kami, maka ampunkanlah kami, kerana sesungguhnya tiada yang mengampunkan dosa melainkan Engkau”).*",
             "Akan tetapi, sensitiviti ini sama sekali tidak menuntut seseorang membenci dirinya sendiri lalu melemparkan tuduhan melampau yang membunuh keazaman jiwanya untuk meneladani salafussoleh yang beroleh petunjuk; kerana sikap melampau sedemikian merupakan sebahagian daripada penghalang dakwah (*al-'awaiq*)."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "مَجَازَاتُ الْمَوَاعِظِ لَا تُفْهَمُ بِجُمُودٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "مَجَازَاتُ الْمَوَاعِظِ لَا تُفْهَمُ بِجُمُودٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَيَصْدُرُ بَعْضُ الدُّعَاةِ فِي تَضْعِيفِ أَنْفُسِهِمْ وَمَنْ حَوْلَهُمْ عَنْ فَهْمٍ جَامِدٍ حَرْفِيٍّ لِكَلَامِ الْحَمَاسَةِ الَّذِي نَعِظُهُمْ بِهِ، وَيَغْفُلُونَ عَنْ طَبِيعَةِ الْمُرَبِّينَ فِي إِيرَادِ الْمَجَازَاتِ وَالْقَصَصِ الَّتِي يُرِيدُونَ مِنْهَا تَنْوِيعَ التَّذْكِيرِ وَالتَّفَنُّنَ فِيهِ، لِيَكُونَ أَدْعَى لِدُخُولِ الْقُلُوبِ، مِنْ دُونِ أَنْ تَكُونَ نِيَّتُهُمْ طَلَبَ التَّطْبِيقِ الْحَرْفِيِّ مِنْ قِبَلِ التِّلْمِيذِ لِمَا يُرِيدُونَ."
+            },
+            {
+              "type": "text",
+              "text": "فَلَقَدْ وَصَفُوا رَسُولَ اللَّهِ ﷺ بِأَنَّهُ لَمْ يَضَعْ لَبِنَةً عَلَى لَبِنَةٍ، وَمَا أَرَادُوا حَرْفِيَّةَ ذَلِكَ، فَإِنَّا نَعْلَمُ أَنَّهُ قَدْ كَانَتْ لِكُلِّ زَوْجَةٍ مِنْ زَوْجَاتِهِ حُجْرَةٌ، وَلَمْ يَكُنْ يَعِيشُ فِي خَيْمَةٍ أَوْ فِي الْعَرَاءِ، لَكِنَّهُمْ أَرَادُوا عَدَمَ تَطَاوُلِهِ فِي الْبُنْيَانِ، وَتَوَاضُعَهُ فِيهِ، وَعَدَمَ تَوْسِيعِهِ مِسَاحَةَ بِنَائِهِ. ثُمَّ يَأْتِي مُتَحَمِّسٌ مِنَ الدُّعَاةِ الْيَوْمَ يُصَفِّقُ بِيَدَيْهِ وَيَسْتَرْجِعُ، حِينَ يَرَى أَخاً لَهُ يَبْنِي لَهُ دَاراً تَسْتُرُهُ فِي مِثْلِ هَذِهِ الْمَعِيشَةِ الْمُعَقَّدَةِ الْحَاضِرَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَرَوَيْنَا خَبَرَ فُلَانٍ مِنَ السَّلَفِ، لَمْ يَكُنْ يُمَيِّزُ الدِّرْهَمَ مِنَ الدِّينَارِ، وَإِنَّمَا أَرَادُوا عُزُوفَ قَلْبِهِ عَنِ الدُّنْيَا، وَشِدَّةَ انْغِمَاسِهِ فِي الْعِلْمِ وَالْعِبَادَةِ، ثُمَّ يَجْلِسُ دُعَاةُ الْيَوْمِ، يَعِيبُونَ أَخاً لَهُمْ يُمَارِسُ التِّجَارَةَ، لَمْ تَصْرِفْهُ صَفَقَاتُهُ عَنْ وَاجِبَاتِهِ فِي الدَّعْوَةِ، وَلَوْ تَأَمَّلُوا لَوَجَدُوا أَنَّ عَدَمَ مَعْرِفَةِ الدِّينَارِ مِنَ الدِّرْهَمِ بِالْأَمْسِ يُقَابِلُهَا جَهْلُ جَمِيعِ الدُّعَاةِ الْيَوْمَ جَهْلاً مُطْبِقاً بِمَا هُنَالِكَ مِنْ مُضَارَبَاتِ سُوقِ الْأَسْهُمِ وَتَرْكِهِمْ ذَلِكَ فِي سَبِيلِ اللَّهِ، مُرَابَطَةً مَعَ خُطَطِ الدَّعْوَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ مَا تَدَاوَلْنَاهُ مِنْ قَبْلُ مِنْ خَبَرِ ذَلِكَ التَّابِعِيِّ الَّذِي بَنَى لَهُ وَلِفَرَسِهِ حِصْناً بِالْكُوفَةِ، كَأَنَّهُ يُبْدِي اسْتِعْدَادَهُ الْجِهَادَ، فَيَأْتِي أَحَدٌ الْيَوْمَ يُقَلِّدُهُ فِي ذَلِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَالنَّاظِرُ بِعَيْنِ الْعَقْلِ، الْمُتَأَنِّي، يَعْرِفُ أَنَّ مَقْصِدَ ذَاكَ التَّابِعِيِّ مُنْصَرِفٌ إِلَى تَرْبِيَةِ النَّاسِ بِمَنْظَرٍ عَمَلِيٍّ عَلَى مَعَانِي الْمُرَابَطَةِ لِلْجِهَادِ، وَإِلَّا فَإِنَّهُ لَوْ كَانَ يُرِيدُ حَرْفِيَّةَ فِعْلَتِهِ لَبَنَى لَهُ حِصْناً فِي جَبَهَاتِ الْقِتَالِ، وَقَدْ تَجَاوَزَتِ الْفُتُوحُ فِي عَهْدِهِ بُخَارَى وَبَلْخَ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلُهُ: ذَاكَ الَّذِي لَمَّا حَدَثَتِ الْفِتْنَةُ وَضَعَ الطِّينَ عَلَى بَابِهِ وَجَعَلَ بَيْتَهُ مُقْفَلاً، إِلَّا فَتْحَةً صَغِيرَةً يَتَنَفَّسُ مِنْهَا وَيَتَنَاوَلُ الطَّعَامَ، فَهُوَ إِنَّمَا أَرَادَ بِفِعْلَتِهِ هَذِهِ أَنْ يُذَكِّرَ النَّاسَ بِمَنْظَرٍ عَمَلِيٍّ مَعْنَى اعْتِزَالِ الْفِتْنَةِ كُلَّمَا مَرُّوا بِهِ وَسَأَلُوا عَنْ سِرِّ هَذَا الْبَابِ الْمُطَيَّنِ، وَإِلَّا فَالَّذِي يُرِيدُ أَنْ يَعْتَزِلَهَا يَسَعُهُ أَنْ يَعْزِمَ عَزْمَةً وَيَدَعَ أَبْوَابَهُ مَفْتُوحَةً."
+            },
+            {
+              "type": "text",
+              "text": "فَعَلَى إِخْوَانِنَا أَنْ يَثِقُوا بِأَنْفُسِهِمْ، وَيَعْرِفُوا أَنَّ اللَّهَ تَعَالَى قَدْ تَفَضَّلَ عَلَيْهِمْ وَأَسْبَغَ عَلَيْهِمْ نِعْمَةً مِنَ الْإِيمَانِ وَالْعِلْمِ وَالْعَمَلِ يَجِبُ إِظْهَارُ شُكْرِهِمْ لَهُ عَلَيْهَا، وَمَا ثَمَّ إِلَّا دُعَاءٌ لَهُ سُبْحَانَهُ بِأَنْ يُتِمَّ لَهُمْ نُورَهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَصَحِيحٌ أَنَّ أَحَدَنَا يَجِبُ أَنْ تَكُونَ نَفْسُهُ حَسَّاسَةً لِأَدْنَى تَقْصِيرٍ، وَأَنْ نَقُولَ مِرَاراً — اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ أَنْ نُشْرِكَ بِكَ شَيْئاً نَعْلَمُهُ، وَنَسْتَغْفِرُكَ لِمَا لَا نَعْلَمُهُ —، وَأَنْ نَقُولَ — نَبُوءُ بِنِعْمَتِكَ عَلَيْنَا وَنَبُوءُ بِذُنُوبِنَا، فَاغْفِرْ لَنَا، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ —، لَكِنَّ هَذِهِ الْحَسَاسِيَةَ لَا تَقْتَضِي مَقْتَ النَّفْسِ وَاتِّهَامَهَا الِاتِّهَامَ الْمُسْرِفَ الَّذِي يَقْتُلُ فِيهَا تَطَلُّعَهَا إِلَى الِاقْتِدَاءِ بِالسَّلَفِ الْمَهْدِيِّينَ، فَإِنَّ ذَلِكَ مِنَ الْعَوَائِقِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s8",
@@ -5796,7 +14201,7 @@ const ALAWAIQ_DATA = {
             "Maka tiada seorang manusia pun yang bebas secara mutlak; sebaliknya dia pasti akan terdedah kepada sebahagian cabang daripada zina dan dusta yang dinamakan demikian secara majazi (kiasan), tanpa dapat dielakkan; sekalipun dia meninggalkan kedua-dua dosa besar yang hakiki tersebut.",
             "Hakikat ini menuntut kita agar tidak bersikap keterlaluan (*tazammut*) dalam menghukum pelaku dosa-dosa kecil ini sehingga melemahkannya secara mutlak; sebaliknya kita wajib berpegang kepada batasan syarak yang membezakan antara dosa-dosa kecil dengan dosa-dosa besar. Demikianlah ketetapannya, dan kiaskanlah perkara ini kepada dosa-dosa besar yang lain beserta cabang dosa-dosa kecilnya.",
             "Barangkali ada pihak yang menyangka bahawa huraian sebegini mengandungi unsur mempermudah-mudahkan hukum dan memberi keberanian kepada da‘i untuk terjebak dalam dosa-dosa kecil serta memperbanyakkannya, yang boleh melahirkan pelbagai kerosakan dan meremehkan maksiat sehingga mereka menganggapnya halal.",
-            "Sangkaan itu merupakan satu ilusi semata-mata; kerana wacana tarbiah tidak boleh difahami secara terpisah-pisah (*bi tajzi'*). Kita sama sekali tidak menyeru agar sikap melampau ini ditinggalkan sambil berdiam diri daripada menerangkan hakikat-hakikat syarak yang lain. Sebaliknya kita berterusan mendesak dan menyeru dengan lisan yang fasih agar mencantikkan diri dengan fadhilat-fadhilat keimanan, berpegang teguh dengannya, dan berlumba-lumba memperbanyakkannya. Menundukkan pandangan (*ghaddhul bashar*) dan meninggalkan perkara sia-sia merupakan antara fadhilat utama yang membezakan darjat dan tingkatan para da‘i:",
+            "Sangkaan itu merupakan satu ilusi semata-mata; kerana wacana tarbiah tidak boleh difahami secara terpisah-pisah (*bi tajzi'*). Kita sama sekali tidak menyeru agar sikap melampau ini ditinggalkan sambil berdiam diri daripada menerangkan hakikat-hakikat syarak yang lain. Sebaliknya kita berterusan mendesak dan menyeru dengan lisan yang fasih agar mencantikkan diri dengan fadhilat-fadhilat keimanan, berpegang teguh dengannya, dan berlumba-lumba memperbanyakkannya. Menundukkan pandangan (*ghaddhul baṣar*) dan meninggalkan perkara sia-sia merupakan antara fadhilat utama yang membezakan darjat dan tingkatan para da‘i:",
             "Antara seorang da‘i yang menjaga kesucian dirinya dengan teguh, merindui bidadari-bidadari syurga seolah-olah dia melihatnya di alam dunia dengan mata kepalanya sendiri—maka dia berada pada tingkatan yang tinggi; dengan seorang da‘i lain yang lemah keazamannya dalam menentang godaan, lalu hatinya diselubungi kesibukan yang menurunkannya ke darjat yang lebih rendah.",
             "Di samping itu, kita tetap memberi peringatan yang mendalam kepada orang yang mempermudah-mudahkan dirinya. Kita memperingatkannya bahawa pandangan mata dan perkara yang seumpamanya daripada zina majazi boleh mengheretnya secara beransur-ansur melalui tipu daya syaitan—pada saat nafsu membara dan kelalaian menguasai—kepada zina yang hakiki yang menghalangnya daripada jaminan syurga oleh Nabi SAW.",
             "Kita turut mengingatkannya bahawa sesiapa yang memikul tanggungjawab menyeru manusia dan mendidik mereka bukanlah sama seperti orang awam muslimin yang lain. Sesungguhnya **dosa kecil daripada seorang da‘i menjadi teramat besar dampaknya**, dan dia boleh menjadi punca yang menghalang manusia daripada jalan Allah sekiranya orang ramai mencontohi keterlanjurannya; ataupun dia menjadi penghalang disebabkan kelalaiannya daripada zikir dan tasbih yang sepatutnya dia laksanakan mengikut perancangan jemaah tatkala dia dilekakan oleh dosa-dosa kecil tersebut. Halangan ini merupakan satu cabang yang menghampirkannya kepada dosa besar bagi dirinya; sedangkan dosa tersebut jika dilakukan oleh individu awam yang cuai adalah jauh lebih ringan berbanding dosanya ke atas seorang da‘i.",
@@ -5810,7 +14215,7 @@ const ALAWAIQ_DATA = {
             "# TERJEMAHAN KITAB AL-'AWAIQ (العوائق)\n**Karya: Syeikh Muhammad Ahmad al-Rasyid**",
             "*(Sambungan huraian mengenai penyampaian hakikat syarak...)*",
             "...yang diiringi kejahilan; namun kewujudan salah faham ini sama sekali tidak mengubah keutamaan untuk menyebutkan hakikat-hakikat ini dan menyebarkan ilmunya dalam kalangan umat Islam.",
-            "Antara contohnya ialah hadis Abu Dzar RA mengenai masuknya orang yang mengucapkan *La ilaha illallah* ke dalam syurga; dan bagaimana beliau pada mulanya begitu berhasrat menyampaikan khabar gembira tersebut kepada orang ramai, namun Nabi SAW melarangnya kerana bimbang manusia akan berserah semata-mata padanya lalu meninggalkan amal. Kemudian Abu Dzar menceritakan hadis ini menjelang kewafatannya kerana takut terjerumus ke dalam dosa menyembunyikan ilmu. Lalu hadis ini menjadi satu hakikat syarak dan pasak akidah yang membimbing para pemilik hati yang hidup yang berpegang dengan jalan pertengahan untuk berlaku adil dalam menilai manusia dan berhati-hati daripada mengkafirkan mereka semata-mata kerana mereka terjerumus ke dalam maksiat; sekalipun sebahagian golongan bidaah menyimpulkan daripadanya kebergantungan semata-mata kepada kalimah syahadah lalu mengabaikan amal soleh.",
+            "Antara contohnya ialah hadis Abu Zar RA mengenai masuknya orang yang mengucapkan *La ilaha illallah* ke dalam syurga; dan bagaimana beliau pada mulanya begitu berhasrat menyampaikan khabar gembira tersebut kepada orang ramai, namun Nabi SAW melarangnya kerana bimbang manusia akan berserah semata-mata padanya lalu meninggalkan amal. Kemudian Abu Zar menceritakan hadis ini menjelang kewafatannya kerana takut terjerumus ke dalam dosa menyembunyikan ilmu. Lalu hadis ini menjadi satu hakikat syarak dan pasak akidah yang membimbing para pemilik hati yang hidup yang berpegang dengan jalan pertengahan untuk berlaku adil dalam menilai manusia dan berhati-hati daripada mengkafirkan mereka semata-mata kerana mereka terjerumus ke dalam maksiat; sekalipun sebahagian golongan bidaah menyimpulkan daripadanya kebergantungan semata-mata kepada kalimah syahadah lalu mengabaikan amal soleh.",
             "Demikian juga hadis mengenai seorang Arab Badwi yang menegaskan bahawa dia tidak akan menambah atau mengurangkan amalan fardu, lalu Nabi SAW bersabda bahawa dia beruntung sekiranya dia jujur. Terdapat orang yang terpedaya dengan zahir hadis ini lalu membiasakan diri meninggalkan amalan-amalan sunat; namun perkara tersebut tidak menghalang Imam al-Bukhārī raḥimahullāh daripada mencatatkannya sebagai hakikat syarak yang digandingkan bersama ribuan hadis sahih yang lain dalam bab galakan melakukan amalan kebajikan melebihi kadar fardu. Sama halnya dengan para fukaha umat ini yang tidak terhalang daripada menegaskan tentang kefasikan orang yang meninggalkan amalan sunat muakkad secara berterusan untuk tempoh yang panjang.",
             "Kiaskanlah perkara ini kepada contoh-contoh yang lain; dan renungilah faktor-faktor perbezaan yang telah disebutkan sebelum ini antara generasi kita hari ini dengan generasi para salaf dahulu, agar terbuka bagimu pintu kefahaman yang berguna mengenai peri pentingnya berpegang kepada batasan syarak dalam membezakan...",
             "...antara darjat-darjat maksiat, serta membahagikannya kepada dosa-dosa besar (*kaba'ir*) dan keterlanjuran yang kecil (*lamam*). Daripada kefahaman ini, engkau akan keluar menuju cara pandang realistik yang mendorongmu untuk bersahabat dengan mereka yang keazamannya masih terbatas daripada melepaskan diri sepenuhnya daripada dosa-dosa kecil; serta berlembut dengan mereka tanpa mengabaikan nasihat tarbiah yang wajib engkau sampaikan kepada mereka, dalam keadaan tidak melampau dan tidak pula menzalimi mereka.",
@@ -5822,7 +14227,87 @@ const ALAWAIQ_DATA = {
             "Kecualilah dalam urusan meminjam secara riba dan memanfaatkan pinjaman daripada bank-bank konvensional; kerana sesiapa yang mengharuskannya telah bertembung secara langsung dengan nas-nas syarak yang jelas dan nyata. Pandangan mereka tiada sandaran hujah sama sekali, dan mereka tiada bahagian ketakwaan yang nyata yang dapat menguatkan perselisihan mereka itu.",
             "Hampir sama dengan perkara ini ialah apa yang difatwakan oleh seorang da‘i yang memiliki sedikit kefahaman fiqh untuk dirinya sendiri dalam bab dharurat. Kadangkala dia dikelilingi oleh keadaan-keadaan yang amat mendesak yang mendorongnya melakukan sesuatu yang tidak berani diharuskan oleh seorang mufti secara terbuka, lalu dia bergantung kepada kefahaman fiqhnya sendiri. Tidak syak lagi bahawa perkara ini teramat halus dan memerlukan langkah berhati-hati yang berganda. Namun neraca pemutus antara mereka yang dibenarkan berbuat demikian dengan mereka yang dilarang ialah kadar kefahaman fiqh yang mereka miliki: sesiapa yang kita dapati memiliki kematangan akal dan rekod lampaunya menunjukkan dia mempunyai bahagian ilmu fiqh yang kukuh, maka kita tidak memandang janggal ijtihadnya dan tidak mencelanya dengan lisan kita; sebaliknya kita menasihatinya dengan ketakwaan dan mengajaknya berpegang kepada ketetapan azimah semata-mata."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "لَيْسَتِ الصَّغَائِرُ مِثْلَ الْكَبَائِرِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَيْسَتِ الصَّغَائِرُ مِثْلَ الْكَبَائِرِ"
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ الْكَثِيرَ مِنْ حِسَابِ نُفُوسِنَا، وَوَزْنِنَا لِلْآخَرِينَ مِنَ الْمُبْتَدِئِينَ الْعَامِلِينَ مَعَنَا، نَجْنَحُ فِيهِمَا أَحْيَاناً إِلَى التَّشَدُّدِ الزَّائِدِ عَنْ حَدِّ الشَّرْعِ."
+            },
+            {
+              "type": "text",
+              "text": "فَفِي الشَّرْعِ حَرَامٌ مَحْضٌ بَالِغُ الْحُرْمَةِ، وَفِيهِ مَكْرُوهَاتٌ وَصَغَائِرُ وَلَمَمٌ، وَيُمْكِنُ تَمْيِيزُ كُلِّ فِعْلٍ وَدَرَجَتِهِ مِنَ الْإِثْمِ فِي ذَلِكَ مِنَ النَّصِّ عَلَيْهِ، أَوْ مِنَ النَّظَرِ إِلَى الْقَرَائِنِ وَالظُّرُوفِ، وَلَكِنَّ الْبَعْضَ يَسْتَعْظِمُ كُلَّ الِاسْتِعْظَامِ أَشْيَاءَ مِنَ الصَّغَائِرِ يَقْتَرِفُهَا إِخْوَانُهُ لَمْ تَأْتِ الْآيَاتُ وَكَلِمَاتُ النَّبِيِّ ﷺ مُسْتَعْظِمَةً لَهَا بِمِثْلِ ذَلِكَ بِمِقْدَارِ مَا أَتَتْ تَحُثُّ عَلَى التَّوْبَةِ مِنْهَا، وَإِتْبَاعِهَا بِحَسَنَاتٍ تَمْحُوهَا، مِنْ صَدَقَةٍ وَصَلَاةٍ، وَالنَّظَرِ إِلَى رَحْمَةِ رَبٍّ رَحِيمٍ يَقْبَلُ أَوْبَةَ الْمُتَوَرِّطِ فِيهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَانْظُرِ الزِّنَا الْمَحْضَ وَالْكَذِبَ مَثَلاً، تَجِدِ الشَّرْعَ مُتَشَدِّداً فِيهِمَا كُلَّ التَّشْدِيدِ، عَادّاً لَهُمَا فِي جُمْلَةِ الْكَبَائِرِ، وَاعِداً مَنْ يَبْرَأُ فِي حَيَاتِهِ مِنْهُمَا بِالْجَنَّةِ، وَذَلِكَ قَوْلُ النَّبِيِّ ﷺ، فِيمَا رَوَاهُ الْبُخَارِيُّ: (مَنْ تَكَفَّلَ لِي بِمَا بَيْنَ فَخِذَيْهِ وَلَحْيَيْهِ: تَكَفَّلْتُ لَهُ بِالْجَنَّةِ.)، أَيْ تَكَفَّلَ بِسَلَامَةِ فَرْجِهِ مِنَ الزِّنَا الْحَقِيقِيِّ الَّذِي يَكُونُ فِيهِ الْتِقَاءُ الْفَرْجَيْنِ، وَبِسَلَامَةِ لِسَانِهِ مِنَ الْكَذِبِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمُفَادُ ذَلِكَ أَنَّ النَّظَرَ الْحَرَامَ وَمَا وَازَاهُ، وَاللَّغْوَ وَالتَّنَابُزَ وَأَمْثَالَهُمَا مِنَ الصَّغَائِرِ، إِذَا خَالَطَتْ تِلْكَ الْعِفَّةَ، فَإِنَّ الْجَنَّةَ تَبْقَى غَيْرَ بَعِيدَةٍ عَنِ الْعَفِيفِ، لَا يَلْزَمُهُ لِتَمَامِ قُرْبِهَا غَيْرُ حَسَنَاتٍ يَسِيرَاتٍ يَكُونُ فِيهِنَّ تَكْفِيرُ صَغَائِرِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَيَتَأَكَّدُ ذَلِكَ إِذَا عَلِمْنَا أَنَّ اللَّهَ تَعَالَى قَدْ كَتَبَ عَدَمَ الْكَمَالِ عَلَى كُلِّ الْبَشَرِ فِي هَذَا الْبَابِ الْمُتَعَلِّقِ بِالزِّنَا وَالْكَذِبِ، قَدَراً مَحْتُوماً عَلَيْهِمْ، يُدْرِكُ كُلُّ إِنْسَانٍ مِنْ مُقَدِّمَاتِهِمَا وَالصَّغَائِرِ الْمُشْتَقَّةِ مِنْهُمَا شَيْئاً مَهْمَا عَفَّ فَرْجُهُ، فَإِنَّ الْحَدِيثَ الْمَرْوِيَّ فِي صَحِيحِ الْبُخَارِيِّ يَذْكُرُ صَرَاحَةً أَنَّ: (كُلَّ ابْنِ آدَمَ مُدْرِكٌ حَظَّهُ مِنَ الزِّنَا لَا مَحَالَةَ، فَزِنَا الْعَيْنَيْنِ النَّظَرُ، وَزِنَا اللِّسَانِ الْمَنْطِقُ.)، فَلَا يُوجَدُ الْبَرِيءُ بَرَاءَةً تَامَّةً، بَلْ هُوَ مُقَارِفٌ لِبَعْضِ فُرُوعِ الزِّنَا وَالْكَذِبِ الَّتِي يَصْدُقُ عَلَيْهَا اسْمُهُمَا مَجَازاً، لَا مَحَالَةَ وَلَا مَفَرَّ لَهُ مِنْ ذَلِكَ، وَإِنْ تَرَكَ تِلْكُمَا الْكَبِيرَتَيْنِ الْحَقِيقِيَّتَيْنِ. وَذَلِكَ يُوجِبُ عَلَيْنَا أَنْ لَا نَذْهَبَ فِي التَّشَدُّدِ فِي تَوْثِيقِ مُقْتَرِفِ هَذِهِ الصَّغَائِرِ إِلَى حَدِّ التَّزَمُّتِ وَتَضْعِيفِهِ تَضْعِيفاً مُطْلَقاً، بَلْ نَلْتَزِمُ حَدَّ الشَّرْعِ الَّذِي مَيَّزَهَا عَنِ الْكَبَائِرِ. هَكَذَا، وَقِسْ عَلَى الزِّنَا وَالْكَذِبِ بَقِيَّةَ الْكَبَائِرِ وَفُرُوعِهَا مِنَ الصَّغَائِرِ."
+            },
+            {
+              "type": "text",
+              "text": "وَرُبَّ ظَانٍّ يَظُنُّ أَنَّ فِي مِثْلِ هَذَا الْكَلَامِ مِنَ التَّسَاهُلِ وَالتَّجْرِيءِ لِلدَّاعِيَةِ عَلَى اقْتِحَامِ اللَّمَمِ وَالْإِكْثَارِ مِنْهُ مَا يُوَلِّدُ مَفَاسِدَ كَثِيرَةً وَيُهَوِّنُ أَمْرَ الْمَعَاصِي عَلَيْهِمْ فَيَسْتَجِيزُونَهَا، وَذَلِكَ وَهْمٌ، فَإِنَّ الْكَلَامَ التَّرْبَوِيَّ لَا يُفْهَمُ بِتَجْزِيءٍ، وَنَحْنُ لَا نَدْعُو إِلَى تَرْكِ هَذَا التَّزَمُّتِ سَاكِتِينَ عَنْ حَقَائِقِ الشَّرْعِ الْأُخْرَى، بَلْ نُلِحُّ إِلْحَاحاً، وَنَلْهَجُ لَهَجاً، بِتَزْيِينِ الْفَضَائِلِ الْإِيمَانِيَّةِ وَالدَّعْوَةِ إِلَى التَّمَسُّكِ بِهَا وَالتَّنَافُسِ فِي الْإِكْثَارِ مِنْهَا، وَغَضُّ الْبَصَرِ وَتَرْكُ اللَّغْوِ مِنْ هَذِهِ الْفَضَائِلِ الَّتِي تُمَيِّزُ الدُّعَاةَ إِلَى دَرَجَاتٍ وَطَبَقَاتٍ، مَا بَيْنَ مُتَعَفِّفٍ عَنْهَا شَامِخٍ بِعِفَّتِهِ، فِي رُنُوٍّ إِلَى حُورِيَّاتِ الْجَنَّةِ، كَأَنَّهُ يَرَاهُنَّ فِي دُنْيَاهُ رَأْيَ عَيْنٍ، فَهُوَ فِي الطَّبَقَاتِ الْعَالِيَةِ، وَآخَرَ فَاتِرِ الْهِمَّةِ فِي مُقَاوَمَةِ الْإِغْرَاءِ، فَهُوَ فِي انْشِغَالِ قَلْبٍ يَنْزِلُ بِهِ إِلَى الدَّرَجَاتِ الدُّنْيَا، كَمَا نَعِظُ الْمُتَسَاهِلَ مَعَ نَفْسِهِ وَعْظاً بَلِيغاً، وَنُذَكِّرُهُ بِأَنَّ النَّظَرَ وَمَا مَاثَلَهُ مِنَ الزِّنَا الْمَجَازِيِّ قَدْ يَجُرُّهُ بِالتَّتَابُعِ، وَبِاسْتِدْرَاجٍ مِنَ الشَّيْطَانِ، فِي لَحْظَةِ شَهْوَةٍ وَغَفْلَةٍ، إِلَى الزِّنَا الْحَقِيقِيِّ الَّذِي يَحْرِمُهُ كَفَالَةَ النَّبِيِّ ﷺ لَهُ بِالْجَنَّةِ. كَمَا نُذَكِّرُهُ بِأَنَّ الَّذِي يَتَصَدَّى لِمَرْتَبَةِ دَعْوَةِ النَّاسِ وَتَعْلِيمِهِمْ غَيْرُ الْعَامِّيِّ مِنَ الْمُسْلِمِينَ، فَإِنَّ الدَّاعِيَةَ تَعْظُمُ مِنْهُ الصَّغِيرَةُ، وَيَكُونُ بِهَا فِي صَدٍّ عَنْ سَبِيلِ اللَّهِ، إِذَا اقْتَدَى بِهَفَوَاتِهِ الْمُقَلِّدُونَ، وَفِي صُدُودٍ بِغَفْلَتِهِ عَنْ ذِكْرٍ وَتَسْبِيحٍ كَانَ مُنْبَغِياً لَهُ وَتُسَاعِدُهُ الْخُطَّةُ الْجَمَاعِيَّةُ عَلَيْهِ وَقْتَمَا أَلْهَتْهُ الصَّغَائِرُ، وَهَذَا الصَّدُّ وَالصُّدُودُ شُعْبَةٌ تَقْرُبُ مِنَ الْكَبَائِرِ بِالنِّسْبَةِ إِلَيْهِ، وَيَظَلُّ إِثْمُهَا عَلَى الْفَرْدِ الْمُتَسَيِّبِ أَوِ الْعَامِّيِّ دُونَ إِثْمِهَا عَلَيْهِ بِكَثِيرٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَفِي قِصَّةِ جُرَيْجٍ الْعَابِدِ، الْوَارِدَةِ فِي صَحِيحِ الْبُخَارِيِّ، مَغْزىً جِدُّ كَبِيرٍ. ذَلِكَ أَنَّهُ عَصَى أُمَّهُ فَلَمْ يُجِبْهَا، انْشِغَالاً بِصَلَاةِ نَافِلَةٍ، فَدَعَتْ عَلَيْهِ بِالشَّرِّ، وَكَانَ مُنْتَهَى دُعَائِهَا أَنْ يَرَى وَجْهَ الْمُومِسَاتِ، فَكَانَتْ قِصَّتُهُ مَعَ الْبَغِيِّ الْمُتَّهِمَةِ لَهُ وَهُوَ مِنَ الزِّنَا بَرِيءٌ. فَالدَّاعِيَةُ الْمُتَوَغِّلُ فِي طَرِيقِ الدَّعْوَةِ، الْمُتَجَاوِزُ لِمَرْحَلَةِ الِابْتِدَاءِ، مَثَلُهُ مَثَلُ جُرَيْجٍ فِي عِبَادَتِهِ، يَكُونُ مِنْ أَقْصَى الْعُقُوبَةِ لَهُ أَنْ يَرَى امْرَأَةً زَانِيَةً فَضْلاً عَنْ أَنْ يَزْنِيَ بِهَا، فَتَدَبَّرْ وَتَأَمَّلْ!!"
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ يَرِدُ هُنَا فِي هَذَا السِّيَاقِ أَيْضاً التَّفْرِيقُ بَيْنَ الْمُقِلِّ وَالْمُكْثِرِ مِنْ هَذِهِ الصَّغَائِرِ، وَالْمُصِرِّ وَالْمُسْتَغْفِرِ، مِنْ بَابِ مَا ذَكَرَهُ الْفُقَهَاءُ مِنْ أَنَّهُ (لَا صَغِيرَةَ مَعَ الْإِصْرَارِ، وَلَا كَبِيرَةَ مَعَ الِاسْتِغْفَارِ)."
+            },
+            {
+              "type": "text",
+              "text": "وَأَيْضاً، فَإِنَّ النَّظَرَ إِلَى الْمَرْأَةِ الْمُصَلِّيَةِ الْمُلْتَزِمَةِ الْمُحَجَّبَةِ، وَهُوَ الَّذِي كَانَ أَكْثَرَ مَا يَعْنِيهِ الْفُقَهَاءُ، غَيْرُ النَّظَرِ الَّذِي تُتِيحُهُ ظُرُوفُ الْحَيَاةِ الْيَوْمَ إِلَى الْمُتَبَرِّجَاتِ بِسَبَبِ سَيْرِهِنَّ فِي الشَّوَارِعِ الْعَامَّةِ أَوْ أَثْنَاءَ مُخَالَطَتِهِنَّ فِي الْجَامِعَةِ وَأَمَاكِنِ الْعَمَلِ، مِمَّا تَكُونُ فِيهِ النَّظْرَةُ الْأُولَى جَالِبَةً لِثَانِيَةٍ دُونَ فُضُولٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَهَذَا الذِّكْرُ لِهَذِهِ الْحَقِيقَةِ الشَّرْعِيَّةِ فِي أَمْرِ الزِّنَا، وَالدَّعْوَةُ إِلَى التَّشَدُّدِ إِزَاءَ مُرْتَكِبِ الْكَبِيرَةِ فِيهِ، وَالتَّسَاهُلُ إِزَاءَ مُرْتَكِبِ فُرُوعِهِ مِنَ الصَّغَائِرِ، إِنَّمَا شَأْنُهَا شَأْنُ حَقَائِقَ شَرْعِيَّةٍ كَانَ فِي ذِكْرِهَا مَفْسَدَةٌ عَلَى بَعْضِ الْمُسْلِمِينَ، لَمَّا فَهِمُوهَا فَهْماً ابْتِدَاعِيّاً مَصْحُوباً بِجَهْلٍ، وَلَكِنَّ وُقُوعَ هَذِهِ الْمَفْسَدَةِ لَمْ يُغَيِّرْ مِنْ نِسْبَةِ رُجْحَانِ ذِكْرِ هَذِهِ الْحَقَائِقِ وَنَشْرِ عِلْمِهَا بَيْنَ الْمُسْلِمِينَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمِنْ ذَلِكَ حَدِيثُ أَبِي ذَرٍّ رَضِيَ اللَّهُ عَنْهُ، فِي دُخُولِ قَائِلِ لَا إِلَهَ إِلَّا اللَّهُ الْجَنَّةَ، وَكَيْفَ أَحَبَّ أَنْ يُبَشِّرَ بِذَلِكَ النَّاسَ، وَلَكِنَّ النَّبِيَّ ﷺ مَنَعَهُ خَوْفاً أَنْ يَتَّكِلُوا وَيَدَعُوا الْأَعْمَالَ. فَإِنَّ أَبَا ذَرٍّ أَخْبَرَ بِهَذَا الْحَدِيثِ عِنْدَ مَوْتِهِ خَشْيَةً مِنْهُ أَنْ يَقَعَ فِي إِثْمِ كَتْمِ الْعِلْمِ، وَصَارَ حَقِيقَةً شَرْعِيَّةً وَبَنْداً فِي الْعَقِيدَةِ يَهْدِي أَصْحَابَ الْقُلُوبِ الْحَيَّةِ ذَاتِ النَّمَطِ الْأَوْسَطِ إِلَى الْعَدْلِ فِي الْحُكْمِ عَلَى النَّاسِ وَالتَّهَيُّبِ مِنْ تَكْفِيرِهِمْ بِمُجَرَّدِ وُلُوغِهِمْ فِي الْمَعَاصِي، مَعَ أَنَّ بَعْضَ الْمُبْتَدِعَةِ قَدِ اسْتَنْبَطَ مِنْهُ التَّعْوِيلَ عَلَى كَلِمَةِ الشَّهَادَةِ وَعَافَ الْعَمَلَ."
+            },
+            {
+              "type": "text",
+              "text": "وَكَذَلِكَ حَدِيثُ ذَاكَ الَّذِي لَا يَزِيدُ عَلَى الْفُرُوضِ وَلَا يَنْقُصُ، الَّذِي أَفْلَحَ إِنْ صَدَقَ، قَدِ اغْتَرَّ أُنَاسٌ بِظَاهِرِهِ فَاعْتَادُوا تَرْكَ النَّوَافِلِ، وَلَكِنَّ ذَلِكَ لَمْ يَمْنَعِ الْبُخَارِيَّ مِنْ ذِكْرِهِ كَحَقِيقَةٍ شَرْعِيَّةٍ مَقْرُونَةٍ بِأُلُوفٍ مِنَ الْأَحَادِيثِ الصَّحِيحَةِ مَعَهُ فِي التَّرْغِيبِ بِالْخَيْرِ الزَّائِدِ عَلَى مِقْدَارِ الْفَرْضِ، كَمَا لَمْ يَمْنَعْ غَيْرَهُ مِنْ فُقَهَاءِ الْأُمَّةِ مِنَ النَّصِّ عَلَى فُسُوقِ مَنْ يَهْجُرُ السُّنَنَ الْمُؤَكَّدَةَ هَجْراً طَوِيلاً."
+            },
+            {
+              "type": "text",
+              "text": "وَقِسْ عَلَى هَذِهِ الْأَمْثَالِ، وَتَأَمَّلْ مَا سَبَقَ ذِكْرُهُ مِنْ عَوَامِلِ الِافْتِرَاقِ بَيْنَ جِيلِنَا الْحَاضِرِ وَأَجْيَالِ السَّلَفِ، لِيَنْفَتِحَ لَكَ بَابٌ مُفِيدٌ مِنَ الِاقْتِنَاعِ بِأَهَمِّيَّةِ الْوُقُوفِ عِنْدَ حُدُودِ الشَّرْعِ فِي التَّمْيِيزِ بَيْنَ دَرَجَاتِ الْمَعَاصِي، وَتَصْنِيفِهَا إِلَى كَبَائِرَ وَلَمَمٍ، تَخْرُجُ مِنْهُ إِلَى وَاقِعِيَّةٍ تُجْبِرُكَ عَلَى مُصَاحَبَةِ الَّذِينَ قَصُرَتْ هِمَمُهُمْ عَنِ التَّمَلُّصِ مِنَ الصَّغَائِرِ، وَالرِّفْقِ بِهِمْ، دُونَمَا إِخْلَالٍ بِكَلَامٍ تَرْبَوِيٍّ وَاجِبٍ تَنْصَحُهُمْ فِيهِ، غَيْرَ مُتَزَمِّتٍ، وَلَا لَهُمْ بِظَالِمٍ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ أَخْذَ مُجْتَمَعِ الدُّعَاةِ بِالشِّدَّةِ فِي ذَلِكَ، وَإِشَاعَةَ عُرْفٍ بَالِغِ الْحَسَاسِيَةِ إِزَاءَ الصَّغَائِرِ، رُبَّمَا يُؤَدِّي إِلَى نَفْعٍ عَظِيمٍ فِي جَوْدَةِ مَعَادِنِهِمْ، وَيُوصِلُنَا إِلَى نَتِيجَةٍ تَرْبَوِيَّةٍ جَيِّدَةٍ، لَكِنَّهُ بِالْمُقَابِلِ يُؤَدِّي إِلَى جَفْلَةِ الْجُدُدِ وَزُهْدِ الشَّبَابِ فِي الِانْتِمَاءِ، لِقُصُورِ هِمَمِهِمْ عَنْ مُتَابَعَةِ التَّعَفُّفِ الْكَامِلِ، وَهِيَ مَفْسَدَةٌ تُعَارِضُ تِلْكَ الْمَصْلَحَةَ التَّرْبَوِيَّةَ، لَا بُدَّ مِنْ مُرَاعَاتِهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَمِنَ الْمُهِمِّ أَنْ تَفْهَمَ أَنَّ الَّذِي نَقُولُهُ مَا هُوَ بِتَسْوِيغٍ لِلتَّهَاوُنِ، وَإِنَّمَا هُوَ دَعْوَةٌ إِلَى الْوُقُوفِ مَعَ النَّمَطِ الْأَوْسَطِ الْمَمْدُوحِ شَرْعاً الَّذِي لَا يَجْنَحُ إِلَى تَفْرِيطٍ، وَلَا يُرْهِقُهُ الْإِفْرَاطُ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِمَّا يُقَارِبُ هَذِهِ الْمَسَائِلَ، وَنَسْتَعْمِلُ لَهُ نَفْسَ التَّبْرِيرَاتِ: أَمْرُ التَّدْخِينِ، فَقَدْ يَكُونُ الشَّابُّ مُعْتَاداً لَهُ قَبْلَ مُخَالَطَتِهِ لِدُعَاةِ الْإِسْلَامِ، ثُمَّ يَنْتَمِي لَهُمْ وَلَا يَسْتَطِيعُ الْفَكَاكَ مِنْ أَسْرِهِ، فَنَتَجَاوَزُ عَنْهُ. وَالْأَصْوَبُ فِي أَمْرِ التَّدْخِينِ — وَاللَّهُ أَعْلَمُ — أَنْ لَا نَجْزِمَ بِحُرْمَتِهِ، وَلَكِنْ نَقُولُ بِكَرَاهَتِهِ الشَّدِيدَةِ، وَإِنْ عُرْفَ الدُّعَاةِ لَا يَسْتَسِيغُهُ، وَجَعَلُوا تَرْكَهُ شَرْطاً لِلْعَامِلِينَ."
+            },
+            {
+              "type": "text",
+              "text": "وَمِثْلُ ذَلِكَ مَا اخْتَلَفَ فِيهِ الْفُقَهَاءُ الْأَتْقِيَاءُ، إِذَا مِلْنَا لِرَأْيِ الْمُتَشَدِّدِينَ مِنْهُمْ فِيمَا اخْتَلَفُوا فِيهِ، كَالتَّأْمِينِ، وَالْبَيْعِ وَالشِّرَاءِ بِالْأَقْسَاطِ بِثَمَنٍ زَائِدٍ عَلَى ثَمَنِ التَّعْجِيلِ، فَإِنَّ لِرَأْيِ الْمُجَوِّزِينَ وَجْهاً يَجْعَلُ مُخَالِفَهُمْ أَمْيَلَ إِلَى الْقَوْلِ بِكَرَاهَةِ ذَلِكَ مِنْ جَزْمِهِ بِالْحُرْمَةِ الشَّدِيدَةِ، وَعَلَيْهِ أَنْ لَا يُسَارِعَ إِلَى تَضْعِيفِ الْعَامِلِ بِإِفْتَاءِ مُخَالِفِيهِ، بَلْ يَقْتَصِرُ عَلَى وَعْظِهِ بِالِاحْتِيَاطِ وَالِابْتِعَادِ عَنِ الشُّبُهَاتِ، إِلَّا الِاقْتِرَاضَ بِالرِّبَا وَالِاسْتِفَادَةَ مِنْ قُرُوضِ الْبُنُوكِ الْعَقَارِيَّةِ، فَإِنَّ الَّذِينَ ذَكَرُوا جَوَازَ ذَلِكَ قَدْ صَادَمُوا النُّصُوصَ الصَّرِيحَةَ، وَلَيْسَ لِقَوْلِهِمْ وَجْهٌ، وَلَا لَهُمْ مِنَ التَّقْوَى نَصِيبٌ وَاضِحٌ يَتَقَوَّى بِهِ خِلَافُهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَيُدَانِي هَذِهِ الْأُمُورَ أَيْضاً مَا يُفْتِي بِهِ الدَّاعِيَةُ الْحَائِزُ لِبَعْضِ الْفِقْهِ نَفْسَهُ فِي أَبْوَابِ الضَّرُورَاتِ، فَرُبَّمَا أَحَاطَتْهُ ظُرُوفٌ صَعْبَةٌ يَجْرُؤُ مَعَهَا عَلَى فِعْلِ شَيْءٍ لَا يَجْرُؤُ الْمُفْتِي عَلَى التَّرْخِيصِ لَهُ بِهِ، فَيَعْتَمِدُ هُوَ عَلَى فِقْهِهِ. وَمَا مِنْ شَكٍّ فِي أَنَّ هَذَا الْأَمْرَ دَقِيقٌ لِلْغَايَةِ، وَيَحْتَاجُ لِاحْتِيَاطٍ مُضَاعَفٍ، وَلَكِنَّ حَدَّ التَّمْيِيزِ بَيْنَ الْمَسْمُوحِ لَهُمْ بِذَلِكَ وَالْمَمْنُوعِينَ هُوَ مِقْدَارُ الْفِقْهِ الَّذِي يَمْلِكُونَهُ، فَمَنْ آنَسْنَا مِنْهُ رُشْداً، وَدَلَّتْ سَابِقَاتٌ عَلَى حُصُولِ نَصِيبٍ لَهُ مِنَ الْفِقْهِ، فَإِنَّا لَا نَسْتَكْبِرُ مِنْهُ اجْتِهَادَهُ وَنُطِيلُ لَهُ اللِّسَانَ، بَلْ نَعِظُهُ بِالتَّقْوَى وَالْأَخْذِ بِالْعَزِيمَةِ فَحَسْبُ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s9",
@@ -5843,7 +14328,47 @@ const ALAWAIQ_DATA = {
             "Inilah amalan gerak kerja kita, inilah lembaran sejarah kita, dan realiti masa kini kita dapat disaksikan dengan nyata. Maka mengapakah lembaran-lembaran yang mulia dan mercu kebanggaan yang mengharumkan bagi setiap muslim yang jujur keimanannya ini cuba dipadamkan; lalu para pengkritik berusaha mengecilkan keseluruhan perjuangan ini kepada himpunan kesilapan yang mereka cari-cari, atas anggapan bahawa ia sememangnya satu kesilapan dan para pendakwah tiada ruang ta'wil padanya?",
             "Asas utama dalam dakwah ini ialah kesucian para pemimpinnya dan kelayakan mereka untuk memikul amanah yang mereka pikul; dan sesungguhnya kita tidak mengenali di kalangan kita—segala puji bagi Allah—melainkan setiap pemimpin yang berwibawa, mulia, dan berjiwa luhur."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "أَنْصِفُونَا مَعَاشِرَ النُّقَّادِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "أَنْصِفُونَا مَعَاشِرَ النُّقَّادِ"
+            },
+            {
+              "type": "text",
+              "text": "وَأَمَّا السُّلُوكُ الثَّانِي فَإِنَّمَا يَتَمَثَّلُ فِي وَاجِبِ مُنْتَقِدِينَا نَحْوَنَا، فَنَحْنُ نُطَالِبُهُمْ بِمِثْلِ هَذِهِ النَّظْرَةِ الَّتِي تَتَقَبَّلُ أَحْسَنَ مَا عَمِلْنَا، وَتَتَجَاوَزُ عَنْ نَقْصِنَا، ثُمَّ أَنْ يَدْعُوا اللَّهَ لَنَا فِي أَنْ نَكُونَ مِنْ أَصْحَابِ الْجَنَّةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ أَسْرَفَ بَعْضُهُمْ فِي الِابْتِعَادِ عَنْ هَذِهِ النَّظْرَةِ، فَأَحْصَى مَا يَظُنُّهُ مِنْ أَخْطَائِنَا، مِمَّا صَدَرَ عَنْ آحَادٍ مِنْ دُعَاةِ حَرَكَتِنَا، حَاوَلُوا الِاجْتِهَادَ، فَبَعْضٌ أَصَابَ وَبَعْضٌ أَخْطَأَ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَوْ أَرَدْنَا الِاسْتِقْصَاءَ فِي الرَّدِّ عَلَى الشُّبُهَاتِ الَّتِي يُورِدُهَا الْمُحْصُونَ، لَوَقَعْنَا فِي الْمَتَاهَةِ النَّفْسِيَّةِ الَّتِي تُرَادُ لَنَا، وَيَكُونُ ثَمَّةَ انْشِغَالٌ عَنْ وُجُوهِ النَّفْعِ الَّتِي نَحْنُ مَاضُونَ فِي جَلْبِهَا وَتَحْصِيلِهَا كُلَّ يَوْمٍ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَسْنَا نَضِيقُ صَدْراً بِنَقْدٍ يُوَجَّهُ لَنَا وَلَا نَدَّعِي أَنَّ اللَّهَ سُبْحَانَهُ قَدْ حَكَرَ لَنَا الصَّوَابَ، لَكِنَّنَا نُنْكِرُ الْخَلْفِيَّةَ الْمُتَوَتِّرَةَ لِمِثْلِ هَذَا النَّقْدِ، الشَّبِيهَةِ بِالْفِتْنَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالْأَسَاسُ فِي رَدِّنَا لِكُلِّ مُلَاحَظَةٍ وُجِّهَتْ وَتُوَجَّهُ لَنَا، أَنَّ النَّاقِدِينَ يَغْفُلُونَ مَنَاقِبَنَا وَجَمَالَنَا وَحُسْنَنَا، وَيُجَرِّدُونَ الْأَخْطَاءَ تَجْرِيداً عَمَّا صَاحَبَهَا مِنَ الْإِصَابَةِ وَقَارَنَهَا مِنَ الْبَذْلِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّ لِلدَّعْوَةِ مِنْ خِلَالِ انْتِشَارِهَا فِي الْأَقْطَارِ الْعَرَبِيَّةِ مَنَاقِبَ كَثِيرَةً، أَقَلُّهَا حِفْظُ الشَّبَابِ مِنَ الِانْجِرَافِ فِي الْمَفَاسِدِ وَإِمْدَادُهُمْ بِالسَّكِينَةِ الْإِيمَانِيَّةِ وَالطُّمَأْنِينَةِ الْقَلْبِيَّةِ فِي عَصْرِ الِاضْطِرَابِ، وَلَوْ لَمْ يَكُنْ لِلدَّعْوَةِ إِلَّا هَذِهِ الْمَنْقَبَةُ لَكَفَاهَا ذَاكَ فَخْراً، كَيْفَ وَإِنَّ مَنَاقِبَهَا قَدْ سَارَتْ كُلَّ مَسَارٍ، فَمِنْ صُحُفٍ تُدَافِعُ عَنْ قَضَايَا الْأُمَّةِ وَتَرُدُّ عَلَى الْمُلْحِدِينَ، وَكُتُبٍ مَنْهَجِيَّةٍ تُعِينُ الشَّبَابَ عَلَى فَهْمِ الْإِسْلَامِ، وَقِتَالٍ لِلْيَهُودِ وَالْمُسْتَعْمِرِينَ فِي فِلَسْطِينَ وَالْقَنَاةِ، وَسَعْيٍ فِي إِعَانَةِ النَّاسِ عَلَى نَيْلِ الْعِلَاجِ الطِّبِّيِّ وَضَرُورَاتِ الْحَيَاةِ، وَتَوْعِيَةٍ سِيَاسِيَّةٍ لِلْأُمَّةِ تُقَابِلُ خُطَطَ الْمَاسُونِيَّةِ وَالصَّلِيبِيَّةِ، وَأَمْرٍ بِالْمَعْرُوفِ وَنَهْيٍ عَنْ مُنْكَرِ الطُّغَاةِ الظَّالِمِينَ، وَإِشَاعَةٍ لِلْقُرْآنِ وَتَحْفِيظِهِ وَتَعْلِيمِ آدَابِهِ، وَإِنْشَاءٍ لِلْمَكْتَبَاتِ وَالْمَسَاجِدِ حَتَّى أَنَّ الدُّعَاةَ قَدْ تَجَاوَزُوا فِي ذَلِكَ بَذْلَ أَمْوَالِهِمْ وَأَوْقَاتِهِمْ إِلَى بَذْلِ أَرْوَاحِهِمْ وَدِمَائِهِمْ، فَنَقَشَ الرَّصَاصُ صُدُورَهُمْ، وَالْتَفَّتِ الْحِبَالُ عَلَى أَعْنَاقِهِمْ، وَلَفَظَتْ أَنْفَاسٌ كَرِيمَةٌ تَحْتَ السِّيَاطِ وَفِي غُرَفِ التَّعْذِيبِ."
+            },
+            {
+              "type": "text",
+              "text": "هَذِهِ فِعَالُنَا، وَهَذَا تَارِيخُنَا، وَحَاضِرُنَا مِنْ بَعْدُ مَرْئِيٌّ مُشَاهَدٌ، فَلِمَ يَكُونُ تَجَاوُزُ هَذِهِ الصُّوَرِ الْفَاضِلَةِ، وَالْمَفَاخِرِ الْمُشَرِّفَةِ لِكُلِّ مُسْلِمٍ صَادِقِ الْإِيمَانِ، وَيَسْعَى النَّاقِدُونَ إِلَى حَصْرِ الْمَسْأَلَةِ فِي جُمْلَةِ أَخْطَاءٍ رَصَدُوهَا، عَلَى فَرْضِ أَنَّهَا أَخْطَاءٌ فِعْلاً وَأَنَّ الدُّعَاةَ لَيْسَ لَهُمْ فِيهَا تَأْوِيلٌ؟"
+            },
+            {
+              "type": "text",
+              "text": "وَالْأَصْلُ فِي ذَلِكَ نَقَاءُ الْقِيَادَاتِ، وَأَهْلِيَّتُهَا لِلتَّصَدِّي لِمِثْلِ مَا تَصَدَّتْ لَهُ، وَإِنَّا لَا نَعْلَمُ بِحَمْدِ اللَّهِ فِينَا إِلَّا كُلَّ قَائِدٍ نَجِيبٍ نَبِيلٍ رَفِيعٍ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s10",
@@ -5859,7 +14384,31 @@ const ALAWAIQ_DATA = {
             "Tempoh kebersamaan yang lama (*qadam*) bukanlah satu petunjuk yang muktamad dalam menilai kematangan ini. Hakikatnya, ia berkait rapat dengan potensi dan keupayaan tenaga yang berbeza-beza dalam aspek daya tahan, kesabaran, kecerdasan akal, dan keberanian. Boleh jadi anda mendapati seorang aktivis yang sudah lama berjuang masih berlegar di tingkatan pemula, berikutan dia tidak memiliki bahagian yang mencukupi daripada sifat-sifat asas ini. Maka, kadangkala dia tersilap dalam muamalat pergaulannya, ataupun dalam penulisan dan tutur katanya.",
             "Urusan menghimpunkan manusia (*al-tajmi‘*) serta menerima kemasukan para pengikut ke dalam saf dakwah banyak bergantung pada firasat yang ada pada diri para murabbi dan pemimpin. Sifat firasat manusia ini sudah tentu ada kalanya menepati sasaran dan ada kalanya tersasar. Kaedah yang sentiasa kita ikuti adalah: kita membuka pintu kita seluas-luasnya untuk setiap pengetuk yang amanah walau sekecil mana pun kebaikan yang dimilikinya, selagi mana dia datang kepada kita dalam keadaan mendambakan diri untuk berdiri di dalam saf solat kita, di belakang imam ikutan kita."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "بَابٌ مَفْتُوحٌ لِكُلِّ طَارِقٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "بَابٌ مَفْتُوحٌ لِكُلِّ طَارِقٍ"
+            },
+            {
+              "type": "text",
+              "text": "أَمَّا الْأَتْبَاعُ فَلَا نُنْكِرُ أَنَّ فِيهِمْ مَنْ قَدْ يُخْطِئُ فِي كَلَامِهِ أَوْ تَصَرُّفِهِ، وَلَكِنْ لَا بُدَّ مِنَ الِانْتِبَاهِ إِلَى مَسْأَلَةٍ مُهِمَّةٍ جِدًّا حِينَ تَقْدِيرِ مَا يَصْدُرُ عَنِ الْأَتْبَاعِ، ذَلِكَ أَنَّ الدَّعْوَةَ لَيْسَتْ مَجْمَعًا لِلْكَامِلِينَ، وَإِنَّمَا هِيَ مُجْتَمَعٌ تَرْبَوِيٌّ يَسْعَى إِلَى تَرْبِيَةِ كُلِّ وَافِدٍ إِلَيْهِ إِذَا كَانَ مُبْتَعِدًا عَنِ الْكَبَائِرِ، شَرِيفًا فِي النَّاسِ، وَإِذَا قِيلَ إِنَّ فُلَانًا قَدْ صَارَ مِنْ جُمْلَةِ شَبَابِ الدَّعْوَةِ فَلَيْسَ مَعْنَى ذَلِكَ أَنَّهُ قَدِ اسْتَكْمَلَ الْإِيمَانَ وَحَازَ الْعِلْمَ مِنْ أَقْطَارِهِ، وَلَكِنَّنَا حِينَ نَصِفُهُ بِذَلِكَ فَإِنَّنَا نَعْنِي أَنَّهُ قَدْ رَضِيَ بِأَنْ يُرَبِّيَهُ الدُّعَاةُ. وَأَنَّهُ قَدْ بَدَأَ السَّيْرَ وَفْقَ الْمَنْهَجِ الْأَصَحِّ."
+            },
+            {
+              "type": "text",
+              "text": "وَعَلَى هَذَا فَإِنَّ الْأَتْبَاعَ، وَحَتَّى الْقَادَةَ، مُتَفَاوِتُونَ فِي كَمِّيَّةِ حِيَازَةِ خِصَالِ الْإِيمَانِ وَالْفِقْهِ الشَّرْعِيِّ الَّذِي يَجْعَلُ أَعْمَالَهُمْ صَائِبَةً، فَمِنْهُمُ الْمُبْتَدِئُ الَّذِي قَدْ يُخْطِئُ، وَمِنْهُمُ الْمُتَوَسِّطُ فِي ذَلِكَ، وَمِنْهُمُ الَّذِي كَثُفَ خَيْرُهُ، وَعَبِقَ عِطْرُهُ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَتْ دَلَالَةُ الْقِدَمِ أَكِيدَةً فِي ذَلِكَ وَإِنَّمَا هِيَ طَاقَاتٌ مُخْتَلِفَةٌ مِنَ التَّحَمُّلِ وَالصَّبْرِ وَالذَّكَاءِ وَالشَّجَاعَةِ، وَلَرُبَّمَا تَجِدُ الْقَدِيمَ فِي مَنَازِلِ الْمُبْتَدِئِينَ مُرَاوِحًا إِذْ لَمْ يَكُنْ لَهُ مِقْدَارٌ وَافِرٌ مِنْ هَذِهِ الْخِصَالِ الِابْتِدَائِيَّةِ، فَقَدْ يُخْطِئُ فِي تَعَامُلِهِ، أَوْ فِي كِتَابَاتِهِ وَأَقْوَالِهِ."
+            },
+            {
+              "type": "text",
+              "text": "وَأَمْرُ التَّجْمِيعِ وَقَبُولِ الْأَتْبَاعِ فِي الصَّفِّ يَعْتَمِدُ إِلَى حَدٍّ كَبِيرٍ عَلَى الْفِرَاسَةِ عِنْدَ الْمُرَبِّينَ وَالْقَادَةِ، وَالْفِرَاسَةُ مِنْ شَأْنِهَا أَنْ تُصِيبَ أَوْ تُخْطِئَ، وَالْقَاعِدَةُ الَّتِي نَتَّبِعُهَا أَنْ نَفْتَحَ بَابَنَا لِكُلِّ طَارِقٍ أَمِينٍ مَهْمَا قَلَّ خَيْرُهُ، طَالَمَا جَاءَنَا طَامِعًا فِي أَنْ يَقِفَ فِي صَفِّ صَلَاتِنَا خَلْفَ إِمَامِنَا."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s11",
@@ -5870,7 +14419,19 @@ const ALAWAIQ_DATA = {
             "Hakikat yang sebenar ialah kebanyakan kesilapan yang dilakukan oleh para anggota sentiasa dihisab, ditegur, dan diperbetulkan. Saksi yang membuktikan hal ini adalah rentetan kisah yang menjadi kebanggaan buat barisan pimpinan dalam memelihara prinsip hisbah, menjaga kesucian saf dakwah, serta meluruskan segala kepincangan. Namun demikian, pihak pimpinan tidak sesekali menghebohkan atau menyebarkan tindakan pembetulan tersebut kepada khalayak ramai. Tindakan ini diambil kerana pada diri para anggota yang cuai—yang telah dihisab itu—masih terdapat pelbagai cabang keimanan dan kepelbagaian bentuk kebaikan yang sama sekali tidak diinginkan agar ia lebur binasa atau mati akibat perbuatan mendedahkan aib dan celaan terbuka (*al-tasyhir*).",
             "Sekiranya pihak kepimpinan bertindak menyiarkan minit-minit perbincangan mereka bersama golongan yang cuai seumpama ini—ketika menegur, membimbing, dan memberi peringatan kepada mereka—nescaya pihak pimpinan sendiri akan terjatuh ke dalam gaung kesilapan yang kita cela di sini. Namun demikian, sikap menutup aib dan memelihara kehormatan golongan yang berbuat kebaikan (*al-satr ‘a‘lā ahl al-khair*) inilah yang sering dieksploitasi oleh para pengkritik tanpa asas ilmu. Lantas, mereka bertindak mencerca dan mencela secara terburu-buru dan berani mati, pada medan yang pihak pimpinan sendiri berasa gerun dan lebih memilih ketenangan dalam merawat isu yang sedang membakar emosi para pengkritik tersebut."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "نُحَاسِبُ بِالْحُسْنَى وَلَا نَفْضَحُ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "نُحَاسِبُ بِالْحُسْنَى وَلَا نَفْضَحُ"
+            },
+            {
+              "type": "text",
+              "text": "وَالْحَقِيقَةُ أَنَّ أَكْثَرَ أَخْطَاءِ الْأَعْضَاءِ مُحَاسَبُونَ عَلَيْهَا، وَتَشْهَدُ عَلَى ذَلِكَ قِصَصٌ فِيهَا مَفْخَرَةٌ لِلْقِيَادَاتِ فِي حِرْصِهَا عَلَى الْحِسْبَةِ وَنَقَاءِ الصَّفِّ وَتَقْوِيمِ الِاعْوِجَاجِ، وَلَكِنَّهَا لَا تُذِيعُ ذَلِكَ أَوْ تَنْشُرُهُ، لِأَنَّ فِي الْمُقَصِّرِينَ الَّذِينَ حُوسِبُوا شُعَبًا وَأَنْوَاعًا مِنَ الْخَيْرِ لَا يُرَادُ لَهَا أَنْ تَضْمَحِلَّ أَوْ تَمُوتَ بِالتَّشْهِيرِ، وَلَوْ أَذَاعَتِ الْقِيَادَاتُ مَحَاضِرَ مُحَاوَرَاتِهَا لِأَمْثَالِ هَؤُلَاءِ الْمُقَصِّرِينَ، مُعَاتِبَةً وَمُرْشِدَةً وَمُنَبِّهَةً لَهُمْ لَوَقَعَتْ فِي الْخَطَإِ الَّذِي نَعِيبُهُ هُنَا، وَلَكِنَّهُ السَّتْرُ عَلَى أَهْلِ الْخَيْرِ يَسْتَغِلُّهُ النَّاقِدُونَ بِلَا عِلْمٍ، فَيُقْدِمُونَ عَلَى الْجَرْحِ وَالْقَدْحِ بِجُرْأَةٍ، فِي مَوْطِنٍ تَهَيَّبَتْ فِيهِ الْقِيَادَاتُ وَاسْتَحْسَنَتِ الْهُدُوءَ فِي مُعَالَجَةِ الْأَمْرِ الَّذِي هَيَّجَ النَّاقِدِينَ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s12",
@@ -5882,7 +14443,23 @@ const ALAWAIQ_DATA = {
             "Ambillah satu contoh mengenai tohmahan yang sering dicanangkan terhadap jemaah ini: kononnya jemaah tidak memerangi perkara-perkara bidaah. Tohmahan ini timbul sedangkan sesiapa sahaja yang meneliti perjalanan hidup (*sirah*) Imam Ḥasan al-Bannā raḥimahullāh pasti menyedari betapa jernihnya pegangan akidah beliau, betapa jauhnya beliau daripada bidaah, serta betapa tegasnya beliau memeranginya. Cukuplah *Usul Dua Puluh* (*al-Usul al-‘Isyrun*) sebagai lembaran dokumen agung yang beliau letakkan di hadapan Allah Taala untuk membela dirinya, serta menjadi dalil yang membuktikan bahawa beliau telah menunaikan kewajipannya mengikut sunnah yang murni berasaskan prinsip *ittiba‘* dalam berhadapan dengan sebarang rekaan *ibtida‘* (bidaah).",
             "Sehingga ke hari ini, jutaan massa yang bernaung di bawah panji dakwah beliau sentiasa menelaah usul-usul ini secara mendalam, mensyarahkannya, dan menyebarkannya dalam kalangan masyarakat."
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "لَا نَرْضَى بِبِدْعَةٍ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "لَا نَرْضَى بِبِدْعَةٍ"
+            },
+            {
+              "type": "text",
+              "text": "وَفِي الْوَاقِعِ أَنَّ أَكْثَرَ الِانْتِقَادَاتِ الَّتِي تُوَجَّهُ يُمْكِنُ رَدُّهَا بِسُهُولَةٍ، وَنَسْتَطِيعُ أَنْ نُقْنِعَ الْمُنْتَقِدَ بِوِجْهَةِ نَظَرِنَا إِذَا كَانَ سَلِيمَ الطَّوِيَّةِ، صَادِرًا عَنْ حُبٍّ فِي الْإِصْلَاحِ مَا اسْتَطَاعَ."
+            },
+            {
+              "type": "text",
+              "text": "وَخُذْ مَثَلًا فِي ذَلِكَ مَا يُشَاعُ عَنِ الْجَمَاعَةِ مِنْ أَنَّهَا لَا تُحَارِبُ الْبِدَعَ، مَعَ أَنَّ كُلَّ نَاظِرٍ إِلَى سِيرَةِ الْإِمَامِ حَسَنِ الْبَنَّا رَحِمَهُ اللهُ يُدْرِكُ صَفَاءَ عَقِيدَتِهِ وَبُعْدَهُ عَنِ الْبِدَعِ وَمُحَارَبَتَهُ لَهَا، وَكَفَاهُ بِالْأُصُولِ الْعِشْرِينَ وَثِيقَةً يَضَعُهَا بَيْنَ يَدَيْ رَبِّهِ تَعَالَى يُحَاجِجُ بِهَا وَيُدَلِّلُ عَلَى قِيَامِهِ بِوَاجِبِهِ السُّنِّيِّ الِاتِّبَاعِيِّ إِزَاءَ الِابْتِدَاعِ، وَمَا زَالَتْ جَمَاهِيرُ الْمُنْتَسِبِينَ إِلَى دَعْوَتِهِ تَتَدَارَسُ هَذِهِ الْأُصُولَ وَتَشْرَحُهَا وَتَنْشُرُهَا بَيْنَ النَّاسِ."
+            }
+          ],
+          "arabic_footnotes": []
         },
         {
           "id": "c23_s13",
@@ -5894,7 +14471,7 @@ const ALAWAIQ_DATA = {
             "Syeikhul Islam Ibnu Taimiyah raḥimahullāh telah menghuraikan kaedah ini secara panjang lebar, menegaskan ketepatannya, serta memerintahkan agar beramal dengannya. Huraian beliau begitu mendalam sehinggakan beliau mengeluarkan fatwa-fatwa dalam bab ini yang disangka ganjil lagi mengandungi celaan oleh sesiapa yang tidak memiliki kepakaran serta pengalaman dalam selok-belok siasah.",
             "Kebanyakan pendirian gerakan Islam yang dikritik hebat sebenarnya ditakhrijkan berasaskan kaedah ini, iaitu neraca pertimbangan (*al-muwazanah*) antara martabat makruf dan mungkar, serta tingkatan maslahah dan mafsadah. Tiadalah sebarang bentuk kerjasama dengan parti politik yang mempunyai celaan, ataupun kenyataan pujian terhadap sesuatu tindakan baik yang dilakukan oleh pemerintah yang belum sempurna penghayatan Islamnya, ataupun perkara-perkara yang seumpama dengannya, melainkan pihak kepimpinan mempunyai ta’wil (justifikasi syarak yang kukuh) yang digali menepati kehendak fatwa ini.",
             "Kita tidak mendakwa bahawa semua tindakan yang bersandarkan kaedah ini sentiasa membuahkan hasil yang betul pada setiap natijah akhirnya. Hal ini demikian kerana ketepatan mutlak bukanlah menjadi rukun asas dalam menentukan kebolehpercayaan peribadi seorang muslim. Pemimpin dakwah sekadar berijtihad dalam urusan siasah sebagaimana dia berijtihad dalam urusan-urusan yang lain; adakalanya ijtihadnya tepat dan adakalanya tersilap bergantung pada sejauh mana ketajaman firasatnya serta keluasan pengalaman panjangnya. Namun, rukun yang paling penting adalah...",
-            "Bahawa ta’wil dan ijtihad tersebut sentiasa bersandarkan pandangan-pandangan yang diiktiraf dan muktamad dalam mazhab-mazhab para tokoh fuqahā’ silam yang terkemuka (*a‘yan al-fuqahā’’ al-qudama’*).",
+            "Bahawa ta’wil dan ijtihad tersebut sentiasa bersandarkan pandangan-pandangan yang diiktiraf dan muktamad dalam mazhab-mazhab para tokoh fuqahā’ silam yang terkemuka (*a‘yan al-fuqahā’ al-qudama’*).",
             "Di samping itu, pihak kepimpinan sama sekali tidak boleh mendedahkan perbincangan dalaman mereka sepanjang masa ketika memutuskan langkah-langkah yang dibina atas neraca pertimbangan antara maslahah dan mafsadah ini. Hal ini disebabkan langkah-langkah tersebut adakalanya bergantung pada rahsia-rahsia sulit yang tidak harus dibocorkan, ataupun berasaskan justifikasi tersirat yang tidak wajar diketahui oleh musuh-musuh Islam, yang mana jika diketahui, mereka akan mengubah suai strategi permusuhan mereka selaras dengan maklumat berkenaan.",
             "Kelaziman uruf yang berjalan dalam gerakan kita sentiasa teguh berpaksikan prinsip kebebasan dan kemandirian dalam bekerja (*al-istiqlal fi al-‘amal*), menyeru kepada lenyapnya kepartian yang sempit, serta berani menentang golongan zalim. Makna-makna ini telah terpahat kukuh sebagai prinsip-prinsip asas dalam perancangan politik, dan kesemuanya telah diperjelaskan secara terang lagi nyata oleh Imam Ḥasan al-Bannā raḥimahullāh dalam risalah-risalah beliau. Segala pertimbangan neraca kita antara tingkatan-tingkatan maslahah tidak pernah terkeluar melainkan berasaskan suluhan kaedah-kaedah ini.",
             "Oleh itu, berlakulah adil wahai sang pengkritik! Sikap adil itu adalah jauh lebih baik bagimu.",
@@ -5905,11 +14482,51 @@ const ALAWAIQ_DATA = {
             "Amma ba‘du, wahai para da‘i pejuang:",
             "Sesungguhnya kami telah memperpanjangkan kalam dan huraian buatmu mengenai fitnah-fitnah, faktor-faktor pencetusnya, serta langkah-langkah pencegahannya, setelah kita menyaksikan sendiri betapa besarnya kemudaratan yang ditimbulkannya ke atas dakwah Islamiah sehingga membantutkan kemaraannya.",
             "Perkara yang diharapkan daripadamu sekarang adalah agar kamu meluangkan masa bersendirian dengan jiwamu (*takhlu ila nafsik*), jauh daripada hingar-bingar kebisingan dunia. Renungilah himpunan khazanah yang sarat dengan manfaat ini, yang terdiri daripada ayat-ayat al-Quran, hadis-hadis nabawi, mutiara kata para ulama, serta bait-bait puisi para penyair. Ulangilah pembacaannya berkali-kali, dan padankanlah kefahaman tersebut dengan apa yang anda saksikan daripada keterlanjuran maksiat golongan yang telah terfitnah. Nescaya dengan demikian, akan terbukalah buat dirimu sebuah pintu agung dalam memahami *Fiqh al-Suluk* (kefahaman mendalam tentang adab perjalanan rohani dan disiplin akhlak pejuang).",
-            "Hakikatnya, fitnah-fitnah ini hanyalah sekadar gangguan dan perlambatan semata-mata (*al-‘arqalah fahashb*). Ia sama sekali tidak akan mampu menjangkau lebih jauh daripada itu selama-lamanya. Dakwah milik Allah ini pasti sentiasa terpelihara dan terus mara melangkah maju, dengan izin Allah Taala.",
+            "Hakikatnya, fitnah-fitnah ini hanyalah sekadar gangguan dan perlambatan semata-mata (*al-‘arqalah faḥasb*). Ia sama sekali tidak akan mampu menjangkau lebih jauh daripada itu selama-lamanya. Dakwah milik Allah ini pasti sentiasa terpelihara dan terus mara melangkah maju, dengan izin Allah Taala.",
             "Sebagaimana bait puisi yang diungkapkan:",
             "**فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ ... مُشَتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ**  \n*Maka tiada sesiapa yang mampu mencerai-beraikan perkara yang telah dihimpunkan oleh Allah,*  \n*Dan tiada sesiapa jua yang mampu menghimpunkan apa yang telah dipisahkan oleh Allah.*"
           ],
-          "footnotes": []
+          "footnotes": [],
+          "title_ar": "السِّيَاسَةُ كُلُّهَا تَرْجِيحٌ بَيْنَ الْمَصَالِحِ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "السِّيَاسَةُ كُلُّهَا تَرْجِيحٌ بَيْنَ الْمَصَالِحِ"
+            },
+            {
+              "type": "text",
+              "text": "وَيُتَدَاوَلُ حَدِيثٌ عَنْ أَخْطَاءٍ سِيَاسِيَّةٍ تَرْتَكِبُهَا الْقِيَادَاتُ، وَمَا هِيَ بِأَخْطَاءٍ فِي حَقِيقَتِهَا لِمَنْ أَمْعَنَ النَّظَرَ، لَكِنَّهُ تَفْضِيلٌ بَيْنَ الْمَصَالِحِ، وَاتِّبَاعٌ لِقَاعِدَةِ الْفُقَهَاءِ فِي الْحِرْصِ عَلَى أَكْبَرِ الْمَعْرُوفَيْنِ عِنْدَ تَعَارُضِهِمَا، وَلَوْ بِتَفْوِيتِ أَدْنَاهُمَا، وَاحْتِمَالِ أَيْسَرِ الْمَفْسَدَتَيْنِ الْعَارِضَتَيْنِ لِإِبْعَادِ أَعْظَمِهِمَا وَأَكْبَرِهِمَا."
+            },
+            {
+              "type": "text",
+              "text": "وَلَقَدْ أَطَالَ الْإِمَامُ ابْنُ تَيْمِيَّةَ رَحِمَهُ اللهُ النَّفَسَ فِي بَيَانِ هَذِهِ الْقَاعِدَةِ وَتَصْوِيبِهَا وَالْأَمْرِ بِالْعَمَلِ بِهَا، حَتَّى أَنَّهُ أَفْتَى فِي هَذَا الْبَابِ بِإِفْتَاءَاتٍ يَظُنُّهَا مَنْ لَا يَخْبُرُ السِّيَاسَةَ غَرِيبَةً مَعِيبَةً."
+            },
+            {
+              "type": "text",
+              "text": "وَأَغْلَبُ هَذِهِ الْمَوَاقِفِ الْمُنْتَقَدَةِ عَلَى الْحَرَكَةِ مُخَرَّجَةٌ عَلَى هَذِهِ الْقَاعِدَةِ فِي الْمُوَازَنَةِ بَيْنَ مَرَاتِبِ الْمَعْرُوفِ وَالْمُنْكَرِ وَدَرَجَاتِ الْمَصَالِحِ وَالْمَفَاسِدِ، فَمَا مِنْ تَعَاوُنٍ مَعَ حِزْبٍ مَعِيبٍ، أَوْ تَصْرِيحٍ بِثَنَاءٍ عَلَى فَعْلَةٍ حَسَنَةٍ مِنْ حَاكِمٍ لَمْ يَتِمَّ إِسْلَامُهُ، أَوْ مَا شَابَهَ ذَلِكَ، إِلَّا وَلِلْقِيَادَاتِ فِيهَا تَأْوِيلٌ مُسْتَخْرَجٌ وَفْقَ هَذَا الْإِفْتَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَا نَدَّعِي أَنَّ كُلَّ هَذِهِ التَّصَرُّفَاتِ الْمُعْتَمِدَةِ عَلَى هَذِهِ الْقَاعِدَةِ كَانَتْ صَوَابًا دَوْمًا فِي نَتَائِجِهَا، فَإِنَّ ذَلِكَ لَيْسَ رُكْنًا فِي تَوْثِيقِ الْمُسْلِمِ، إِنَّمَا هُوَ يَجْتَهِدُ فِي بَابِ السِّيَاسَةِ كَمَا فِي غَيْرِهَا، فَيُصِيبُ وَيُخْطِئُ تَبَعًا لِمَدَى فِرَاسَتِهِ وَطَوِيلِ تَجْرِبَتِهِ، إِنَّمَا الرُّكْنُ الْمُهِمُّ هُوَ أَنَّ هَذَا التَّأْوِيلَ وَالِاجْتِهَادَ يَسْتَنِدُ إِلَى أَقْوَالٍ مُعْتَمَدَةٍ فِي مَذَاهِبِ أَعْيَانِ الْفُقَهَاءِ الْقُدَمَاءِ."
+            },
+            {
+              "type": "text",
+              "text": "وَمَعَ ذَلِكَ فَلَا يُمْكِنُ لِلْقِيَادَاتِ عَلَى طُولِ الْخَطِّ أَنْ تَكْشِفَ حِوَارَهَا حِينَ تَقْرِيرِ مِثْلِ هَذِهِ الْخُطُوَاتِ الْقَائِمَةِ عَلَى الْمُوَازَنَةِ بَيْنَ الْمَصَالِحِ وَالْمَفَاسِدِ، ذَلِكَ لِأَنَّهَا قَدْ تَعْتَمِدُ عَلَى أَسْرَارٍ لَا يَسُوغُ كَشْفُهَا، أَوْ تَبْرِيرَاتٍ مُضْمَرَةٍ لَا تُرِيدُ أَنْ يَتَسَرَّبَ عِلْمُهَا إِلَى أَعْدَاءِ الْإِسْلَامِ، فَيُحَوِّرُونَ خُطَّتَهُمُ الْعِدَائِيَّةَ تَبَعًا لِذَلِكَ."
+            },
+            {
+              "type": "text",
+              "text": "وَقَدْ جَرَى الْعُرْفُ عِنْدَنَا عَلَى الِاسْتِقْلَالِ فِي الْعَمَلِ، وَالدَّعْوَةِ إِلَى زَوَالِ الْأَحْزَابِ، وَمُقَارَعَةِ الظَّالِمِينَ، وَمَضَتْ هَذِهِ الْمَعَانِي أُصُولًا فِي التَّخْطِيطِ السِّيَاسِيِّ، وَأَفْصَحَ عَنْهَا كُلِّهَا الْإِمَامُ الْبَنَّا رَحِمَهُ اللهُ فِي رَسَائِلِهِ، وَلَا تَكُونُ مُوَازَنَاتُنَا بَيْنَ دَرَجَاتِ الْمَصَالِحِ إِلَّا عَلَى ضَوْءِ هَذِهِ الْقَوَاعِدِ."
+            },
+            {
+              "type": "text",
+              "text": "فَأَنْصِفْ أَيُّهَا النَّاقِدُ، ذَلِكَ خَيْرٌ. وَكَفَاكَ هَذَا أَيُّهَا الدَّاعِيَةُ، لَا تَطْلُبِ الرَّدَّ حَرْفًا بِحَرْفٍ، فَإِنَّهَا مَتَاهَةٌ وَاللهِ مَتَاهَةُ الرُّدُودِ... وَعَوَائِقُ."
+            },
+            {
+              "type": "text",
+              "text": "إِنَّ هَذِهِ الِانْتِقَادَاتِ الْجُزَافِيَّةَ هِيَ مِنْ جَهْلِ النَّاقِدِينَ وَقِلَّةِ إِنْصَافِهِمْ، وَلَوْلَا أَنَّ الْبَعْضَ مِنْ عُلَمَاءِ الْأُمَّةِ قَدِ ابْتُلِيَ بِمِثْلِ هَذَا الْأَذَى الْمَعْنَوِيِّ عَلَى مَرِّ الْعُصُورِ لَظَنَنَّا أَنَّهُ عُقُوبَةٌ رَبَّانِيَّةٌ تُحِيطُ بِنَا، وَلَكِنْ يَبْدُو أَنَّ مِثْلَ هَذِهِ التَّشْوِيشَاتِ وَالْفِتَنِ سُنَّةٌ مِنْ سُنَنِ الْعَمَلِ الْإِسْلَامِيِّ، وَالْعَاصِمُ مِنْهَا أَنْ نَدْعُوَ بِدُعَاءِ النَّبِيِّ ﷺ فَنَقُولَ: (اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ أَنْ نَجْهَلَ أَوْ يُجْهَلَ عَلَيْنَا.)."
+            }
+          ],
+          "arabic_footnotes": []
         }
       ],
       "footnotes": [],
@@ -5927,12 +14544,12 @@ const ALAWAIQ_DATA = {
         {
           "id": "c24_s0",
           "title": "Pengenalan & Permulaan: BAB 23: SEPATAH KATA TERAKHIR / KALIMAH AKHIRAH",
-          "summary": "* **Wasiat Khalwah & Pendalaman Fiqh al-Suluk:**\n\n  Syeikh Muḥammad Aḥmad al-Rāsyid berpesan agar para da‘i meluangkan masa bersendirian (*khalwah*), merenungi himpunan ayat, hadis, dan mutiara hikmah kitab ini, serta memadankannya dengan realiti semasa agar terbuka luas kefahaman *Fiqh al-Suluk*.\n\n* **Fitnah Hanyalah Halangan Sementara:**\n\n  Segala fitnah, tohmahan, dan cubaan penentangan hanyalah sekadar perlambatan (*'arqalah fahashb*). Dakwah Allah terpelihara dan pasti mara:\n\n  **فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ ... مُشَتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ**  \n\n  *Maka tiada sesiapa yang mampu mencerai-beraikan perkara yang telah dihimpunkan oleh Allah,*  \n\n  *Dan tiada sesiapa jua yang mampu menghimpunkan apa yang telah dipisahkan oleh Allah.*\n\n  * **Kekurangan Hakiki Umat Hari Ini:**\n\n  Bukan kekurangan bilangan atau iman, tetapi:\n\n  - Amal yang naif — dirawat dengan kesedaran;\n\n  - Angan-angan panjang — dipendekkan dengan mengingati mati;\n\n  - Kegelapan 'awa'iq — dilenyapkan dengan cahaya kebijaksanaan (*anwar al-fithnah*).\n\n* **Penutup Agung: Rukun Bay‘ah al-Qiyadah wa al-Jundiyah:**\n\n  Dakwah tidak wujud tanpa kepimpinan, dan kekuatan jemaah bergantung kepada kepercayaan timbal balik (*al-thiqah al-mutabadalah*) antara pemimpin dan para perajurit (*Risalah al-Ta‘alim*, hlm. 19), diiringi firman Allah:\n\n  *«Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka.»* (Surah Muhammad: 20-21).\n\n*Alhamdulillahi Rabbil ‘Alamin. Selesai intisari ilmiah lengkap bagi seluruh bab Kitab Al-‘Awā’iq.*",
+          "summary": "* **Wasiat Khalwah & Pendalaman Fiqh al-Suluk:**\n\n  Syeikh Muḥammad Aḥmad al-Rāsyid berpesan agar para da‘i meluangkan masa bersendirian (*khalwah*), merenungi himpunan ayat, hadis, dan mutiara hikmah kitab ini, serta memadankannya dengan realiti semasa agar terbuka luas kefahaman *Fiqh al-Suluk*.\n\n* **Fitnah Hanyalah Halangan Sementara:**\n\n  Segala fitnah, tohmahan, dan cubaan penentangan hanyalah sekadar perlambatan (*'arqalah faḥasb*). Dakwah Allah terpelihara dan pasti mara:\n\n  **فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ ... مُشَتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ**  \n\n  *Maka tiada sesiapa yang mampu mencerai-beraikan perkara yang telah dihimpunkan oleh Allah,*  \n\n  *Dan tiada sesiapa jua yang mampu menghimpunkan apa yang telah dipisahkan oleh Allah.*\n\n  * **Kekurangan Hakiki Umat Hari Ini:**\n\n  Bukan kekurangan bilangan atau iman, tetapi:\n\n  - Amal yang naif — dirawat dengan kesedaran;\n\n  - Angan-angan panjang — dipendekkan dengan mengingati mati;\n\n  - Kegelapan 'awa'iq — dilenyapkan dengan cahaya kebijaksanaan (*anwar al-fithnah*).\n\n* **Penutup Agung: Rukun Bay‘ah al-Qiyadah wa al-Jundiyah:**\n\n  Dakwah tidak wujud tanpa kepimpinan, dan kekuatan jemaah bergantung kepada kepercayaan timbal balik (*al-thiqah al-mutabadalah*) antara pemimpin dan para perajurit (*Risalah al-Ta‘alim*, hlm. 19), diiringi firman Allah:\n\n  *«Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka.»* (Surah Muhammad: 20-21).\n\n*Alhamdulillahi Rabbil ‘Alamin. Selesai intisari ilmiah lengkap bagi seluruh bab Kitab Al-‘Awā’iq.*",
           "paragraphs": [
             "Namun, Allah Taala tetap enggan melainkan menyempurnakan cahaya-Nya, serta memperlihatkan kepada kita daripada kisah-kisah orang yang terfitnah sebagai bukti nyata akan hakikat tersebut.",
             "Antara kisah yang paling menarik untuk diriwayatkan mengenai perkara ini ialah perihal salah seorang editor di majalah mingguan jemaah yang telah menyimpang dan memencilkan dirinya. Pihak dakwah lantas menyingkirkannya daripada saf. Maka, individu tersebut bertindak menerbitkan majalah lain sebagai suatu bentuk cabaran dan tentangan yang memudaratkan (*tahaddiyan wa dhiraran*).",
             "Imam Ḥasan al-Bannā raḥimahullāh telah mengulas peristiwa ini dengan berkata:",
-            "> **«فَدَعَاهَا هُوَ (الخُلُودَ)، وَقَضَى اللهُ عَلَيْهَا بِالفَنَاءِ، فَلَمْ يَصْدُرْ مِنْهَا إِلَّا عَدَدٌ أَوْ عَدَدَانِ، وَانْتَهَى أَمْرُهَا، وَكَذَلِكَ البَاطِلُ لَا بَقَاءَ لَهُ، وَالبَغْيُ مَصْرَعُهُ وَخِيمٌ»** <span class=\"fn-ref\" data-fn-id=\"210\" title=\"Mudzakkirat al-Da‘wah wa al-Da‘iyah, oleh Hasan al-Banna, hlm. 134.\">[210]</span>   \n> *\"Lalu dia menamakan majalahnya itu sebagai 'al-Khulud' (Keabadian), namun Allah telah menetapkan kebinasaan ke atasnya. Maka, majalah tersebut tidak diterbitkan melainkan sekadar satu atau dua keluaran sahaja, lalu berakhirlah riwayatnya. Demikianlah jua halnya dengan kebatilan yang tidak akan sesekali kekal, dan kezaliman itu pasti menemui kesudahan yang amat dahsyat.\"*",
+            "> **«فَدَعَاهَا هُوَ (الخُلُودَ)، وَقَضَى اللهُ عَلَيْهَا بِالفَنَاءِ، فَلَمْ يَصْدُرْ مِنْهَا إِلَّا عَدَدٌ أَوْ عَدَدَانِ، وَانْتَهَى أَمْرُهَا، وَكَذَلِكَ البَاطِلُ لَا بَقَاءَ لَهُ، وَالبَغْيُ مَصْرَعُهُ وَخِيمٌ»** <span class=\"fn-ref\" data-fn-id=\"210\" title=\"Mudhakkirāt al-Da‘wah wa al-Da‘iyah, oleh Hasan al-Banna, hlm. 134.\">[210]</span>   \n> *\"Lalu dia menamakan majalahnya itu sebagai 'al-Khulud' (Keabadian), namun Allah telah menetapkan kebinasaan ke atasnya. Maka, majalah tersebut tidak diterbitkan melainkan sekadar satu atau dua keluaran sahaja, lalu berakhirlah riwayatnya. Demikianlah jua halnya dengan kebatilan yang tidak akan sesekali kekal, dan kezaliman itu pasti menemui kesudahan yang amat dahsyat.\"*",
             "Dakwah Islam pada hari ini berdiri megah, menjulang tinggi, lagi beroleh kemenangan dalam pusingan pertembungannya menentang sang thaghut.",
             "Para da‘i di segenap pelosok dunia Islam begitu ramai bilangannya, lagi suci jernih pegangan akidah mereka.",
             "Kekurangan yang ada pada hari ini sama sekali bukanlah berpunca daripada kekurangan bilangan, bukan jua daripada kekurangan iman, dan bukanlah perkara tersebut yang menghalang kita daripada sampai ke matlamat kejayaan.",
@@ -5941,7 +14558,7 @@ const ALAWAIQ_DATA = {
             "**وَطُولُ الأَمَلِ ... وَيُقَصَّرُ بِذِكْرِ المَوْتِ**  \n*Angan-angan yang terlalu panjang — dan ia dipendekkan dengan mengingati kematian;*",
             "**وَظَلَامُ العَوَائِقِ ... وَيُبَدَّدُ بِأَنْوَارِ الفِطْنَةِ.**  \n*Serta kegelapan batu-batu penghalang (al-‘awa’iq) — dan ia dilenyapkan dengan suluhan cahaya kecerdikan akal dan kebijaksanaan.*",
             "Kesemua cahaya ini berpadu dan bertumpu untuk menyingkap satu prinsip utama daripada usul-usul dakwah kita, yang mengisytiharkan bahawa:",
-            "> **«القَائِدُ جُزْءٌ مِنَ الدَّعْوَةِ، وَلَا دَعْوَةَ بِغَيْرِ قِيَادَةٍ، وَعَلَى قَدْرِ الثِّقَةِ المُتَبَادَلَةِ بَيْنَ القَائِدِ وَالجُنُودِ تَكُونُ قُوَّةُ نِظَامِ الجَمَاعَةِ وَإِحْكَامُ خُطَطِهَا وَنَجَاحُهَا فِي الوُصُولِ إِلَى غَايَتِهَا، وَتَغَلُّبُهَا عَلَى مَا يَعْتَرِضُهَا مِنْ عَقَبَاتٍ وَصِعَابٍ»** <span class=\"fn-ref\" data-fn-id=\"211\" title=\"Risalah al-Ta‘alim (Rukun Bai'ah: Ath-Thiqah), dalam himpunan Majmu‘ah Rasail al-Hasan al-Banna, hlm. 19.\">[211]</span>   \n> *\"Pemimpin itu adalah sebahagian daripada dakwah, dan tiada dakwah tanpa kepimpinan. Sekadar mana wujudnya kepercayaan timbal balik antara pemimpin dan para perajurit, sekadar itulah terbinanya kekuatan sistem jemaah, kemantapan perancangan-perancangannya, kejayaannya dalam mencapai matlamatnya, serta keupayaannya menundukkan apa jua rintangan dan kesulitan yang merintanginya.\"*",
+            "> **«القَائِدُ جُزْءٌ مِنَ الدَّعْوَةِ، وَلَا دَعْوَةَ بِغَيْرِ قِيَادَةٍ، وَعَلَى قَدْرِ الثِّقَةِ المُتَبَادَلَةِ بَيْنَ القَائِدِ وَالجُنُودِ تَكُونُ قُوَّةُ نِظَامِ الجَمَاعَةِ وَإِحْكَامُ خُطَطِهَا وَنَجَاحُهَا فِي الوُصُولِ إِلَى غَايَتِهَا، وَتَغَلُّبُهَا عَلَى مَا يَعْتَرِضُهَا مِنْ عَقَبَاتٍ وَصِعَابٍ»** <span class=\"fn-ref\" data-fn-id=\"211\" title=\"Risalah al-Ta‘alim (Rukun Bai'ah: al-Thiqah), dalam himpunan Majmu‘ah Rasail al-Hasan al-Banna, hlm. 19.\">[211]</span>   \n> *\"Pemimpin itu adalah sebahagian daripada dakwah, dan tiada dakwah tanpa kepimpinan. Sekadar mana wujudnya kepercayaan timbal balik antara pemimpin dan para perajurit, sekadar itulah terbinanya kekuatan sistem jemaah, kemantapan perancangan-perancangannya, kejayaannya dalam mencapai matlamatnya, serta keupayaannya menundukkan apa jua rintangan dan kesulitan yang merintanginya.\"*",
             "> **﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ﴾**  \n> *\"Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik.\"* (Surah Muhammad: 20-21)",
             "> **﴿فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾**  \n> *\"Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka.\"* (Surah Muhammad: 21)"
           ],
@@ -5949,12 +14566,97 @@ const ALAWAIQ_DATA = {
             {
               "id": 210,
               "number": 210,
-              "text": "*Mudzakkirat al-Da‘wah wa al-Dā‘iyah*, oleh Ḥasan al-Bannā, hlm. 134."
+              "text": "*Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, oleh Ḥasan al-Bannā, hlm. 134."
             },
             {
               "id": 211,
               "number": 211,
-              "text": "*Risalah al-Ta‘alim* (Rukun Bay‘ah: Ath-Thiqah), dalam himpunan *Majmu‘ah Rasail al-Ḥasan al-Bannā*, hlm. 19."
+              "text": "*Risalah al-Ta‘alim* (Rukun Bay‘ah: al-Thiqah), dalam himpunan *Majmu‘ah Rasail al-Ḥasan al-Bannā*, hlm. 19."
+            }
+          ],
+          "title_ar": "كَلِمَةٌ أَخِيرَةٌ",
+          "arabic_paragraphs": [
+            {
+              "type": "heading2",
+              "text": "كَلِمَةٌ أَخِيرَةٌ"
+            },
+            {
+              "type": "text",
+              "text": "وَبَعْدُ أَيُّهَا الدَّاعِيَةُ:"
+            },
+            {
+              "type": "text",
+              "text": "فَإِنَّا قَدْ أَطَلْنَا الْكَلَامَ لَكَ عَنِ الْفِتَنِ وَأَسْبَابِهَا وَاتِّقَائِهَا، بَعْدَمَا رَأَيْنَا مَا لَهَا مِنْ ضَرَرٍ عَلَى الدَّعْوَةِ الْإِسْلَامِيَّةِ يُعَرْقِلُ تَقَدُّمَهَا."
+            },
+            {
+              "type": "text",
+              "text": "وَالْمُنْتَظَرُ مِنْكَ أَنْ تَخْلُوَ إِلَى نَفْسِكَ، بَعِيدًا عَنِ الضَّوْضَاءِ، فَتَتَأَمَّلَ هَذِهِ الْجَمْهَرَةَ النَّافِعَةَ الْمُفِيدَةَ مِنَ الْآيَاتِ وَالْأَحَادِيثِ، وَأَقْوَالِ الْعُلَمَاءِ وَأَبْيَاتِ الشُّعَرَاءِ، وَتُعِيدَ قِرَاءَتَهَا مَرَّةً بَعْدَ مَرَّةٍ، وَتُطَابِقَ بَيْنَهَا وَبَيْنَ مَا تَرَى مِنْ مَعَاصِي الْمَفْتُونِينَ، لِيَنْفَتِحَ لَكَ بَابٌ عَظِيمٌ مِنْ فِقْهِ السُّلُوكِ."
+            },
+            {
+              "type": "text",
+              "text": "وَإِنَّمَا هِيَ الْعَرْقَلَةُ فَحَسْبُ، وَلَا تَبْلُغُ الْفِتَنُ أَبْعَدَ مِنْ ذَلِكَ أَبَدًا، وَدَعْوَةُ اللهِ مَحْفُوظَةٌ سَائِرَةٌ إِنْ شَاءَ اللهُ."
+            },
+            {
+              "type": "poetry",
+              "text": "فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ *** مُشِتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ"
+            },
+            {
+              "type": "text",
+              "text": "وَيَأْبَى اللهُ إِلَّا أَنْ يُتِمَّ نُورَهُ، وَأَنْ يُرِيَنَا مِنْ قِصَصِ الْمُفْتَتِنِينَ مِصْدَاقَ ذَلِكَ."
+            },
+            {
+              "type": "text",
+              "text": "فَمِنْ أَطْرَفِ مَا يُرْوَى فِي ذَلِكَ أَنَّ أَحَدَ الْمُحَرِّرِينَ فِي الْمَجَلَّةِ الْأُسْبُوعِيَّةِ لِلْجَمَاعَةِ شَذَّ، فَنَفَتْهُ الدَّعْوَةُ، فَأَصْدَرَ مَجَلَّةً أُخْرَى، تَحَدِّيًا وَضِرَارًا."
+            },
+            {
+              "type": "text",
+              "text": "قَالَ الْإِمَامُ الْبَنَّا:"
+            },
+            {
+              "type": "quote",
+              "text": "(فَدَعَاهَا هُوَ «الْخُلُودَ»، وَقَضَى اللهُ عَلَيْهَا بِالْفَنَاءِ، فَلَمْ يَصْدُرْ مِنْهَا إِلَّا عَدَدٌ أَوْ عَدَدَانِ، وَانْتَهَى أَمْرُهَا، وَكَذَلِكَ الْبَاطِلُ لَا بَقَاءَ لَهُ، وَالْبَغْيُ مَصْرَعُهُ وَخِيمٌ.) (١)"
+            },
+            {
+              "type": "text",
+              "text": "وَدَعْوَةُ الْإِسْلَامِ الْيَوْمَ تَقِفُ شَامِخَةً عَالِيَةً مُنْتَصِرَةً فِي جَوْلَتِهَا مَعَ الطُّغَاةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَالدُّعَاةُ فِي كُلِّ بِلَادِ الْإِسْلَامِ كَثِيرٌ عَدَدُهُمْ، نَقِيَّةٌ عَقِيدَتُهُمْ."
+            },
+            {
+              "type": "text",
+              "text": "وَلَيْسَ النَّقْصُ الْحَاضِرُ نَقْصَ عَدَدٍ وَلَا نَقْصَ إِيمَانٍ، وَلَا ذَلِكَ هُوَ مَا يَحُولُ دُونَ الْوُصُولِ."
+            },
+            {
+              "type": "text",
+              "text": "لَكِنَّهُ:"
+            },
+            {
+              "type": "quote",
+              "text": "الْعَمَلُ السَّاذَجُ — وَيُعَالَجُ بِبَثِّ الْوَعْيِ\nوَطُولُ الْأَمَلِ — وَيُقْصَرُ بِذِكْرِ الْمَوْتِ\nوَظَلَامُ الْعَوَائِقِ — وَيُبَدَّدُ بِأَنْوَارِ الْفِطْنَةِ."
+            },
+            {
+              "type": "text",
+              "text": "وَتَتَبَلْوَرُ هَذِهِ الْأَنْوَارُ جَمِيعًا وَتَتَرَكَّزُ، لِتَكْشِفَ عَنْ أَصْلٍ رَئِيسٍ مِنْ أُصُولِ دَعْوَتِنَا، يُعْلِنُ أَنَّ:"
+            },
+            {
+              "type": "quote",
+              "text": "(الْقَائِدُ جُزْءٌ مِنَ الدَّعْوَةِ، وَلَا دَعْوَةَ بِغَيْرِ قِيَادَةٍ، وَعَلَى قَدْرِ الثِّقَةِ الْمُتَبَادَلَةِ بَيْنَ الْقَائِدِ وَالْجُنُودِ تَكُونُ قُوَّةُ نِظَامِ الْجَمَاعَةِ وَإِحْكَامُ خُطَطِهَا وَنَجَاحُهَا فِي الْوُصُولِ إِلَى غَايَتِهَا، وَتَغَلُّبُهَا عَلَى مَا يَعْتَرِضُهَا مِنْ عَقَبَاتٍ وَصِعَابٍ.\n﴿فَأَوْلَى لَهُمْ طَاعَةٌ وَقَوْلٌ مَعْرُوفٌ﴾.) (٢)"
+            },
+            {
+              "type": "quran",
+              "text": "﴿فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللهَ لَكَانَ خَيْرًا لَهُمْ﴾....."
+            }
+          ],
+          "arabic_footnotes": [
+            {
+              "number": 1,
+              "text": "مُذَكِّرَاتُ الدَّعْوَةِ وَالدَّاعِيَةِ / ١٣٤."
+            },
+            {
+              "number": 2,
+              "text": "رِسَالَةُ التَّعَالِيمِ / الْمَجْمُوعَةُ / ١٩."
             }
           ]
         }
@@ -5963,15 +14665,15 @@ const ALAWAIQ_DATA = {
         {
           "id": 210,
           "number": 210,
-          "text": "*Mudzakkirat al-Da‘wah wa al-Dā‘iyah*, oleh Ḥasan al-Bannā, hlm. 134."
+          "text": "*Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*, oleh Ḥasan al-Bannā, hlm. 134."
         },
         {
           "id": 211,
           "number": 211,
-          "text": "*Risalah al-Ta‘alim* (Rukun Bay‘ah: Ath-Thiqah), dalam himpunan *Majmu‘ah Rasail al-Ḥasan al-Bannā*, hlm. 19."
+          "text": "*Risalah al-Ta‘alim* (Rukun Bay‘ah: al-Thiqah), dalam himpunan *Majmu‘ah Rasail al-Ḥasan al-Bannā*, hlm. 19."
         }
       ],
-      "summary": "* **Wasiat Khalwah & Pendalaman Fiqh al-Suluk:**\n\n  Syeikh Muḥammad Aḥmad al-Rāsyid berpesan agar para da‘i meluangkan masa bersendirian (*khalwah*), merenungi himpunan ayat, hadis, dan mutiara hikmah kitab ini, serta memadankannya dengan realiti semasa agar terbuka luas kefahaman *Fiqh al-Suluk*.\n\n* **Fitnah Hanyalah Halangan Sementara:**\n\n  Segala fitnah, tohmahan, dan cubaan penentangan hanyalah sekadar perlambatan (*'arqalah fahashb*). Dakwah Allah terpelihara dan pasti mara:\n\n  **فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ ... مُشَتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ**  \n\n  *Maka tiada sesiapa yang mampu mencerai-beraikan perkara yang telah dihimpunkan oleh Allah,*  \n\n  *Dan tiada sesiapa jua yang mampu menghimpunkan apa yang telah dipisahkan oleh Allah.*\n\n  * **Kekurangan Hakiki Umat Hari Ini:**\n\n  Bukan kekurangan bilangan atau iman, tetapi:\n\n  - Amal yang naif — dirawat dengan kesedaran;\n\n  - Angan-angan panjang — dipendekkan dengan mengingati mati;\n\n  - Kegelapan 'awa'iq — dilenyapkan dengan cahaya kebijaksanaan (*anwar al-fithnah*).\n\n* **Penutup Agung: Rukun Bay‘ah al-Qiyadah wa al-Jundiyah:**\n\n  Dakwah tidak wujud tanpa kepimpinan, dan kekuatan jemaah bergantung kepada kepercayaan timbal balik (*al-thiqah al-mutabadalah*) antara pemimpin dan para perajurit (*Risalah al-Ta‘alim*, hlm. 19), diiringi firman Allah:\n\n  *«Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka.»* (Surah Muhammad: 20-21).\n\n*Alhamdulillahi Rabbil ‘Alamin. Selesai intisari ilmiah lengkap bagi seluruh bab Kitab Al-‘Awā’iq.*"
+      "summary": "* **Wasiat Khalwah & Pendalaman Fiqh al-Suluk:**\n\n  Syeikh Muḥammad Aḥmad al-Rāsyid berpesan agar para da‘i meluangkan masa bersendirian (*khalwah*), merenungi himpunan ayat, hadis, dan mutiara hikmah kitab ini, serta memadankannya dengan realiti semasa agar terbuka luas kefahaman *Fiqh al-Suluk*.\n\n* **Fitnah Hanyalah Halangan Sementara:**\n\n  Segala fitnah, tohmahan, dan cubaan penentangan hanyalah sekadar perlambatan (*'arqalah faḥasb*). Dakwah Allah terpelihara dan pasti mara:\n\n  **فَلَيْسَ لِأَمْرٍ حَاوَلَ اللهُ جَمْعَهُ ... مُشَتٌّ، وَلَا مَا فَرَّقَ اللهُ جَامِعُ**  \n\n  *Maka tiada sesiapa yang mampu mencerai-beraikan perkara yang telah dihimpunkan oleh Allah,*  \n\n  *Dan tiada sesiapa jua yang mampu menghimpunkan apa yang telah dipisahkan oleh Allah.*\n\n  * **Kekurangan Hakiki Umat Hari Ini:**\n\n  Bukan kekurangan bilangan atau iman, tetapi:\n\n  - Amal yang naif — dirawat dengan kesedaran;\n\n  - Angan-angan panjang — dipendekkan dengan mengingati mati;\n\n  - Kegelapan 'awa'iq — dilenyapkan dengan cahaya kebijaksanaan (*anwar al-fithnah*).\n\n* **Penutup Agung: Rukun Bay‘ah al-Qiyadah wa al-Jundiyah:**\n\n  Dakwah tidak wujud tanpa kepimpinan, dan kekuatan jemaah bergantung kepada kepercayaan timbal balik (*al-thiqah al-mutabadalah*) antara pemimpin dan para perajurit (*Risalah al-Ta‘alim*, hlm. 19), diiringi firman Allah:\n\n  *«Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka.»* (Surah Muhammad: 20-21).\n\n*Alhamdulillahi Rabbil ‘Alamin. Selesai intisari ilmiah lengkap bagi seluruh bab Kitab Al-‘Awā’iq.*"
     }
   ]
 };

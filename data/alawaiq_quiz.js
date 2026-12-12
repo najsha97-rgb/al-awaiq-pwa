@@ -108,7 +108,6 @@ window.ALAWAIQ_QUIZ_GROUPS = [
     "title": "Bab 22: Orang Pilihan Tanpa Bermegah & Bab 23: Kalimah Akhirah"
   }
 ];
-
 window.ALAWAIQ_QUIZ = [
   {
     "groupId": "g1",
@@ -130,7 +129,7 @@ window.ALAWAIQ_QUIZ = [
     "topic": "Realiti Iman Bertambah & Berkurang Dalam Ketaatan (Bab 1)",
     "q": "Mengapakah ketaatan seorang da’i boleh mengalami peningkatan dan kemerosotan (kelesuan) menurut Bab 1 (\"Kelompok Sehati Sejiwa\")?",
     "opts": [
-      "Kerana ketaatan berpaksikan keimanan, sedangkan ahli hadis dan fuqahā’’ bersepakat bahawa iman boleh bertambah dan berkurang menurut mujahadah dan pemeliharaan rohani",
+      "Kerana ketaatan berpaksikan keimanan, sedangkan ahli hadis dan fuqahā’ bersepakat bahawa iman boleh bertambah dan berkurang menurut mujahadah dan pemeliharaan rohani",
       "Kerana ketaatan langsung tiada kaitan dengan iman",
       "Kerana keikhlasan tidak pernah terjejas oleh kelalaian",
       "Kerana semua pejuang dijamin maksum tanpa perlu memperbaharui azam"
@@ -660,12 +659,12 @@ window.ALAWAIQ_QUIZ = [
     "q": "Apakah terjemahan paling tinggi bagi keindahan yang dicintai oleh Allah SWT pada diri seorang hamba menurut pembukaan Bab 6?",
     "opts": [
       "Hiasan luaran pakaian yang mahal dan majlis mewah",
-      "Memurnikan perhambaan diri (tajrid al-‘‘ubūdiyyah) semata-mata kepada Allah dalam keadaan ikhlas dan suci tanpa pencemaran hawa nafsu",
+      "Memurnikan perhambaan diri (tajrid al-‘ubūdiyyah) semata-mata kepada Allah dalam keadaan ikhlas dan suci tanpa pencemaran hawa nafsu",
       "Kemampuan berpidato selama berjam-jam tanpa henti",
       "Mengasingkan diri daripada tanggungjawab memberi peringatan kepada umat"
     ],
     "ans": 1,
-    "exp": "Tajrid al-‘‘ubūdiyyah membawa mukmin hidup bersama Allah dalam fikiran, pandangan mata, dan setiap keadaan."
+    "exp": "Tajrid al-‘ubūdiyyah membawa mukmin hidup bersama Allah dalam fikiran, pandangan mata, dan setiap keadaan."
   },
   {
     "groupId": "g4",
@@ -684,11 +683,11 @@ window.ALAWAIQ_QUIZ = [
   {
     "groupId": "g4",
     "type": "single",
-    "topic": "Siapakah \"Kelompok Cekal Tekad\" (‘Ushbah al-‘Azm) Dalam Bab 7?",
+    "topic": "Siapakah \"Kelompok Cekal Tekad\" (‘Uṣbah al-‘Azm) Dalam Bab 7?",
     "q": "Mengapakah Bab 7 (\"Penyatuan Jiwa-Jiwa\") menegur golongan berpemerhatian sempit (juz’i) dalam mentafsirkan kelompok yang kekal menang di atas kebenaran?",
     "opts": [
       "Kerana kelompok itu hanya merangkumi Ahlul Hadis semata-mata",
-      "Kerana hakikat ‘Ushbah al-‘Azm merangkumi kesalinglengkapan seluruh pekerja dakwah (ahli hadis, fuqahā’’, ahli zuhud, dan pelopor amal) yang menempuh jalan Nabi SAW secara bersatu",
+      "Kerana hakikat ‘Uṣbah al-‘Azm merangkumi kesalinglengkapan seluruh pekerja dakwah (ahli hadis, fuqahā’, ahli zuhud, dan pelopor amal) yang menempuh jalan Nabi SAW secara bersatu",
       "Kerana ahli fiqh dan ahli zuhud mesti berpecah menjadi kumpulan bermusuhan",
       "Kerana zaman ini tidak lagi mempunyai sebarang ahli kebaikan"
     ],
@@ -841,7 +840,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Apakah prinsip asas tatacara Islam dalam memilih pemimpin sepertimana sabda Nabi SAW yang dipetik dalam Bab 8 (\"Jangan Begitu Wahai Hamba al-Rahman!\")?",
     "opts": [
       "Jawatan hendaklah diberi kepada siapa yang paling lantang berkempen memintanya",
-      "\"Inna la nuwalli hadza man sa’alahu, wa la man harasha ‘alaih\" — Kami tidak akan menyerahkan jawatan kepimpinan ini kepada sesiapa yang memintanya atau berambisi merebutnya",
+      "\"Inna la nuwalli hādhā man sa’alahu, wa la man ḥaraṣa ‘alaih\" — Kami tidak akan menyerahkan jawatan kepimpinan ini kepada sesiapa yang memintanya atau berambisi merebutnya",
       "Sesiapa sahaja boleh melantik dirinya sendiri secara paksa",
       "Kepimpinan diberikan berasaskan kekayaan harta semata-mata"
     ],
@@ -860,7 +859,7 @@ window.ALAWAIQ_QUIZ = [
       "Al-Suda’i RA berbuat demikian kerana mahu memerangi umat Islam"
     ],
     "ans": 1,
-    "exp": "Pengecualian (rukhshah dharurah) pada saat krisis penyelamatan umat tidak boleh dijadikan kaedah umum menghalalkan gila kuasa."
+    "exp": "Pengecualian (rukhṣah dharurah) pada saat krisis penyelamatan umat tidak boleh dijadikan kaedah umum menghalalkan gila kuasa."
   },
   {
     "groupId": "g5",
@@ -869,7 +868,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Apakah \"Cahaya Pertama\" yang wajib dicapai oleh da’i tatkala melihat awan fitnah perselisihan sedang mara menghampiri dalam Bab 9?",
     "opts": [
       "Bersegera menyebarkan khabar angin panas dalam media",
-      "Al-Isti‘adzah — memohon perlindungan tulus kepada Allah SWT daripada fitnah sebagaimana doa yang diajar Rasulullah SAW dan amalan sahabat ‘Ammar bin Yasir RA",
+      "Al-Isti‘ādhah — memohon perlindungan tulus kepada Allah SWT daripada fitnah sebagaimana doa yang diajar Rasulullah SAW dan amalan sahabat ‘Ammar bin Yasir RA",
       "Meninggalkan solat jemaah di masjid",
       "Mempertahankan kesilapan diri tanpa muhasabah"
     ],
@@ -915,7 +914,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Tandakan teguran muhasabah diri terhadap anggota badan seorang pendakwah yang disusun oleh Syeikh al-Rāsyid dalam Bab 9:",
     "opts": [
       "Menegur hati agar menjauhi penduaan dan percampuran (al-takhleeth) bersama godaan duniawi",
-      "Mencela lidah daripada tutur kata tersasar (al-lahn), bicara sia-sia (al-hadzr), dan perbalahan (al-jidal)",
+      "Mencela lidah daripada tutur kata tersasar (al-lahn), bicara sia-sia (al-ḥadhr), dan perbalahan (al-jidal)",
       "Menegur telinga supaya tidak menahan hampas kotor seperti penapis, serta menegur mata agar tidak memandang gelap pesimis terhadap amal Islam",
       "Menggalakkan lidah memperbanyakkan perdebatan tanpa mengamalkan isinya"
     ],
@@ -990,7 +989,7 @@ window.ALAWAIQ_QUIZ = [
   {
     "groupId": "g5",
     "type": "fill",
-    "topic": "Lengkapkan Penapis & Cahaya Isti‘adzah (Bab 9)",
+    "topic": "Lengkapkan Penapis & Cahaya Isti‘ādhah (Bab 9)",
     "q": "Lengkapkan pengajaran Bab 9:",
     "parts": [
       "Cahaya pertama menghadapi fitnah ialah memohon perlindungan kepada Allah ([0]), dan seorang mukmin dilarang menjadi seperti [1] yang melepaskan tepung terbaik tetapi menyimpan hampas yang kotor."
@@ -998,7 +997,7 @@ window.ALAWAIQ_QUIZ = [
     "blanks": [
       {
         "opts": [
-          "al-isti‘adzah",
+          "al-isti‘ādhah",
           "al-mira’",
           "al-mubahat"
         ],
@@ -1046,8 +1045,8 @@ window.ALAWAIQ_QUIZ = [
   {
     "groupId": "g6",
     "type": "single",
-    "topic": "Pendekatan Saling Memaafkan Ibn al-Sammak (Bab 10: Cahaya Ke-4)",
-    "q": "Apabila seorang sahabat mengundang ahli zuhud Ibn al-Sammak untuk bertemu esok hari bagi \"saling mencela dan menghitung kesilapan masing-masing\", apakah jawapan emas beliau?",
+    "topic": "Pendekatan Saling Memaafkan Ibnu al-Sammak (Bab 10: Cahaya Ke-4)",
+    "q": "Apabila seorang sahabat mengundang ahli zuhud Ibnu al-Sammak untuk bertemu esok hari bagi \"saling mencela dan menghitung kesilapan masing-masing\", apakah jawapan emas beliau?",
     "opts": [
       "\"Baiklah, mari kita bawa senarai kesalahan masing-masing\"",
       "\"Bal bayni wa baynaka ghadan nataghafar\" — Bahkan janji temu antara aku dan engkau esok adalah untuk kita saling memaafkan",
@@ -1122,7 +1121,7 @@ window.ALAWAIQ_QUIZ = [
         "b": "Cahaya Ke-3: Pemimpin melantik penasihat jujur mengawasi kesilapan diri"
       },
       {
-        "a": "Ibn al-Sammak",
+        "a": "Ibnu al-Sammak",
         "b": "Cahaya Ke-4: Mengubah pertemuan saling mencela kepada saling memaafkan"
       },
       {
@@ -1138,15 +1137,15 @@ window.ALAWAIQ_QUIZ = [
     "topic": "Tuntutan Keadilan Yang Serupa Antara Rakyat Dengan Pemimpin",
     "q": "Di penghujung Bab 11 (\"Suatu Harapan yang Sukar Ditunaikan\"), khalifah awal Islam mengingatkan rakyat supaya berlaku adil dan tidak hanya menuntut kesempurnaan sebelah pihak daripada pemimpin.",
     "ans": true,
-    "exp": "Benar! \"Inshifuna ya ma‘asyirar-ra‘iyyah!\" — keadilan menuntut timbang tara dua hala yang saksama."
+    "exp": "Benar! \"Anṣifūnā ya ma‘asyirar-ra‘iyyah!\" — keadilan menuntut timbang tara dua hala yang saksama."
   },
   {
     "groupId": "g6",
     "type": "fill",
-    "topic": "Lengkapkan Kata Ibn al-Sammak & Khalid RA (Bab 10)",
+    "topic": "Lengkapkan Kata Ibnu al-Sammak & Khalid RA (Bab 10)",
     "q": "Isikan tempat kosong bagi Bab 10:",
     "parts": [
-      "Pada hari Yarmuk, Khalid RA menyeru tenteranya supaya mengikhlaskan jihad demi Allah tanpa [0], manakala Ibn al-Sammak mengajak sahabatnya menukar janji saling mencela kepada janji saling [1]."
+      "Pada hari Yarmuk, Khalid RA menyeru tenteranya supaya mengikhlaskan jihad demi Allah tanpa [0], manakala Ibnu al-Sammak mengajak sahabatnya menukar janji saling mencela kepada janji saling [1]."
     ],
     "blanks": [
       {
@@ -1208,7 +1207,7 @@ window.ALAWAIQ_QUIZ = [
       "Kerana mereka tidak mempunyai lidah untuk memuji"
     ],
     "ans": 1,
-    "exp": "Syair Arab Bab 12: \"Fa’ajra’u man ra’aita bi-zhahri ghaibin ‘a‘lā ‘aybir-rijali: dzawul-‘uyub\" — Orang paling berani mengumpat aib orang ialah pemilik keaiban sendiri!"
+    "exp": "Syair Arab Bab 12: \"Fa’ajra’u man ra’aita bi-zhahri ghaibin ‘a‘lā ‘aybir-rijali: dhawū al--‘uyub\" — Orang paling berani mengumpat aib orang ialah pemilik keaiban sendiri!"
   },
   {
     "groupId": "g7",
@@ -1274,7 +1273,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g7",
     "type": "multi",
     "topic": "Keseimbangan Antara \"Diam\" Dengan \"Mengucap Kebenaran\" (Bab 13)",
-    "q": "Tandakan hukum adab lisan menurut hadis \"Man kana yu’minu billahi wal-yaumil-akhir fal-yaqul khairan aw li-yasmut\" dalam Bab 13:",
+    "q": "Tandakan hukum adab lisan menurut hadis \"Man kana yu’minu billahi wa al-yawm al--akhir fal-yaqul khairan aw li-yasmut\" dalam Bab 13:",
     "opts": [
       "Berdiam diri pada situasi syubhat atau kekecohan kosong menjadi bukti terjemahan keimanan",
       "Mengucapkan kalimah kebaikan yang membawa maslahat dan perbaikan mengangkat darjat mulia di sisi Allah",
@@ -1412,7 +1411,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Menurut hikmah Saidina Umar al-Khaṭṭāb RA dalam Bab 15 (\"Bisikan Rahsia Jalan Menuju Pengangguran Dakwah\"), bilakah ikatan Islam akan terlerai satu demi satu?",
     "opts": [
       "Apabila umat Islam mempelajari sejarah tamadun bangsa lain",
-      "\"Idza nasya’a fil-Islami man lam ya‘rifil-jahiliyyah\" — Apabila membesar di dalam Islam generasi yang tidak mengenali jahiliah dan muslihat penipu licik (al-khabb)",
+      "\"Idhā nasya’a fī al-Islām man lam ya‘rifil-jahiliyyah\" — Apabila membesar di dalam Islam generasi yang tidak mengenali jahiliah dan muslihat penipu licik (al-khabb)",
       "Apabila semua masjid dibuka untuk solat berjemaah",
       "Apabila para pendakwah rajin bermuzakarah dalam majlis terbuka"
     ],
@@ -1427,7 +1426,7 @@ window.ALAWAIQ_QUIZ = [
     "opts": [
       "Kedua-duanya ialah perhimpunan rahsia mengumpat pimpinan",
       "Majlis mukmin terbuka bertujuan menambah iman, bertaubat, dan mendamaikan umat secara telus; sebaliknya orang di ambang kesesatan bersembunyi dalam poket tertutup jauh daripada saf untuk menyebar keraguan dan pengangguran amal",
-      "Abdullah bin Rawahah RA mengajak Abu al-Dardā’’ RA berbincang secara tertutup menentang Nabi SAW",
+      "Abdullah bin Rawahah RA mengajak Abu al-Dardā’ RA berbincang secara tertutup menentang Nabi SAW",
       "Majlis terbuka dilarang bagi menjaga rahsia ilmu"
     ],
     "ans": 1,
@@ -1590,7 +1589,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g9",
     "type": "single",
     "topic": "Hukuman Tegas Terhadap Pengkhianat Bai’ah Sukarela (Bab 17: Cahaya Ke-17)",
-    "q": "Apakah pendirian uruf amali dakwah berdasarkan hadis \"Li-kulli ghadirin liwa’un yunshabu yaumal-qiyamah\" terhadap sesiapa yang mengkhianati bai’ah sukarela (al-bay‘ah al-ridha’iyyah) dalam Bab 17?",
+    "q": "Apakah pendirian uruf amali dakwah berdasarkan hadis \"Li-kulli ghadirin liwa’un yunṣabu yaumal-qiyamah\" terhadap sesiapa yang mengkhianati bai’ah sukarela (al-bay‘ah al-ridha’iyyah) dalam Bab 17?",
     "opts": [
       "Dinaikkan pangkat dengan segera supaya dia kembali gembira",
       "Tidak memberi kepercayaan kepadanya serta melucutkannya daripada sebarang amanah kerja dakwah sehingga zahir taubat yang dibuktikan oleh keistiqamahan panjang selepas itu",
@@ -1751,7 +1750,7 @@ window.ALAWAIQ_QUIZ = [
       "Menggantikan keperluan tarbiah iman dengan borang keahlian sahaja"
     ],
     "ans": 1,
-    "exp": "Disiplin tanzhim menyingkap kesungguhan hakiki dan menapis golongan yang hanya menutur slogan kosong (\"al-shadiq al-kadzub\")."
+    "exp": "Disiplin tanzhim menyingkap kesungguhan hakiki dan menapis golongan yang hanya menutur slogan kosong (\"al-ṣādiq al-kadhūb\")."
   },
   {
     "groupId": "g10",
@@ -1771,7 +1770,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g10",
     "type": "single",
     "topic": "Cahaya Ke-21 & Ke-22 Tentang Kebatilan & Kata-Kata Benar",
-    "q": "Apakah maksud prinsip Cahaya Ke-22 (\"Al-Shadiq al-Kadzub\") bersandarkan kata Amirul Mukminin Ali bin Abi Talib RA dalam Bab 18?",
+    "q": "Apakah maksud prinsip Cahaya Ke-22 (\"Al-Ṣādiq al-Kadhūb\") bersandarkan kata Amirul Mukminin Ali bin Abi Talib RA dalam Bab 18?",
     "opts": [
       "Sesiapa yang pandai memetik ayat al-Quran pasti seorang wali Allah yang maksum",
       "Ucapan kebenaran yang jujur tidak memadai untuk mentazkiah penuturnya secara mutlak, kerana kadang-kadang ahli batil menuturkan \"kalimat hak untuk mencapai kebatilan\"; ukuran sebenar ialah tindak-tanduk dan tingkah lakunya",
@@ -1968,8 +1967,8 @@ window.ALAWAIQ_QUIZ = [
     "topic": "Ego Si Fakih (\"Ghurur al-Faqih\") & Pembersihan Saf Oleh Fukaha (Bab 21)",
     "q": "Apakah alasan utama wasiat tokoh tarbiah kepada Imam al-Banna mengenai \"orang soleh yang terfitnah\" serta hukum fukaha membersihkan saf dalam Bab 21?",
     "opts": [
-      "Bahawa golongan pelemah semangat (mukhadzdhil) dan penyebar panik (murjif) mesti dikekalkan di barisan hadapan",
-      "Ego ketinggian diri si fakih (ghurur al-faqih) menghalang perlantikannya sebagai pemimpin; para fukaha mengarahkan pimpinan membersihkan saf daripada golongan pelemah semangat (mukhadzdhil), penghalang pengerahan (muthabbit), dan penyebar khabar angin panik (murjif)",
+      "Bahawa golongan pelemah semangat (mukhadhdhil) dan penyebar panik (murjif) mesti dikekalkan di barisan hadapan",
+      "Ego ketinggian diri si fakih (ghurur al-faqih) menghalang perlantikannya sebagai pemimpin; para fukaha mengarahkan pimpinan membersihkan saf daripada golongan pelemah semangat (mukhadhdhil), penghalang pengerahan (muthabbit), dan penyebar khabar angin panik (murjif)",
       "Seorang fakih maksum daripada sifat ego kepimpinan",
       "Membersihkan saf bererti mengabaikan keikhlasan"
     ],
@@ -1998,7 +1997,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g11",
     "type": "multi",
     "topic": "Ciri \"Kelompok Serpihan Ganjil\" (Jamharah Nasyizah) Dalam Bab 21",
-    "q": "Bagaimanakah Bab 21 menggambarkan kumpulan \"Pakatan Golongan Pemburu Kesenangan\" (Shulh Dzawi al-Rahat) yang menolak nasihat?",
+    "q": "Bagaimanakah Bab 21 menggambarkan kumpulan \"Pakatan Golongan Pemburu Kesenangan\" (Ṣulḥ Dhawī al-Rahat) yang menolak nasihat?",
     "opts": [
       "Terus tertiarap ditumbangkan hawa nafsu setelah menolak nasihat ikhlas",
       "Mencari individu lain yang senasib keaibannya untuk membentuk kelompok serpihan ganjil (jamharah nasyizah)",
@@ -2019,7 +2018,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Padankan istilah fukaha Bab 21 (Kotak A) dengan sifatnya (Kotak B):",
     "pairs": [
       {
-        "a": "Al-Mukhadzdhil",
+        "a": "Al-Mukhadhdhil",
         "b": "Golongan yang melemahkan semangat juang tentera dan anggota saf"
       },
       {
@@ -2136,7 +2135,7 @@ window.ALAWAIQ_QUIZ = [
     "q": "Bagaimanakah kepimpinan gerakan Islam menguruskan teguran disiplin ahli serta membuat keputusan politik menurut penghujung Bab 22?",
     "opts": [
       "Menghebohkan setiap teguran ahli ke seluruh media untuk menunjukkan kehebatan",
-      "Melakukan hisbah dan pembetulan secara baik tanpa mendedahkan aib kepada umum (\"nuhasibu bil-husna wa la nafdhah\"), sementara keputusan politik dijalankan berteraskan kaedah fiqh mengutamakan maslahat lebih besar (tarjih bainal-mashalih)",
+      "Melakukan hisbah dan pembetulan secara baik tanpa mendedahkan aib kepada umum (\"nuhasibu bi al-ḥusnā wa la nafdhah\"), sementara keputusan politik dijalankan berteraskan kaedah fiqh mengutamakan maslahat lebih besar (tarjih bainal-maṣāliḥ)",
       "Membiarkan bidaah tanpa sebarang tarbiah",
       "Memilih mudarat paling besar demi kepentingan jangka pendek"
     ],
@@ -2179,7 +2178,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g12",
     "type": "multi",
     "topic": "Dua Sikap Terhormat Aktivis & Pengkritik Dalam Bab 22",
-    "q": "Pilih DUA sikap seimbang yang dituntut dalam Bab 22 (\"I‘tidād bila Ghurur\" & \"Anshifuna Ma‘asyiran-Nuqqad\"):",
+    "q": "Pilih DUA sikap seimbang yang dituntut dalam Bab 22 (\"I‘tidād bila Ghurur\" & \"Anṣifūnā Ma‘asyiran-Nuqqad\"):",
     "opts": [
       "Aktivis dakwah memiliki keyakinan diri tanpa sikap angkuh, menolak tuduhan melampau ke atas jemaah, serta bersyukur atas kebaikan nyata dalam saf",
       "Pengkritik bersikap adil dengan menerima sebaik-baik amalan jemaah, memaafkan kekurangan, serta mendoakan ahli dakwah ke syurga",
@@ -2208,11 +2207,11 @@ window.ALAWAIQ_QUIZ = [
         "b": "Keyakinan diri atas kebaikan dakwah tanpa sifat sombong dan takjub"
       },
       {
-        "a": "Nuhasibu bil-Husna",
+        "a": "Nuhasibu bi al-Ḥusnā",
         "b": "Menegur kesilapan ahli secara berhikmah tanpa mendedahkan aib umum"
       },
       {
-        "a": "Tarjih bainal-Mashalih",
+        "a": "Tarjih bainal-Maṣāliḥ",
         "b": "Dasar politik memilih maslahat lebih besar di tengah persaingan pilihan"
       }
     ],
@@ -2224,7 +2223,7 @@ window.ALAWAIQ_QUIZ = [
     "topic": "Medan Dakwah Hanyalah Perkumpulan Orang Maksum Sempurna",
     "q": "Menurut subtopik \"Pintu yang Terbuka untuk Setiap yang Mengetuk\" dalam Bab 22, medan dakwah merupakan perkumpulan eksklusif bagi manusia yang sudah sempurna maksum tanpa sebarang silap kata atau sikap.",
     "ans": false,
-    "exp": "Salah! Medan dakwah bukan \"majma‘ lil-kamilin\", sebaliknya sekolah terbuka yang mendidik manusia biasa sambil menjalankan hisbah berhemah."
+    "exp": "Salah! Medan dakwah bukan \"majma‘ li al-kāmilīn\", sebaliknya sekolah terbuka yang mendidik manusia biasa sambil menjalankan hisbah berhemah."
   },
   {
     "groupId": "g12",

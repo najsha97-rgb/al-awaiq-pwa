@@ -3913,11 +3913,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---------- LAYER 7: NOTA & ARKIB ----------
   function buildAllFootnotesIndex() {
     const out = [];
+    const seenIds = new Set();
     (data.chapters || []).forEach((ch, chIdx) => {
       (ch.subtopics || []).forEach((sub, subIdx) => {
         (sub.footnotes || []).forEach((fn) => {
+          const fnId = fn.id ?? fn.number;
+          if (seenIds.has(fnId)) return;
+          seenIds.add(fnId);
           out.push({
-            id: fn.id ?? fn.number,
+            id: fnId,
             text: fn.text,
             chIdx,
             subIdx,

@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btnModalLengkap.addEventListener('click', () => {
       closeChapterModal();
       navigateTo(modalActiveChapterIdx, 0, 'layer1');
-      if (window.innerWidth <= 1024) toggleMobileNav(false);
+      if (window.innerWidth <= 1280) toggleMobileNav(false);
     });
   }
 
@@ -197,7 +197,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btnModalRingkasan.addEventListener('click', () => {
       closeChapterModal();
       navigateTo(modalActiveChapterIdx, 0, 'layer2');
-      if (window.innerWidth <= 1024) toggleMobileNav(false);
+      if (window.innerWidth <= 1280) toggleMobileNav(false);
     });
   }
 
@@ -350,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
           e.stopPropagation();
           const targetMode = pill.getAttribute('data-mode');
           navigateTo(chIdx, 0, targetMode);
-          if (window.innerWidth <= 1024) {
+          if (window.innerWidth <= 1280) {
             toggleMobileNav(false);
           }
         });
@@ -374,7 +374,7 @@ document.addEventListener('DOMContentLoaded', () => {
         subBtn.addEventListener('click', (e) => {
           e.stopPropagation();
           navigateTo(chIdx, sIdx);
-          if (window.innerWidth <= 1024) {
+          if (window.innerWidth <= 1280) {
             toggleMobileNav(false);
           }
         });

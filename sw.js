@@ -1,15 +1,15 @@
-const CACHE_NAME = 'alawaiq-v93-fasaG';
+const CACHE_NAME = 'alawaiq-v94-fasaH';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261212_v93_fasaG',
-  './js/app.js?v=20261212_v93_fasaG',
-  './data/alawaiq_data.js?v=20261212_v93_fasaG',
-  './data/alawaiq_quiz.js?v=20261212_v93_fasaG',
+  './css/style.css?v=20261212_v94_fasaH',
+  './js/app.js?v=20261212_v94_fasaH',
+  './data/alawaiq_data.js?v=20261212_v94_fasaH',
+  './data/alawaiq_quiz.js?v=20261212_v94_fasaH',
   './data/alawaiq_data.json',
-  './data/alawaiq_quotes.js?v=20261212_v93_fasaG',
+  './data/alawaiq_quotes.js?v=20261212_v94_fasaH',
   './data/alawaiq_quotes.json',
-  './data/alawaiq_extras.js?v=20261212_v93_fasaG',
+  './data/alawaiq_extras.js?v=20261212_v94_fasaH',
   './alawaiq_islamic_icon.jpg',
   './manifest.json',
   './images/hero-bg.jpg',

@@ -1029,7 +1029,7 @@ body {
 }
 
 /* ================= RESPONSIVE ================= */
-@media (max-width: 1024px) {
+@media (max-width: 1280px) {
   .app-sidebar {
     position: fixed;
     left: 0;
@@ -5718,7 +5718,7 @@ body::before {
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1280px) {
   .app-sidebar {
     top: var(--header-h, 68px) !important;
     height: calc(100vh - var(--header-h, 68px)) !important;

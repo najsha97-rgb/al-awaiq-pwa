@@ -1,9 +1,9 @@
-const CACHE_NAME = 'alawaiq-v95-fn211-tts5';
+const CACHE_NAME = 'alawaiq-v95-fn211-r2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './css/style.css?v=20261212_v95_fn211',
-  './js/app.js?v=20261212_v95_fn211',
+  './js/app.js?v=20261212_v95_fn211_r2',
   './data/alawaiq_data.js?v=20261212_v95_fn211',
   './data/alawaiq_quiz.js?v=20261212_v95_fn211',
   './data/alawaiq_data.json',
@@ -53,6 +53,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
 
   const url = new URL(e.request.url);
+  if (url.origin !== self.location.origin) return;
 
   // Network-First untuk Navigasi HTML, Data Kitab, dan Script JS
   const isHtml = e.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');

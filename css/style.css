@@ -777,7 +777,9 @@ body {
   line-height: 2.1;
   color: var(--gold-light);
   direction: rtl;
-  text-align: right;
+  text-align: right !important;
+  text-align-last: right !important;
+  -webkit-text-align-last: right !important;
   background: rgba(212, 175, 55, 0.05);
   padding: 0.8rem 1.2rem;
   border-radius: var(--radius-sm);
@@ -5454,6 +5456,7 @@ body::before {
 .alawaiq-ar-quote-box {
   direction: rtl;
   text-align: right;
+  text-align-last: right !important;
   font-family: 'Amiri', 'Almarai', serif;
   font-size: calc(var(--font-base) * 1.26);
   line-height: 2.15;

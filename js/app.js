@@ -735,6 +735,7 @@ document.addEventListener('DOMContentLoaded', () => {
               const cleanLines = g.lines.map(l => l.replace(/^[>\s]+/, '').trim()).filter(Boolean).join('<br>');
               if (g.type === 'ar') {
                 pChild.className = 'arabic-text';
+                pChild.setAttribute('dir', 'rtl');
                 pChild.innerHTML = fmtAlawaiqAr(cleanLines.replace(/\*\*(.*?)\*\*/g, '$1'));
               } else {
                 pChild.className = 'quote-highlight-box';
@@ -755,6 +756,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           if (isMainlyArabic) {
             p.className = 'arabic-text';
+            p.setAttribute('dir', 'rtl');
             const cleanText = para.split('\n').map(l => l.replace(/^[>\s]+/, '').trim()).filter(Boolean).join('<br>');
             p.innerHTML = fmtAlawaiqAr(cleanText.replace(/\*\*(.*?)\*\*/g, '$1'));
           } else if (para.startsWith('### ') || (para.startsWith('**') && para.endsWith('**') && !para.includes('\n') && para.length < 130)) {

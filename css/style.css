@@ -808,8 +808,7 @@ body {
   font-style: normal;
   font-weight: 700;
   color: var(--emerald-primary);
-  display: block;
-  margin-bottom: 4px;
+  display: inline;
 }
 
 /* Ensure any Arabic text inside quotes is NEVER italicized */

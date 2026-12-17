@@ -1,9 +1,9 @@
-const CACHE_NAME = 'alawaiq-v100-uiv2';
+const CACHE_NAME = 'alawaiq-v101-uiv2r2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261218_v100_uiv2',
-  './js/app.js?v=20261218_v100_uiv2',
+  './css/style.css?v=20261218_v101_uiv2r2',
+  './js/app.js?v=20261218_v101_uiv2r2',
   './data/alawaiq_data.js?v=20261217_v98_clean2',
   './data/alawaiq_quiz.js?v=20261212_v95_fn211',
   './data/alawaiq_data.json',

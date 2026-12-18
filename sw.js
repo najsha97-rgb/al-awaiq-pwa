@@ -1,11 +1,11 @@
-const CACHE_NAME = 'alawaiq-v103-st4-infaq-v2';
+const CACHE_NAME = 'alawaiq-v104-bab23-infaq-v2';
 const ASSETS_TO_CACHE = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
   './css/style.css?v=20261218_v102_pbi',
   './js/app.js?v=20261218_v101_uiv2r2',
-  './data/alawaiq_data.js?v=20261218_v103_st4',
+  './data/alawaiq_data.js?v=20261218_v104_bab23',
   './data/alawaiq_quiz.js?v=20261212_v95_fn211',
   './data/alawaiq_data.json',
   './data/alawaiq_quotes.js?v=20261212_v95_fn211',

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alawaiq-v103-st4-infaq';
+const CACHE_NAME = 'alawaiq-v103-st4-infaq-v2';
 const ASSETS_TO_CACHE = [
   './images/qr-infaq-duitnow.jpg',
   './',

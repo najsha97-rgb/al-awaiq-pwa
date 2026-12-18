@@ -1,4 +1,4 @@
-// Data Tambahan Bersepadu Kitab Al-‘Awā’iq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
+// Data Tambahan Bersepadu Buku Al-‘Awā’iq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
 window.ALAWAIQ_EXTRAS = {
   modules: [
     {
@@ -7,7 +7,7 @@ window.ALAWAIQ_EXTRAS = {
       title: "Mukadimah: Kuntum Bunga Mawar Merah Ini",
       titleAr: "هَذِهِ الزَّهْرَةُ الْحَمْرَاءُ.. مُقَدِّمَةٌ",
       phase: "Fasa 1 · Kesatuan Saf & Penapisan Jiwa",
-      desc: "Metafora papan tanda merah di lebuh raya dakwah: kitab ini bukan penghalang perjalanan, sebaliknya sistem amaran awal agar langkah yang bermula dalam *Al-Munṭalaq* selamat melepasi selekoh fitnah dan halangan.",
+      desc: "Metafora papan tanda merah di lebuh raya dakwah: buku ini bukan penghalang perjalanan, sebaliknya sistem amaran awal agar langkah yang bermula dalam *Al-Munṭalaq* selamat melepasi selekoh fitnah dan halangan.",
       targetCh: 0,
       targetSt: 0
     },
@@ -247,7 +247,7 @@ window.ALAWAIQ_EXTRAS = {
     {
       id: "inf-01",
       src: "./images/infografik-01.svg",
-      title: "Peta Induk 4 Fasa Kitab Al-‘Awā’iq",
+      title: "Peta Induk 4 Fasa Buku Al-‘Awā’iq",
       caption: "Gambaran menyeluruh struktur <strong>Mukadimah &amp; 23 Bab</strong> dalam 4 fasa: Kesatuan Saf &amp; Penapisan Jiwa, Penyatuan Jiwa &amp; Jundiyyah, 30 Cahaya <em>Fiṭnah</em>, serta Pemulihan &amp; Keseimbangan.",
       targetCh: 0,
       targetSt: 0
@@ -300,7 +300,7 @@ window.ALAWAIQ_EXTRAS = {
       term: "Al-‘Awā’iq (Halangan-Halangan Dakwah)",
       cat: "Fiqh Dakwah",
       targetCh: 0, targetSt: 0,
-      def: "Segala rintangan dalaman jiwa, penyakit akhlak, takwil yang menyeleweng dan fitnah haraki yang melambatkan perjalanan dakwah; kitab kedua siri <em>Iḥyā’ Fiqh al-Da‘wah</em> selepas <em>Al-Munṭalaq</em>."
+      def: "Segala rintangan dalaman jiwa, penyakit akhlak, takwil yang menyeleweng dan fitnah haraki yang melambatkan perjalanan dakwah; buku kedua siri <em>Iḥyā’ Fiqh al-Da‘wah</em> selepas <em>Al-Munṭalaq</em>."
     },
     {
       ar: "زُمْرَةُ الْقَلْبِ الْوَاحِدِ",
@@ -398,7 +398,7 @@ window.ALAWAIQ_EXTRAS = {
       term: "Al-Fiṭnah (Kecerdikan & Firasat Mukmin)",
       cat: "Fitnah & Kewaspadaan",
       targetCh: 9, targetSt: 0,
-      def: "Ketajaman akal, kewaspadaan syar‘i dan firasat keimanan yang mampu menyingkap tipu daya fitnah sejak awal sebelum ia meruntuhkan saf; teras kepada 30 Cahaya dalam kitab ini (Bab 9)."
+      def: "Ketajaman akal, kewaspadaan syar‘i dan firasat keimanan yang mampu menyingkap tipu daya fitnah sejak awal sebelum ia meruntuhkan saf; teras kepada 30 Cahaya dalam buku ini (Bab 9)."
     },
     {
       ar: "الِازْدِوَاجُ",
@@ -552,7 +552,7 @@ window.ALAWAIQ_EXTRAS = {
       term: "Fiqh al-Sulūk (Fiqh Akhlak & Disiplin Haraki)",
       cat: "Fiqh Dakwah",
       targetCh: 23, targetSt: 0,
-      def: "Kefahaman mendalam tentang adab, kawalan jiwa dan tatacara bertindak dalam saf perjuangan yang menjadi buah renungan khalwah daripada seluruh kitab *al-‘Awā’iq* (Bab 23)."
+      def: "Kefahaman mendalam tentang adab, kawalan jiwa dan tatacara bertindak dalam saf perjuangan yang menjadi buah renungan khalwah daripada seluruh buku *al-‘Awā’iq* (Bab 23)."
     }
   ],
 
@@ -560,7 +560,7 @@ window.ALAWAIQ_EXTRAS = {
     {
       era: "moden",
       dates: "1938–2024 M",
-      citations: "Pengarang Kitab",
+      citations: "Pengarang Buku",
       nameAr: "مُحَمَّد أَحْمَد الرَّاشِد",
       name: "Al-Syeikh Muḥammad Aḥmad al-Rāsyid",
       field: "Fiqh al-Da‘wah, Fiqh al-Sulūk & Sastera Haraki",
@@ -764,7 +764,7 @@ window.ALAWAIQ_EXTRAS = {
       field: "Pengasas Gerakan Islam Moden & Fiqh Tanẓīm",
       mainWorks: "*Majmū‘at Rasā’il* (*Risālat al-Ta‘ālīm*), *Mudhakkirāt al-Da‘wah wa al-Dā‘iyah*",
       bio: "Mujaddid dan pengasas al-Ikhwān al-Muslimūn yang mengharungi pelbagai ujian dalaman dan luaran sepanjang membina gerakan dakwah moden.",
-      contribution: "Pengalaman langsung beliau menghadapi krisis dalaman, warkah pemulihan dan rukun *al-thiqah* dalam *Risālat al-Ta‘ālīm* menjadi penutup agung kitab ini."
+      contribution: "Pengalaman langsung beliau menghadapi krisis dalaman, warkah pemulihan dan rukun *al-thiqah* dalam *Risālat al-Ta‘ālīm* menjadi penutup agung buku ini."
     },
     {
       era: "moden",

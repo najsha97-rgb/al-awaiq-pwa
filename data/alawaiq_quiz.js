@@ -113,7 +113,7 @@ window.ALAWAIQ_QUIZ = [
     "groupId": "g1",
     "type": "single",
     "topic": "Tamsil Papan Tanda Amaran Jalan Raya (Mukadimah)",
-    "q": "Mengapakah Syeikh Muḥammad Aḥmad al-Rāsyid membuka kitab Al-‘Awā’iq dengan perumpamaan papan tanda amaran berwarna merah di jalan raya?",
+    "q": "Mengapakah Syeikh Muḥammad Aḥmad al-Rāsyid membuka buku Al-‘Awā’iq dengan perumpamaan papan tanda amaran berwarna merah di jalan raya?",
     "opts": [
       "Untuk mengajar undang-undang lalu lintas jalan raya moden",
       "Kerana jalan dakwah yang indah itu penuh selekoh tajam dan cabaran, maka papan tanda bahaya (\"kuntum bunga mawar merah\") mendidik da’i supaya berwaspada daripada penghalang rohani sebelum tersadung",
@@ -240,7 +240,7 @@ window.ALAWAIQ_QUIZ = [
     "topic": "Lengkapkan Tamsil Jalan Raya (Mukadimah)",
     "q": "Isikan tempat kosong bagi Mukadimah Al-‘Awā’iq:",
     "parts": [
-      "Sebagaimana polis trafik meletakkan [0] merah di selekoh tajam, kitab Al-‘Awā’iq memperingatkan para da’i akan penghalang jiwa supaya iman yang boleh bertambah dan [1] sentiasa dipelihara."
+      "Sebagaimana polis trafik meletakkan [0] merah di selekoh tajam, buku Al-‘Awā’iq memperingatkan para da’i akan penghalang jiwa supaya iman yang boleh bertambah dan [1] sentiasa dipelihara."
     ],
     "blanks": [
       {
@@ -2154,7 +2154,7 @@ window.ALAWAIQ_QUIZ = [
       "Jemaah harus menyerahkan kepimpinan kepada editor yang menyimpang itu"
     ],
     "ans": 1,
-    "exp": "\"Wallahu mutimmu nurihi walau karihal-kafirun\" — Kitab Al-‘Awā’iq ditutup dengan bukti realiti bagaimana projek penentangan saf akhirnya gugur sendiri."
+    "exp": "\"Wallahu mutimmu nurihi walau karihal-kafirun\" — Buku Al-‘Awā’iq ditutup dengan bukti realiti bagaimana projek penentangan saf akhirnya gugur sendiri."
   },
   {
     "groupId": "g12",
@@ -2195,7 +2195,7 @@ window.ALAWAIQ_QUIZ = [
   {
     "groupId": "g12",
     "type": "match",
-    "topic": "Padanan Kaedah Penutup Kitab Al-‘Awā’iq (Bab 22–23)",
+    "topic": "Padanan Kaedah Penutup Buku Al-‘Awā’iq (Bab 22–23)",
     "q": "Padankan ungkapan/kaedah Arab Bab 22–23 (Kotak A) dengan maknanya (Kotak B):",
     "pairs": [
       {
@@ -2215,7 +2215,7 @@ window.ALAWAIQ_QUIZ = [
         "b": "Dasar politik memilih maslahat lebih besar di tengah persaingan pilihan"
       }
     ],
-    "exp": "Kaedah penutup ini melengkapkan peta pertahanan diri, jemaah, dan kefahaman fiqh haraki kitab Al-‘Awā’iq."
+    "exp": "Kaedah penutup ini melengkapkan peta pertahanan diri, jemaah, dan kefahaman fiqh haraki buku Al-‘Awā’iq."
   },
   {
     "groupId": "g12",
@@ -2279,6 +2279,6 @@ window.ALAWAIQ_QUIZ = [
         "ans": 0
       }
     ],
-    "exp": "Alhamdulillah — inilah iktibar agung kitab Al-‘Awā’iq: mengenali halangan agar kita melangkah selamat hingga bertemu Allah SWT."
+    "exp": "Alhamdulillah — inilah iktibar agung buku Al-‘Awā’iq: mengenali halangan agar kita melangkah selamat hingga bertemu Allah SWT."
   }
 ];

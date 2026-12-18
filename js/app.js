@@ -1635,7 +1635,7 @@ document.addEventListener('DOMContentLoaded', () => {
       prevSubBtn.innerHTML = `← ${prevCh.title}`;
     } else {
       prevSubBtn.disabled = true;
-      prevSubBtn.innerHTML = `← Permulaan Kitab`;
+      prevSubBtn.innerHTML = `← Permulaan Buku`;
     }
 
     // Check Next
@@ -1648,7 +1648,7 @@ document.addEventListener('DOMContentLoaded', () => {
       nextSubBtn.innerHTML = `${nextCh.title} →`;
     } else {
       nextSubBtn.disabled = true;
-      nextSubBtn.innerHTML = `Tamat Kitab →`;
+      nextSubBtn.innerHTML = `Tamat Buku →`;
     }
   }
 
@@ -3045,7 +3045,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `${quoteText}\n\n` +
       `📚 Sumber: ${chNum} — ${chTitle}\n` +
       `📑 Topik: ${subTitle}\n` +
-      `🌟 Kitab Al-Awaiq — Syeikh Muhammad Ahmad al-Rāsyid\n` +
+      `🌟 Buku Al-Awaiq — Syeikh Muhammad Ahmad al-Rāsyid\n` +
       `🌐 https://najsha97-rgb.github.io/al-awaiq-pwa/`;
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -3849,7 +3849,7 @@ document.addEventListener('DOMContentLoaded', () => {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗺️ Peta Konsep, 6 Poster Infografik &amp; 24 Modul Bahagian</h3>
-      <p>Gambaran besar struktur kitab <em>Al-‘Awā’iq</em> daripada Mukadimah hingga Bab 23 merentasi 4 fasa pemeliharaan saf dan <em>fiqh al-sulūk</em>. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
+      <p>Gambaran besar struktur buku <em>Al-‘Awā’iq</em> daripada Mukadimah hingga Bab 23 merentasi 4 fasa pemeliharaan saf dan <em>fiqh al-sulūk</em>. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
     `;
     container.appendChild(hero);
 
@@ -3888,7 +3888,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const modHeading = document.createElement('div');
     modHeading.className = 'extras-section-title';
-    modHeading.innerHTML = '<span>📚 24 Modul Bahagian Kitab (Mukadimah – Bab 23)</span>';
+    modHeading.innerHTML = '<span>📚 24 Modul Bahagian Buku (Mukadimah – Bab 23)</span>';
     container.appendChild(modHeading);
 
     const filterBar = document.createElement('div');
@@ -4080,7 +4080,7 @@ document.addEventListener('DOMContentLoaded', () => {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗂️ Nota Kaki Takhrij, Tokoh Ulama &amp; Bibliografi Rujukan</h3>
-      <p>Arkib sumber ilmiah lengkap kitab <em>Al-‘Awā’iq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
+      <p>Arkib sumber ilmiah lengkap buku <em>Al-‘Awā’iq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
     `;
     container.appendChild(hero);
 
@@ -4088,7 +4088,7 @@ document.addEventListener('DOMContentLoaded', () => {
     toolbar.className = 'extras-toolbar';
     toolbar.innerHTML = `
       <search class="extras-search-wrap">
-        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab rujukan</label>
+        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab/buku rujukan</label>
         <span class="extras-search-icon" aria-hidden="true">🔍</span>
         <input id="arkibSearchInput" type="search" class="hikmah-search-input" placeholder="Cari nombor nota, nama tokoh (cth: Ibnu Hajar), atau kitab..." value="${escExtrasHtml(extrasState.arkibQuery)}" autocomplete="off" />
       </search>
@@ -4215,7 +4215,7 @@ document.addEventListener('DOMContentLoaded', () => {
       countEl.textContent = `Memaparkan ${totalBooks} karya rujukan merentas ${filteredCats.length} kategori`;
       box.className = 'extras-grid-2';
       if (!filteredCats.length) {
-        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau karya rujukan sepadan.</div>';
+        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau buku rujukan sepadan.</div>';
         return;
       }
       box.innerHTML = filteredCats.map(cat => `

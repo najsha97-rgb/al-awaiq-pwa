@@ -36,10 +36,10 @@ window.ALAWAIQ_QUOTES = [
     "quote_ar": "وَغَيْرَ التَّصَدِّي لِتَحْذِيرِكَ مِنَ العَوَائِقِ وَالمَضَايِقِ بِإِشَارَةٍ حَمْرَاءَ، لِيَسْلَمَ (مُنْطَلَقُكَ).",
     "translation": "Serta tampil memberikan peringatan kepadamu daripada segala rintangan dan kesempitan menerusi isyarat merah, agar terselamat Titik Tolakmu (al-Munṭalaq).",
     "quote_my": "Serta tampil memberikan peringatan kepadamu daripada segala rintangan dan kesempitan menerusi isyarat merah, agar terselamat Titik Tolakmu (al-Munṭalaq).",
-    "dimensi": "Kitab al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq.",
-    "lesson": "Kitab al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq.",
+    "dimensi": "Buku al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq.",
+    "lesson": "Buku al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq.",
     "category": "rasyid",
-    "quote": "« وَغَيْرَ التَّصَدِّي لِتَحْذِيرِكَ مِنَ العَوَائِقِ وَالمَضَايِقِ بِإِشَارَةٍ حَمْرَاءَ، لِيَسْلَمَ (مُنْطَلَقُكَ). »\n\n“Serta tampil memberikan peringatan kepadamu daripada segala rintangan dan kesempitan menerusi isyarat merah, agar terselamat Titik Tolakmu (al-Munṭalaq).”\n\n⚔️ <em>Fiqh Haraki:</em> Kitab al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq."
+    "quote": "« وَغَيْرَ التَّصَدِّي لِتَحْذِيرِكَ مِنَ العَوَائِقِ وَالمَضَايِقِ بِإِشَارَةٍ حَمْرَاءَ، لِيَسْلَمَ (مُنْطَلَقُكَ). »\n\n“Serta tampil memberikan peringatan kepadamu daripada segala rintangan dan kesempitan menerusi isyarat merah, agar terselamat Titik Tolakmu (al-Munṭalaq).”\n\n⚔️ <em>Fiqh Haraki:</em> Buku al-‘Awā’iq bertindak sebagai sistem radar perisai yang menjaga ketulenan dan keselamatan langkah awal yang telah dibina dalam al-Munṭalaq."
   },
   {
     "id": 3,
@@ -4782,9 +4782,9 @@ window.ALAWAIQ_QUOTES = [
     "quote_ar": "﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾",
     "translation": "Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)",
     "quote_my": "Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)",
-    "dimensi": "Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
-    "lesson": "Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
+    "dimensi": "Kalimah penutup buku al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
+    "lesson": "Kalimah penutup buku al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah.",
     "category": "rasyid",
-    "quote": "« ﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾ »\n\n“Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)”\n\n⚔️ <em>Fiqh Haraki:</em> Kalimah penutup kitab al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah."
+    "quote": "« ﴿فَأَوْلَىٰ لَهُمْ ۝ طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۝ فَإِذَا عَزَمَ الْأَمْرُ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْرًا لَّهُمْ﴾ »\n\n“Maka lebih utama bagi mereka: taat dan mengucapkan perkataan yang baik. Maka apabila urusan (perjuangan) telah ditetapkan, kalaulah mereka bersikap benar lagi jujur kepada Allah, nescaya hal itu adalah jauh lebih baik bagi mereka. (Surah Muhammad: 20-21)”\n\n⚔️ <em>Fiqh Haraki:</em> Kalimah penutup buku al-‘Awā’iq oleh Syeikh al-Rāsyid: kejujuran mutlak kepada Allah, ketaatan teratur dalam saf jemaah, dan adab tutur kata yang murni merupakan benteng terakhir menewaskan segala batu penghalang dakwah."
   }
 ];
